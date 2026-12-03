@@ -15,6 +15,7 @@ ditto "$runtime_dir" "$staged/Contents"
 swiftc -O -target arm64-apple-macos14.0 -framework AppKit -module-cache-path target/swift-module-cache \
     packaging/macos/main.swift -o "$staged/Contents/MacOS/OSBox-native"
 cp packaging/Info.plist "$staged/Contents/Info.plist"
+cp packaging/macos/OSBox.icns "$staged/Contents/Resources/OSBox.icns"
 if [ "${OSBOX_INCLUDE_ROUTER:-1}" = 1 ]; then
     cp target/router-v1/export/router.gguf "$staged/Contents/Resources/router.gguf"
     cp target/router-v1/export/provenance.json "$staged/Contents/Resources/router-provenance.json"

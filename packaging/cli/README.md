@@ -42,5 +42,7 @@ runtime files. Either product can be removed without breaking the other. macOS
 permissions depend on the launching app and signing identity; a grant to one
 frontend is not a promise of access for the other.
 
-This is a development build, signed ad hoc, not notarized. Public distribution
-URLs and clean-machine/UI/workflow qualification are still pending.
+This is a private beta, signed ad hoc, not notarized. Source, release notes and
+private Homebrew instructions: https://github.com/tabladrum/osbox
+Downloading from the private repository requires GitHub access; running OSBox
+does not. Clean-machine permissions, UI and workflow qualification remain incomplete.

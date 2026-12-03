@@ -1,0 +1,37 @@
+name: Release package checks
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Published prerelease tag to verify
+        required: true
+        default: v0.3.0-beta.1
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download private release artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.tag }}
+        run: |
+          mkdir -p target/release-checks
+          gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --dir target/release-checks --pattern OSBox-cli.zip --pattern OSBox-lite.zip --pattern SHA256SUMS.txt
+          cd target/release-checks
+          shasum -a 256 -c SHA256SUMS.txt --ignore-missing
+          ditto -x -k OSBox-cli.zip extracted
+      - name: Verify independent installation and routing
+        run: |
+          python3 tests/independent_products.py target/release-checks/OSBox-cli.zip target/release-checks/OSBox-lite.zip --evidence validation/release-ci/lifecycle.json
+          python3 tools/verify-routing-package.py target/release-checks/OSBox-lite.zip --engine target/release-checks/extracted/OSBox-cli/runtime/MacOS/osbox --model target/release-checks/extracted/OSBox-cli/runtime/Resources/intent.bin --evidence validation/release-ci/package-lite
+          python3 tests/stdio_smoke.py target/release-checks/extracted/OSBox-cli/runtime/MacOS/osbox
+          python3 tests/native_shell.py target/release-checks/extracted/OSBox-cli/runtime/MacOS/osbox
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-package-checks
+          path: validation/release-ci/

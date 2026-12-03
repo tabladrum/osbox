@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">OSBox</title>
+  <desc id="desc">A mint terminal prompt inside a white rounded box on midnight blue.</desc>
+  <rect x="64" y="64" width="896" height="896" rx="208" fill="#101c30"/>
+  <rect x="240" y="240" width="544" height="544" rx="136" fill="none" stroke="#f4f8ff" stroke-width="48"/>
+  <path d="m368 408 104 104-104 104m184 0h104" fill="none" stroke="#68efd0" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="784" cy="240" r="48" fill="#68efd0" stroke="#101c30" stroke-width="20"/>
+</svg>

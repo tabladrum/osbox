@@ -1,11 +1,12 @@
 cask "osbox-model" do
-  version "0.3.0"
-  sha256 "08535b553a64f3270ba10f736858fee169fe996794ab102f55775266e894cc7d"
+  version "0.3.0-beta.1"
+  sha256 "b730bb08231cead87d9ae73fe1ab86579273534848579740bebfa2d9f9db95f5"
 
-  url "https://github.com/OWNER/osbox/releases/download/v#{version}/OSBox-model.zip"
-  name "OSBox language model"
-  desc "Offline language model that helps OSBox understand more wordings"
-  homepage "https://github.com/OWNER/osbox"
-
+  url "https://github.com/tabladrum/osbox/releases/download/v0.3.0-beta.1/OSBox-model.zip"
+  name "OSBox optional legacy router"
+  desc "Optional offline legacy routing model for OSBox"
+  homepage "https://github.com/tabladrum/osbox"
+  depends_on macos: ">= :sonoma"
+  depends_on arch: :arm64
   artifact "OSBox-model/router.gguf", target: "~/Library/Application Support/osbox/router.gguf"
 end

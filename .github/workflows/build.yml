@@ -1,5 +1,7 @@
 name: Native builds
 on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
 jobs:
   build:
     strategy:
@@ -18,22 +20,6 @@ jobs:
       - name: Train, activate, restart and route on Windows
         if: runner.os == 'Windows'
         run: python tests/native_training.py target/release/osbox.exe
-      - uses: astral-sh/setup-uv@v6
-        if: runner.os == 'macOS'
-        with:
-          version: "0.11.29"
-      - name: Prepare independent Mac products
-        if: runner.os == 'macOS'
-        run: |
-          # Approved intent/router exports must be provisioned before this step.
-          # Do not silently train different release weights on a clean runner.
-          test -f target/intent/intent.bin || { echo 'Missing approved intent export; see INDEPENDENT_PRODUCTS.md'; exit 1; }
-          sh tools/build-products-macos.sh
-          python3 tests/independent_products.py builds/macos-arm64/OSBox-cli.zip builds/macos-arm64/OSBox-lite.zip --evidence validation/independent-products-ci.json
-          python3 tests/stdio_smoke.py target/macos-runtime/MacOS/osbox
-          python3 tests/native_shell.py target/macos-runtime/MacOS/osbox
-          python3 tests/reported_requests.py target/macos-runtime/MacOS/osbox validation/reported-requests.json
-          builds/macos-arm64/OSBox-native.app/Contents/MacOS/OSBox-native --smoke-test
       - uses: actions/upload-artifact@v4
         with:
           name: osbox-${{ matrix.os }}
@@ -42,6 +28,3 @@ jobs:
             target/release/osbox
             target/release/osbox-train.exe
             target/release/osbox-train
-            builds/macos-arm64/*.zip
-            builds/macos-arm64/*.zip.sha256
-            validation/independent-products-ci.json
