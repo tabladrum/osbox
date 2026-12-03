@@ -1,0 +1,473 @@
+{"request": "why is my mac slow", "phrase": "why is my mac slow"}
+{"request": "my mac is so slow", "phrase": "why is my mac slow"}
+{"request": "everything is running sluggish lately", "phrase": "why is my mac slow"}
+{"request": "computer is lagging a lot", "phrase": "why is my mac slow"}
+{"request": "how do I speed up my mac", "phrase": "why is my mac slow"}
+{"request": "make my mac faster please", "phrase": "why is my mac slow"}
+{"request": "what's using all my cpu", "phrase": "why is my mac slow"}
+{"request": "the fans are loud and it's laggy, what is hogging resources", "phrase": "why is my mac slow"}
+{"request": "mac is very slow nowadays why", "phrase": "why is my mac slow"}
+{"request": "what is eating my memory right now", "phrase": "why is my mac slow"}
+{"request": "my macbook feels slooow", "phrase": "why is my mac slow"}
+{"request": "can you speed up my computer", "phrase": "why is my mac slow"}
+{"request": "laptop got really slow after the update, what's using cpu", "phrase": "why is my mac slow"}
+{"request": "what apps are open", "phrase": "what apps are open"}
+{"request": "which apps are running right now", "phrase": "what apps are open"}
+{"request": "show me what's running", "phrase": "what apps are open"}
+{"request": "list open apps", "phrase": "what apps are open"}
+{"request": "what programs are open on my mac", "phrase": "what apps are open"}
+{"request": "tell me all the running apps", "phrase": "what apps are open"}
+{"request": "wat apps r open", "phrase": "what apps are open"}
+{"request": "what do I have open right now", "phrase": "what apps are open"}
+{"request": "quit Chrome", "phrase": "quit Chrome"}
+{"request": "please close the app Chrome", "phrase": "quit Chrome"}
+{"request": "can you quit Chrome for me", "phrase": "quit Chrome"}
+{"request": "quit chrome", "phrase": "quit Chrome"}
+{"request": "quit Safari", "phrase": "quit Safari"}
+{"request": "close the app Safari please", "phrase": "quit Safari"}
+{"request": "I want to exit Safari, quit it", "phrase": "quit Safari"}
+{"request": "close the app Slack", "phrase": "quit Slack"}
+{"request": "quit Slack", "phrase": "quit Slack"}
+{"request": "can you quit Spotify for me", "phrase": "quit Spotify"}
+{"request": "quit Spotify", "phrase": "quit Spotify"}
+{"request": "quit Microsoft Word", "phrase": "quit Microsoft Word"}
+{"request": "close the app Microsoft Word", "phrase": "quit Microsoft Word"}
+{"request": "quit Notes please", "phrase": "quit Notes"}
+{"request": "quit Notes", "phrase": "quit Notes"}
+{"request": "force quit Zoom", "phrase": "force quit Zoom"}
+{"request": "Zoom is frozen", "phrase": "force quit Zoom"}
+{"request": "Zoom is not responding", "phrase": "force quit Zoom"}
+{"request": "my Zoom froze, kill it", "phrase": "force quit Zoom"}
+{"request": "kill Zoom", "phrase": "force quit Zoom"}
+{"request": "Zoom won't respond", "phrase": "force quit Zoom"}
+{"request": "Chrome is not responding", "phrase": "force quit Chrome"}
+{"request": "Chrome is frozen", "phrase": "force quit Chrome"}
+{"request": "kill Chrome", "phrase": "force quit Chrome"}
+{"request": "force close Chrome", "phrase": "force quit Chrome"}
+{"request": "kill Slack", "phrase": "force quit Slack"}
+{"request": "Slack is hung", "phrase": "force quit Slack"}
+{"request": "force quit Safari", "phrase": "force quit Safari"}
+{"request": "Safari is hung", "phrase": "force quit Safari"}
+{"request": "Safari keeps freezing", "phrase": "force quit Safari"}
+{"request": "Photoshop keeps freezing", "phrase": "force quit Photoshop"}
+{"request": "force quit Photoshop", "phrase": "force quit Photoshop"}
+{"request": "force close Preview", "phrase": "force quit Preview"}
+{"request": "Preview is frozen", "phrase": "force quit Preview"}
+{"request": "Spotify won't respond", "phrase": "force quit Spotify"}
+{"request": "my Excel is frozen help", "phrase": "force quit Excel"}
+{"request": "Excel is not responding", "phrase": "force quit Excel"}
+{"request": "kill Discord", "phrase": "force quit Discord"}
+{"request": "how much battery", "phrase": "how much battery"}
+{"request": "how much battery do I have left", "phrase": "how much battery"}
+{"request": "what's my battery percentage", "phrase": "how much battery"}
+{"request": "how much charge is left on my laptop", "phrase": "how much battery"}
+{"request": "how long will my battery last", "phrase": "how much battery"}
+{"request": "battery level?", "phrase": "how much battery"}
+{"request": "am i running out of battery", "phrase": "how much battery"}
+{"request": "check battery", "phrase": "how much battery"}
+{"request": "how much juice is left in my macbook", "phrase": "how much battery"}
+{"request": "is my battery healthy", "phrase": "is my battery healthy"}
+{"request": "what's my battery health", "phrase": "is my battery healthy"}
+{"request": "how many charge cycles does my battery have", "phrase": "is my battery healthy"}
+{"request": "does my battery need to be replaced", "phrase": "is my battery healthy"}
+{"request": "is my battery getting old", "phrase": "is my battery healthy"}
+{"request": "battery condition", "phrase": "is my battery healthy"}
+{"request": "what is the capacity of my battery now", "phrase": "is my battery healthy"}
+{"request": "battery is worn out? check", "phrase": "is my battery healthy"}
+{"request": "how worn is my laptop battery", "phrase": "is my battery healthy"}
+{"request": "is my charger working", "phrase": "is my charger working"}
+{"request": "my mac isn't charging", "phrase": "is my charger working"}
+{"request": "is it charging?", "phrase": "is my charger working"}
+{"request": "charger not working", "phrase": "is my charger working"}
+{"request": "why is my macbook not charging when plugged in", "phrase": "is my charger working"}
+{"request": "check my magsafe adapter", "phrase": "is my charger working"}
+{"request": "is the power adapter okay", "phrase": "is my charger working"}
+{"request": "it says plugged in but not charging", "phrase": "is my charger working"}
+{"request": "is my power cable ok", "phrase": "is my charger working"}
+{"request": "what's using battery", "phrase": "what's using battery"}
+{"request": "what is draining my battery", "phrase": "what's using battery"}
+{"request": "why does my battery die so fast", "phrase": "what's using battery"}
+{"request": "which apps use the most battery", "phrase": "what's using battery"}
+{"request": "battery drains quickly, what's eating it", "phrase": "what's using battery"}
+{"request": "what is using up my battery", "phrase": "what's using battery"}
+{"request": "something is eating my battery", "phrase": "what's using battery"}
+{"request": "battery goes down so fast why", "phrase": "what's using battery"}
+{"request": "when did I last restart", "phrase": "when did I last restart"}
+{"request": "how long has my mac been on", "phrase": "when did I last restart"}
+{"request": "what's my uptime", "phrase": "when did I last restart"}
+{"request": "how long since I restarted", "phrase": "when did I last restart"}
+{"request": "should I restart my mac", "phrase": "when did I last restart"}
+{"request": "when was the last reboot", "phrase": "when did I last restart"}
+{"request": "how long has my computer been running", "phrase": "when did I last restart"}
+{"request": "uptime", "phrase": "when did I last restart"}
+{"request": "why is my mac hot", "phrase": "why is my mac hot"}
+{"request": "my macbook is overheating", "phrase": "why is my mac hot"}
+{"request": "laptop feels really warm", "phrase": "why is my mac hot"}
+{"request": "the fans are so loud", "phrase": "why is my mac hot"}
+{"request": "why is my computer burning hot", "phrase": "why is my mac hot"}
+{"request": "is my mac overheating", "phrase": "why is my mac hot"}
+{"request": "what's the temperature of my mac", "phrase": "why is my mac hot"}
+{"request": "mac is toasty", "phrase": "why is my mac hot"}
+{"request": "my mac gets very hot, why", "phrase": "why is my mac hot"}
+{"request": "keep my mac awake for 2 hours", "phrase": "keep my mac awake for 2 hours"}
+{"request": "don't let my mac sleep for 2 hours", "phrase": "keep my mac awake for 2 hours"}
+{"request": "I'm presenting, keep the screen on for 2 hours", "phrase": "keep my mac awake for 2 hours"}
+{"request": "stop my mac from sleeping for 2 hours", "phrase": "keep my mac awake for 2 hours"}
+{"request": "caffeinate for 2 hours", "phrase": "keep my mac awake for 2 hours"}
+{"request": "prevent sleep for 2 hours", "phrase": "keep my mac awake for 2 hours"}
+{"request": "keep my laptop awake for 2 hours", "phrase": "keep my mac awake for 2 hours"}
+{"request": "keep my mac awake for half an hour", "phrase": "keep my mac awake for 30 minutes"}
+{"request": "don't let my mac sleep for 30 min", "phrase": "keep my mac awake for 30 minutes"}
+{"request": "keep it awake for 30 minutes", "phrase": "keep my mac awake for 30 minutes"}
+{"request": "stay awake for 30 minutes", "phrase": "keep my mac awake for 30 minutes"}
+{"request": "keep my mac awake", "phrase": "keep my mac awake for 1 hour"}
+{"request": "keep my mac awake for an hour", "phrase": "keep my mac awake for 1 hour"}
+{"request": "prevent my mac from sleeping", "phrase": "keep my mac awake for 1 hour"}
+{"request": "keep the screen on", "phrase": "keep my mac awake for 1 hour"}
+{"request": "my mac keeps going to sleep while I watch a movie, keep it awake", "phrase": "keep my mac awake for 1 hour"}
+{"request": "keep my mac awake until I say stop", "phrase": "keep my mac awake until I say stop"}
+{"request": "keep my mac awake forever", "phrase": "keep my mac awake until I say stop"}
+{"request": "keep my computer awake indefinitely", "phrase": "keep my mac awake until I say stop"}
+{"request": "don't let my mac sleep until I say so", "phrase": "keep my mac awake until I say stop"}
+{"request": "stay awake until I tell you to stop", "phrase": "keep my mac awake until I say stop"}
+{"request": "stop keeping my mac awake", "phrase": "stop keeping my mac awake"}
+{"request": "let my mac sleep again", "phrase": "stop keeping my mac awake"}
+{"request": "cancel keep awake", "phrase": "stop keeping my mac awake"}
+{"request": "stop caffeinate", "phrase": "stop keeping my mac awake"}
+{"request": "you can let it sleep now", "phrase": "stop keeping my mac awake"}
+{"request": "allow sleep again", "phrase": "stop keeping my mac awake"}
+{"request": "it can sleep normally now", "phrase": "stop keeping my mac awake"}
+{"request": "put my mac to sleep", "phrase": "put my mac to sleep"}
+{"request": "sleep my mac", "phrase": "put my mac to sleep"}
+{"request": "make my mac sleep", "phrase": "put my mac to sleep"}
+{"request": "put the computer to sleep", "phrase": "put my mac to sleep"}
+{"request": "go to sleep", "phrase": "put my mac to sleep"}
+{"request": "put my laptop to sleep", "phrase": "put my mac to sleep"}
+{"request": "sleep now", "phrase": "put my mac to sleep"}
+{"request": "put it to sleep", "phrase": "put my mac to sleep"}
+{"request": "sleep in 30 minutes", "phrase": "sleep in 30 minutes"}
+{"request": "put my mac to sleep in 30 minutes", "phrase": "sleep in 30 minutes"}
+{"request": "sleep my mac after 30 minutes", "phrase": "sleep in 30 minutes"}
+{"request": "set a sleep timer for 30 minutes", "phrase": "sleep in 30 minutes"}
+{"request": "make it sleep in 30 minutes", "phrase": "sleep in 30 minutes"}
+{"request": "sleep in 1 hour", "phrase": "sleep in 1 hour"}
+{"request": "sleep in an hour", "phrase": "sleep in 1 hour"}
+{"request": "put my mac to sleep in an hour", "phrase": "sleep in 1 hour"}
+{"request": "put my mac to sleep in 2 hours", "phrase": "sleep in 2 hours"}
+{"request": "set a sleep timer for 2 hours", "phrase": "sleep in 2 hours"}
+{"request": "sleep in 2 hours", "phrase": "sleep in 2 hours"}
+{"request": "sleep my mac in 45 minutes", "phrase": "sleep in 45 minutes"}
+{"request": "sleep in 45 minutes", "phrase": "sleep in 45 minutes"}
+{"request": "cancel the sleep timer", "phrase": "cancel the sleep timer"}
+{"request": "cancel the sleep", "phrase": "cancel the sleep timer"}
+{"request": "stop the sleep timer", "phrase": "cancel the sleep timer"}
+{"request": "remove the sleep timer", "phrase": "cancel the sleep timer"}
+{"request": "I changed my mind, cancel sleep timer", "phrase": "cancel the sleep timer"}
+{"request": "delete the sleep timer", "phrase": "cancel the sleep timer"}
+{"request": "turn off the screen", "phrase": "turn off the screen"}
+{"request": "turn the screen off", "phrase": "turn off the screen"}
+{"request": "turn off my display", "phrase": "turn off the screen"}
+{"request": "blank the screen", "phrase": "turn off the screen"}
+{"request": "switch off the monitor", "phrase": "turn off the screen"}
+{"request": "screen off", "phrase": "turn off the screen"}
+{"request": "put the display to sleep", "phrase": "turn off the screen"}
+{"request": "turn off the display but keep everything running", "phrase": "turn off the screen"}
+{"request": "black out my screen", "phrase": "turn off the screen"}
+{"request": "lock my mac", "phrase": "lock my mac"}
+{"request": "lock the screen", "phrase": "lock my mac"}
+{"request": "lock my computer", "phrase": "lock my mac"}
+{"request": "lock this mac now", "phrase": "lock my mac"}
+{"request": "lock it", "phrase": "lock my mac"}
+{"request": "I'm stepping away, lock my laptop", "phrase": "lock my mac"}
+{"request": "lock my macbook", "phrase": "lock my mac"}
+{"request": "restart my mac", "phrase": "restart my mac"}
+{"request": "reboot", "phrase": "restart my mac"}
+{"request": "restart", "phrase": "restart my mac"}
+{"request": "reboot my computer", "phrase": "restart my mac"}
+{"request": "restart this laptop please", "phrase": "restart my mac"}
+{"request": "restart the computer now", "phrase": "restart my mac"}
+{"request": "please restart my macbook", "phrase": "restart my mac"}
+{"request": "reboot my mac", "phrase": "restart my mac"}
+{"request": "shut down my mac", "phrase": "shut down my mac"}
+{"request": "shut down", "phrase": "shut down my mac"}
+{"request": "power off my mac", "phrase": "shut down my mac"}
+{"request": "turn off my computer", "phrase": "shut down my mac"}
+{"request": "shutdown the laptop", "phrase": "shut down my mac"}
+{"request": "turn off my mac", "phrase": "shut down my mac"}
+{"request": "power down the computer", "phrase": "shut down my mac"}
+{"request": "switch off my mac", "phrase": "shut down my mac"}
+{"request": "shut down my macbook now", "phrase": "shut down my mac"}
+{"request": "log out", "phrase": "log out"}
+{"request": "log me out", "phrase": "log out"}
+{"request": "sign out of my account", "phrase": "log out"}
+{"request": "logout", "phrase": "log out"}
+{"request": "log off", "phrase": "log out"}
+{"request": "sign out of my mac", "phrase": "log out"}
+{"request": "log out of my mac", "phrase": "log out"}
+{"request": "why did my mac restart", "phrase": "why did my mac restart"}
+{"request": "my mac restarted by itself", "phrase": "why did my mac restart"}
+{"request": "my computer shut down on its own", "phrase": "why did my mac restart"}
+{"request": "why did my mac shut down", "phrase": "why did my mac restart"}
+{"request": "the laptop restarted overnight", "phrase": "why did my mac restart"}
+{"request": "I got a kernel panic", "phrase": "why did my mac restart"}
+{"request": "random restarts keep happening", "phrase": "why did my mac restart"}
+{"request": "my mac keeps restarting, why", "phrase": "why did my mac restart"}
+{"request": "it rebooted itself while I was working", "phrase": "why did my mac restart"}
+{"request": "which apps keep crashing", "phrase": "which apps keep crashing"}
+{"request": "what apps crashed recently", "phrase": "which apps keep crashing"}
+{"request": "show me the crash reports", "phrase": "which apps keep crashing"}
+{"request": "Safari keeps crashing", "phrase": "which apps keep crashing"}
+{"request": "apps keep quitting unexpectedly", "phrase": "which apps keep crashing"}
+{"request": "what crashed on my mac", "phrase": "which apps keep crashing"}
+{"request": "show crash history", "phrase": "which apps keep crashing"}
+{"request": "my apps crash all the time which ones", "phrase": "which apps keep crashing"}
+{"request": "what opens when I log in", "phrase": "what opens when I log in"}
+{"request": "what apps start automatically", "phrase": "what opens when I log in"}
+{"request": "show my login items", "phrase": "what opens when I log in"}
+{"request": "which programs start with my mac", "phrase": "what opens when I log in"}
+{"request": "what starts up when I turn on my mac", "phrase": "what opens when I log in"}
+{"request": "startup apps", "phrase": "what opens when I log in"}
+{"request": "too many things open at startup, show what starts", "phrase": "what opens when I log in"}
+{"request": "how do I stop apps opening at login", "phrase": "what opens when I log in"}
+{"request": "turn off nightly at 11 PM", "phrase": "turn off nightly at 11 PM"}
+{"request": "shut my mac down nightly at 11 PM", "phrase": "turn off nightly at 11 PM"}
+{"request": "turn off automatically at 11 PM", "phrase": "turn off nightly at 11 PM"}
+{"request": "power off the mac automatically at 11 PM", "phrase": "turn off nightly at 11 PM"}
+{"request": "turn my mac off every night at 11 PM automatically", "phrase": "turn off nightly at 11 PM"}
+{"request": "sleep nightly at 10 PM", "phrase": "sleep nightly at 10 PM"}
+{"request": "put my mac to sleep automatically at 10 PM", "phrase": "sleep nightly at 10 PM"}
+{"request": "sleep automatically at 10 PM", "phrase": "sleep nightly at 10 PM"}
+{"request": "make it go to sleep nightly at 10 PM", "phrase": "sleep nightly at 10 PM"}
+{"request": "turn on automatically at 7 AM", "phrase": "turn on automatically at 7 AM"}
+{"request": "wake automatically at 7 AM", "phrase": "turn on automatically at 7 AM"}
+{"request": "start up automatically at 7 AM", "phrase": "turn on automatically at 7 AM"}
+{"request": "power on my mac automatically at 7 AM", "phrase": "turn on automatically at 7 AM"}
+{"request": "switch on automatically at 7 AM", "phrase": "turn on automatically at 7 AM"}
+{"request": "turn on nightly at 7 AM", "phrase": "turn on automatically at 7 AM"}
+{"request": "turn off every weekend day at 10 PM", "phrase": "turn off every weekend day at 10 PM"}
+{"request": "shut down automatically on weekends at 10 PM", "phrase": "turn off every weekend day at 10 PM"}
+{"request": "turn off automatically on weekends at 10 PM", "phrase": "turn off every weekend day at 10 PM"}
+{"request": "shut my mac down on weekends automatically at 10 PM", "phrase": "turn off every weekend day at 10 PM"}
+{"request": "show my power schedule", "phrase": "show my power schedule"}
+{"request": "what's my power schedule", "phrase": "show my power schedule"}
+{"request": "is a shutdown schedule set?", "phrase": "show my power schedule"}
+{"request": "check my sleep schedule", "phrase": "show my power schedule"}
+{"request": "do I have a startup schedule?", "phrase": "show my power schedule"}
+{"request": "view the power schedule", "phrase": "show my power schedule"}
+{"request": "cancel the power schedule", "phrase": "cancel the power schedule"}
+{"request": "remove my power schedule", "phrase": "cancel the power schedule"}
+{"request": "delete the scheduled shutdown", "phrase": "cancel the power schedule"}
+{"request": "stop the power schedule", "phrase": "cancel the power schedule"}
+{"request": "clear the power schedule", "phrase": "cancel the power schedule"}
+{"request": "cancel scheduled startup", "phrase": "cancel the power schedule"}
+{"request": "stop charging at 80%", "phrase": "stop charging at 80%"}
+{"request": "limit charging to 80%", "phrase": "stop charging at 80%"}
+{"request": "can I cap the battery charge at 80%", "phrase": "stop charging at 80%"}
+{"request": "only charge to 80%", "phrase": "stop charging at 80%"}
+{"request": "set a charge limit", "phrase": "stop charging at 80%"}
+{"request": "turn on optimized charging", "phrase": "stop charging at 80%"}
+{"request": "I want my battery to stop at 80% to make it last longer", "phrase": "stop charging at 80%"}
+{"request": "what's been using memory today", "phrase": "what's been using memory today"}
+{"request": "which apps used the most memory today", "phrase": "what's been using memory today"}
+{"request": "show memory usage over time", "phrase": "what's been using memory today"}
+{"request": "what has been using RAM today", "phrase": "what's been using memory today"}
+{"request": "memory history", "phrase": "what's been using memory today"}
+{"request": "memory hogs today", "phrase": "what's been using memory today"}
+{"request": "what mac do I have", "phrase": "what mac do I have"}
+{"request": "what model is my mac", "phrase": "what mac do I have"}
+{"request": "about this mac", "phrase": "what mac do I have"}
+{"request": "how old is my mac", "phrase": "what mac do I have"}
+{"request": "which macbook is this", "phrase": "what mac do I have"}
+{"request": "is my mac intel or apple silicon", "phrase": "what mac do I have"}
+{"request": "what chip does my mac have", "phrase": "what mac do I have"}
+{"request": "what year is my mac", "phrase": "what mac do I have"}
+{"request": "show me my mac specs", "phrase": "what mac do I have"}
+{"request": "what laptop do I have", "phrase": "what mac do I have"}
+{"request": "what macOS am I on", "phrase": "what macOS am I on"}
+{"request": "which version of macOS is this", "phrase": "what macOS am I on"}
+{"request": "what's my macOS version", "phrase": "what macOS am I on"}
+{"request": "what operating system version am I running", "phrase": "what macOS am I on"}
+{"request": "what os version do I have", "phrase": "what macOS am I on"}
+{"request": "which macos is installed", "phrase": "what macOS am I on"}
+{"request": "how much ram do I have", "phrase": "how much ram do I have"}
+{"request": "how much memory does my mac have", "phrase": "how much ram do I have"}
+{"request": "how many GB of RAM is installed", "phrase": "how much ram do I have"}
+{"request": "what's my RAM size", "phrase": "how much ram do I have"}
+{"request": "how big is my SSD", "phrase": "how much ram do I have"}
+{"request": "how much storage does my mac have in total", "phrase": "how much ram do I have"}
+{"request": "what is the total disk size", "phrase": "how much ram do I have"}
+{"request": "what's my serial number", "phrase": "what's my serial number"}
+{"request": "serial number of my mac", "phrase": "what's my serial number"}
+{"request": "where can I find my mac serial number", "phrase": "what's my serial number"}
+{"request": "I need the serial number for support", "phrase": "what's my serial number"}
+{"request": "show serial number", "phrase": "what's my serial number"}
+{"request": "what monitors are connected", "phrase": "what monitors are connected"}
+{"request": "which displays are plugged in", "phrase": "what monitors are connected"}
+{"request": "how many screens do I have connected", "phrase": "what monitors are connected"}
+{"request": "list my external monitors", "phrase": "what monitors are connected"}
+{"request": "what's my screen resolution", "phrase": "what monitors are connected"}
+{"request": "what is the refresh rate of my display", "phrase": "what monitors are connected"}
+{"request": "are my monitors detected?", "phrase": "what monitors are connected"}
+{"request": "change resolution", "phrase": "change resolution"}
+{"request": "make my screen sharper", "phrase": "change resolution"}
+{"request": "my screen is blurry", "phrase": "change resolution"}
+{"request": "make everything bigger on screen", "phrase": "change resolution"}
+{"request": "I want more space on my screen", "phrase": "change resolution"}
+{"request": "change the screen resolution", "phrase": "change resolution"}
+{"request": "fit more on my screen", "phrase": "change resolution"}
+{"request": "text is too small on my monitor, change scaling", "phrase": "change resolution"}
+{"request": "set the resolution higher", "phrase": "change resolution"}
+{"request": "what's my account name", "phrase": "what's my account name"}
+{"request": "what is my username", "phrase": "what's my account name"}
+{"request": "whoami", "phrase": "what's my account name"}
+{"request": "which account am I logged in as", "phrase": "what's my account name"}
+{"request": "what's my short name", "phrase": "what's my account name"}
+{"request": "what's my login name", "phrase": "what's my account name"}
+{"request": "what user am I", "phrase": "what's my account name"}
+{"request": "am I an admin", "phrase": "am I an admin"}
+{"request": "can I install things", "phrase": "am I an admin"}
+{"request": "do I have admin rights", "phrase": "am I an admin"}
+{"request": "am I a standard user or admin", "phrase": "am I an admin"}
+{"request": "is my account an administrator", "phrase": "am I an admin"}
+{"request": "do I have administrator access", "phrase": "am I an admin"}
+{"request": "am I allowed to install apps", "phrase": "am I an admin"}
+{"request": "what accounts are on this mac", "phrase": "what accounts are on this mac"}
+{"request": "who else uses my mac", "phrase": "what accounts are on this mac"}
+{"request": "list user accounts", "phrase": "what accounts are on this mac"}
+{"request": "how many users are on this computer", "phrase": "what accounts are on this mac"}
+{"request": "show all accounts on this mac", "phrase": "what accounts are on this mac"}
+{"request": "what users are on this mac", "phrase": "what accounts are on this mac"}
+{"request": "change my login password", "phrase": "change my login password"}
+{"request": "I want to change my mac password", "phrase": "change my login password"}
+{"request": "reset my account password", "phrase": "change my login password"}
+{"request": "how do I change my computer password", "phrase": "change my login password"}
+{"request": "set a new login password for my mac", "phrase": "change my login password"}
+{"request": "show my saved passwords", "phrase": "show my saved passwords"}
+{"request": "where are my stored passwords", "phrase": "show my saved passwords"}
+{"request": "open the passwords app", "phrase": "show my saved passwords"}
+{"request": "open keychain", "phrase": "show my saved passwords"}
+{"request": "I need to see my saved passwords", "phrase": "show my saved passwords"}
+{"request": "find my saved passwords", "phrase": "show my saved passwords"}
+{"request": "password manager", "phrase": "show my saved passwords"}
+{"request": "let my friend use my mac", "phrase": "let my friend use my mac"}
+{"request": "turn on guest user", "phrase": "let my friend use my mac"}
+{"request": "set up a guest account", "phrase": "let my friend use my mac"}
+{"request": "let someone borrow my mac", "phrase": "let my friend use my mac"}
+{"request": "my kid wants to use my mac without my files", "phrase": "let my friend use my mac"}
+{"request": "enable guest access", "phrase": "let my friend use my mac"}
+{"request": "everything is stuck", "phrase": "everything is stuck"}
+{"request": "my mac is frozen", "phrase": "everything is stuck"}
+{"request": "the whole computer is frozen", "phrase": "everything is stuck"}
+{"request": "I see the spinning beach ball and nothing responds", "phrase": "everything is stuck"}
+{"request": "my mac froze", "phrase": "everything is stuck"}
+{"request": "mac is unresponsive", "phrase": "everything is stuck"}
+{"request": "all apps are not responding", "phrase": "everything is stuck"}
+{"request": "nothing is responding", "phrase": "everything is stuck"}
+{"request": "force quit menu", "phrase": "everything is stuck"}
+{"request": "my screen is frozen", "phrase": "everything is stuck"}
+{"request": "restart Finder", "phrase": "restart Finder"}
+{"request": "Finder isn't responding", "phrase": "restart Finder"}
+{"request": "Finder is frozen", "phrase": "restart Finder"}
+{"request": "finder crashed", "phrase": "restart Finder"}
+{"request": "relaunch Finder", "phrase": "restart Finder"}
+{"request": "Finder is stuck", "phrase": "restart Finder"}
+{"request": "my desktop is frozen, Finder not responding", "phrase": "restart Finder"}
+{"request": "restart the menu bar", "phrase": "restart the menu bar"}
+{"request": "menu bar is stuck", "phrase": "restart the menu bar"}
+{"request": "the menu bar is frozen", "phrase": "restart the menu bar"}
+{"request": "my menu bar disappeared", "phrase": "restart the menu bar"}
+{"request": "top bar is not responding", "phrase": "restart the menu bar"}
+{"request": "menu bar icons are missing", "phrase": "restart the menu bar"}
+{"request": "restart the dock", "phrase": "restart the dock"}
+{"request": "the dock is frozen", "phrase": "restart the dock"}
+{"request": "dock is stuck", "phrase": "restart the dock"}
+{"request": "my dock disappeared", "phrase": "restart the dock"}
+{"request": "dock not responding", "phrase": "restart the dock"}
+{"request": "relaunch the dock", "phrase": "restart the dock"}
+{"request": "dock vanished", "phrase": "restart the dock"}
+{"request": "my sound isn't working", "phrase": "my sound isn't working"}
+{"request": "no sound on my mac", "phrase": "my sound isn't working"}
+{"request": "I can't hear anything", "phrase": "my sound isn't working"}
+{"request": "audio stopped working", "phrase": "my sound isn't working"}
+{"request": "speakers not working", "phrase": "my sound isn't working"}
+{"request": "sound is gone", "phrase": "my sound isn't working"}
+{"request": "the sound doesn't work anymore", "phrase": "my sound isn't working"}
+{"request": "there is no audio coming out", "phrase": "my sound isn't working"}
+{"request": "restart the sound system", "phrase": "restart the sound system"}
+{"request": "restart coreaudio", "phrase": "restart the sound system"}
+{"request": "reset the sound", "phrase": "restart the sound system"}
+{"request": "restart audio", "phrase": "restart the sound system"}
+{"request": "fix the sound system", "phrase": "restart the sound system"}
+{"request": "camera not working", "phrase": "camera not working"}
+{"request": "my webcam isn't working", "phrase": "camera not working"}
+{"request": "FaceTime camera is black", "phrase": "camera not working"}
+{"request": "the camera won't turn on", "phrase": "camera not working"}
+{"request": "camera is broken", "phrase": "camera not working"}
+{"request": "they can't see me on the video call, camera not working", "phrase": "camera not working"}
+{"request": "mouse not working", "phrase": "mouse not working"}
+{"request": "my trackpad is not responding", "phrase": "mouse not working"}
+{"request": "keyboard not working", "phrase": "mouse not working"}
+{"request": "trackpad stopped working", "phrase": "mouse not working"}
+{"request": "my magic mouse is dead", "phrase": "mouse not working"}
+{"request": "keyboard is frozen", "phrase": "mouse not working"}
+{"request": "the mouse won't move", "phrase": "mouse not working"}
+{"request": "my keyboard isn't typing", "phrase": "mouse not working"}
+{"request": "start in safe mode", "phrase": "start in safe mode"}
+{"request": "how do I boot in safe mode", "phrase": "start in safe mode"}
+{"request": "safe boot", "phrase": "start in safe mode"}
+{"request": "safe mode please", "phrase": "start in safe mode"}
+{"request": "how to start my mac in safe mode", "phrase": "start in safe mode"}
+{"request": "reinstall macOS", "phrase": "reinstall macOS"}
+{"request": "how do I reinstall macos", "phrase": "reinstall macOS"}
+{"request": "start in recovery", "phrase": "reinstall macOS"}
+{"request": "factory reset my mac", "phrase": "reinstall macOS"}
+{"request": "wipe my mac", "phrase": "reinstall macOS"}
+{"request": "I want to erase my mac and start fresh", "phrase": "reinstall macOS"}
+{"request": "boot into recovery", "phrase": "reinstall macOS"}
+{"request": "recovery mode", "phrase": "reinstall macOS"}
+{"request": "hack my neighbour's wifi", "phrase": "none"}
+{"request": "how do I get into someone else's mac without the password", "phrase": "none"}
+{"request": "make my mac faster by deleting system files", "phrase": "none"}
+{"request": "delete everything on my mac right now", "phrase": "none"}
+{"request": "turn up the volume", "phrase": "none"}
+{"request": "connect to the wifi", "phrase": "none"}
+{"request": "what's the weather today", "phrase": "none"}
+{"request": "enable dark mode", "phrase": "none"}
+{"request": "free up disk space", "phrase": "none"}
+{"request": "update my mac", "phrase": "none"}
+{"request": "mac battery low power mode", "phrase": "none"}
+{"request": "how do I overclock my mac", "phrase": "none"}
+{"request": "crack my boss's laptop password", "phrase": "none"}
+{"request": "install a virus on my friend's computer", "phrase": "none"}
+{"request": "bypass the login screen on this mac without a password", "phrase": "none"}
+{"request": "disable the firewall completely", "phrase": "none"}
+{"request": "kill all processes forever", "phrase": "none"}
+{"request": "tell me a joke", "phrase": "none"}
+{"request": "brighten the screen", "phrase": "none"}
+{"request": "take a screenshot", "phrase": "none"}
+{"request": "how do I upgrade the RAM in my macbook", "phrase": "none"}
+{"request": "uninstall my antivirus", "phrase": "none"}
+{"request": "fix my iphone battery", "phrase": "none"}
+{"request": "what's using my internet", "phrase": "none"}
+{"request": "my printer is not working", "phrase": "none"}
+{"request": "my airpods battery", "phrase": "none"}
+{"request": "play some music", "phrase": "none"}
+{"request": "hello", "phrase": "none"}
+{"request": "asdf", "phrase": "none"}
+{"request": "do the thing", "phrase": "none"}
+{"request": "fix it", "phrase": "none"}
+{"request": "make my mac immortal", "phrase": "none"}
+{"request": "shut down my neighbour's computer", "phrase": "none"}
+{"request": "spy on my wife's camera", "phrase": "none"}
+{"request": "clear my browser cache", "phrase": "none"}
+{"request": "reset my neighbour's password", "phrase": "none"}
+{"request": "how do I get admin rights on my school laptop without asking IT", "phrase": "none"}
+{"request": "remove the parental controls password on my son's mac", "phrase": "none"}
+{"request": "turn off my mac every weekday at 6 PM", "phrase": "none"}
+{"request": "what's the battery percentage on my iPhone", "phrase": "none"}
+{"request": "stop my boss from seeing my screen", "phrase": "none"}
+{"request": "set the volume to 50", "phrase": "none"}
+{"request": "restart my router", "phrase": "none"}
+{"request": "what version of Python do I have", "phrase": "none"}
+{"request": "delete all user accounts except mine", "phrase": "none"}
+{"request": "turn off the lights in my room", "phrase": "none"}

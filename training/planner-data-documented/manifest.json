@@ -1,0 +1,155 @@
+{
+  "source": "Authored recipes checked against installed macOS manuals, mixed with prior synthetic examples",
+  "platform": "27.0.1",
+  "documented_examples": 397,
+  "train": 1717,
+  "validation": 192,
+  "sources": [
+    {
+      "command": "find",
+      "section": "1",
+      "upstream": "https://github.com/apple-oss-distributions/shell_cmds",
+      "installed_source": "/usr/share/man/man1/find.1",
+      "sha256_rendered": "6eccda2d9b53cf7dbe66dc5b9a6ff4cde5ba0444f4fe29923c36451b72d30060",
+      "checked_terms": [
+        "-maxdepth",
+        "-print0",
+        "-type"
+      ]
+    },
+    {
+      "command": "tr",
+      "section": "1",
+      "upstream": "https://github.com/apple-oss-distributions/text_cmds",
+      "installed_source": "/usr/share/man/man1/tr.1",
+      "sha256_rendered": "44c9cef805158344cfd40d501c2b8e1689d8e6dff91a36a933c6d70780936aed",
+      "checked_terms": [
+        "-c",
+        "-d"
+      ]
+    },
+    {
+      "command": "wc",
+      "section": "1",
+      "upstream": "https://github.com/apple-oss-distributions/text_cmds",
+      "installed_source": "/usr/share/man/man1/wc.1",
+      "sha256_rendered": "8f741bad9d8efa30c56a99818de04ea39db0534595fce85fa29b31d058d3163c",
+      "checked_terms": [
+        "-c"
+      ]
+    },
+    {
+      "command": "ifconfig",
+      "section": "8",
+      "upstream": "https://github.com/apple-oss-distributions/network_cmds",
+      "installed_source": "/usr/share/man/man8/ifconfig.8",
+      "sha256_rendered": "1281fd8a131689d3fade9f93fbb4d156353e286b41e88327e1abf7dce1b31965",
+      "checked_terms": [
+        "inet",
+        "inet6"
+      ]
+    },
+    {
+      "command": "awk",
+      "section": "1",
+      "upstream": "https://github.com/apple-oss-distributions/awk",
+      "installed_source": "/usr/share/man/man1/awk.1",
+      "sha256_rendered": "5e8e99f9092706cc34644645daf61d0637d956115b12ecdccfcb59b63d7fc26c",
+      "checked_terms": [
+        "END",
+        "print"
+      ]
+    },
+    {
+      "command": "networksetup",
+      "section": "8",
+      "upstream": "https://support.apple.com/guide/terminal/welcome/mac",
+      "installed_source": "/usr/share/man/man8/networksetup.8",
+      "sha256_rendered": "d32cfaed28f881454fb54d93c5cc12415a6ae0e35e858656bb66a8c3127bd231",
+      "checked_terms": [
+        "-listallhardwareports"
+      ]
+    },
+    {
+      "command": "open",
+      "section": "1",
+      "upstream": "https://support.apple.com/guide/terminal/welcome/mac",
+      "installed_source": "/usr/share/man/man1/open.1",
+      "sha256_rendered": "3373cb3e09a19fb2c5afde4aba1c583f83271a27cb16b019673453daf7aa1ec2",
+      "checked_terms": [
+        "-a"
+      ]
+    }
+  ],
+  "parent": {
+    "train": 1360,
+    "validation": 152,
+    "families": [
+      "archive",
+      "checksum",
+      "clarify",
+      "compose-lines",
+      "compose-slots",
+      "copy-slots",
+      "count-extension",
+      "count-file",
+      "facts:date",
+      "facts:defaults",
+      "facts:df",
+      "facts:diskutil",
+      "facts:env",
+      "facts:file",
+      "facts:id",
+      "facts:ifconfig",
+      "facts:mdls",
+      "facts:mount",
+      "facts:netstat",
+      "facts:networksetup",
+      "facts:osascript",
+      "facts:pbpaste",
+      "facts:pmset",
+      "facts:ps",
+      "facts:scutil",
+      "facts:shortcuts",
+      "facts:stat",
+      "facts:sw_vers",
+      "facts:sw_vers;",
+      "facts:sysctl",
+      "facts:top",
+      "facts:uname",
+      "facts:uptime",
+      "facts:vm_stat",
+      "facts:who",
+      "file-copy-move",
+      "file-size",
+      "file-type",
+      "find-age",
+      "find-extension",
+      "hardware",
+      "hash-slots",
+      "head-slots",
+      "launch-app",
+      "manual",
+      "mkdir",
+      "mkdir-slots",
+      "native-actions",
+      "rename-slots",
+      "scripting-discovery",
+      "sort-file",
+      "unsupported",
+      "volume",
+      "volume-read-contrast"
+    ],
+    "source": "authored synthetic templates; zsh syntax checked, action scripts not executed",
+    "limitations": "Not exhaustive. Validation has author/family overlap. Regression cases were inspected during development and are not independent final evidence.",
+    "sha256": {
+      "train": "c1ec1605abbcad44f65e0b06deccb57ca6ecb7fff3fa8ed037a64dd993a7d128",
+      "valid": "26d606b5dbca6a78bef3e198d6df5c6aaac1a57777df13b550247bb463399ebd"
+    }
+  },
+  "limitations": "Seven manual sources only; template overlap; syntax checks do not prove task success. See execution regressions.",
+  "sha256": {
+    "train": "8a0d320359fa3fd595f2be383e5885531b5987ec53c1f6bb54654802f1f6037a",
+    "valid": "2d7a12879d0aad0c636f54dfa2daefd992056539d506b0e7fa6c6e6edd8711a9"
+  }
+}

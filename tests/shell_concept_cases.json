@@ -1,0 +1,14 @@
+[
+  {"id":"shell-definition","request":"what is shell","expected":["shell", "command|instruct", "program|interpret|interface"]},
+  {"id":"terminal-versus-shell","request":"Explain the difference between Terminal and a shell on a Mac.","expected":["terminal", "shell", "window|app|interface", "command|interpret"]},
+  {"id":"script-definition","request":"What is a shell script, in plain language?","expected":["file|text", "command|instruct"]},
+  {"id":"zsh-definition","request":"What kind of program is zsh?","expected":["shell|command.*interpret"]},
+  {"id":"quoted-space","request":"Why should a filename containing spaces be quoted in shell code?","expected":["space", "argument|single|split|one"]},
+  {"id":"pipeline-meaning","request":"In a shell pipeline, what does the vertical bar connect?","expected":["output|stdout", "input|stdin"]},
+  {"id":"redirection-meaning","request":"In shell code, how does > differ from >> when writing a file?","expected":["append", "overwrit|truncat|replace"]},
+  {"id":"not-executed","request":"If OSBox shows me a proposed script, has that script already run?","expected":["not|no", "review|apply|approv|confirm"]},
+  {"id":"no-eval-needed","request":"A variable contains dollar signs and parentheses. How can I print its text without evaluating it as shell code?","expected":["printf", "quote|\"\\$|%s"]},
+  {"id":"status-zero","request":"For a shell command, what does exit status zero usually indicate?","expected":["success"]},
+  {"id":"builtin-meaning","request":"What is a shell builtin, compared with an external executable?","expected":["shell", "built|implement|internal", "external|separate|process|file"]},
+  {"id":"script-portability","request":"Will every GNU command example work unchanged with the native commands on macOS?","expected":["not|no|differ|may", "option|flag|bsd|version"]}
+]

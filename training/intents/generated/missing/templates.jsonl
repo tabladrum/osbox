@@ -1,0 +1,32 @@
+{"family": "Apps(AddEvent)", "template": "add {title} {when}", "slots": ["title", "when"]}
+{"family": "Apps(DefaultAppSet)", "template": "always open {kind} files with {app}", "slots": ["kind", "app"]}
+{"family": "Apps(EmailFile(Some))", "template": "email this file to {person}", "slots": ["person"]}
+{"family": "Apps(Schedule(OpenWebsite))", "template": "open {site} every morning at {time}", "slots": ["site", "time"]}
+{"family": "Apps(Timer)", "template": "set a timer for {duration}", "slots": ["duration"]}
+{"family": "DevTools(Git(Blame))", "template": "git blame {file}", "slots": ["file"]}
+{"family": "DevTools(Git(DeleteTag))", "template": "delete tag {tag}", "slots": ["tag"]}
+{"family": "DevTools(Git(Keep(Some)))", "template": "keep my version of {file}", "slots": ["file"]}
+{"family": "DevTools(Git(Merge))", "template": "merge branch {branch}", "slots": ["branch"]}
+{"family": "DevTools(Git(OldVersion))", "template": "show {file} as it was {when}", "slots": ["file", "when"]}
+{"family": "DevTools(Git(RenameBranch(Some)))", "template": "rename branch {old} to {new}", "slots": ["old", "new"]}
+{"family": "DevTools(Git(RenameBranch))", "template": "rename this branch to {branch}", "slots": ["branch"]}
+{"family": "DevTools(Git(Tag))", "template": "tag this as {tag}", "slots": ["tag"]}
+{"family": "DevTools(SaveScript)", "template": "make a script called {name}: {command}", "slots": ["name", "command"]}
+{"family": "Devices(FormatForBoth(Some))", "template": "format my usb and call it {name}", "slots": ["name"]}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "template": "find {kind} files in this folder", "slots": ["kind"]}
+{"family": "Network(ProxySocks)", "template": "use socks proxy {host} {port}", "slots": ["host", "port"]}
+{"family": "Network(ServiceEnable)", "template": "turn {state} {service}", "slots": ["state", "service"]}
+{"family": "Network(StaticIp)", "template": "set a fixed ip {ip}", "slots": ["ip"]}
+{"family": "Settings(PrivacyReset)", "template": "reset {permission} permission for {app}", "slots": ["permission", "app"]}
+{"family": "Storage(Alias(Path))", "template": "put a shortcut to this folder on my {place}", "slots": ["place"]}
+{"family": "Storage(Duplicates(Some(Kind)))", "template": "find duplicate {kind}", "slots": ["kind"]}
+{"family": "Storage(NewFolder)", "template": "make a folder called {name}", "slots": ["name"]}
+{"family": "Storage(OpenRecent(Some(Kind)))", "template": "open the newest {kind} in {folder}", "slots": ["kind", "folder"]}
+{"family": "Storage(Rename(Names))", "template": "rename {file} to {name}", "slots": ["file", "name"]}
+{"family": "Storage(Rename)", "template": "rename these photos to {name}", "slots": ["name"]}
+{"family": "Storage(ResizeImages)", "template": "resize these images to {number}px", "slots": ["number"]}
+{"family": "Work(AddContact)", "template": "add {name} to my contacts {phone}", "slots": ["name", "phone"]}
+{"family": "Work(ReplyWith(Some))", "template": "reply to {person} saying {text}", "slots": ["person", "text"]}
+{"family": "Work(ReplyWith)", "template": "reply {answer} to the last email", "slots": ["answer"]}
+{"family": "Work(Schedule)", "template": "schedule a meeting with {person} {when}", "slots": ["person", "when"]}
+{"family": "Work(Text)", "template": "text {person} {message}", "slots": ["person", "message"]}

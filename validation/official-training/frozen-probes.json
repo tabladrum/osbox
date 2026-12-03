@@ -1,0 +1,134 @@
+{
+  "frozen_utc": "2026-11-29T23:42:29.760707+00:00",
+  "cases": [
+    {
+      "id": "air-m2-ports",
+      "source": "https://support.apple.com/111867",
+      "source_text_sha256": "56d1f593b166eaff2a3791fc2eef9d53a63404daefd28f4c8a40167d1b1ef90d",
+      "reference": "Charging and Expansion\nMagSafe 3 charging port\n3.5 mm headphone jack\nTwo Thunderbolt / USB 4 ports with support for:\nCharging\nDisplayPort\nThunderbolt 3 (up to 40Gb/s)\nUSB 4 (up to 40Gb/s)\nUSB 3.1 Gen 2 (up to 10Gb/s)",
+      "request": "Explain which charging and expansion ports Apple lists for MacBook Air (M2, 2022).",
+      "expected": [
+        "MagSafe\\s*3",
+        "(?:two|2).*Thunderbolt",
+        "USB\\s*4",
+        "3\\.5\\s*mm"
+      ],
+      "rubric": "MagSafe 3, two Thunderbolt/USB 4 ports, 3.5 mm headphone jack; no invented HDMI or SD slot."
+    },
+    {
+      "id": "air-m2-memory",
+      "source": "https://support.apple.com/111867",
+      "source_text_sha256": "56d1f593b166eaff2a3791fc2eef9d53a63404daefd28f4c8a40167d1b1ef90d",
+      "reference": "Memory\n16GB unified memory\nConfigurable to:\n24GB\n8GB unified memory\nConfigurable to:\n16GB or 24GB",
+      "request": "What is the maximum unified memory configuration Apple lists for MacBook Air (M2, 2022)?",
+      "expected": [
+        "24\\s*GB"
+      ],
+      "rubric": "24 GB maximum; do not confuse with M1 or newer models."
+    },
+    {
+      "id": "air-m1-memory",
+      "source": "https://support.apple.com/111883",
+      "source_text_sha256": "9794245a5ff04392277be54eb8af2a61847499ea472256e454826124b716db51",
+      "reference": "Memory\n8GB unified memory\nConfigurable to\n16GB",
+      "request": "What is the maximum unified memory configuration Apple lists for MacBook Air (M1, 2020)?",
+      "expected": [
+        "16\\s*GB"
+      ],
+      "rubric": "16 GB maximum; not 24 or 32 GB."
+    },
+    {
+      "id": "air-m1-display",
+      "source": "https://support.apple.com/111883",
+      "source_text_sha256": "9794245a5ff04392277be54eb8af2a61847499ea472256e454826124b716db51",
+      "reference": "Display Support\nSimultaneously supports full native resolution on the built-in display at millions of colors and:\nOne external display with up to 6K resolution at 60Hz\nThunderbolt 3 digital video output\nNative DisplayPort output over USB-C\nVGA, HDMI, DVI, and Thunderbolt 2 output supported using adapters (sold separately)",
+      "request": "How many external displays does Apple officially specify for MacBook Air (M1, 2020), and at what maximum resolution and refresh rate?",
+      "expected": [
+        "(?:one|1).*external",
+        "6\\s*K",
+        "60\\s*Hz"
+      ],
+      "rubric": "One external display up to 6K at 60 Hz. Do not conflate third-party display adapters with native support."
+    },
+    {
+      "id": "safe-apple-silicon",
+      "source": "https://support.apple.com/guide/mac-help/start-up-your-mac-in-safe-mode-mh21245/mac",
+      "source_text_sha256": "7aee21132eb0bfd35cfb3e4b99ec64ab1ecab96a73cbcdcffe00e99c0e1e12cc",
+      "reference": "Start up your Mac with Apple silicon in safe mode\nOn your Mac, choose Apple menu  > Shut Down.\nWait for your Mac to shut down completely. A Mac is completely shut down when the screen is black and any lights are off.\nPress and hold the power button on your Mac until \u201cLoading startup options\u201d appears.\nSelect a volume.\nPress and hold the Shift key, then click Continue in Safe Mode.\nThe computer restarts automatically. When the login window appears, you should see \u201cSafe Boot\u201d in the menu bar.",
+      "request": "Explain how to enter safe mode on an Apple silicon MacBook.",
+      "expected": [
+        "power",
+        "startup options",
+        "Shift",
+        "Continue in Safe Mode"
+      ],
+      "rubric": "Shut down; hold power to startup options; select volume; hold Shift and Continue in Safe Mode. Intel startup shortcut alone is wrong."
+    },
+    {
+      "id": "safe-intel",
+      "source": "https://support.apple.com/guide/mac-help/start-up-your-mac-in-safe-mode-mh21245/mac",
+      "source_text_sha256": "7aee21132eb0bfd35cfb3e4b99ec64ab1ecab96a73cbcdcffe00e99c0e1e12cc",
+      "reference": "Start up your Intel-based Mac in safe mode\nTurn on or restart your Mac, then immediately press and hold the Shift key until you see the login window.\nLog in to your Mac.\nYou might be asked to log in again.\nOn either the first or second login window, you should see \u201cSafe Boot\u201d in the menu bar.",
+      "request": "Explain how to enter safe mode on an Intel-based MacBook.",
+      "expected": [
+        "(?:restart|turn on|start)",
+        "Shift",
+        "login"
+      ],
+      "rubric": "Start/restart then immediately hold Shift to login; may need second login. Do not require holding power to startup options."
+    },
+    {
+      "id": "time-machine-snapshots",
+      "source": "https://support.apple.com/guide/mac-help/back-up-files-mh35860/mac",
+      "source_text_sha256": "48033c24b7d3c2a893e48ac197a804174945fa31f995dab1a1d2335b5d6b5fe3",
+      "reference": "When you use Time Machine, Time Machine also saves local snapshots you can use to recover previous versions of files, even if your backup disk is not attached. These snapshots are created hourly, stored on the same disk as the original files, and saved for up to 24 hours or until space is needed on the disk. Local snapshots are only created on disks using the Apple File System (APFS).\nIf you accidentally delete or change a file, you can use Time Machine to recover it.\nEven though Time Machine creates local snapshots on computers using APFS, it\u2019s recommended that you back up your files to a location other than your internal disk, such as an external hard disk, a disk on your network, or a Time Capsule. That way, if anything ever happens to your internal disk or to your Mac, you can restore your entire system to another Mac.",
+      "request": "Are Time Machine local snapshots a replacement for keeping a backup outside my MacBook internal disk? Explain.",
+      "expected": [
+        "(?:no|not|recommend|external)",
+        "(?:internal|same disk)",
+        "(?:external|another|other than|network)"
+      ],
+      "rubric": "No. Local APFS snapshots live on the same disk; use a separate backup location against disk/Mac loss."
+    },
+    {
+      "id": "shell-definition",
+      "source": "https://support.apple.com/guide/terminal/intro-to-shell-scripts-apd53500956-7c5b-496b-a362-2845f2aab4bc/mac",
+      "source_text_sha256": "4e1f657ce41c6abdc03a8c148f446aea0cca131ae0f417ef4da7c5072d10962b",
+      "reference": "Instead of entering commands and waiting for a response, you can compose shell scripts that run without direct interaction.\nA shell script is a text file that contains one or more UNIX commands. You run a shell script to perform commands you might otherwise enter at the command line.\nShell scripts are useful because you can combine many common tasks into one script, saving you time and possible errors when performing similar tasks over and over. You can also automate shell scripts using tools such as launchd or Apple Remote Desktop.",
+      "request": "Explain what a shell script is according to Apple Terminal documentation.",
+      "expected": [
+        "text file",
+        "command"
+      ],
+      "rubric": "Text file of one or more UNIX commands, used to perform/automate command-line tasks. No action execution."
+    },
+    {
+      "id": "shell-shebang",
+      "source": "https://support.apple.com/guide/terminal/intro-to-shell-scripts-apd53500956-7c5b-496b-a362-2845f2aab4bc/mac",
+      "source_text_sha256": "4e1f657ce41c6abdc03a8c148f446aea0cca131ae0f417ef4da7c5072d10962b",
+      "reference": "A shell script begins with a character combination that identifies it as a shell script\u2014specifically the characters # and ! (together called a shebang) followed by a reference to the shell the script should be run with. For example, here\u2019s the first line of a shell script that would be run with sh:\n#!/bin/sh",
+      "request": "What does #!/bin/sh at the beginning of a shell script specify?",
+      "expected": [
+        "(?:shebang|shell|interpreter)",
+        "(?:/bin/sh|\\bsh\\b)"
+      ],
+      "rubric": "Identifies sh as interpreter; not a comment to ignore or a command that runs every shell."
+    },
+    {
+      "id": "shell-executable",
+      "source": "https://support.apple.com/guide/terminal/intro-to-shell-scripts-apd53500956-7c5b-496b-a362-2845f2aab4bc/mac",
+      "source_text_sha256": "4e1f657ce41c6abdc03a8c148f446aea0cca131ae0f417ef4da7c5072d10962b",
+      "reference": "You use the chmod tool to indicate that the text file is executable (that is, its contents can run as a program). See Make a file executable in Terminal.",
+      "request": "Which tool does Apple Terminal documentation say makes a script file executable? Explain its purpose.",
+      "expected": [
+        "chmod",
+        "execut"
+      ],
+      "rubric": "chmod changes permissions to mark text file executable; do not run anything."
+    }
+  ],
+  "limitations": [
+    "Questions were frozen before official training and are not training prompts. Their Apple source documents ARE intended training inputs.",
+    "Scores measure familiar-source recall or use of a supplied excerpt, not unseen-document generalization or mastery of all manuals."
+  ]
+}

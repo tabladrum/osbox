@@ -1,0 +1,695 @@
+{"family": "Apps(AddReminder)", "template": "remind me to {text} {when}", "slots": ["text", "when"]}
+{"family": "Apps(Agenda(Today))", "template": "what's on my calendar today", "slots": []}
+{"family": "Apps(Agenda(Tomorrow))", "template": "what do I have on tomorrow", "slots": []}
+{"family": "Apps(AirPlay)", "template": "show my screen on the TV", "slots": []}
+{"family": "Apps(AppVersion)", "template": "what version is {app}", "slots": ["app"]}
+{"family": "Apps(BrowserDownloads(None))", "template": "where do my browser downloads go", "slots": []}
+{"family": "Apps(BrowserDownloads(Some))", "template": "where does {browser} save downloads", "slots": ["browser"]}
+{"family": "Apps(BrowserSlow(None))", "template": "my browser is slow", "slots": []}
+{"family": "Apps(BrowserSlow(Some))", "template": "{browser} is slow", "slots": ["browser"]}
+{"family": "Apps(CantOpen(None))", "template": "it says the app is damaged and can't be opened", "slots": []}
+{"family": "Apps(CantOpen(Some))", "template": "{app} won't open", "slots": ["app"]}
+{"family": "Apps(ClearHistory(None))", "template": "clear my browsing history", "slots": []}
+{"family": "Apps(ClearHistory(Some))", "template": "delete my {browser} history", "slots": ["browser"]}
+{"family": "Apps(Schedule(Daily))", "template": "empty the bin every day at {when}", "slots": ["when"]}
+{"family": "Apps(DefaultAppGet)", "template": "what opens {ext} files", "slots": ["ext"]}
+{"family": "Apps(DefaultBrowserGet)", "template": "what is my default browser", "slots": []}
+{"family": "Apps(DefaultBrowserSet)", "template": "make {browser} my default browser", "slots": ["browser"]}
+{"family": "Apps(FindContact)", "template": "what's {person}'s phone number", "slots": ["person"]}
+{"family": "Apps(FindNote)", "template": "search my notes for {query}", "slots": ["query"]}
+{"family": "Apps(ListApps)", "template": "what apps do I have", "slots": []}
+{"family": "Apps(ListAutomations)", "template": "what have I scheduled", "slots": []}
+{"family": "Apps(ListShortcuts)", "template": "what shortcuts do I have", "slots": []}
+{"family": "Apps(MacUpdates)", "template": "is my Mac up to date", "slots": []}
+{"family": "Apps(Media(Next))", "template": "next song", "slots": []}
+{"family": "Apps(Media(PlayPause))", "template": "pause the music", "slots": []}
+{"family": "Apps(Media(Previous))", "template": "previous song", "slots": []}
+{"family": "Apps(Media(Start))", "template": "play music", "slots": []}
+{"family": "Apps(NewNote)", "template": "make a note: {text}", "slots": ["text"]}
+{"family": "Apps(Schedule(Notify))", "template": "remind me to {text} every hour", "slots": ["text"]}
+{"family": "Apps(NowPlaying)", "template": "what song is this", "slots": []}
+{"family": "Apps(Schedule(OpenApp))", "template": "open {app} {when}", "slots": ["app", "when"]}
+{"family": "Apps(OpenWebsite)", "template": "open {site}", "slots": ["site"]}
+{"family": "Apps(PlayPlaylist)", "template": "play my {playlist} playlist", "slots": ["playlist"]}
+{"family": "Apps(PrivateWindow(None))", "template": "open a private window", "slots": []}
+{"family": "Apps(PrivateWindow(Some))", "template": "new private window in {browser}", "slots": ["browser"]}
+{"family": "Apps(RemoveAutomation)", "template": "stop the {name} automation", "slots": ["name"]}
+{"family": "Apps(RunShortcut)", "template": "run my {name} shortcut", "slots": ["name"]}
+{"family": "Apps(Schedule(Shortcut))", "template": "run my {name} shortcut {when}", "slots": ["name", "when"]}
+{"family": "Apps(ShowReminders)", "template": "what are my reminders", "slots": []}
+{"family": "Apps(AlertAt(When(Some(In))))", "template": "alert me in {duration}", "slots": ["duration"]}
+{"family": "Apps(AlertAt(When(Some)))", "template": "alert me at {when}", "slots": ["when"]}
+{"family": "Apps(Uninstall)", "template": "uninstall {app}", "slots": ["app"]}
+{"family": "Apps(UnreadMail)", "template": "how many emails do I have", "slots": []}
+{"family": "Apps(Schedule(Weekly))", "template": "empty trash every {day}", "slots": ["day"]}
+{"family": "BrightnessGet", "template": "what's my screen brightness", "slots": []}
+{"family": "BrightnessSet(Down)", "template": "dim the display by {number}%", "slots": ["number"]}
+{"family": "BrightnessSet(To)", "template": "brightness to {number}%", "slots": ["number"]}
+{"family": "BrightnessSet(Up)", "template": "make the screen brighter by {number}%", "slots": ["number"]}
+{"family": "DevTools(SetEnv)", "template": "set environment variable {name}={value}", "slots": ["name", "value"]}
+{"family": "DevTools(Background)", "template": "what's running from terminal", "slots": []}
+{"family": "DevTools(CertCheck)", "template": "check the ssl certificate of {site}", "slots": ["site"]}
+{"family": "DevTools(DevClean(Brew))", "template": "clear homebrew cache", "slots": []}
+{"family": "DevTools(DevClean(DerivedData))", "template": "delete derived data", "slots": []}
+{"family": "DevTools(DevClean(DeviceSupport))", "template": "delete device support", "slots": []}
+{"family": "DevTools(DevClean(Gradle))", "template": "clear gradle cache", "slots": []}
+{"family": "DevTools(DevClean(NodeModules(None)))", "template": "delete node_modules", "slots": []}
+{"family": "DevTools(DevClean(NodeModules(Some)))", "template": "delete node_modules in {project}", "slots": ["project"]}
+{"family": "DevTools(DevClean(Npm))", "template": "clear npm cache", "slots": []}
+{"family": "DevTools(DevClean(Pip))", "template": "clear pip cache", "slots": []}
+{"family": "DevTools(DevClean(Pods))", "template": "clear cocoapods cache", "slots": []}
+{"family": "DevTools(DevClean(Simulators))", "template": "delete simulators", "slots": []}
+{"family": "DevTools(DevClean(Yarn))", "template": "clear yarn cache", "slots": []}
+{"family": "DevTools(DevReport)", "template": "is my mac ready for coding", "slots": []}
+{"family": "DevTools(DevSpace)", "template": "what's using space from coding", "slots": []}
+{"family": "DevTools(FindProject(None))", "template": "list my projects", "slots": []}
+{"family": "DevTools(FindProject(Some))", "template": "where is my project called {project}", "slots": ["project"]}
+{"family": "DevTools(Git(Alias))", "template": "make git {name} mean {command}", "slots": ["name", "command"]}
+{"family": "DevTools(Git(AmendAdd(None)))", "template": "forgot a file in my commit", "slots": []}
+{"family": "DevTools(Git(AmendAdd(Some)))", "template": "I forgot to add {file} to my commit", "slots": ["file"]}
+{"family": "DevTools(Git(ApplyPatch))", "template": "apply the patch {file}", "slots": ["file"]}
+{"family": "DevTools(Git(Bisect(Bad)))", "template": "this commit is broken", "slots": []}
+{"family": "DevTools(Git(Bisect(Good)))", "template": "this commit works", "slots": []}
+{"family": "DevTools(Git(Bisect(Start(None))))", "template": "when did this stop working", "slots": []}
+{"family": "DevTools(Git(Bisect(Stop)))", "template": "stop bisect", "slots": []}
+{"family": "DevTools(Git(CherryPick))", "template": "cherry-pick {commit}", "slots": ["commit"]}
+{"family": "DevTools(Git(Clean))", "template": "remove untracked files", "slots": []}
+{"family": "DevTools(Git(CleanMerged))", "template": "delete merged branches", "slots": []}
+{"family": "DevTools(Git(Continue))", "template": "I fixed the conflicts, continue", "slots": []}
+{"family": "DevTools(Git(Contributors))", "template": "who contributed to this repo", "slots": []}
+{"family": "DevTools(Git(DefaultBranch))", "template": "make {branch} the default branch for new repos", "slots": ["branch"]}
+{"family": "DevTools(Git(DeleteBranch))", "template": "delete the {branch} branch", "slots": ["branch"]}
+{"family": "DevTools(Git(DeleteRemoteBranch))", "template": "delete the {branch} branch on github", "slots": ["branch"]}
+{"family": "DevTools(Git(Describe))", "template": "what version is this", "slots": []}
+{"family": "DevTools(Git(Detached))", "template": "git says detached HEAD", "slots": []}
+{"family": "DevTools(Git(Editor))", "template": "use {editor} for commit messages", "slots": ["editor"]}
+{"family": "DevTools(Git(Fetch))", "template": "am I up to date with github", "slots": []}
+{"family": "DevTools(Git(FileHistory))", "template": "history of {file}", "slots": ["file"]}
+{"family": "DevTools(Git(FixRejected))", "template": "my push was rejected", "slots": []}
+{"family": "DevTools(Git(ForcePush))", "template": "force push", "slots": []}
+{"family": "DevTools(Git(Fsck))", "template": "is my repo corrupted", "slots": []}
+{"family": "DevTools(Git(Hooks))", "template": "show my commit hooks", "slots": []}
+{"family": "DevTools(Git(IgnoreJunk))", "template": "ignore .DS_Store files everywhere", "slots": []}
+{"family": "DevTools(Git(IsRepo))", "template": "is this a git repo", "slots": []}
+{"family": "DevTools(Git(Keep { mine: true, file: None }))", "template": "keep mine", "slots": []}
+{"family": "DevTools(Git(Keychain))", "template": "stop asking for my github password", "slots": []}
+{"family": "DevTools(Git(Lfs(None)))", "template": "my repo has huge files, enable lfs", "slots": []}
+{"family": "DevTools(Git(Lfs(Some)))", "template": "use git lfs for {pattern}", "slots": ["pattern"]}
+{"family": "DevTools(Git(LineEndings))", "template": "fix line ending warnings", "slots": []}
+{"family": "DevTools(Git(MakePatch))", "template": "make a patch", "slots": []}
+{"family": "DevTools(Git(Move))", "template": "rename {file} to {newname} in git", "slots": ["file", "newname"]}
+{"family": "DevTools(Git(Protocol(Some(false))))", "template": "use https for github", "slots": []}
+{"family": "DevTools(Git(Protocol(Some(true))))", "template": "use ssh for github", "slots": []}
+{"family": "DevTools(Git(PullMode(false)))", "template": "pull should merge", "slots": []}
+{"family": "DevTools(Git(PullMode(true)))", "template": "pull should rebase", "slots": []}
+{"family": "DevTools(Git(Purge))", "template": "remove {file} from history", "slots": ["file"]}
+{"family": "DevTools(Git(PushTags(None)))", "template": "push my tags to github", "slots": []}
+{"family": "DevTools(Git(PushTags(Some)))", "template": "publish tag {tag}", "slots": ["tag"]}
+{"family": "DevTools(Git(RecoverAt))", "template": "recover commit {commit}", "slots": ["commit"]}
+{"family": "DevTools(Git(Reflog))", "template": "I lost my commits", "slots": []}
+{"family": "DevTools(Git(RemoteAdd))", "template": "link this project to {url}", "slots": ["url"]}
+{"family": "DevTools(Git(RemoteRemove(None)))", "template": "disconnect from github", "slots": []}
+{"family": "DevTools(Git(RemoteRemove(Some)))", "template": "git remote remove {remote}", "slots": ["remote"]}
+{"family": "DevTools(Git(RemoteSet))", "template": "change the github url to {url}", "slots": ["url"]}
+{"family": "DevTools(Git(Remove))", "template": "remove {file} from the project", "slots": ["file"]}
+{"family": "DevTools(Git(RemoveSecret(None)))", "template": "I committed my api key", "slots": []}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "template": "I accidentally committed my {file}", "slots": ["file"]}
+{"family": "DevTools(Git(RepoSize))", "template": "why is my repo so big", "slots": []}
+{"family": "DevTools(Git(RestoreDeleted))", "template": "I deleted {file}, get it back", "slots": ["file"]}
+{"family": "DevTools(Git(Revert(None)))", "template": "undo a commit that's already on github", "slots": []}
+{"family": "DevTools(Git(Revert(Some)))", "template": "revert commit {commit}", "slots": ["commit"]}
+{"family": "DevTools(Git(Reword))", "template": "change my commit message to \"{message}\"", "slots": ["message"]}
+{"family": "DevTools(Git(SearchCode))", "template": "find where \"{query}\" appears in the code", "slots": ["query"]}
+{"family": "DevTools(Git(ShowCommit(None)))", "template": "git show", "slots": []}
+{"family": "DevTools(Git(ShowCommit(Some)))", "template": "show commit {commit}", "slots": ["commit"]}
+{"family": "DevTools(Git(SignCommits))", "template": "sign my commits", "slots": []}
+{"family": "DevTools(Git(Compare(Some)))", "template": "compare my branch with {branch}", "slots": ["branch"]}
+{"family": "DevTools(Git(Sparse))", "template": "only download the {folder} folder", "slots": ["folder"]}
+{"family": "DevTools(Git(SparseOff))", "template": "show all folders again", "slots": []}
+{"family": "DevTools(Git(Squash))", "template": "squash my last {number} commits", "slots": ["number"]}
+{"family": "DevTools(Git(Stage))", "template": "stage these files: {file}", "slots": ["file"]}
+{"family": "DevTools(Git(StashDrop))", "template": "remove stash {number}", "slots": ["number"]}
+{"family": "DevTools(Git(StashShow))", "template": "what is in stash {number}", "slots": ["number"]}
+{"family": "DevTools(Git(Submodules))", "template": "download the submodules", "slots": []}
+{"family": "DevTools(Git(SyncFork(None)))", "template": "sync my fork", "slots": []}
+{"family": "DevTools(Git(Tags))", "template": "show tags", "slots": []}
+{"family": "DevTools(Git(Tidy))", "template": "make git faster", "slots": []}
+{"family": "DevTools(Git(Unstage(None)))", "template": "I added the wrong file, unstage it", "slots": []}
+{"family": "DevTools(Git(Unstage(Some)))", "template": "unstage {file}", "slots": ["file"]}
+{"family": "DevTools(Git(Untrack))", "template": "stop tracking {file}", "slots": ["file"]}
+{"family": "DevTools(Git(UpdateFrom(Some)))", "template": "update my branch from {branch}", "slots": ["branch"]}
+{"family": "DevTools(Git(WhyIgnored))", "template": "why isn't {file} showing up", "slots": ["file"]}
+{"family": "DevTools(Git(WorktreeAdd))", "template": "open the {branch} branch in a second folder", "slots": ["branch"]}
+{"family": "DevTools(Git(WorktreeList))", "template": "list worktrees", "slots": []}
+{"family": "DevTools(Git(WorktreeRemove))", "template": "remove worktree {branch}", "slots": ["branch"]}
+{"family": "DevTools(Git(Zip(None)))", "template": "git archive", "slots": []}
+{"family": "DevTools(Git(Zip(Some)))", "template": "zip up {tag}", "slots": ["tag"]}
+{"family": "DevTools(Git(Clone))", "template": "clone {url}", "slots": ["url"]}
+{"family": "DevTools(HistoryToday)", "template": "show what you did today", "slots": []}
+{"family": "DevTools(HttpTest)", "template": "call this api: {url}", "slots": ["url"]}
+{"family": "DevTools(Install)", "template": "install {tool}", "slots": ["tool"]}
+{"family": "DevTools(InstallDevTools)", "template": "install developer tools", "slots": []}
+{"family": "DevTools(ListEnv)", "template": "list environment variables", "slots": []}
+{"family": "DevTools(MakeRunnable)", "template": "make {file} runnable", "slots": ["file"]}
+{"family": "DevTools(NewProject)", "template": "create a project called {name}", "slots": ["name"]}
+{"family": "DevTools(NpmFix)", "template": "fix npm global permission", "slots": []}
+{"family": "DevTools(OpenLocal(None))", "template": "show me my website locally", "slots": []}
+{"family": "DevTools(OpenLocal(Some))", "template": "open localhost:{port}", "slots": ["port"]}
+{"family": "DevTools(Phone(None))", "template": "test my app on my iphone", "slots": []}
+{"family": "DevTools(Phone(Some))", "template": "test my app on my phone port {port}", "slots": ["port"]}
+{"family": "DevTools(PortFree)", "template": "free port {port}", "slots": ["port"]}
+{"family": "DevTools(PortWho)", "template": "what's on port {port}", "slots": ["port"]}
+{"family": "DevTools(Reachable(None))", "template": "is my server reachable from other devices", "slots": []}
+{"family": "DevTools(Reachable(Some))", "template": "can other devices reach port {port}", "slots": ["port"]}
+{"family": "DevTools(RepairProfile)", "template": "fix my zshrc", "slots": []}
+{"family": "DevTools(Repeat)", "template": "do that again", "slots": []}
+{"family": "DevTools(RestoreSettings)", "template": "put my {setting} settings back", "slots": ["setting"]}
+{"family": "DevTools(SearchHistory { term: None, yesterday: true })", "template": "what commands did I run yesterday", "slots": []}
+{"family": "DevTools(SearchHistory(Some))", "template": "search my command history for {query}", "slots": ["query"]}
+{"family": "DevTools(SshKey)", "template": "set up github access", "slots": []}
+{"family": "DevTools(StopProgram)", "template": "stop program {number}", "slots": ["number"]}
+{"family": "DevTools(Stuck)", "template": "my terminal is stuck", "slots": []}
+{"family": "DevTools(SwitchShell)", "template": "use {shell} as my shell", "slots": ["shell"]}
+{"family": "DevTools(TestGithub)", "template": "test github access", "slots": []}
+{"family": "DevTools(UndoProfile)", "template": "undo what I changed in zshrc", "slots": []}
+{"family": "DevTools(Unquarantine)", "template": "allow this tool: {file}", "slots": ["file"]}
+{"family": "DevTools(WhyNot)", "template": "why can't you {task}", "slots": ["task"]}
+{"family": "Devices(PrintFile)", "template": "print {number} copies of this document", "slots": ["number"]}
+{"family": "Devices(BackupNow)", "template": "back up now", "slots": []}
+{"family": "Devices(BackupSettings)", "template": "set up backups", "slots": []}
+{"family": "Devices(BackupStatus)", "template": "when was my last backup", "slots": []}
+{"family": "Devices(CheckDrive(None))", "template": "is my drive OK", "slots": []}
+{"family": "Devices(ClearPrintJobs)", "template": "cancel all print jobs", "slots": []}
+{"family": "Devices(DefaultPrinter)", "template": "make {printer} my default printer", "slots": ["printer"]}
+{"family": "Devices(Eject(None))", "template": "eject my USB", "slots": []}
+{"family": "Devices(Eject(Some))", "template": "eject {drive}", "slots": ["drive"]}
+{"family": "Devices(FixPrinter(None))", "template": "fix my printer", "slots": []}
+{"family": "Devices(FixPrinter(Some))", "template": "fix my {printer} printer", "slots": ["printer"]}
+{"family": "Devices(FormatAdvice)", "template": "which format works on Mac and Windows", "slots": []}
+{"family": "Devices(FormatForBoth { drive: None, label: None })", "template": "format my USB for both Mac and Windows", "slots": []}
+{"family": "Devices(ListDrives)", "template": "what drives are connected", "slots": []}
+{"family": "Devices(ListPrinters)", "template": "what printers do I have", "slots": []}
+{"family": "Devices(MacDiskHealth)", "template": "is my SSD healthy", "slots": []}
+{"family": "Devices(PrinterSettings)", "template": "add a printer", "slots": []}
+{"family": "Devices(ScamEscape)", "template": "a website says I have a virus", "slots": []}
+{"family": "Devices(SecurityCheck)", "template": "is my Mac secure", "slots": []}
+{"family": "Devices(PrintFile(Some))", "template": "print {file} twice", "slots": ["file"]}
+{"family": "Devices(WhereFrom(None))", "template": "where did this download come from", "slots": []}
+{"family": "Devices(WhyCantEject(None))", "template": "why can't I eject my drive", "slots": []}
+{"family": "Devices(WhyCantEject(Some))", "template": "can't eject {drive} disk", "slots": ["drive"]}
+{"family": "Devices(WhyReadOnly(None))", "template": "why can't I copy to my drive", "slots": []}
+{"family": "EmptyTrash", "template": "clear the trash", "slots": []}
+{"family": "Everyday(NoteAppend)", "template": "add {text} to my {note} note", "slots": ["text", "note"]}
+{"family": "Everyday(AllWindows)", "template": "show all open windows", "slots": []}
+{"family": "Everyday(BackupExclude { path: None, exclude: true })", "template": "leave this folder out of time machine", "slots": []}
+{"family": "Everyday(ClearDownloads)", "template": "clear my downloads", "slots": []}
+{"family": "Everyday(CopyDate)", "template": "copy today's date", "slots": []}
+{"family": "Everyday(DesktopIcons(false))", "template": "hide desktop icons", "slots": []}
+{"family": "Everyday(NewFinderWindow)", "template": "open finder", "slots": []}
+{"family": "Everyday(NotesList)", "template": "show my notes", "slots": []}
+{"family": "Everyday(OpenClipboardLink)", "template": "open the link on my clipboard", "slots": []}
+{"family": "Everyday(OpenSiri)", "template": "open siri", "slots": []}
+{"family": "Everyday(PhotosCount)", "template": "how many photos do i have", "slots": []}
+{"family": "Everyday(Ports)", "template": "what's plugged into my mac", "slots": []}
+{"family": "Everyday(ShareWithUsers)", "template": "make a file available to all users", "slots": []}
+{"family": "Everyday(SleepBlockers)", "template": "stop keeping my mac awake", "slots": []}
+{"family": "Everyday(Spell)", "template": "how do you spell {word}", "slots": ["word"]}
+{"family": "Everyday(Stopwatch(Start))", "template": "start a stopwatch", "slots": []}
+{"family": "Everyday(TimeFromNow)", "template": "what's {number} hours from now", "slots": ["number"]}
+{"family": "Everyday(TrashAutoEmpty(true))", "template": "empty trash automatically after 30 days", "slots": []}
+{"family": "Everyday(TrashWarning(false))", "template": "stop the trash warning", "slots": []}
+{"family": "Everyday(WakeReasons)", "template": "what woke my mac", "slots": []}
+{"family": "Everyday(WhereAmI)", "template": "what folder is this", "slots": []}
+{"family": "FindFiles(FileQuery(Path))", "template": "find files named {name}", "slots": ["name"]}
+{"family": "FindFiles(FileQuery(Some))", "template": "find files named {name} in this folder", "slots": ["name"]}
+{"family": "Git(Abort)", "template": "abort the merge", "slots": []}
+{"family": "Git(Branch)", "template": "which branch is this", "slots": []}
+{"family": "Git(Conflicts)", "template": "what's conflicting", "slots": []}
+{"family": "Git(Diff)", "template": "show my changes", "slots": []}
+{"family": "Git(Discard(None))", "template": "discard all my changes", "slots": []}
+{"family": "Git(Identity)", "template": "what name does git use for me", "slots": []}
+{"family": "Git(Init)", "template": "start using git here", "slots": []}
+{"family": "Git(Log)", "template": "show the git history", "slots": []}
+{"family": "Git(NewBranch)", "template": "create a new branch named {branch}", "slots": ["branch"]}
+{"family": "Git(Pull)", "template": "pull the latest changes", "slots": []}
+{"family": "Git(Push)", "template": "push to github", "slots": []}
+{"family": "Git(Save(None))", "template": "commit my changes", "slots": []}
+{"family": "Git(Save(Some))", "template": "commit my changes with message {message}", "slots": ["message"]}
+{"family": "Git(StashPop)", "template": "pop my stash", "slots": []}
+{"family": "Git(StashSave)", "template": "stash my changes", "slots": []}
+{"family": "Git(Status)", "template": "show the state of my repo", "slots": []}
+{"family": "Git(Switch)", "template": "switch to the {branch} branch", "slots": ["branch"]}
+{"family": "Git(UndoCommit)", "template": "undo my last commit", "slots": []}
+{"family": "Help(None)", "template": "what can you do", "slots": []}
+{"family": "IpLocal", "template": "what's my ip address", "slots": []}
+{"family": "IpPublic", "template": "what's my external ip", "slots": []}
+{"family": "Journal", "template": "what did osbox do", "slots": []}
+{"family": "ListFolder(Here)", "template": "what's in here", "slots": []}
+{"family": "ListFolder(Path)", "template": "what's in my {folder}", "slots": ["folder"]}
+{"family": "LowPowerGet", "template": "is low power mode on", "slots": []}
+{"family": "LowPowerSet(false)", "template": "low power mode off", "slots": []}
+{"family": "LowPowerSet(true)", "template": "low power mode on", "slots": []}
+{"family": "Media(Calculate)", "template": "calculate {expression}", "slots": ["expression"]}
+{"family": "Media(ChangeCase(Lower, None))", "template": "make this lowercase", "slots": []}
+{"family": "Media(ChangeCase(Sentence, None))", "template": "make this sentence case", "slots": []}
+{"family": "Media(ChangeCase(Title, None))", "template": "make this title case", "slots": []}
+{"family": "Media(ChangeCase(Upper, None))", "template": "make this uppercase", "slots": []}
+{"family": "Media(ClipboardClear)", "template": "clear clipboard", "slots": []}
+{"family": "Media(ClipboardShow)", "template": "what's on my clipboard", "slots": []}
+{"family": "Media(CompressPdf(Selected))", "template": "compress this PDF", "slots": []}
+{"family": "Media(CompressVideo(Selected))", "template": "compress this video", "slots": []}
+{"family": "Media(ConvertAudio)", "template": "convert this audio file to {format}", "slots": ["format"]}
+{"family": "Media(ConvertUnits)", "template": "convert {number} {from} to {to}", "slots": ["number", "from", "to"]}
+{"family": "Media(ConvertVideo(Given))", "template": "convert {file} to {format}", "slots": ["file", "format"]}
+{"family": "Media(ConvertVideo)", "template": "convert this video to {format}", "slots": ["format"]}
+{"family": "Media(Currency)", "template": "convert {number} {from} to {to}", "slots": ["number", "from", "to"]}
+{"family": "Media(DateMath(Offset))", "template": "what date is {number} {unit} from now", "slots": ["number", "unit"]}
+{"family": "Media(DateMath(Since(Day(Some))))", "template": "how many days since {date}", "slots": ["date"]}
+{"family": "Media(DateMath(Until(Day)))", "template": "how many days until {date}", "slots": ["date"]}
+{"family": "Media(DateMath(Weekday(Day)))", "template": "what day of the week is {date}", "slots": ["date"]}
+{"family": "Media(Define)", "template": "define {word}", "slots": ["word"]}
+{"family": "Media(DocToPdf(Selected))", "template": "convert this Word file to PDF", "slots": []}
+{"family": "Media(DocToText(Selected))", "template": "convert this doc to plain text", "slots": []}
+{"family": "Media(ExtractAudio(Selected))", "template": "extract the audio from this video", "slots": []}
+{"family": "Media(ImageInfo(Selected))", "template": "what size is this photo", "slots": []}
+{"family": "Media(ImportIphone)", "template": "import photos from my iPhone", "slots": []}
+{"family": "Media(MediaLength(Selected))", "template": "how long is this video", "slots": []}
+{"family": "Media(MergePdfs(Given))", "template": "merge {file} and {file2} into one", "slots": ["file", "file2"]}
+{"family": "Media(MergePdfs(Selected))", "template": "merge these PDFs", "slots": []}
+{"family": "Media(MonthCalendar(None, None))", "template": "calendar for this month", "slots": []}
+{"family": "Media(MonthCalendar(Some))", "template": "calendar for {month} {year}", "slots": ["month", "year"]}
+{"family": "Media(Ocr(Selected))", "template": "extract the text from this image", "slots": []}
+{"family": "Media(PageCount(Selected))", "template": "how many pages in this PDF", "slots": []}
+{"family": "Media(Password)", "template": "make me a {number} character password", "slots": ["number"]}
+{"family": "Media(PdfText(Selected))", "template": "extract the text from this PDF", "slots": []}
+{"family": "Media(PlayAudio(Selected))", "template": "play this audio", "slots": []}
+{"family": "Media(QrCode)", "template": "make a QR code for {url}", "slots": ["url"]}
+{"family": "Media(ReadAloud(Clipboard))", "template": "read this out loud", "slots": []}
+{"family": "Media(ReadAloud(File(Selected)))", "template": "read this file to me", "slots": []}
+{"family": "Media(RecordAudio)", "template": "record audio for {duration}", "slots": ["duration"]}
+{"family": "Media(RecordScreen)", "template": "record my screen for {duration}", "slots": ["duration"]}
+{"family": "Media(RotateImage)", "template": "rotate this photo {angle}", "slots": ["angle"]}
+{"family": "Media(RotatePdf)", "template": "rotate this PDF {angle}", "slots": ["angle"]}
+{"family": "Media(Screenshot)", "template": "take a screenshot", "slots": []}
+{"family": "Media(ScreenshotWindow)", "template": "screenshot this window", "slots": []}
+{"family": "Media(SpeechToFile(Clipboard))", "template": "turn this text into an audio file", "slots": []}
+{"family": "Media(SplitPdf(Given))", "template": "extract pages {start}-{end} from {file}", "slots": ["start", "end", "file"]}
+{"family": "Media(SplitPdf(Selected, None))", "template": "split this PDF into pages", "slots": []}
+{"family": "Media(SplitPdf(Some))", "template": "extract pages {start}-{end} from this PDF", "slots": ["start", "end"]}
+{"family": "Media(StopMedia)", "template": "stop recording", "slots": []}
+{"family": "Media(StripLocation(Selected))", "template": "remove the location from these photos", "slots": []}
+{"family": "Media(Thumbnail(Selected))", "template": "make a thumbnail of this video", "slots": []}
+{"family": "Media(TimeIn)", "template": "what time is it in {place}", "slots": ["place"]}
+{"family": "Media(Translate(Some))", "template": "translate this to {language}", "slots": ["language"]}
+{"family": "Media(WordCount(Clipboard))", "template": "how many words on my clipboard", "slots": []}
+{"family": "Media(WordCount(File(Given)))", "template": "how many words in {file}", "slots": ["file"]}
+{"family": "Media(WordCount(File(Selected)))", "template": "count the words in this file", "slots": []}
+{"family": "Media(WordCount(Text))", "template": "count words: {text}", "slots": ["text"]}
+{"family": "Mute(false)", "template": "unmute my mac", "slots": []}
+{"family": "Mute(true)", "template": "silence my mac", "slots": []}
+{"family": "Network(WifiJoin)", "template": "connect to {network} password {password}", "slots": ["network", "password"]}
+{"family": "Network(AdapterCheck)", "template": "my usb ethernet dongle isn't detected", "slots": []}
+{"family": "Network(Adapters)", "template": "list my network adapters", "slots": []}
+{"family": "Network(AirDrop(None))", "template": "airdrop this", "slots": []}
+{"family": "Network(AirDropVisibility)", "template": "who can see me on AirDrop", "slots": []}
+{"family": "Network(AllowedApps)", "template": "which apps are allowed through the firewall", "slots": []}
+{"family": "Network(AutoIp(None))", "template": "set my ip to automatic", "slots": []}
+{"family": "Network(Block)", "template": "block {site}", "slots": ["site"]}
+{"family": "Network(BlockIncoming)", "template": "block incoming connections for {app}", "slots": ["app"]}
+{"family": "Network(BluetoothBattery(Some))", "template": "how much battery do my {device} have", "slots": ["device"]}
+{"family": "Network(BluetoothDevices)", "template": "list my bluetooth devices", "slots": []}
+{"family": "Network(BluetoothRepair)", "template": "my bluetooth won't connect", "slots": []}
+{"family": "Network(BluetoothSet(false))", "template": "turn bluetooth off", "slots": []}
+{"family": "Network(BluetoothSet(true))", "template": "turn bluetooth on", "slots": []}
+{"family": "Network(BluetoothStatus)", "template": "is bluetooth on", "slots": []}
+{"family": "Network(CableStatus)", "template": "is my ethernet connected", "slots": []}
+{"family": "Network(CaptivePage)", "template": "open the wifi login page", "slots": []}
+{"family": "Network(ComputerName)", "template": "what's my computer name", "slots": []}
+{"family": "Network(ConnectShare(None))", "template": "connect to my NAS", "slots": []}
+{"family": "Network(ConnectShare(Some))", "template": "connect to {url}", "slots": ["url"]}
+{"family": "Network(Connections)", "template": "show active network connections", "slots": []}
+{"family": "Network(DataPerApp)", "template": "data usage per app", "slots": []}
+{"family": "Network(Diagnose)", "template": "my internet isn't working", "slots": []}
+{"family": "Network(DisconnectDrive(None))", "template": "disconnect the NAS", "slots": []}
+{"family": "Network(DnsProblem)", "template": "is dns the problem", "slots": []}
+{"family": "Network(DnsReset)", "template": "reset dns to default", "slots": []}
+{"family": "Network(DnsSet)", "template": "set dns to {provider}", "slots": ["provider"]}
+{"family": "Network(DnsShow)", "template": "what dns am I using", "slots": []}
+{"family": "Network(EncryptedDns)", "template": "use encrypted dns", "slots": []}
+{"family": "Network(EthernetSpeed)", "template": "how fast is my ethernet", "slots": []}
+{"family": "Network(FindMy)", "template": "find my iphone", "slots": []}
+{"family": "Network(FindServices)", "template": "find printers and TVs on my network", "slots": []}
+{"family": "Network(FirewallSet(false))", "template": "turn off firewall", "slots": []}
+{"family": "Network(FirewallSet(true))", "template": "turn on firewall", "slots": []}
+{"family": "Network(FirewallStatus)", "template": "is my firewall on", "slots": []}
+{"family": "Network(FlushDns)", "template": "flush dns", "slots": []}
+{"family": "Network(HostsShow)", "template": "show my hosts file", "slots": []}
+{"family": "Network(Hotspot)", "template": "use my iphone as a hotspot", "slots": []}
+{"family": "Network(InternetSharing)", "template": "share my internet", "slots": []}
+{"family": "Network(Ipv6 { on: false, service: None })", "template": "turn off ipv6", "slots": []}
+{"family": "Network(Ipv6 { on: true, service: None })", "template": "turn on ipv6", "slots": []}
+{"family": "Network(LanDevices)", "template": "what devices are on my network", "slots": []}
+{"family": "Network(Listening)", "template": "is anything open to the network", "slots": []}
+{"family": "Network(LocAuto)", "template": "automatically switch network setups", "slots": []}
+{"family": "Network(LocCreate)", "template": "make a new network location called {name}", "slots": ["name"]}
+{"family": "Network(LocCurrent)", "template": "which network setup am I using", "slots": []}
+{"family": "Network(LocList)", "template": "what network setups do I have", "slots": []}
+{"family": "Network(LocSwitch)", "template": "switch to {name} network settings", "slots": ["name"]}
+{"family": "Network(Lookup)", "template": "what's the ip of {site}", "slots": ["site"]}
+{"family": "Network(MacAddress)", "template": "what's my mac address", "slots": []}
+{"family": "Network(NetApps)", "template": "what's using my internet", "slots": []}
+{"family": "Network(NetDrives)", "template": "what network drives are connected", "slots": []}
+{"family": "Network(PacketLoss)", "template": "my video calls keep dropping", "slots": []}
+{"family": "Network(Ping)", "template": "ping {site}", "slots": ["site"]}
+{"family": "Network(PrivateRelay)", "template": "is private relay on", "slots": []}
+{"family": "Network(Profiles)", "template": "is my mac managed", "slots": []}
+{"family": "Network(ProxyAutoDiscover(true))", "template": "detect proxy automatically", "slots": []}
+{"family": "Network(ProxyBypass)", "template": "skip the proxy for local addresses", "slots": []}
+{"family": "Network(ProxyDetails)", "template": "show my proxy settings", "slots": []}
+{"family": "Network(ProxyDev)", "template": "set the proxy for git and npm", "slots": []}
+{"family": "Network(ProxyOff)", "template": "turn off the proxy", "slots": []}
+{"family": "Network(ProxyPac(None))", "template": "use proxy auto-config script", "slots": []}
+{"family": "Network(ProxyPerLocation)", "template": "use a different proxy at work", "slots": []}
+{"family": "Network(ProxyStatus)", "template": "is a proxy on", "slots": []}
+{"family": "Network(ProxyTest)", "template": "is my proxy working", "slots": []}
+{"family": "Network(ProxyWho)", "template": "who set my proxy", "slots": []}
+{"family": "Network(PublicWifiSafe)", "template": "I'm on public wifi, make me safe", "slots": []}
+{"family": "Network(ReconnectAtLogin)", "template": "connect to my NAS every time", "slots": []}
+{"family": "Network(RemoteLogin(false))", "template": "turn off remote login", "slots": []}
+{"family": "Network(RemoteLogin(true))", "template": "turn on remote login", "slots": []}
+{"family": "Network(RenameMac(Some))", "template": "rename my Mac to {name}", "slots": ["name"]}
+{"family": "Network(RenewIp)", "template": "get a new ip", "slots": []}
+{"family": "Network(RouterIp)", "template": "what's my router's ip", "slots": []}
+{"family": "Network(RouterPage)", "template": "open my router settings", "slots": []}
+{"family": "Network(ScreenSharing)", "template": "turn on screen sharing", "slots": []}
+{"family": "Network(SearchDomains([]))", "template": "show my search domains", "slots": []}
+{"family": "Network(ServiceFirst)", "template": "use {service} instead of {other}", "slots": ["service", "other"]}
+{"family": "Network(ShareFolder(Here))", "template": "share this folder with other computers", "slots": []}
+{"family": "Network(SharingStatus)", "template": "what am I sharing", "slots": []}
+{"family": "Network(Sidecar)", "template": "use my iPad as a second screen", "slots": []}
+{"family": "Network(SiteUp)", "template": "is {site} down", "slots": ["site"]}
+{"family": "Network(ProxySet(Some))", "template": "set my proxy to {host} {port}", "slots": ["host", "port"]}
+{"family": "Network(SpeedTest)", "template": "how fast is my internet", "slots": []}
+{"family": "Network(Stealth(true))", "template": "hide my Mac on public wifi", "slots": []}
+{"family": "Network(TraceRoute)", "template": "traceroute {site}", "slots": ["site"]}
+{"family": "Network(Unblock)", "template": "unblock {site}", "slots": ["site"]}
+{"family": "Network(UniversalClipboard)", "template": "copy from iPhone doesn't paste on Mac", "slots": []}
+{"family": "Network(VpnAdd)", "template": "set up a vpn", "slots": []}
+{"family": "Network(VpnApp)", "template": "start {app}", "slots": ["app"]}
+{"family": "Network(VpnConnect(Some))", "template": "connect to the {name} vpn", "slots": ["name"]}
+{"family": "Network(VpnDisconnect(None))", "template": "turn off vpn", "slots": []}
+{"family": "Network(VpnList)", "template": "what VPNs do I have", "slots": []}
+{"family": "Network(VpnStatus)", "template": "am I on vpn", "slots": []}
+{"family": "Network(VpnTrouble)", "template": "websites don't work since I connected to the vpn", "slots": []}
+{"family": "Network(WifiAutoJoin)", "template": "automatically join my wifi", "slots": []}
+{"family": "Network(WifiBand)", "template": "am I on 5 GHz", "slots": []}
+{"family": "Network(WifiDiagnostics)", "template": "run wifi diagnostics", "slots": []}
+{"family": "Network(WifiForget)", "template": "forget the {network} wifi", "slots": ["network"]}
+{"family": "Network(WifiLinkSpeed)", "template": "how fast is my wifi connection", "slots": []}
+{"family": "Network(WifiLowData)", "template": "use low data mode on wifi", "slots": []}
+{"family": "Network(WifiNetwork)", "template": "what wifi am I on", "slots": []}
+{"family": "Network(WifiPassword(None))", "template": "what's my wifi password", "slots": []}
+{"family": "Network(WifiPrefer)", "template": "prefer the {network} wifi", "slots": ["network"]}
+{"family": "Network(WifiPrivateAddress)", "template": "turn on private mac for wifi", "slots": []}
+{"family": "Network(WifiQr(None))", "template": "share my wifi with a QR code", "slots": []}
+{"family": "Network(WifiReport)", "template": "full wifi diagnosis", "slots": []}
+{"family": "Network(WifiRestart)", "template": "reset my wifi", "slots": []}
+{"family": "Network(WifiSaved)", "template": "which wifi networks are saved", "slots": []}
+{"family": "Network(WifiScan)", "template": "what wifi networks are around", "slots": []}
+{"family": "Network(WifiSecurity)", "template": "is this wifi safe", "slots": []}
+{"family": "Network(WifiSignal)", "template": "is my wifi signal weak", "slots": []}
+{"family": "OpenApp", "template": "open {app}", "slots": ["app"]}
+{"family": "OpenFolder(Here)", "template": "show this folder in finder", "slots": []}
+{"family": "OpenFolder(Path)", "template": "open my {folder} folder", "slots": ["folder"]}
+{"family": "Project(Browser)", "template": "open my app in the browser", "slots": []}
+{"family": "Project(Build)", "template": "build my app", "slots": []}
+{"family": "Project(Claude)", "template": "start claude here", "slots": []}
+{"family": "Project(Editor(Some))", "template": "open this project in {app}", "slots": ["app"]}
+{"family": "Project(Explain)", "template": "my app won't open", "slots": []}
+{"family": "Project(Info)", "template": "what is this project", "slots": []}
+{"family": "Project(Install)", "template": "install dependencies", "slots": []}
+{"family": "Project(Run)", "template": "run my app", "slots": []}
+{"family": "Project(Running)", "template": "is my app running", "slots": []}
+{"family": "Project(Stop)", "template": "stop my app", "slots": []}
+{"family": "Project(Test)", "template": "run the tests", "slots": []}
+{"family": "Settings(PrivacyPage)", "template": "{app} can't share my screen", "slots": ["app"]}
+{"family": "Settings(AccentColor(None))", "template": "what is my accent color", "slots": []}
+{"family": "Settings(AccentColor(Some))", "template": "change my accent color to {color}", "slots": ["color"]}
+{"family": "Settings(AlertSounds(Check))", "template": "how loud are alert sounds", "slots": []}
+{"family": "Settings(AlertSounds(Off))", "template": "turn off the alert sounds", "slots": []}
+{"family": "Settings(AlertSounds(On))", "template": "turn on the alert sounds", "slots": []}
+{"family": "Settings(AutoCorrect(Check))", "template": "is auto-correct on", "slots": []}
+{"family": "Settings(AutoCorrect(Off))", "template": "turn off auto-correct", "slots": []}
+{"family": "Settings(AutoCorrect(On))", "template": "turn on auto-correct", "slots": []}
+{"family": "Settings(CapsLock(Control))", "template": "make caps lock work as control", "slots": []}
+{"family": "Settings(CapsLock(Escape))", "template": "make caps lock work as escape", "slots": []}
+{"family": "Settings(CapsLock(Normal))", "template": "make caps lock normal again", "slots": []}
+{"family": "Settings(CapsLock(Nothing))", "template": "make caps lock do nothing", "slots": []}
+{"family": "Settings(ClickDesktop(Check))", "template": "is click the desktop on", "slots": []}
+{"family": "Settings(ClickDesktop(Off))", "template": "stop windows disappearing when I click the desktop", "slots": []}
+{"family": "Settings(ClickDesktop(On))", "template": "turn on click the desktop to show it", "slots": []}
+{"family": "Settings(Clock)", "template": "what is my time zone", "slots": []}
+{"family": "Settings(ClockFix(Some))", "template": "set time zone to {place}", "slots": ["place"]}
+{"family": "Settings(ClockSeconds(Off))", "template": "hide seconds in clock", "slots": []}
+{"family": "Settings(DarkMode(Check))", "template": "is dark mode on", "slots": []}
+{"family": "Settings(DarkMode(Off))", "template": "turn off dark mode", "slots": []}
+{"family": "Settings(DarkMode(On))", "template": "turn on dark mode", "slots": []}
+{"family": "Settings(Dock(AutoHide(false)))", "template": "always show the dock", "slots": []}
+{"family": "Settings(Dock(AutoHide(true)))", "template": "hide the dock", "slots": []}
+{"family": "Settings(Dock(Check))", "template": "is the dock hidden", "slots": []}
+{"family": "Settings(Dock(Magnify(false)))", "template": "turn off dock magnification", "slots": []}
+{"family": "Settings(Dock(Magnify(true)))", "template": "turn on dock magnification", "slots": []}
+{"family": "Settings(Dock(Position))", "template": "move the dock to the {side}", "slots": ["side"]}
+{"family": "Settings(Dock(Size(Less)))", "template": "make the dock smaller", "slots": []}
+{"family": "Settings(Dock(Size(More)))", "template": "make the dock bigger", "slots": []}
+{"family": "Settings(Emoji)", "template": "insert emoji", "slots": []}
+{"family": "Settings(FindWindows(None))", "template": "I lost a window", "slots": []}
+{"family": "Settings(FindWindows(Some))", "template": "my {app} window disappeared", "slots": ["app"]}
+{"family": "Settings(FnKeys(Check))", "template": "how do my function keys work", "slots": []}
+{"family": "Settings(FnKeys(Off))", "template": "make F1 F2 control brightness and sound", "slots": []}
+{"family": "Settings(FnKeys(On))", "template": "make F1 F2 work as normal keys", "slots": []}
+{"family": "Settings(Guide(Contrast))", "template": "make text easier to read", "slots": []}
+{"family": "Settings(Guide(Focus))", "template": "turn on focus mode", "slots": []}
+{"family": "Settings(Guide(LanguageRegion))", "template": "change date format", "slots": []}
+{"family": "Settings(Guide(LockPassword))", "template": "ask for password immediately after sleep", "slots": []}
+{"family": "Settings(Guide(PointerSize))", "template": "bigger mouse pointer", "slots": []}
+{"family": "Settings(Guide(TextReplacements))", "template": "add a text replacement", "slots": []}
+{"family": "Settings(Guide(VoiceOver))", "template": "turn on voiceover", "slots": []}
+{"family": "Settings(Guide(Zoom))", "template": "turn on screen zoom", "slots": []}
+{"family": "Settings(HotCorners(Off))", "template": "turn off hot corners", "slots": []}
+{"family": "Settings(HotCorners(On))", "template": "turn on hot corners", "slots": []}
+{"family": "Settings(KeyRepeat(Less))", "template": "make keys repeat slower", "slots": []}
+{"family": "Settings(KeyRepeat(More))", "template": "make keys repeat faster", "slots": []}
+{"family": "Settings(Keyboard(None))", "template": "what keyboard am I using", "slots": []}
+{"family": "Settings(Keyboard(Some))", "template": "switch to {language} keyboard", "slots": ["language"]}
+{"family": "Settings(MicLevel(None))", "template": "what is my mic level", "slots": []}
+{"family": "Settings(MicLevel(Some(Down)))", "template": "turn down my mic by {number}%", "slots": ["number"]}
+{"family": "Settings(MicLevel(Some(To)))", "template": "set mic volume to {number}%", "slots": ["number"]}
+{"family": "Settings(MicLevel(Some(Up)))", "template": "turn up my mic by {number}%", "slots": ["number"]}
+{"family": "Settings(NaturalScroll(Check))", "template": "is natural scrolling on", "slots": []}
+{"family": "Settings(NaturalScroll(Off))", "template": "turn off natural scrolling", "slots": []}
+{"family": "Settings(NaturalScroll(On))", "template": "turn on natural scrolling", "slots": []}
+{"family": "Settings(NaturalScroll(Toggle))", "template": "reverse my scrolling", "slots": []}
+{"family": "Settings(NightShift(Check))", "template": "is night shift on", "slots": []}
+{"family": "Settings(NightShift(Off))", "template": "turn off night shift", "slots": []}
+{"family": "Settings(NightShift(On))", "template": "turn on night shift", "slots": []}
+{"family": "Settings(Notifications(None))", "template": "turn off notifications", "slots": []}
+{"family": "Settings(OpenPage)", "template": "open {page} settings", "slots": ["page"]}
+{"family": "Settings(PointerSpeed(Less))", "template": "make the pointer slower", "slots": []}
+{"family": "Settings(PointerSpeed(More))", "template": "make the pointer faster", "slots": []}
+{"family": "Settings(PrivacyExplain)", "template": "what is {permission} permission", "slots": ["permission"]}
+{"family": "Settings(ScreenSaver(None))", "template": "when does my screen saver start", "slots": []}
+{"family": "Settings(ScreenSaver(Some))", "template": "start screen saver after {number} minutes", "slots": ["number"]}
+{"family": "Settings(ScreenScale(Less))", "template": "make the text and icons smaller", "slots": []}
+{"family": "Settings(ScreenScale(More))", "template": "make the text and icons bigger", "slots": []}
+{"family": "Settings(ScreenshotFolder(None))", "template": "save screenshots to a Screenshots folder", "slots": []}
+{"family": "Settings(ScreenshotFolder(Some(Path)))", "template": "save screenshots to {folder}", "slots": ["folder"]}
+{"family": "Settings(ScreenshotFormat(None))", "template": "what format are my screenshots", "slots": []}
+{"family": "Settings(ScreenshotFormat(Some))", "template": "save screenshots as {format}", "slots": ["format"]}
+{"family": "Settings(ScrollBars(Check))", "template": "are scroll bars always shown", "slots": []}
+{"family": "Settings(ScrollBars(Off))", "template": "show scroll bars only when scrolling", "slots": []}
+{"family": "Settings(ScrollBars(On))", "template": "always show scroll bars", "slots": []}
+{"family": "Settings(ShowDesktop)", "template": "show my desktop", "slots": []}
+{"family": "Settings(SmartQuotes(Check))", "template": "are smart quotes on", "slots": []}
+{"family": "Settings(SmartQuotes(Off))", "template": "turn off curly quotes", "slots": []}
+{"family": "Settings(SmartQuotes(On))", "template": "turn on smart quotes", "slots": []}
+{"family": "Settings(SoundOutput(None))", "template": "what sound output am I using", "slots": []}
+{"family": "Settings(SoundOutput(Some))", "template": "play sound through {device}", "slots": ["device"]}
+{"family": "Settings(StageManager(Check))", "template": "is stage manager on", "slots": []}
+{"family": "Settings(StageManager(Off))", "template": "turn off stage manager", "slots": []}
+{"family": "Settings(StageManager(On))", "template": "turn on stage manager", "slots": []}
+{"family": "Settings(StartupChime(Check))", "template": "is the startup sound on", "slots": []}
+{"family": "Settings(StartupChime(Off))", "template": "turn off the startup sound", "slots": []}
+{"family": "Settings(StartupChime(On))", "template": "turn on the startup sound", "slots": []}
+{"family": "Settings(TapToClick(Check))", "template": "is tap to click on", "slots": []}
+{"family": "Settings(TapToClick(Off))", "template": "turn off tap to click", "slots": []}
+{"family": "Settings(TapToClick(On))", "template": "turn on tap to click", "slots": []}
+{"family": "Settings(TypeChar(None))", "template": "how do I type special characters", "slots": []}
+{"family": "Settings(TypeChar(Some))", "template": "how do I type {char}", "slots": ["char"]}
+{"family": "Settings(Wallpaper(None))", "template": "change wallpaper to this photo", "slots": []}
+{"family": "Settings(Wallpaper(Some))", "template": "use {file} as wallpaper", "slots": ["file"]}
+{"family": "Shell(Explain)", "template": "explain {command}", "slots": ["command"]}
+{"family": "Shell(ExplainError)", "template": "what does this error mean: {message}", "slots": ["message"]}
+{"family": "Shell(FixNotFound)", "template": "fix command not found for {command}", "slots": ["command"]}
+{"family": "Shell(OpenTerminal(Here))", "template": "open a terminal in this folder", "slots": []}
+{"family": "Shell(Run)", "template": "run {command}", "slots": ["command"]}
+{"family": "Shell(Safety)", "template": "is it safe to run {command}", "slots": ["command"]}
+{"family": "Shell(ShowPath)", "template": "where does terminal look for programs", "slots": []}
+{"family": "Shell(Which)", "template": "is {command} installed", "slots": ["command"]}
+{"family": "Storage(FindText)", "template": "find documents mentioning {text}", "slots": ["text"]}
+{"family": "Storage(BigVideos)", "template": "find big videos I can delete", "slots": []}
+{"family": "Storage(BiggestFiles)", "template": "show my biggest files", "slots": []}
+{"family": "Storage(Caches)", "template": "how big are my caches", "slots": []}
+{"family": "Storage(Checksum { what: Selection, expected: None })", "template": "check this file's checksum", "slots": []}
+{"family": "Storage(CleanXcode)", "template": "clean Xcode junk", "slots": []}
+{"family": "Storage(CloudStatus(Selection))", "template": "is this file on my Mac or in iCloud", "slots": []}
+{"family": "Storage(CompareFiles(Selection))", "template": "are these two files the same", "slots": []}
+{"family": "Storage(CompareFolders(Selection))", "template": "what's different between these folders", "slots": []}
+{"family": "Storage(Copy { what: Folder(Here), to: Drive(None) })", "template": "copy this folder to my USB drive", "slots": []}
+{"family": "Storage(CopyPath(Folder(Here)))", "template": "copy the path of this folder", "slots": []}
+{"family": "Storage(CopyPath(Selection))", "template": "copy the path of this file", "slots": []}
+{"family": "Storage(DeleteSnapshots)", "template": "remove local snapshots", "slots": []}
+{"family": "Storage(DesktopGone)", "template": "my desktop files are gone", "slots": []}
+{"family": "Storage(Duplicate(Selection))", "template": "duplicate this file", "slots": []}
+{"family": "Storage(ExcludeFromSearch(Some(Folder(Here))))", "template": "hide this folder from search", "slots": []}
+{"family": "Storage(FindTag)", "template": "find files tagged {color}", "slots": ["color"]}
+{"family": "Storage(FinderBar { status: false, on: false })", "template": "hide the path bar in Finder", "slots": []}
+{"family": "Storage(FinderBar { status: false, on: true })", "template": "show folder path in Finder", "slots": []}
+{"family": "Storage(FinderBar { status: true, on: false })", "template": "hide the status bar in Finder", "slots": []}
+{"family": "Storage(FinderBar { status: true, on: true })", "template": "show the status bar in Finder", "slots": []}
+{"family": "Storage(FinderNewWindow)", "template": "make Finder open my {folder}", "slots": ["folder"]}
+{"family": "Storage(FinderView)", "template": "always use {view} view", "slots": ["view"]}
+{"family": "Storage(FolderSize(Folder(Here)))", "template": "how big is this folder", "slots": []}
+{"family": "Storage(IndexDrive(None))", "template": "search my USB drive too", "slots": []}
+{"family": "Storage(Info(Selection))", "template": "when was this file created", "slots": []}
+{"family": "Storage(KeepLocal(Folder(Here)))", "template": "keep this folder on my Mac", "slots": []}
+{"family": "Storage(ConvertImages(Kind(Kind)))", "template": "convert {kind} to {format}", "slots": ["kind", "format"]}
+{"family": "Storage(LockFolder(Folder(Here)))", "template": "lock this folder with a password", "slots": []}
+{"family": "Storage(MailSize)", "template": "how much space does Mail use", "slots": []}
+{"family": "Storage(MessagesSize)", "template": "are Messages photos using space", "slots": []}
+{"family": "Storage(Move(Names))", "template": "move {file} to {folder}", "slots": ["file", "folder"]}
+{"family": "Storage(OldDownloads)", "template": "downloads older than {duration}", "slots": ["duration"]}
+{"family": "Storage(OldInstallers)", "template": "find old app installers", "slots": []}
+{"family": "Storage(OpenFile(Names))", "template": "open {file}", "slots": ["file"]}
+{"family": "Storage(OpenLibrary)", "template": "open my Library folder", "slots": []}
+{"family": "Storage(OpenWith)", "template": "open this with {app}", "slots": ["app"]}
+{"family": "Storage(OrganizeDownloads)", "template": "sort my downloads into folders by type", "slots": []}
+{"family": "Storage(Overview)", "template": "how much space do I have", "slots": []}
+{"family": "Storage(SortView(Path))", "template": "sort {folder} by date", "slots": ["folder"]}
+{"family": "Storage(PhoneBackups)", "template": "are old iPhone backups using space", "slots": []}
+{"family": "Storage(PhotosLibrary)", "template": "how big is my Photos library", "slots": []}
+{"family": "Storage(Move(Place(Path)))", "template": "move these files to {folder}", "slots": ["folder"]}
+{"family": "Storage(Preview(Selection))", "template": "preview this file", "slots": []}
+{"family": "Storage(PutBack)", "template": "put those files back", "slots": []}
+{"family": "Storage(RebuildIndex)", "template": "fix Spotlight", "slots": []}
+{"family": "Storage(RecentDownloads)", "template": "what did I just download", "slots": []}
+{"family": "Storage(RecentlyUsed)", "template": "what was I working on", "slots": []}
+{"family": "Storage(RestoreFromTrash)", "template": "get my file back from the Trash", "slots": []}
+{"family": "Storage(Reveal(Names))", "template": "where is {file}", "slots": ["file"]}
+{"family": "Storage(Reveal(Selection))", "template": "open the folder this file is in", "slots": []}
+{"family": "Storage(Screenshots)", "template": "where do my screenshots go", "slots": []}
+{"family": "Storage(SharedWithMe)", "template": "files shared with me", "slots": []}
+{"family": "Storage(ShowExtensions(false))", "template": "hide file extensions", "slots": []}
+{"family": "Storage(ShowExtensions(true))", "template": "always show file extensions", "slots": []}
+{"family": "Storage(ShowHidden(false))", "template": "hide hidden files", "slots": []}
+{"family": "Storage(ShowHidden(true))", "template": "show hidden files", "slots": []}
+{"family": "Storage(Snapshots)", "template": "list local backups using space", "slots": []}
+{"family": "Storage(Tag(Some))", "template": "tag these {color}", "slots": ["color"]}
+{"family": "Storage(SpaceFreed)", "template": "how much did I free up", "slots": []}
+{"family": "Storage(SpaceHogs)", "template": "what's taking up my storage", "slots": []}
+{"family": "Storage(SpotlightStatus)", "template": "is Spotlight working", "slots": []}
+{"family": "Storage(StorageSettings)", "template": "open storage settings", "slots": []}
+{"family": "Storage(Tag { what: Selection, color: None })", "template": "remove tags from these files", "slots": []}
+{"family": "Storage(TidyDesktop)", "template": "tidy my desktop", "slots": []}
+{"family": "Storage(Trash(Kind(Kind)))", "template": "delete all the {kind} in this folder", "slots": ["kind"]}
+{"family": "Storage(Trash(Names))", "template": "trash {file}", "slots": ["file"]}
+{"family": "Storage(Trash(Selection))", "template": "delete these files", "slots": []}
+{"family": "Storage(TrashContents)", "template": "what's in the Trash", "slots": []}
+{"family": "Storage(TrashSize)", "template": "how big is my Trash", "slots": []}
+{"family": "Storage(Unzip(Selection))", "template": "unzip this file", "slots": []}
+{"family": "Storage(XcodeJunk)", "template": "how big is derived data", "slots": []}
+{"family": "Storage(Zip(Folder(Here)))", "template": "zip this folder", "slots": []}
+{"family": "Storage(Zip(Names))", "template": "zip my {folder} folder", "slots": ["folder"]}
+{"family": "Storage(ZipWithPassword(Folder(Here)))", "template": "zip this folder with a password", "slots": []}
+{"family": "System(BatteryDrain)", "template": "what's using battery", "slots": []}
+{"family": "System(BatteryHealth)", "template": "is my battery healthy", "slots": []}
+{"family": "System(BatteryLevel)", "template": "how much battery", "slots": []}
+{"family": "System(Camera)", "template": "camera not working", "slots": []}
+{"family": "System(ChangePassword)", "template": "change my login password", "slots": []}
+{"family": "System(ChargeLimit)", "template": "stop charging at 80%", "slots": []}
+{"family": "System(Charger)", "template": "is my charger working", "slots": []}
+{"family": "System(Crashes)", "template": "which apps keep crashing", "slots": []}
+{"family": "System(DisplayOff)", "template": "turn off the screen", "slots": []}
+{"family": "System(Displays)", "template": "what monitors are connected", "slots": []}
+{"family": "System(DockStuck(false))", "template": "restart the dock", "slots": []}
+{"family": "System(DockStuck(true))", "template": "restart the menu bar", "slots": []}
+{"family": "System(FinderStuck)", "template": "restart Finder", "slots": []}
+{"family": "System(ForceQuit)", "template": "force quit {app}", "slots": ["app"]}
+{"family": "System(Frozen)", "template": "everything is stuck", "slots": []}
+{"family": "System(Guest)", "template": "let my friend use my mac", "slots": []}
+{"family": "System(Heat)", "template": "why is my mac hot", "slots": []}
+{"family": "System(InputDevices)", "template": "mouse not working", "slots": []}
+{"family": "System(IsAdmin)", "template": "am I an admin", "slots": []}
+{"family": "System(KeepAwake(None))", "template": "keep my mac awake until I say stop", "slots": []}
+{"family": "System(KeepAwake(Some))", "template": "keep my mac awake for {duration}", "slots": ["duration"]}
+{"family": "System(Lock)", "template": "lock my mac", "slots": []}
+{"family": "System(MacOs)", "template": "what macOS am I on", "slots": []}
+{"family": "System(MemoryHistory)", "template": "what's been using memory today", "slots": []}
+{"family": "System(MemoryStorage)", "template": "how much ram do I have", "slots": []}
+{"family": "System(Model)", "template": "what mac do I have", "slots": []}
+{"family": "System(NoSound)", "template": "my sound isn't working", "slots": []}
+{"family": "System(Power(LogOut))", "template": "log out", "slots": []}
+{"family": "System(Power(Restart))", "template": "restart my mac", "slots": []}
+{"family": "System(Power(ShutDown))", "template": "shut down my mac", "slots": []}
+{"family": "System(Quit)", "template": "quit {app}", "slots": ["app"]}
+{"family": "System(QuitAll)", "template": "close all my apps", "slots": []}
+{"family": "System(Reinstall)", "template": "reinstall macOS", "slots": []}
+{"family": "System(Resolution)", "template": "change resolution", "slots": []}
+{"family": "System(RunningApps)", "template": "what apps are open", "slots": []}
+{"family": "System(SafeMode)", "template": "start in safe mode", "slots": []}
+{"family": "System(SavedPasswords)", "template": "show my saved passwords", "slots": []}
+{"family": "System(Schedule(Sched))", "template": "turn off automatically at {when}", "slots": ["when"]}
+{"family": "System(ScheduleCancel)", "template": "cancel the power schedule", "slots": []}
+{"family": "System(ScheduleShow)", "template": "show my power schedule", "slots": []}
+{"family": "System(Serial)", "template": "what's my serial number", "slots": []}
+{"family": "System(SleepIn)", "template": "sleep in {duration}", "slots": ["duration"]}
+{"family": "System(SleepNow)", "template": "put my mac to sleep", "slots": []}
+{"family": "System(SleepTimerCancel)", "template": "cancel the sleep timer", "slots": []}
+{"family": "System(Slow)", "template": "why is my mac slow", "slots": []}
+{"family": "System(SoundRestart)", "template": "restart the sound system", "slots": []}
+{"family": "System(StartupApps)", "template": "what opens when I log in", "slots": []}
+{"family": "System(Uptime)", "template": "when did I last restart", "slots": []}
+{"family": "System(Users)", "template": "what accounts are on this mac", "slots": []}
+{"family": "System(WhoAmI)", "template": "what's my account name", "slots": []}
+{"family": "System(WhyRestart)", "template": "why did my mac restart", "slots": []}
+{"family": "Undo", "template": "undo that", "slots": []}
+{"family": "VolumeGet", "template": "how loud is my mac right now", "slots": []}
+{"family": "VolumeSet(Down)", "template": "turn the volume down by {number}", "slots": ["number"]}
+{"family": "VolumeSet(To)", "template": "set the volume to {number}%", "slots": ["number"]}
+{"family": "VolumeSet(Up)", "template": "turn the volume up by {number}", "slots": ["number"]}
+{"family": "WifiGet", "template": "wifi status", "slots": []}
+{"family": "WifiSet(false)", "template": "disconnect from wifi", "slots": []}
+{"family": "WifiSet(true)", "template": "connect to wifi", "slots": []}
+{"family": "Work(Call)", "template": "call {person}", "slots": ["person"]}
+{"family": "Work(Move(At))", "template": "move my {time} meeting to {newtime}", "slots": ["time", "newtime"]}
+{"family": "Work(Cancel(At))", "template": "cancel my {time} meeting", "slots": ["time"]}
+{"family": "Work(Directions)", "template": "directions to {place}", "slots": ["place"]}
+{"family": "Work(EmailsFrom)", "template": "emails from {person}", "slots": ["person"]}
+{"family": "Work(EmailsOnDay)", "template": "what emails did I get {when}", "slots": ["when"]}
+{"family": "Work(Explain)", "template": "when are {person} and I both free", "slots": ["person"]}
+{"family": "Work(FreeTime(Tomorrow))", "template": "am i free tomorrow", "slots": []}
+{"family": "Work(JoinMeeting)", "template": "join my meeting", "slots": []}
+{"family": "Work(LatestEmail)", "template": "show my latest email", "slots": []}
+{"family": "Work(NextMeeting)", "template": "what's my next meeting", "slots": []}
+{"family": "Work(OpenLatestEmail)", "template": "read my last email", "slots": []}
+{"family": "Work(RemindEmail(When { day: Some(Today), time: None }))", "template": "remind me to email my boss today", "slots": []}
+{"family": "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))", "template": "remind me about this email tomorrow", "slots": []}
+{"family": "Work(ReminderDone)", "template": "mark {text} as done", "slots": ["text"]}
+{"family": "Work(ReplyLatest)", "template": "reply to the last email", "slots": []}
+{"family": "Work(SearchEmail)", "template": "search my email for {query}", "slots": ["query"]}
+{"family": "Work(ShareScreen)", "template": "how do I share my screen in zoom", "slots": []}
+{"family": "Work(Compose(Some))", "template": "email {person} about {subject}", "slots": ["person", "subject"]}
+{"family": "Work(UnreadDigest)", "template": "any new email", "slots": []}
+{"family": "Work(Weather)", "template": "what's the weather", "slots": []}
+{"family": "Work(Week)", "template": "what's on my calendar this week", "slots": []}
+{"family": "Work(Workday)", "template": "start my workday", "slots": []}

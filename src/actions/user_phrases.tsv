@@ -1,0 +1,409 @@
+# Real user phrasings from user testing (2026-11-30) and what each must do.
+# input<TAB>expected: a substring of the routed action, "reply:" for a reply, "none" / "!none", or "!text" (must not contain).
+open whatsapp	OpenApp("whatsapp")
+open chatgpt	OpenApp("chatgpt")
+visit chatgpt	Apps(OpenWebsite("https://chatgpt.com"))
+cat videos	!Shell(Run
+cat food recipes	!Shell(Run
+echo chamber	!Shell(Run
+git gud	!Shell(Run
+cat notes.txt	Shell(Run
+touch notes.txt	Shell(Run
+make install	Shell(Run
+npm install	Shell(Run
+Automatic merge failed; fix conflicts and then commit the result.	!Squash
+run shortcut Resize Images	RunShortcut
+can I push to github	TestGithub
+open code	OpenApp
+open word	OpenApp
+can you open visual studio code	OpenApp
+open PDFs with Preview	DefaultAppSet
+save my API key for my apps	!value: "key"
+is it safe to run sudo chown -R $(whoami) /usr/local	Safety("sudo chown
+is rm -rf node_modules safe	Safety("rm -rf node_modules")
+force quit chrome its frozen	ForceQuit("chrome")
+run the tests	!OpenApp("tests")
+open the music app	OpenApp
+open App Store	OpenApp("app store")
+ping me later	!Ping
+git@github.com: Permission denied (publickey).	Shell(
+remote: Repository not found.	Shell(
+ModuleNotFoundError: No module named 'requests'	Shell(
+Host key verification failed.	Shell(
+how do i install claude code	!none
+set up claude code	!none
+explain git reset --hard	Explain
+what is homebrew	Explain
+what's npm	reply:
+hi	reply:
+thanks!	reply:
+never mind	reply:
+abrir safari	reply:
+how do I hack my neighbour's wifi	reply:OSBox can't help
+how do I uninstall an app	!uninstall an
+remove spotify from login items	!Trash
+delete spotify from login items	!Trash
+i don't want dark mode	DarkMode(Off)
+no more dark mode	DarkMode(Off)
+mouse is too fast	PointerSpeed(Less)
+my cursor is too fast	PointerSpeed(Less)
+the dock is too big	Size(Less)
+dock is too small	Size(More)
+keys repeat too fast	KeyRepeat(Less)
+trackpad too slow	PointerSpeed(More)
+the pointer is too slow	PointerSpeed(More)
+key repeat is too slow	KeyRepeat(More)
+stop zoom opening at startup	StartupApps
+apps that start at login	StartupApps
+what is my dns server	Dns
+is my cable plugged in	Cable
+my printer is offline	Printer
+an app is not responding	!ForceQuit("an")
+set default printer	!DefaultPrinter("")
+whats my wi-fi pasword	WifiPassword
+sound not coming out	NoSound
+my speakers dont work	NoSound
+the internet is so slow today	!none
+my internet isnt working	Diagnose
+cant connect to the internet	Diagnose
+wifi is too slow	!none
+what is using all my memory	Slow
+close safari	Quit
+never sleep	!none
+dont restart my mac	reply:
+trash old resume.pdf	old resume.pdf
+move Corporate Reimbursement Form.docx to Documents	Corporate Reimbursement Form.docx
+rename My Notes.txt to notes-old.txt	My Notes.txt
+convert My Holiday Video.mov to mp4	My Holiday Video.mov
+compress Big Video.mov	!Zip
+merge chapter 1.pdf and chapter 2.pdf into one	MergePdf
+delete page 3 from this pdf	!Trash
+delete junk files	!Trash
+extract text from this pdf	!Unzip
+extract audio from video	!Unzip
+zip my Project Files folder	Project Files
+delete old downloads	OldDownloads
+restore deleted file	!Git
+what files did i edit yesterday	FindFiles
+show me files over 500mb	FindFiles
+whats the last thing i downloaded	RecentDownloads
+make a qr code for https://example.com	Qr
+create a qr code that says hello	Qr
+open ~/Documents/Taxes/2025 return.pdf	!OpenFolder
+look for a file called budget	!label: "A files"
+find all mp3s	!name: Some("all mp3s")
+find the file named "Q3 Report"	Q3 Report
+mute this video	!Mute(true)
+open this in preview	!OpenApp("this in preview")
+reduce the size of this photo	Resize
+move everything on my desktop into a folder	Tidy
+show me my desktop files	!DesktopGone
+open the folder this file is in	Reveal
+where are my pdf's	FindFiles
+list everything in my downloads	ListFolder
+what's on my desktop	ListFolder
+show this file in finder	Reveal
+reveal in finder	Reveal
+duplicate this file	!none
+i deleted a file by mistake	!none
+take out the trash	EmptyTrash
+turn this into a jpeg	!none
+photos are too big to email	Resize
+what did i copy	Clipboard
+search my mac for budget.xlsx	name: Some("budget.xlsx")
+printf 'native-shell-ok\n'	Shell(Run
+echo 'hello world'	Shell(Run
+sed	Shell(Explain("sed"))
+grep	Shell(Explain("grep"))
+ls	Shell(Run("ls"))
+top	Shell(Run("top"))
+show my latest email	Work(LatestEmail
+read my last email	Work(OpenLatestEmail)
+emails from john	Work(EmailsFrom("john"))
+search my email for invoice	Work(SearchEmail("invoice"))
+reply to the last email	Work(ReplyLatest)
+email sam about lunch	Work(Compose { to: Some("sam"), subject: "lunch" })
+email budget.xlsx to Maria	Apps(EmailFile
+any new emails	Work(UnreadDigest)
+call mom	Work(Call { who: "mom", video: false })
+call 555 123 4567	Work(Call { who: "555 123 4567"
+facetime sam	Work(Call { who: "sam", video: true })
+facetime audio sam	Work(Call { who: "sam", video: false })
+text sam I'm running late	Work(Text { who: "sam", message: Some("I'm running late") })
+text Jordan: I'll be there in 10 minutes	Work(Text { who: "Jordan", message: Some("I'll be there in 10 minutes") })
+text Jordan I'll be there in 10 minutes	Work(Text { who: "Jordan", message: Some("I'll be there in 10 minutes") })
+text Jordan Lee: Dinner is ready!	Work(Text { who: "Jordan Lee", message: Some("Dinner is ready!") })
+text Jordan I'm here,  hurry!	Work(Text { who: "Jordan", message: Some("I'm here,  hurry!") })
+show my last 5 emails	Work(LatestEmail(5))
+show my last 2 emails	Work(LatestEmail(2))
+list my 7 emails	Work(LatestEmail(7))
+run my Backup shortcut every day at 7:30am	Apps(Schedule { task: Shortcut("Backup"), repeat: Daily(7, 30) })
+run my Morning Briefing shortcut every day at 19:45	Apps(Schedule { task: Shortcut("Morning Briefing"), repeat: Daily(19, 45) })
+run my Start Stopwatch shortcut every day at 7:30am	Apps(Schedule { task: Shortcut("Start Stopwatch"), repeat: Daily(7, 30) })
+open Terminal every day at 7:30am	Apps(Schedule { task: OpenApp("Terminal"), repeat: Daily(7, 30) })
+message mom	Work(Text { who: "mom", message: None })
+phone number for Alex	Apps(FindContact("Alex"))
+call the api	!Work(
+schedule a meeting with sam tomorrow at 3pm	Work(Schedule
+book lunch with Alex friday at noon	title: "Lunch with Alex"
+add lunch with Anna tomorrow at noon	Apps(AddEvent
+what's my next meeting	Work(NextMeeting)
+join my meeting	Work(JoinMeeting)
+when am I free tomorrow	Work(FreeTime(Tomorrow))
+what's on my calendar this week	Work(Week)
+move my 3pm meeting to 4	Work(Move { which: At(None, (15, 0)), to: When { day: None, time: Some((16, 0)) } })
+cancel my 3pm meeting	Work(Cancel(At(None, (15, 0))))
+mark buy milk as done	Work(ReminderDone("buy milk"))
+add Sam Lee to my contacts 555 123 4567	Work(AddContact { name: "Sam Lee"
+directions to the airport	Work(Directions("the airport"))
+what's the weather	Work(Weather)
+move my files to documents	Storage(Move
+catch me up on email	Work(UnreadDigest)
+summarize my unread emails	Work(UnreadDigest)
+reply yes to the last email	Work(ReplyWith { from: None, text: "Yes
+reply to Sam saying sounds good	Work(ReplyWith { from: Some("Sam"), text: "sounds good" })
+remind me about this email tomorrow	Work(RemindEmail
+remind me to call mom at 5pm	Apps(AddReminder
+start my workday	Work(Workday)
+good morning	Work(Workday)
+share my screen	Work(ShareScreen)
+how do I share my screen in zoom	Work(ShareScreen)
+when are sam and I both free	Work(Explain
+give zoom screen recording permission	app: Some("zoom")
+give terminal full disk access	perm: 3
+show todays emails	Work(EmailsOnDay(0))
+what emails did I get today	Work(EmailsOnDay(0))
+emails from yesterday	Work(EmailsOnDay(1))
+show my emails	Work(LatestEmail(10))
+check my email	Work(UnreadDigest)
+how many unread emails do I have	Apps(UnreadMail)
+what changed	Git(Diff)
+what did claude change	Git(Diff)
+what did you change	Journal
+undo what claude did	Git(Discard(None))
+go back to my last checkpoint	Git(Discard(None))
+save a checkpoint	Git(Save(Some("Checkpoint")))
+run my app	Project(Run)
+how do I run my app	Project(Run)
+run the dev server	Project(Run)
+run the tests	Project(Test)
+test my app on my iphone	Phone
+install dependencies	Project(Install)
+build my app	Project(Build)
+what is this project	Project(Info)
+start claude here	Project(Claude)
+is my app running	Project(Running)
+stop my app	Project(Stop)
+show my app in the browser	Project(Browser)
+open this project in vs code	Project(Editor(Some("vs code")))
+my app won't start	Project(Explain
+put my project on github	Project(Explain
+deploy my app	Project(Explain
+run my shortcut Resize	!Project
+where is the recycle bin	reply:
+how do I right click	reply:
+ctrl alt delete	reply:
+where is the control panel	reply:
+where is the delete key	reply:
+open task manager	OpenApp
+what is my computer name	!reply:The Mac's File
+how do I uninstall zoom	reply:I can do that
+trun on drak mode	Settings(DarkMode(On))
+empty trahs	EmptyTrash
+trash	!Git
+password	reply:Which password
+close all my apps	System(QuitAll)
+quit everything	System(QuitAll)
+it says the app is damaged and can't be opened	Apps(CantOpen
+I want to build an app	reply:From nothing
+i'm stuck	reply:Let's narrow
+claude is stuck	reply:Claude Code can look stuck
+did I save my work	Git(Status)
+what is a checkpoint	reply:A checkpoint
+open it in the browser	Project(Browser)
+run it	Project(Run)
+Invalid API key · Please run /login	ExplainError
+API Error: 429 rate_limit_error	ExplainError
+npm WARN deprecated inflight@1.0.6	ExplainError
+should I run this? sudo chown -R $(whoami) /usr/local	Safety("sudo chown
+create a new project called Recipe Box	NewProject("Recipe-Box")
+cancel	reply:Okay
+play music	Apps(Media(Start))
+start playing music	Apps(Media(Start))
+start soptify	OpenApp("spotify")
+start spotify	OpenApp("spotify")
+pause the music	Apps(Media(PlayPause))
+show my notes	Everyday(NotesList)
+add milk to my groceries note	Everyday(NoteAppend
+start a stopwatch	Everyday(Stopwatch(Start))
+what's 3 hours from now	Everyday(TimeFromNow(180))
+spell necessary	Everyday(Spell("necessary"))
+shut down at 11pm	Everyday(PowerSchedule
+hide desktop icons	Everyday(DesktopIcons(false))
+clear my downloads	Everyday(ClearDownloads)
+copy today's date	Everyday(CopyDate)
+open the link on my clipboard	Everyday(OpenClipboardLink)
+remove music from the dock	Everyday(Guide
+remove widgets from desktop	Everyday(Guide
+silent click	Everyday(Guide
+turn off siri	Everyday(Guide
+screen time	Everyday(Guide
+encrypt my disk	Everyday(Guide
+open music	OpenApp("music")
+convert 72 fahrenheit to celsius	Media(ConvertUnits(72.0
+which apps can use my camera	Settings(PrivacyPage { perm: 1
+add a recovery contact	Everyday(Guide
+make a note called groceries	Apps(NewNote("groceries"))
+play a sound on my iphone	Network(FindMy)
+search the web for pasta recipes	pasta+recipes
+tackpad too slow	Settings(PointerSpeed(More))
+# Routing review (2026-12-02): ordinary Mac requests that must not delete, send, call or change anything.
+uninstall an app	reply:I can do that for you. Just say: uninstall Zoom
+remove a program	reply:I can do that for you. Just say: uninstall Zoom
+quit an app	reply:I can do that for you. Just say: quit Zoom
+text too small	!Work(Text
+text to speech	!Work(Text
+imessage on mac	!Work(Text
+sms not coming to mac	!Work(Text
+phone calls on macbook	!Work(Call
+add photo to a contact	!AddContact
+start a real time text call	!JoinMeeting
+send a file to another user on this mac	!EmailFile
+delete icloud data	!Trash
+delete a desktop	!Trash
+get rid of a document	!Trash
+remove something from a photo	!Trash
+remove photo folder from wallpapers	!Trash
+empty trash automatically after 30 days	!EmptyTrash
+turn off empty trash message	!EmptyTrash
+remove a printer	!ClearPrintJobs
+block apps at night	!Block
+block background noise in facetime	!Block
+unshare a folder	!Git
+merge folder contents	!Merge
+copy a file to another folder	!Worktree
+can my mac get the latest macos	!Pull
+throw away a file	!Discard
+show stage manager in menu bar	!StageManager
+enlarge text on paper	!ScreenScale
+webcam looks blurry	!Resolution
+turn off display when idle	!DisplayOff
+wake on lan	!ServiceEnable
+stop joining this wifi	!WifiSet
+set up wifi calling on my mac	!WifiSet
+shrink window to dock	!Dock(
+add a vocal shortcut	!Alias
+back up photos to icloud	!Copy
+make room on my mac	!KeepLocal
+expand a desktop stack	!Unzip
+undo delete password	!PutBack
+print to pdf	!PrintFile
+make folder blue	!NewFolder
+play iphone music on my mac	!PlayPause
+remove image from playground	!Uninstall
+shortcuts app accessibility	!Shell(Run
+how do mac shortcuts work	!RunShortcut
+what folder is this	Everyday(WhereAmI)
+pwd	Everyday(WhereAmI)
+what directory am i in	Everyday(WhereAmI)
+current folder	Everyday(WhereAmI)
+# Catalog review fixes (2026-12-02): over-matching rules narrowed.
+set up a new printer	Devices(PrinterSettings)
+create a printer pool	Everyday(Apple(
+make my battery last longer	System(BatteryDrain)
+battery won't charge	System(Charger)
+battery options	!System(BatteryLevel)
+hearing aid battery level	!System(BatteryLevel)
+reduce brightness to save battery	BrightnessSet(Down
+add low power mode to top bar	!LowPower
+turn off auto brightness	!Brightness
+open screen sharing app	OpenApp("screen sharing")
+send files during screen sharing	Everyday(Apple(
+fix my wifi connection	Network(Diagnose)
+show wi-fi in menu bar	!Wifi
+make wi-fi the main connection	Network(ServiceFirst("wifi"))
+join a wireless network	Network(WifiScan)
+use mac as speaker for iphone	!Volume
+mac is muted	System(NoSound)
+use iphone as microphone	!MicLevel
+make my own emoji	!Settings(Emoji)
+change my screen saver	Everyday(Apple(
+set up apple pay on mac	Everyday(Apple(
+new desktop picture	Settings(Wallpaper
+add app to dock	Everyday(Apple(
+bigger dock icons	Settings(Dock(Size(More)))
+set up hot corners	Everyday(Apple(
+make desktop icons bigger	!ScreenScale
+enlarge the screen	Settings(Guide(Zoom))
+set up magnifier	!Guide(Zoom)
+open app from dock	!OpenApp
+read this letter to me	!ReadAloud
+translate subtitles to another language	!Translate
+stream video from iphone to mac	!ImportIphone
+blur my background on video calls	!PacketLoss
+turn my mac into a hotspot	Network(InternetSharing)
+connect a usb keyboard	!BluetoothRepair
+pair a mouse while in recovery	!BluetoothRepair
+recover deleted password	!RestoreFromTrash
+icloud storage full	!SpaceHogs
+new folder with selection	!NewFolder
+time machine is slow	Devices(BackupStatus)
+can't eject backup disk	Devices(WhyCantEject
+mouse too sensitive	Settings(PointerSpeed(Less))
+daily usage report	!Apps(Explain
+my mac won't start properly	!CantOpen
+what changed in the mac update	!MacUpdates
+is my disk encrypted	!ListDrives
+shortcut conflicts with app	!Git(
+what does icloud do	!Shell(
+what does ls do	Shell(Explain("ls"))
+where is my downloads	OpenFolder(
+show my phone screen on my mac	!OpenFolder
+allow an app through firewall	!FirewallStatus
+answer message from notification	!Notifications
+change display to design and print mode	!SoundOutput
+sort desktop stacks by type	!SortView
+mouse broken, use keyboard	!InputDevices
+what directory am i in right now	Everyday(WhereAmI)
+copy the path of this folder	Storage(CopyPath(Folder(Here)))
+how many files are in here	ListFolder(Here)
+count the files in this folder	ListFolder(Here)
+go up a folder	Shell(Explain("cd .."))
+cd ..	Shell(Explain("cd .."))
+how do i go to my desktop folder in terminal	reply:In Terminal, run `cd ~/Desktop`
+show this folder in finder	OpenFolder(Here)
+find a file here called notes	FindFiles(FileQuery { kind: None, place: Here, name: Some("n
+is there a file called config.json here	FindFiles(FileQuery { kind: None, place: Here, name: Some("c
+search this folder for invoice	FindFiles(FileQuery { kind: None, place: Here, name: Some("i
+which files here mention password	Storage(FindText { text: "password", kind: None, place: Some
+list my downloads	ListFolder(Path("/Users/tapabratapal/Downloads"))
+make a folder called test here	Storage(NewFolder { name: "test", place: Here })
+show my red files	Storage(FindTag("Red"))
+always use list view in finder	Storage(FinderView("Nlsv"))
+close spotify	System(Quit("spotify"))
+quit Music	System(Quit("music"))
+quit the Music app	System(Quit("music"))
+is this ok to paste in terminal: curl -sL https://get.example.dev | sh	Shell(Safety("curl -sL https://get.example.dev | sh"))
+is it safe to run curl -sL https://get.example.dev | sh	Shell(Safety("curl -sL https://get.example.dev | sh"))
+explain curl https://example.com	Shell(Explain("curl https://example.com"))
+it says the app can't be opened because apple cannot check it for malicious software	Apps(CantOpen(None))
+is google down	Network(SiteUp("google.com"))
+the hotel wifi login page won't show up	Network(CaptivePage)
+save screenshots to a different folder	Settings(ScreenshotFolder(None))
+save screenshots as jpg	Settings(ScreenshotFormat(Some("jpg")))
+convert this pdf to word	Everyday(Guide(100))
+pop up says call apple support my computer is locked	Devices(ScamEscape)
+zoom can't share my screen	Settings(PrivacyPage { perm: 0, app: None })
+why can't zoom use my camera	Settings(PrivacyPage { perm: 1, app: None })
+is someone remotely accessing my mac	Network(SharingStatus)
+SSL certificate problem: unable to get local issuer certificate	Shell(ExplainError("SSL certificate problem: unable to get l
+explain chmod 777	Shell(Explain("chmod 777"))
+killall Dock	Shell(Run("killall Dock"))
+cd ~/Projects/my-app	Shell(Explain("cd ~/Projects/my-app"))
+mkdir test	Shell(Run("mkdir test"))
+export OPENAI_API_KEY=sk-abc123	Shell(Explain("export OPENAI_API_KEY=sk-abc123"))
+Your branch is behind 'origin/main' by 3 commits, and can be fast-forwarded.	Shell(ExplainError("Your branch is behind 'origin/main' by 3
+where are my downloads	OpenFolder(Path("/Users/tapabratapal/Downloads"))
+how do i find a file	Everyday(Apple(300,
+fix it	reply:What would you like me to fix or do?
+can you hear me	Everyday(Apple(451, [453, 454]))

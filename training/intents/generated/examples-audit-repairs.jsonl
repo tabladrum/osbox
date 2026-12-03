@@ -1,0 +1,74 @@
+{"family":"Everyday(WhereAmI)","request":"What location does this terminal use as its working directory?","slots":{},"train_weight":6}
+{"family":"Everyday(WhereAmI)","request":"Which folder will commands in this shell run inside?","slots":{},"train_weight":6}
+{"family":"Everyday(WhereAmI)","request":"Tell me where on disk this shell is working","slots":{},"train_weight":6}
+{"family":"Everyday(WhereAmI)","request":"Display the full pathname of my shell's current folder","slots":{},"train_weight":6}
+{"family":"Everyday(WhereAmI)","request":"Where is the directory used by this command session?","slots":{},"train_weight":6}
+{"family":"Everyday(WhereAmI)","request":"Show the directory from which commands here execute","slots":{},"train_weight":6}
+{"family":"Everyday(WhereAmI)","request":"Which filesystem folder am I working inside right now?","slots":{},"train_weight":6}
+{"family":"Everyday(WhereAmI)","request":"Report the path this terminal session is rooted in","slots":{},"train_weight":6}
+{"family":"Everyday(WhereAmI)","request":"I need the pathname of the folder I am currently using","slots":{},"train_weight":6}
+{"family":"Everyday(WhereAmI)","request":"What directory is my terminal pointed at right now?","slots":{},"train_weight":6}
+{"family":"Everyday(WhereAmI)","request":"Show where my terminal is currently located on disk","slots":{},"train_weight":6}
+{"family":"Everyday(WhereAmI)","request":"Before I run a command tell me the folder it will run in","slots":{},"train_weight":6}
+{"family":"Everyday(WhereAmI)","request":"Identify the current directory for this shell session","slots":{},"train_weight":6}
+{"family":"Everyday(WhereAmI)","request":"Print the working location for this terminal","slots":{},"train_weight":6}
+{"family":"Everyday(WhereAmI)","request":"Where on disk are these commands being issued?","slots":{},"train_weight":6}
+{"family":"Everyday(WhereAmI)","request":"Which folder is the command prompt currently in?","slots":{},"train_weight":6}
+{"family":"WifiSet(true)","request":"I disabled wireless earlier and now I want it enabled","slots":{},"train_weight":6}
+{"family":"WifiSet(true)","request":"Wi-Fi was off for the flight, enable it now","slots":{},"train_weight":6}
+{"family":"WifiSet(true)","request":"Earlier I switched wifi off but now please switch it on","slots":{},"train_weight":6}
+{"family":"WifiSet(true)","request":"Put wireless back on after I disabled it","slots":{},"train_weight":6}
+{"family":"WifiSet(true)","request":"I turned off the wifi yesterday, reconnect it now","slots":{},"train_weight":6}
+{"family":"WifiSet(true)","request":"Wireless is disabled; enable it again","slots":{},"train_weight":6}
+{"family":"WifiSet(true)","request":"The wifi switch should be on again","slots":{},"train_weight":6}
+{"family":"WifiSet(true)","request":"Restore wireless connectivity by enabling Wi-Fi","slots":{},"train_weight":6}
+{"family":"WifiSet(true)","request":"I no longer want wifi disabled, turn it on","slots":{},"train_weight":6}
+{"family":"WifiSet(true)","request":"Bring wifi back online without restarting it","slots":{},"train_weight":6}
+{"family":"WifiSet(true)","request":"I need Wi-Fi enabled again after having it off","slots":{},"train_weight":6}
+{"family":"WifiSet(true)","request":"Set the wireless switch back to enabled","slots":{},"train_weight":6}
+{"family":"WifiSet(true)","request":"I had disabled Wi-Fi for testing, reenable it","slots":{},"train_weight":6}
+{"family":"WifiSet(true)","request":"The wifi is off, I want it on","slots":{},"train_weight":6}
+{"family":"WifiSet(true)","request":"Keep bluetooth off but enable wifi","slots":{},"train_weight":6}
+{"family":"WifiSet(true)","request":"Don't restart wifi, just enable it","slots":{},"train_weight":6}
+{"family":"WifiSet(false)","request":"Wi-Fi was enabled earlier but switch it off now","slots":{},"train_weight":6}
+{"family":"WifiSet(false)","request":"I turned wireless on before, now disable it","slots":{},"train_weight":6}
+{"family":"WifiSet(false)","request":"The wifi is on, I want it off","slots":{},"train_weight":6}
+{"family":"WifiSet(false)","request":"Put wireless back off after I enabled it","slots":{},"train_weight":6}
+{"family":"WifiSet(false)","request":"I no longer want wifi enabled, turn it off","slots":{},"train_weight":6}
+{"family":"WifiSet(false)","request":"I had enabled Wi-Fi for testing, disable it again","slots":{},"train_weight":6}
+{"family":"WifiSet(false)","request":"Set the wireless switch back to disabled","slots":{},"train_weight":6}
+{"family":"WifiSet(false)","request":"Keep bluetooth on but disable wifi","slots":{},"train_weight":6}
+{"family":"Network(WifiRestart)","request":"Cycle the wifi radio off and back on","slots":{},"train_weight":6}
+{"family":"Network(WifiRestart)","request":"Wireless is enabled but please restart it","slots":{},"train_weight":6}
+{"family":"Network(WifiRestart)","request":"Turn wifi off and then on to refresh the connection","slots":{},"train_weight":6}
+{"family":"Network(WifiRestart)","request":"Reset wireless by toggling the wifi switch","slots":{},"train_weight":6}
+{"family":"Network(WifiRestart)","request":"Restart my wifi connection rather than leave it off","slots":{},"train_weight":6}
+{"family":"Network(WifiRestart)","request":"My wifi is stuck; cycle the wireless connection","slots":{},"train_weight":6}
+{"family":"Storage(PutBack)","request":"Restore this trashed file to its original folder","slots":{},"train_weight":6}
+{"family":"Storage(PutBack)","request":"Put this folder back where it was before I trashed it","slots":{},"train_weight":6}
+{"family":"Storage(PutBack)","request":"I deleted the selected document, put it back","slots":{},"train_weight":6}
+{"family":"Storage(PutBack)","request":"Move this item from Trash back to its original location","slots":{},"train_weight":6}
+{"family":"Storage(PutBack)","request":"Put the selected trashed files back","slots":{},"train_weight":6}
+{"family":"Storage(PutBack)","request":"Return this file from the Trash","slots":{},"train_weight":6}
+{"family":"Git(Identity)","request":"What email address will git put on my commits?","slots":{},"train_weight":6}
+{"family":"Git(Identity)","request":"Show the author identity configured for new commits","slots":{},"train_weight":6}
+{"family":"Git(Identity)","request":"Which name and email will my next git commit use?","slots":{},"train_weight":6}
+{"family":"Git(Identity)","request":"Tell me the commit author email configured here","slots":{},"train_weight":6}
+{"family":"Git(Identity)","request":"Who will be listed as the author of a new commit?","slots":{},"train_weight":6}
+{"family":"Git(Identity)","request":"Read my git author name and email settings","slots":{},"train_weight":6}
+{"family":"OpenApp","request":"I have something to do, please launch Calculator","slots":{"app":"Calculator"},"train_weight":4}
+{"family":"OpenApp","request":"Before I continue I need you to open Calculator","slots":{"app":"Calculator"},"train_weight":4}
+{"family":"OpenApp","request":"I have something to do, please launch Calendar","slots":{"app":"Calendar"},"train_weight":4}
+{"family":"OpenApp","request":"Before I continue I need you to open Calendar","slots":{"app":"Calendar"},"train_weight":4}
+{"family":"OpenApp","request":"I have something to do, please launch Notes","slots":{"app":"Notes"},"train_weight":4}
+{"family":"OpenApp","request":"Before I continue I need you to open Notes","slots":{"app":"Notes"},"train_weight":4}
+{"family":"OpenApp","request":"I have something to do, please launch Safari","slots":{"app":"Safari"},"train_weight":4}
+{"family":"OpenApp","request":"Before I continue I need you to open Safari","slots":{"app":"Safari"},"train_weight":4}
+{"family":"OpenApp","request":"I have something to do, please launch Preview","slots":{"app":"Preview"},"train_weight":4}
+{"family":"OpenApp","request":"Before I continue I need you to open Preview","slots":{"app":"Preview"},"train_weight":4}
+{"family":"OpenApp","request":"I have something to do, please launch Music","slots":{"app":"Music"},"train_weight":4}
+{"family":"OpenApp","request":"Before I continue I need you to open Music","slots":{"app":"Music"},"train_weight":4}
+{"family":"OpenApp","request":"I have something to do, please launch Terminal","slots":{"app":"Terminal"},"train_weight":4}
+{"family":"OpenApp","request":"Before I continue I need you to open Terminal","slots":{"app":"Terminal"},"train_weight":4}
+{"family":"OpenApp","request":"I have something to do, please launch System Settings","slots":{"app":"System Settings"},"train_weight":4}
+{"family":"OpenApp","request":"Before I continue I need you to open System Settings","slots":{"app":"System Settings"},"train_weight":4}

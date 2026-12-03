@@ -1,0 +1,960 @@
+{"family": "Apps(AddEvent)", "request": "add dentist Friday 3pm", "slots": {"title": "dentist", "when": "Friday 3pm"}}
+{"family": "Apps(AddEvent)", "request": "put lunch with Anna on my calendar tomorrow at noon", "slots": {"title": "lunch with Anna", "when": "tomorrow at noon"}}
+{"family": "Apps(AddEvent)", "request": "add team standup tomorrow at 9am", "slots": {"title": "team standup", "when": "tomorrow at 9am"}}
+{"family": "Apps(AddEvent)", "request": "can you put haircut on my calendar Saturday at 11am", "slots": {"title": "haircut", "when": "Saturday at 11am"}}
+{"family": "Apps(AddEvent)", "request": "calendar: yoga class Monday 6pm", "slots": {"title": "yoga class", "when": "Monday 6pm"}}
+{"family": "Apps(AddEvent)", "request": "add an event called book club Thursday at 7pm", "slots": {"title": "book club", "when": "Thursday at 7pm"}}
+{"family": "Apps(AddEvent)", "request": "I have a vet appointment Tuesday at 2pm, add it to my calendar", "slots": {"title": "vet appointment", "when": "Tuesday at 2pm"}}
+{"family": "Apps(AddEvent)", "request": "new event parent teacher meeting Wednesday 4pm", "slots": {"title": "parent teacher meeting", "when": "Wednesday 4pm"}}
+{"family": "Apps(AddEvent)", "request": "add piano lesson tomorrow at 5pm", "slots": {"title": "piano lesson", "when": "tomorrow at 5pm"}}
+{"family": "Apps(AddEvent)", "request": "please add dinner with Leo Saturday at 7pm", "slots": {"title": "dinner with Leo", "when": "Saturday at 7pm"}}
+{"family": "Apps(AddEvent)", "request": "put car service on the calendar Friday at 8am", "slots": {"title": "car service", "when": "Friday at 8am"}}
+{"family": "Apps(AddEvent)", "request": "add call with the bank Monday at 10am", "slots": {"title": "call with the bank", "when": "Monday at 10am"}}
+{"family": "Apps(AddEvent)", "request": "can you add physio tomorrow at 3pm to my calendar", "slots": {"title": "physio", "when": "tomorrow at 3pm"}}
+{"family": "Apps(AddEvent)", "request": "create an event: soccer practice Sunday 9am", "slots": {"title": "soccer practice", "when": "Sunday 9am"}}
+{"family": "Apps(AddEvent)", "request": "add date night Friday at 8pm", "slots": {"title": "date night", "when": "Friday at 8pm"}}
+{"family": "Apps(AddEvent)", "request": "don't let me forget the eye doctor Thursday at 1pm, put it on my calendar", "slots": {"title": "eye doctor", "when": "Thursday at 1pm"}}
+{"family": "Apps(AddEvent)", "request": "add coffee with Priya tomorrow at 10am", "slots": {"title": "coffee with Priya", "when": "tomorrow at 10am"}}
+{"family": "Apps(AddEvent)", "request": "schedule an event called garden club Tuesday 6pm", "slots": {"title": "garden club", "when": "Tuesday 6pm"}}
+{"family": "Apps(AddEvent)", "request": "add job interview Wednesday at 11am", "slots": {"title": "job interview", "when": "Wednesday at 11am"}}
+{"family": "Apps(AddEvent)", "request": "put grocery pickup on my calendar Saturday 10am", "slots": {"title": "grocery pickup", "when": "Saturday 10am"}}
+{"family": "Apps(AddEvent)", "request": "add movie night with the kids Friday 7pm", "slots": {"title": "movie night with the kids", "when": "Friday 7pm"}}
+{"family": "Apps(AddEvent)", "request": "calendar event plumber visit tomorrow at 8am", "slots": {"title": "plumber visit", "when": "tomorrow at 8am"}}
+{"family": "Apps(AddEvent)", "request": "add tax meeting Monday 2pm please", "slots": {"title": "tax meeting", "when": "Monday 2pm"}}
+{"family": "Apps(AddEvent)", "request": "I need guitar lesson on my calendar Thursday 4pm", "slots": {"title": "guitar lesson", "when": "Thursday 4pm"}}
+{"family": "Apps(AddEvent)", "request": "add brunch with Mom Sunday at 11am", "slots": {"title": "brunch with Mom", "when": "Sunday at 11am"}}
+{"family": "Apps(AddEvent)", "request": "put flu shot on the calendar Tuesday at 9am", "slots": {"title": "flu shot", "when": "Tuesday at 9am"}}
+{"family": "Apps(AddEvent)", "request": "add the school play Friday at 6pm", "slots": {"title": "the school play", "when": "Friday at 6pm"}}
+{"family": "Apps(AddEvent)", "request": "add team lunch tomorrow at 12pm", "slots": {"title": "team lunch", "when": "tomorrow at 12pm"}}
+{"family": "Apps(AddEvent)", "request": "new calendar entry: gym session Wednesday 7am", "slots": {"title": "gym session", "when": "Wednesday 7am"}}
+{"family": "Apps(AddEvent)", "request": "could you add volunteer shift Saturday at 1pm", "slots": {"title": "volunteer shift", "when": "Saturday at 1pm"}}
+{"family": "Apps(DefaultAppSet)", "request": "always open pdf files with Preview", "slots": {"kind": "pdf", "app": "Preview"}}
+{"family": "Apps(DefaultAppSet)", "request": "I want PDF files to always open in Adobe Acrobat", "slots": {"kind": "PDF", "app": "Adobe Acrobat"}}
+{"family": "Apps(DefaultAppSet)", "request": "make VLC open my mp4 files", "slots": {"kind": "mp4", "app": "VLC"}}
+{"family": "Apps(DefaultAppSet)", "request": "change the default app for jpg to Photoshop", "slots": {"kind": "jpg", "app": "Photoshop"}}
+{"family": "Apps(DefaultAppSet)", "request": "open my mp3 files using Spotify by default", "slots": {"kind": "mp3", "app": "Spotify"}}
+{"family": "Apps(DefaultAppSet)", "request": "set Pixelmator as the default for png files", "slots": {"kind": "png", "app": "Pixelmator"}}
+{"family": "Apps(DefaultAppSet)", "request": "docx files should open in Pages", "slots": {"kind": "docx", "app": "Pages"}}
+{"family": "Apps(DefaultAppSet)", "request": "make Word the default for docx", "slots": {"kind": "docx", "app": "Word"}}
+{"family": "Apps(DefaultAppSet)", "request": "always open txt files with BBEdit", "slots": {"kind": "txt", "app": "BBEdit"}}
+{"family": "Apps(DefaultAppSet)", "request": "csv files keep opening in Numbers, I want Excel", "slots": {"kind": "csv", "app": "Excel"}}
+{"family": "Apps(DefaultAppSet)", "request": "default app for mov files: IINA", "slots": {"kind": "mov", "app": "IINA"}}
+{"family": "Apps(DefaultAppSet)", "request": "open heic photos with Preview by default", "slots": {"kind": "heic", "app": "Preview"}}
+{"family": "Apps(DefaultAppSet)", "request": "use Keka for rar files from now on", "slots": {"kind": "rar", "app": "Keka"}}
+{"family": "Apps(DefaultAppSet)", "request": "set Chrome as the default for html files", "slots": {"kind": "html", "app": "Chrome"}}
+{"family": "Apps(DefaultAppSet)", "request": "make Typora open my md files", "slots": {"kind": "md", "app": "Typora"}}
+{"family": "Apps(DefaultAppSet)", "request": "json files should always open in Visual Studio Code", "slots": {"kind": "json", "app": "Visual Studio Code"}}
+{"family": "Apps(DefaultAppSet)", "request": "how do I make mkv files always open with VLC", "slots": {"kind": "mkv", "app": "VLC"}}
+{"family": "Apps(DefaultAppSet)", "request": "change default for epub to Books", "slots": {"kind": "epub", "app": "Books"}}
+{"family": "Apps(DefaultAppSet)", "request": "I want doc files to open in LibreOffice every time", "slots": {"kind": "doc", "app": "LibreOffice"}}
+{"family": "Apps(DefaultAppSet)", "request": "make Keynote the default app for pptx", "slots": {"kind": "pptx", "app": "Keynote"}}
+{"family": "Apps(DefaultAppSet)", "request": "always use QuickTime Player for m4a files", "slots": {"kind": "m4a", "app": "QuickTime Player"}}
+{"family": "Apps(DefaultAppSet)", "request": "open all gif files in Safari by default", "slots": {"kind": "gif", "app": "Safari"}}
+{"family": "Apps(DefaultAppSet)", "request": "set default app: svg -> Affinity Designer", "slots": {"kind": "svg", "app": "Affinity Designer"}}
+{"family": "Apps(DefaultAppSet)", "request": "wav files should open with Audacity", "slots": {"kind": "wav", "app": "Audacity"}}
+{"family": "Apps(DefaultAppSet)", "request": "pdfs always open in Chrome, make them open with Preview", "slots": {"kind": "pdf", "app": "Preview"}}
+{"family": "Apps(DefaultAppSet)", "request": "please make TextEdit the default for rtf files", "slots": {"kind": "rtf", "app": "TextEdit"}}
+{"family": "Apps(DefaultAppSet)", "request": "I'd like my py files to open in PyCharm", "slots": {"kind": "py", "app": "PyCharm"}}
+{"family": "Apps(DefaultAppSet)", "request": "from now on open webp images with Preview", "slots": {"kind": "webp", "app": "Preview"}}
+{"family": "Apps(DefaultAppSet)", "request": "default app for avi should be VLC", "slots": {"kind": "avi", "app": "VLC"}}
+{"family": "Apps(DefaultAppSet)", "request": "make Sublime Text the default editor for txt files", "slots": {"kind": "txt", "app": "Sublime Text"}}
+{"family": "Apps(EmailFile(Some))", "request": "email this PDF to Sarah", "slots": {"person": "Sarah"}}
+{"family": "Apps(EmailFile(Some))", "request": "send this file to Bob", "slots": {"person": "Bob"}}
+{"family": "Apps(EmailFile(Some))", "request": "mail the selected document to my boss", "slots": {"person": "my boss"}}
+{"family": "Apps(EmailFile(Some))", "request": "send the photo to Mom by email", "slots": {"person": "Mom"}}
+{"family": "Apps(EmailFile(Some))", "request": "email report.pdf to john@example.com", "slots": {"person": "john@example.com"}}
+{"family": "Apps(EmailFile(Some))", "request": "can you attach this file and send it to Anna", "slots": {"person": "Anna"}}
+{"family": "Apps(EmailFile(Some))", "request": "email this picture to Dad", "slots": {"person": "Dad"}}
+{"family": "Apps(EmailFile(Some))", "request": "email these files to priya@work.com", "slots": {"person": "priya@work.com"}}
+{"family": "Apps(EmailFile(Some))", "request": "attach this and email it to David", "slots": {"person": "David"}}
+{"family": "Apps(EmailFile(Some))", "request": "send this document to my accountant by email", "slots": {"person": "my accountant"}}
+{"family": "Apps(EmailFile(Some))", "request": "email the selected file to Grandma", "slots": {"person": "Grandma"}}
+{"family": "Apps(EmailFile(Some))", "request": "I need to email this to Coach Miller", "slots": {"person": "Coach Miller"}}
+{"family": "Apps(EmailFile(Some))", "request": "email it to lisa.chen@gmail.com", "slots": {"person": "lisa.chen@gmail.com"}}
+{"family": "Apps(EmailFile(Some))", "request": "please send this spreadsheet to Tom over email", "slots": {"person": "Tom"}}
+{"family": "Apps(EmailFile(Some))", "request": "mail this to Kevin", "slots": {"person": "Kevin"}}
+{"family": "Apps(EmailFile(Some))", "request": "email this invoice to my landlord", "slots": {"person": "my landlord"}}
+{"family": "Apps(EmailFile(Some))", "request": "could you email this file to Rachel", "slots": {"person": "Rachel"}}
+{"family": "Apps(EmailFile(Some))", "request": "send these photos to Aunt Jo by email", "slots": {"person": "Aunt Jo"}}
+{"family": "Apps(EmailFile(Some))", "request": "email the selected pdf to support@acme.com", "slots": {"person": "support@acme.com"}}
+{"family": "Apps(EmailFile(Some))", "request": "forward this file to Mike by email", "slots": {"person": "Mike"}}
+{"family": "Apps(EmailFile(Some))", "request": "attach the selected file to an email for Nina", "slots": {"person": "Nina"}}
+{"family": "Apps(EmailFile(Some))", "request": "email this resume to hr@company.com", "slots": {"person": "hr@company.com"}}
+{"family": "Apps(EmailFile(Some))", "request": "send this by email to my wife", "slots": {"person": "my wife"}}
+{"family": "Apps(EmailFile(Some))", "request": "email this to Carlos please", "slots": {"person": "Carlos"}}
+{"family": "Apps(EmailFile(Some))", "request": "how do I email this file to Emma", "slots": {"person": "Emma"}}
+{"family": "Apps(EmailFile(Some))", "request": "email the contract to Mr Patel", "slots": {"person": "Mr Patel"}}
+{"family": "Apps(EmailFile(Some))", "request": "shoot this file over to Jake by email", "slots": {"person": "Jake"}}
+{"family": "Apps(EmailFile(Some))", "request": "email this zip to the team lead", "slots": {"person": "the team lead"}}
+{"family": "Apps(EmailFile(Some))", "request": "send the selected document to Sophie as an attachment", "slots": {"person": "Sophie"}}
+{"family": "Apps(EmailFile(Some))", "request": "email this scan to the school office", "slots": {"person": "the school office"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open nytimes.com every morning at 7am", "slots": {"site": "nytimes.com", "time": "7am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open github.com every morning at 9am", "slots": {"site": "github.com", "time": "9am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "every morning at 6:30am open bbc.co.uk", "slots": {"site": "bbc.co.uk", "time": "6:30am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "I want gmail.com to open every morning at 8am", "slots": {"site": "gmail.com", "time": "8am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "can you open weather.com every morning at 7:15am", "slots": {"site": "weather.com", "time": "7:15am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open calendar.google.com every morning at 8:30am", "slots": {"site": "calendar.google.com", "time": "8:30am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "each morning at 6am open espn.com for me", "slots": {"site": "espn.com", "time": "6am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open reddit.com every morning at 10am", "slots": {"site": "reddit.com", "time": "10am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "load news.ycombinator.com every morning at 7am", "slots": {"site": "news.ycombinator.com", "time": "7am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open duolingo.com every morning at 7:45am so I practice", "slots": {"site": "duolingo.com", "time": "7:45am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "please open theguardian.com every morning at 6:45am", "slots": {"site": "theguardian.com", "time": "6:45am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "auto open notion.so every morning at 9am", "slots": {"site": "notion.so", "time": "9am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open wsj.com every morning at 5:30am", "slots": {"site": "wsj.com", "time": "5:30am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "every morning at 8am pull up trello.com", "slots": {"site": "trello.com", "time": "8am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open outlook.com every morning at 8:15am", "slots": {"site": "outlook.com", "time": "8:15am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "schedule wikipedia.org to open every morning at 9:30am", "slots": {"site": "wikipedia.org", "time": "9:30am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open slack.com every morning at 8:45am", "slots": {"site": "slack.com", "time": "8:45am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "I'd like cnn.com opened every morning at 7am", "slots": {"site": "cnn.com", "time": "7am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open bloomberg.com every morning at 6am please", "slots": {"site": "bloomberg.com", "time": "6am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open youtube.com every morning at 11am", "slots": {"site": "youtube.com", "time": "11am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open my school site canvas.com every morning at 7:30am", "slots": {"site": "canvas.com", "time": "7:30am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "every morning at 9am open linkedin.com", "slots": {"site": "linkedin.com", "time": "9am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open npr.org every morning at 6:15am", "slots": {"site": "npr.org", "time": "6:15am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "could you make figma.com open every morning at 10am", "slots": {"site": "figma.com", "time": "10am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open techcrunch.com every morning at 8am", "slots": {"site": "techcrunch.com", "time": "8am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open the verge theverge.com every morning at 7:30am", "slots": {"site": "theverge.com", "time": "7:30am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open headspace.com every morning at 6am", "slots": {"site": "headspace.com", "time": "6am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open amazon.com every morning at 9:15am", "slots": {"site": "amazon.com", "time": "9:15am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open jira.atlassian.com every morning at 8:30am", "slots": {"site": "jira.atlassian.com", "time": "8:30am"}}
+{"family": "Apps(Schedule(OpenWebsite))", "request": "open stackoverflow.com every morning at 10:30am", "slots": {"site": "stackoverflow.com", "time": "10:30am"}}
+{"family": "Apps(Timer)", "request": "set a timer for 10 minutes", "slots": {"duration": "10 minutes"}}
+{"family": "Apps(Timer)", "request": "timer 5 min", "slots": {"duration": "5 min"}}
+{"family": "Apps(Timer)", "request": "I need a countdown of 45 seconds", "slots": {"duration": "45 seconds"}}
+{"family": "Apps(Timer)", "request": "start a 25 minute timer for pomodoro", "slots": {"duration": "25 minute"}}
+{"family": "Apps(Timer)", "request": "timer for half an hour", "slots": {"duration": "half an hour"}}
+{"family": "Apps(Timer)", "request": "set a 2 hour timer", "slots": {"duration": "2 hour"}}
+{"family": "Apps(Timer)", "request": "can you time 15 minutes for my tea", "slots": {"duration": "15 minutes"}}
+{"family": "Apps(Timer)", "request": "start a countdown for 1 hour", "slots": {"duration": "1 hour"}}
+{"family": "Apps(Timer)", "request": "set a timer for 3 minutes for the eggs", "slots": {"duration": "3 minutes"}}
+{"family": "Apps(Timer)", "request": "timer 90 seconds", "slots": {"duration": "90 seconds"}}
+{"family": "Apps(Timer)", "request": "countdown 20 minutes please", "slots": {"duration": "20 minutes"}}
+{"family": "Apps(Timer)", "request": "give me a 30 minute timer", "slots": {"duration": "30 minute"}}
+{"family": "Apps(Timer)", "request": "set timer 8 minutes", "slots": {"duration": "8 minutes"}}
+{"family": "Apps(Timer)", "request": "I'm baking cookies, set a timer for 12 minutes", "slots": {"duration": "12 minutes"}}
+{"family": "Apps(Timer)", "request": "start a timer for 40 minutes", "slots": {"duration": "40 minutes"}}
+{"family": "Apps(Timer)", "request": "can you start a 1 minute timer", "slots": {"duration": "1 minute"}}
+{"family": "Apps(Timer)", "request": "timer: 4 minutes", "slots": {"duration": "4 minutes"}}
+{"family": "Apps(Timer)", "request": "set a timer for 7 minutes", "slots": {"duration": "7 minutes"}}
+{"family": "Apps(Timer)", "request": "start a 50 minute timer", "slots": {"duration": "50 minute"}}
+{"family": "Apps(Timer)", "request": "put a timer on for 35 minutes", "slots": {"duration": "35 minutes"}}
+{"family": "Apps(Timer)", "request": "count down 60 seconds", "slots": {"duration": "60 seconds"}}
+{"family": "Apps(Timer)", "request": "set a timer for 3 hours for the slow cooker", "slots": {"duration": "3 hours"}}
+{"family": "Apps(Timer)", "request": "I need a timer for 18 minutes", "slots": {"duration": "18 minutes"}}
+{"family": "Apps(Timer)", "request": "start a timer, 6 minutes", "slots": {"duration": "6 minutes"}}
+{"family": "Apps(Timer)", "request": "timer 2 minutes", "slots": {"duration": "2 minutes"}}
+{"family": "Apps(Timer)", "request": "set a 45 minute timer for my nap", "slots": {"duration": "45 minute"}}
+{"family": "Apps(Timer)", "request": "start a countdown of 30 seconds", "slots": {"duration": "30 seconds"}}
+{"family": "Apps(Timer)", "request": "could you set a timer for 11 minutes", "slots": {"duration": "11 minutes"}}
+{"family": "Apps(Timer)", "request": "set a timer for 90 minutes", "slots": {"duration": "90 minutes"}}
+{"family": "Apps(Timer)", "request": "start a 5 minute countdown for my plank", "slots": {"duration": "5 minute"}}
+{"family": "DevTools(Git(Blame))", "request": "git blame index.html", "slots": {"file": "index.html"}}
+{"family": "DevTools(Git(Blame))", "request": "who wrote line 20 of app.js", "slots": {"file": "app.js"}}
+{"family": "DevTools(Git(Blame))", "request": "who changed line 5 of main.py", "slots": {"file": "main.py"}}
+{"family": "DevTools(Git(Blame))", "request": "who added this line in utils.js", "slots": {"file": "utils.js"}}
+{"family": "DevTools(Git(Blame))", "request": "who wrote lines 10 to 20 of server.js", "slots": {"file": "server.js"}}
+{"family": "DevTools(Git(Blame))", "request": "blame src/main.rs", "slots": {"file": "src/main.rs"}}
+{"family": "DevTools(Git(Blame))", "request": "who last touched each line of README.md", "slots": {"file": "README.md"}}
+{"family": "DevTools(Git(Blame))", "request": "show me who wrote config.yaml", "slots": {"file": "config.yaml"}}
+{"family": "DevTools(Git(Blame))", "request": "git blame package.json", "slots": {"file": "package.json"}}
+{"family": "DevTools(Git(Blame))", "request": "who broke line 88 in routes.py", "slots": {"file": "routes.py"}}
+{"family": "DevTools(Git(Blame))", "request": "who is responsible for the code in auth.ts", "slots": {"file": "auth.ts"}}
+{"family": "DevTools(Git(Blame))", "request": "line by line, who wrote styles.css", "slots": {"file": "styles.css"}}
+{"family": "DevTools(Git(Blame))", "request": "who edited line 12 of docker-compose.yml", "slots": {"file": "docker-compose.yml"}}
+{"family": "DevTools(Git(Blame))", "request": "blame lines 30 to 45 of models.py", "slots": {"file": "models.py"}}
+{"family": "DevTools(Git(Blame))", "request": "who wrote this part of api.go", "slots": {"file": "api.go"}}
+{"family": "DevTools(Git(Blame))", "request": "find out who changed line 7 in .env.example", "slots": {"file": ".env.example"}}
+{"family": "DevTools(Git(Blame))", "request": "git blame app/views.py", "slots": {"file": "app/views.py"}}
+{"family": "DevTools(Git(Blame))", "request": "who wrote the function in helpers.rb", "slots": {"file": "helpers.rb"}}
+{"family": "DevTools(Git(Blame))", "request": "whose code is line 150 of Main.java", "slots": {"file": "Main.java"}}
+{"family": "DevTools(Git(Blame))", "request": "show authors for each line of setup.py", "slots": {"file": "setup.py"}}
+{"family": "DevTools(Git(Blame))", "request": "who changed lines 1 to 10 of build.sh", "slots": {"file": "build.sh"}}
+{"family": "DevTools(Git(Blame))", "request": "who added line 33 to header.tsx", "slots": {"file": "header.tsx"}}
+{"family": "DevTools(Git(Blame))", "request": "blame db.sql", "slots": {"file": "db.sql"}}
+{"family": "DevTools(Git(Blame))", "request": "who touched line 64 in lib/parser.c", "slots": {"file": "lib/parser.c"}}
+{"family": "DevTools(Git(Blame))", "request": "I want to know who wrote footer.vue", "slots": {"file": "footer.vue"}}
+{"family": "DevTools(Git(Blame))", "request": "who's behind line 9 of index.php", "slots": {"file": "index.php"}}
+{"family": "DevTools(Git(Blame))", "request": "git blame tests/test_api.py", "slots": {"file": "tests/test_api.py"}}
+{"family": "DevTools(Git(Blame))", "request": "who wrote line 3 of build.gradle", "slots": {"file": "build.gradle"}}
+{"family": "DevTools(Git(Blame))", "request": "who modified line 200 of engine.cpp", "slots": {"file": "engine.cpp"}}
+{"family": "DevTools(Git(Blame))", "request": "blame line 15 of script.sh", "slots": {"file": "script.sh"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "delete tag v1.0", "slots": {"tag": "v1.0"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "remove the tag v0.1", "slots": {"tag": "v0.1"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "delete tag v2.0 on github", "slots": {"tag": "v2.0"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "get rid of the v1.5 tag", "slots": {"tag": "v1.5"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "remove tag v3.0 everywhere", "slots": {"tag": "v3.0"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "delete tag v1.1-beta", "slots": {"tag": "v1.1-beta"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "delete the v2.0 tag from github", "slots": {"tag": "v2.0"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "git tag -d v0.9.1", "slots": {"tag": "v0.9.1"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "I tagged the wrong commit as v1.2, delete that tag", "slots": {"tag": "v1.2"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "delete git tag v2.0-rc1", "slots": {"tag": "v2.0-rc1"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "remove version tag v4.1", "slots": {"tag": "v4.1"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "please delete the tag v0.3.0", "slots": {"tag": "v0.3.0"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "undo the v1.4 tag", "slots": {"tag": "v1.4"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "delete tag v5.0 locally", "slots": {"tag": "v5.0"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "the v2.2 tag is wrong, remove it", "slots": {"tag": "v2.2"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "drop tag v1.0.1", "slots": {"tag": "v1.0.1"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "delete the remote tag v3.1", "slots": {"tag": "v3.1"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "remove tag v0.5 from the repo", "slots": {"tag": "v0.5"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "can you delete tag v6.0", "slots": {"tag": "v6.0"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "delete the v1.3.2 tag", "slots": {"tag": "v1.3.2"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "get rid of tag v2.5-alpha", "slots": {"tag": "v2.5-alpha"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "delete tag v7.0 from origin too", "slots": {"tag": "v7.0"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "remove the v0.0.1 tag", "slots": {"tag": "v0.0.1"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "delete tag v1.9", "slots": {"tag": "v1.9"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "tag v3.3 shouldn't exist, delete it", "slots": {"tag": "v3.3"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "delete tag v2.1.0 on the remote", "slots": {"tag": "v2.1.0"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "remove tag v8.2", "slots": {"tag": "v8.2"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "kill the v1.0-rc2 tag", "slots": {"tag": "v1.0-rc2"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "delete version tag v4.0.0", "slots": {"tag": "v4.0.0"}}
+{"family": "DevTools(Git(DeleteTag))", "request": "please remove tag v0.8", "slots": {"tag": "v0.8"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "keep my version of app.js", "slots": {"file": "app.js"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "use my version for the conflict in main.py", "slots": {"file": "main.py"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "accept mine for index.html", "slots": {"file": "index.html"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "keep ours for style.css", "slots": {"file": "style.css"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "conflict in config.js, I want my changes", "slots": {"file": "config.js"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "keep their version of app.js", "slots": {"file": "app.js"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "use theirs for main.py", "slots": {"file": "main.py"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "accept incoming changes for index.html", "slots": {"file": "index.html"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "merge conflict in README.md, keep my side", "slots": {"file": "README.md"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "git checkout --ours package.json", "slots": {"file": "package.json"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "resolve server.py using my version", "slots": {"file": "server.py"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "take their changes for routes.rb", "slots": {"file": "routes.rb"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "keep the other branch's version of utils.ts", "slots": {"file": "utils.ts"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "for settings.json keep mine", "slots": {"file": "settings.json"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "I want the incoming version of docker-compose.yml", "slots": {"file": "docker-compose.yml"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "resolve the conflict in models.py with their version", "slots": {"file": "models.py"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "keep my edits to header.html", "slots": {"file": "header.html"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "use ours for src/lib.rs", "slots": {"file": "src/lib.rs"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "pick my version of build.gradle", "slots": {"file": "build.gradle"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "throw away my changes in Cargo.toml and take theirs", "slots": {"file": "Cargo.toml"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "keep the current branch version of main.go", "slots": {"file": "main.go"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "conflict in schema.sql, take the incoming one", "slots": {"file": "schema.sql"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "git checkout --theirs yarn.lock", "slots": {"file": "yarn.lock"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "keep mine for components/Nav.tsx", "slots": {"file": "components/Nav.tsx"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "accept their version of .gitignore", "slots": {"file": ".gitignore"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "my version of tests.py is right, keep it", "slots": {"file": "tests.py"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "use incoming for styles/main.scss", "slots": {"file": "styles/main.scss"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "keep my copy of index.php", "slots": {"file": "index.php"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "go with their changes in Package.swift", "slots": {"file": "Package.swift"}}
+{"family": "DevTools(Git(Keep(Some)))", "request": "keep my side of the conflict in App.swift", "slots": {"file": "App.swift"}}
+{"family": "DevTools(Git(Merge))", "request": "merge branch dark-mode", "slots": {"branch": "dark-mode"}}
+{"family": "DevTools(Git(Merge))", "request": "merge login into main", "slots": {"branch": "login"}}
+{"family": "DevTools(Git(Merge))", "request": "merge the signup branch into develop", "slots": {"branch": "signup"}}
+{"family": "DevTools(Git(Merge))", "request": "bring my login branch into main", "slots": {"branch": "login"}}
+{"family": "DevTools(Git(Merge))", "request": "merge feature-x into my branch", "slots": {"branch": "feature-x"}}
+{"family": "DevTools(Git(Merge))", "request": "combine the payments branch with main", "slots": {"branch": "payments"}}
+{"family": "DevTools(Git(Merge))", "request": "merge dev into main", "slots": {"branch": "dev"}}
+{"family": "DevTools(Git(Merge))", "request": "git merge staging", "slots": {"branch": "staging"}}
+{"family": "DevTools(Git(Merge))", "request": "pull the changes from navbar into this branch", "slots": {"branch": "navbar"}}
+{"family": "DevTools(Git(Merge))", "request": "merge feature_auth", "slots": {"branch": "feature_auth"}}
+{"family": "DevTools(Git(Merge))", "request": "can you merge the checkout branch", "slots": {"branch": "checkout"}}
+{"family": "DevTools(Git(Merge))", "request": "I'm done with search-bar, merge it into main", "slots": {"branch": "search-bar"}}
+{"family": "DevTools(Git(Merge))", "request": "merge branch hotfix-42", "slots": {"branch": "hotfix-42"}}
+{"family": "DevTools(Git(Merge))", "request": "merge release into master", "slots": {"branch": "release"}}
+{"family": "DevTools(Git(Merge))", "request": "merge my experiment branch", "slots": {"branch": "experiment"}}
+{"family": "DevTools(Git(Merge))", "request": "bring the changes from redesign into this branch", "slots": {"branch": "redesign"}}
+{"family": "DevTools(Git(Merge))", "request": "merge onboarding into develop", "slots": {"branch": "onboarding"}}
+{"family": "DevTools(Git(Merge))", "request": "please merge the api-v2 branch", "slots": {"branch": "api-v2"}}
+{"family": "DevTools(Git(Merge))", "request": "merge branch translations", "slots": {"branch": "translations"}}
+{"family": "DevTools(Git(Merge))", "request": "combine profile-page with main", "slots": {"branch": "profile-page"}}
+{"family": "DevTools(Git(Merge))", "request": "merge in the upstream branch", "slots": {"branch": "upstream"}}
+{"family": "DevTools(Git(Merge))", "request": "merge bugfix-login", "slots": {"branch": "bugfix-login"}}
+{"family": "DevTools(Git(Merge))", "request": "merge the cleanup branch into main", "slots": {"branch": "cleanup"}}
+{"family": "DevTools(Git(Merge))", "request": "git merge new-header", "slots": {"branch": "new-header"}}
+{"family": "DevTools(Git(Merge))", "request": "merge notifications into this branch", "slots": {"branch": "notifications"}}
+{"family": "DevTools(Git(Merge))", "request": "merge branch mobile-layout please", "slots": {"branch": "mobile-layout"}}
+{"family": "DevTools(Git(Merge))", "request": "let's merge the metrics branch now", "slots": {"branch": "metrics"}}
+{"family": "DevTools(Git(Merge))", "request": "merge refactor into develop", "slots": {"branch": "refactor"}}
+{"family": "DevTools(Git(Merge))", "request": "bring docs-update into main", "slots": {"branch": "docs-update"}}
+{"family": "DevTools(Git(Merge))", "request": "merge branch settings-page into main", "slots": {"branch": "settings-page"}}
+{"family": "DevTools(Git(OldVersion))", "request": "show app.js as it was last week", "slots": {"file": "app.js", "when": "last week"}}
+{"family": "DevTools(Git(OldVersion))", "request": "how did index.html look yesterday", "slots": {"file": "index.html", "when": "yesterday"}}
+{"family": "DevTools(Git(OldVersion))", "request": "show style.css as it was 3 days ago", "slots": {"file": "style.css", "when": "3 days ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "what did server.js look like last month", "slots": {"file": "server.js", "when": "last month"}}
+{"family": "DevTools(Git(OldVersion))", "request": "how did app.js look 2 weeks ago", "slots": {"file": "app.js", "when": "2 weeks ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "show me main.py from yesterday", "slots": {"file": "main.py", "when": "yesterday"}}
+{"family": "DevTools(Git(OldVersion))", "request": "what was in README.md last week", "slots": {"file": "README.md", "when": "last week"}}
+{"family": "DevTools(Git(OldVersion))", "request": "I broke config.yaml, show it as it was 2 days ago", "slots": {"file": "config.yaml", "when": "2 days ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "show package.json as it was 5 days ago", "slots": {"file": "package.json", "when": "5 days ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "view routes.py from last month", "slots": {"file": "routes.py", "when": "last month"}}
+{"family": "DevTools(Git(OldVersion))", "request": "what did deploy.yml look like 3 weeks ago", "slots": {"file": "deploy.yml", "when": "3 weeks ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "show the old models.py from 4 days ago", "slots": {"file": "models.py", "when": "4 days ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "how did header.tsx look last week", "slots": {"file": "header.tsx", "when": "last week"}}
+{"family": "DevTools(Git(OldVersion))", "request": "show me utils.js as it was 1 week ago", "slots": {"file": "utils.js", "when": "1 week ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "what was schema.sql like 2 months ago", "slots": {"file": "schema.sql", "when": "2 months ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "display settings.json from yesterday", "slots": {"file": "settings.json", "when": "yesterday"}}
+{"family": "DevTools(Git(OldVersion))", "request": "show api.go as it was 10 days ago", "slots": {"file": "api.go", "when": "10 days ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "what did build.sh look like 6 days ago", "slots": {"file": "build.sh", "when": "6 days ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "let me see index.php as it was last month", "slots": {"file": "index.php", "when": "last month"}}
+{"family": "DevTools(Git(OldVersion))", "request": "show the version of styles.css from 3 days ago", "slots": {"file": "styles.css", "when": "3 days ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "how did main.rs look 2 weeks ago", "slots": {"file": "main.rs", "when": "2 weeks ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "go back and show me App.swift from last week", "slots": {"file": "App.swift", "when": "last week"}}
+{"family": "DevTools(Git(OldVersion))", "request": "show me notes.md from yesterday", "slots": {"file": "notes.md", "when": "yesterday"}}
+{"family": "DevTools(Git(OldVersion))", "request": "what was in .env.example a week ago", "slots": {"file": ".env.example", "when": "a week ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "show auth.ts as it was 7 days ago", "slots": {"file": "auth.ts", "when": "7 days ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "view the old footer.vue from 3 weeks ago", "slots": {"file": "footer.vue", "when": "3 weeks ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "how did setup.py look 1 month ago", "slots": {"file": "setup.py", "when": "1 month ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "show me index.js from 2 days ago", "slots": {"file": "index.js", "when": "2 days ago"}}
+{"family": "DevTools(Git(OldVersion))", "request": "what did Cargo.toml look like last week", "slots": {"file": "Cargo.toml", "when": "last week"}}
+{"family": "DevTools(Git(OldVersion))", "request": "show build.gradle as it was 4 weeks ago", "slots": {"file": "build.gradle", "when": "4 weeks ago"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename master to main", "slots": {"old": "master", "new": "main"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "change the branch name from master to main", "slots": {"old": "master", "new": "main"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename the branch old-feature to new-feature", "slots": {"old": "old-feature", "new": "new-feature"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch dev to develop", "slots": {"old": "dev", "new": "develop"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "git branch -m fix-typo docs-typo", "slots": {"old": "fix-typo", "new": "docs-typo"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename the login branch to auth", "slots": {"old": "login", "new": "auth"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "can you rename branch test to experiment", "slots": {"old": "test", "new": "experiment"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "change branch feature1 to search-filters", "slots": {"old": "feature1", "new": "search-filters"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch tmp to cleanup", "slots": {"old": "tmp", "new": "cleanup"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "the branch wip should be called checkout-flow, rename it", "slots": {"old": "wip", "new": "checkout-flow"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch bugfix to bugfix-login", "slots": {"old": "bugfix", "new": "bugfix-login"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename the branch staging to preprod", "slots": {"old": "staging", "new": "preprod"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "please rename branch navbar to header-redesign", "slots": {"old": "navbar", "new": "header-redesign"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch my-stuff to profile-page", "slots": {"old": "my-stuff", "new": "profile-page"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "change the name of branch v2 to api-v2", "slots": {"old": "v2", "new": "api-v2"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch hotfix to hotfix-payments", "slots": {"old": "hotfix", "new": "hotfix-payments"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch alpha to beta", "slots": {"old": "alpha", "new": "beta"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch draft to blog-post", "slots": {"old": "draft", "new": "blog-post"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "I named the branch tset by mistake, rename tset to test", "slots": {"old": "tset", "new": "test"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch ui to new-ui", "slots": {"old": "ui", "new": "new-ui"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch old-api to legacy-api", "slots": {"old": "old-api", "new": "legacy-api"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch sprint1 to sprint-1", "slots": {"old": "sprint1", "new": "sprint-1"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "change branch name from colors to theme", "slots": {"old": "colors", "new": "theme"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch try-this to dark-mode", "slots": {"old": "try-this", "new": "dark-mode"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch john-work to onboarding", "slots": {"old": "john-work", "new": "onboarding"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch release to release-2026", "slots": {"old": "release", "new": "release-2026"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch prototype to mvp", "slots": {"old": "prototype", "new": "mvp"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch quickfix to signup-fix", "slots": {"old": "quickfix", "new": "signup-fix"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch main2 to main-backup", "slots": {"old": "main2", "new": "main-backup"}}
+{"family": "DevTools(Git(RenameBranch(Some)))", "request": "rename branch feature to feature-export", "slots": {"old": "feature", "new": "feature-export"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename this branch to login-fix", "slots": {"branch": "login-fix"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "call this branch fixes instead", "slots": {"branch": "fixes"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename my branch to dev", "slots": {"branch": "dev"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename branch to release", "slots": {"branch": "release"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "git branch -m checkout-flow", "slots": {"branch": "checkout-flow"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename the current branch to dark-mode", "slots": {"branch": "dark-mode"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "I want this branch to be called search-bar", "slots": {"branch": "search-bar"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "change this branch's name to payments", "slots": {"branch": "payments"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename this branch to hotfix-42", "slots": {"branch": "hotfix-42"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "current branch should be named onboarding", "slots": {"branch": "onboarding"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename my current branch to api-v2", "slots": {"branch": "api-v2"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "please rename this branch to cleanup", "slots": {"branch": "cleanup"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "can you call this branch profile-page", "slots": {"branch": "profile-page"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename the branch I'm on to experiment", "slots": {"branch": "experiment"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "give this branch the name signup", "slots": {"branch": "signup"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename this branch to docs-update", "slots": {"branch": "docs-update"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "change the current branch name to redesign", "slots": {"branch": "redesign"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename this branch to bugfix-login", "slots": {"branch": "bugfix-login"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename my branch to notifications", "slots": {"branch": "notifications"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "this branch name is bad, rename it to metrics", "slots": {"branch": "metrics"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename this branch to mobile-layout", "slots": {"branch": "mobile-layout"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename the branch to translations", "slots": {"branch": "translations"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename current branch to staging", "slots": {"branch": "staging"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "call my branch new-header", "slots": {"branch": "new-header"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename this branch to refactor", "slots": {"branch": "refactor"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "change my branch name to settings-page", "slots": {"branch": "settings-page"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename this branch to export-csv", "slots": {"branch": "export-csv"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename the branch I'm working on to cart", "slots": {"branch": "cart"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename this branch to sprint-3", "slots": {"branch": "sprint-3"}}
+{"family": "DevTools(Git(RenameBranch))", "request": "rename my branch to invoices", "slots": {"branch": "invoices"}}
+{"family": "DevTools(Git(Tag))", "request": "tag this as v1.0", "slots": {"tag": "v1.0"}}
+{"family": "DevTools(Git(Tag))", "request": "mark this as v2.1", "slots": {"tag": "v2.1"}}
+{"family": "DevTools(Git(Tag))", "request": "create a tag v1.2.3", "slots": {"tag": "v1.2.3"}}
+{"family": "DevTools(Git(Tag))", "request": "mark a version v0.9", "slots": {"tag": "v0.9"}}
+{"family": "DevTools(Git(Tag))", "request": "label this release v3.0", "slots": {"tag": "v3.0"}}
+{"family": "DevTools(Git(Tag))", "request": "make a release tag called v1.1", "slots": {"tag": "v1.1"}}
+{"family": "DevTools(Git(Tag))", "request": "tag this as v1.0 with message \"First release\"", "slots": {"tag": "v1.0"}}
+{"family": "DevTools(Git(Tag))", "request": "tag this commit v2.0-rc1", "slots": {"tag": "v2.0-rc1"}}
+{"family": "DevTools(Git(Tag))", "request": "git tag v0.3.0", "slots": {"tag": "v0.3.0"}}
+{"family": "DevTools(Git(Tag))", "request": "this is version v4.0, tag it", "slots": {"tag": "v4.0"}}
+{"family": "DevTools(Git(Tag))", "request": "tag the current commit as v1.5", "slots": {"tag": "v1.5"}}
+{"family": "DevTools(Git(Tag))", "request": "please tag this as v0.1", "slots": {"tag": "v0.1"}}
+{"family": "DevTools(Git(Tag))", "request": "add a tag v2.2 here", "slots": {"tag": "v2.2"}}
+{"family": "DevTools(Git(Tag))", "request": "create version tag v5.0.1", "slots": {"tag": "v5.0.1"}}
+{"family": "DevTools(Git(Tag))", "request": "tag this as v1.0-beta", "slots": {"tag": "v1.0-beta"}}
+{"family": "DevTools(Git(Tag))", "request": "mark this commit as release v3.2", "slots": {"tag": "v3.2"}}
+{"family": "DevTools(Git(Tag))", "request": "we're shipping, tag it v6.0", "slots": {"tag": "v6.0"}}
+{"family": "DevTools(Git(Tag))", "request": "tag this point as v0.0.1", "slots": {"tag": "v0.0.1"}}
+{"family": "DevTools(Git(Tag))", "request": "can you tag this as v2.5", "slots": {"tag": "v2.5"}}
+{"family": "DevTools(Git(Tag))", "request": "tag v1.9 on this commit", "slots": {"tag": "v1.9"}}
+{"family": "DevTools(Git(Tag))", "request": "make a tag named v7.1", "slots": {"tag": "v7.1"}}
+{"family": "DevTools(Git(Tag))", "request": "tag this as v3.0.0", "slots": {"tag": "v3.0.0"}}
+{"family": "DevTools(Git(Tag))", "request": "tag the release v1.4", "slots": {"tag": "v1.4"}}
+{"family": "DevTools(Git(Tag))", "request": "create tag v2.0-alpha", "slots": {"tag": "v2.0-alpha"}}
+{"family": "DevTools(Git(Tag))", "request": "mark this as version v8.0", "slots": {"tag": "v8.0"}}
+{"family": "DevTools(Git(Tag))", "request": "tag it v1.3.2", "slots": {"tag": "v1.3.2"}}
+{"family": "DevTools(Git(Tag))", "request": "set a tag v0.5 on this commit", "slots": {"tag": "v0.5"}}
+{"family": "DevTools(Git(Tag))", "request": "tag this as v9.1", "slots": {"tag": "v9.1"}}
+{"family": "DevTools(Git(Tag))", "request": "I want to tag this v4.2.0", "slots": {"tag": "v4.2.0"}}
+{"family": "DevTools(Git(Tag))", "request": "create a version tag called v1.6", "slots": {"tag": "v1.6"}}
+{"family": "DevTools(SaveScript)", "request": "make a script called deploy: git pull && npm run build", "slots": {"name": "deploy", "command": "git pull && npm run build"}}
+{"family": "DevTools(SaveScript)", "request": "make a script called backup: rsync -a ~/Documents /Volumes/Backup", "slots": {"name": "backup", "command": "rsync -a ~/Documents /Volumes/Backup"}}
+{"family": "DevTools(SaveScript)", "request": "save this as a script named update: brew update && brew upgrade", "slots": {"name": "update", "command": "brew update && brew upgrade"}}
+{"family": "DevTools(SaveScript)", "request": "create a script called dev: npm install && npm run dev", "slots": {"name": "dev", "command": "npm install && npm run dev"}}
+{"family": "DevTools(SaveScript)", "request": "make a script named start: docker compose up", "slots": {"name": "start", "command": "docker compose up"}}
+{"family": "DevTools(SaveScript)", "request": "script called serve: python3 -m http.server 8000", "slots": {"name": "serve", "command": "python3 -m http.server 8000"}}
+{"family": "DevTools(SaveScript)", "request": "save these commands as a script called clean: rm -rf build && make", "slots": {"name": "clean", "command": "rm -rf build && make"}}
+{"family": "DevTools(SaveScript)", "request": "I keep typing this, make a script called tests: pytest -q", "slots": {"name": "tests", "command": "pytest -q"}}
+{"family": "DevTools(SaveScript)", "request": "make a script called run: cd ~/app && python3 main.py", "slots": {"name": "run", "command": "cd ~/app && python3 main.py"}}
+{"family": "DevTools(SaveScript)", "request": "new script called lint: npx eslint . --fix", "slots": {"name": "lint", "command": "npx eslint . --fix"}}
+{"family": "DevTools(SaveScript)", "request": "save a script named sync: rsync -av ~/Music /Volumes/Backup", "slots": {"name": "sync", "command": "rsync -av ~/Music /Volumes/Backup"}}
+{"family": "DevTools(SaveScript)", "request": "make a script called flush: sudo dscacheutil -flushcache", "slots": {"name": "flush", "command": "sudo dscacheutil -flushcache"}}
+{"family": "DevTools(SaveScript)", "request": "create a script called build: cargo build --release", "slots": {"name": "build", "command": "cargo build --release"}}
+{"family": "DevTools(SaveScript)", "request": "make a script called bundle: npm run test && npm run bundle", "slots": {"name": "bundle", "command": "npm run test && npm run bundle"}}
+{"family": "DevTools(SaveScript)", "request": "save it as a script called logs: tail -f /var/log/system.log", "slots": {"name": "logs", "command": "tail -f /var/log/system.log"}}
+{"family": "DevTools(SaveScript)", "request": "make a script called db: psql -d myapp", "slots": {"name": "db", "command": "psql -d myapp"}}
+{"family": "DevTools(SaveScript)", "request": "script named tidy: rm -rf dist && rm -rf .cache", "slots": {"name": "tidy", "command": "rm -rf dist && rm -rf .cache"}}
+{"family": "DevTools(SaveScript)", "request": "make a script called format: black . && isort .", "slots": {"name": "format", "command": "black . && isort ."}}
+{"family": "DevTools(SaveScript)", "request": "create script called stop: docker compose down", "slots": {"name": "stop", "command": "docker compose down"}}
+{"family": "DevTools(SaveScript)", "request": "make a script called fresh: rm -rf node_modules && npm install", "slots": {"name": "fresh", "command": "rm -rf node_modules && npm install"}}
+{"family": "DevTools(SaveScript)", "request": "make a script called site: hugo server -D", "slots": {"name": "site", "command": "hugo server -D"}}
+{"family": "DevTools(SaveScript)", "request": "save as a script called venv: python3 -m venv .venv && source .venv/bin/activate", "slots": {"name": "venv", "command": "python3 -m venv .venv && source .venv/bin/activate"}}
+{"family": "DevTools(SaveScript)", "request": "make a script called ios: npx expo run:ios", "slots": {"name": "ios", "command": "npx expo run:ios"}}
+{"family": "DevTools(SaveScript)", "request": "please make a script named migrate: rails db:migrate", "slots": {"name": "migrate", "command": "rails db:migrate"}}
+{"family": "DevTools(SaveScript)", "request": "make a script called pods: cd ios && pod install", "slots": {"name": "pods", "command": "cd ios && pod install"}}
+{"family": "DevTools(SaveScript)", "request": "make a script called weekly: brew update && brew cleanup", "slots": {"name": "weekly", "command": "brew update && brew cleanup"}}
+{"family": "DevTools(SaveScript)", "request": "make a script called jupyter: jupyter lab --no-browser", "slots": {"name": "jupyter", "command": "jupyter lab --no-browser"}}
+{"family": "DevTools(SaveScript)", "request": "create a script called preview: npm run build && npm run preview", "slots": {"name": "preview", "command": "npm run build && npm run preview"}}
+{"family": "DevTools(SaveScript)", "request": "make a script called ports: lsof -i -P | grep LISTEN", "slots": {"name": "ports", "command": "lsof -i -P | grep LISTEN"}}
+{"family": "DevTools(SaveScript)", "request": "turn this into a script called gen: python3 tools/gen.py --all", "slots": {"name": "gen", "command": "python3 tools/gen.py --all"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "format my usb and call it Holiday", "slots": {"name": "Holiday"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "reformat my flash drive and label it Photos", "slots": {"name": "Photos"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "erase my usb and name it BACKUP", "slots": {"name": "BACKUP"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "format my usb stick so it works on mac and windows and call it SCHOOL", "slots": {"name": "SCHOOL"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "wipe the flash drive and name it Music", "slots": {"name": "Music"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "format my usb for both mac and pc, name it TRANSFER", "slots": {"name": "TRANSFER"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "can you format the thumb drive and call it Work", "slots": {"name": "Work"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "erase the usb drive and label it Movies", "slots": {"name": "Movies"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "format my usb and call it KIDS", "slots": {"name": "KIDS"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "I need my usb working on windows too, format it and name it Shared", "slots": {"name": "Shared"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "reformat the usb and call it Docs", "slots": {"name": "Docs"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "format the memory stick and label it CAMERA", "slots": {"name": "CAMERA"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "format usb as exfat named Projects", "slots": {"name": "Projects"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "wipe my usb and call it Travel", "slots": {"name": "Travel"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "format my flash drive and name it Archive", "slots": {"name": "Archive"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "erase my thumb drive and label it Office", "slots": {"name": "Office"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "format my usb and call it Wedding", "slots": {"name": "Wedding"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "please format the usb stick and name it Taxes", "slots": {"name": "Taxes"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "format this usb drive and call it GAMES", "slots": {"name": "GAMES"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "reformat my usb so Windows can read it, label it Spare", "slots": {"name": "Spare"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "format my usb and give it the name Recipes", "slots": {"name": "Recipes"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "erase the flash drive and call it Scans", "slots": {"name": "Scans"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "format usb, name it Presentation", "slots": {"name": "Presentation"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "format my usb drive and label it DAD", "slots": {"name": "DAD"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "wipe my flash drive and name it Clients", "slots": {"name": "Clients"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "format the usb and call it Podcast", "slots": {"name": "Podcast"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "format my usb and call it Lexar", "slots": {"name": "Lexar"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "erase my usb stick and name it Summer", "slots": {"name": "Summer"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "reformat the thumb drive and call it Videos", "slots": {"name": "Videos"}}
+{"family": "Devices(FormatForBoth(Some))", "request": "format my usb for both and call it Install", "slots": {"name": "Install"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "any pdfs here?", "slots": {"kind": "pdf"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "list the pdf documents in this folder", "slots": {"kind": "pdf"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "where are the pdfs in this folder", "slots": {"kind": "pdf"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "find image files in this folder", "slots": {"kind": "image"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "show me the video files in here", "slots": {"kind": "video"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "are there any music files in this folder", "slots": {"kind": "music"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "search this folder for audio files", "slots": {"kind": "audio"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "find zip files here", "slots": {"kind": "zip"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "list presentation files in this folder", "slots": {"kind": "presentation"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "which document files are in this folder", "slots": {"kind": "document"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "show image files here", "slots": {"kind": "image"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "find all video files in this directory", "slots": {"kind": "video"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "pdf files in this folder please", "slots": {"kind": "pdf"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "look for zip files in this folder", "slots": {"kind": "zip"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "show me every audio file here", "slots": {"kind": "audio"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "I need the presentation files in this folder", "slots": {"kind": "presentation"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "find document files in here", "slots": {"kind": "document"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "do I have any music files in this folder", "slots": {"kind": "music"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "list all image files in this folder", "slots": {"kind": "image"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "ls pdf files here", "slots": {"kind": "pdf"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "what video files are in this folder", "slots": {"kind": "video"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "show the zip files in this directory", "slots": {"kind": "zip"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "find pdf files in this folder", "slots": {"kind": "pdf"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "can you list the audio files in this folder", "slots": {"kind": "audio"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "search here for image files", "slots": {"kind": "image"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "find music files in this folder", "slots": {"kind": "music"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "which presentation files are here", "slots": {"kind": "presentation"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "show document files in this folder", "slots": {"kind": "document"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "get me the video files in this folder", "slots": {"kind": "video"}}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "pull up all the pdf files in here", "slots": {"kind": "pdf"}}
+{"family": "Network(ProxySocks)", "request": "use socks proxy localhost 1080", "slots": {"host": "localhost", "port": "1080"}}
+{"family": "Network(ProxySocks)", "request": "set a socks proxy localhost 1080", "slots": {"host": "localhost", "port": "1080"}}
+{"family": "Network(ProxySocks)", "request": "socks proxy localhost:1080", "slots": {"host": "localhost", "port": "1080"}}
+{"family": "Network(ProxySocks)", "request": "enable socks proxy at localhost 1080", "slots": {"host": "localhost", "port": "1080"}}
+{"family": "Network(ProxySocks)", "request": "use socks proxy 10.0.0.5 9050", "slots": {"host": "10.0.0.5", "port": "9050"}}
+{"family": "Network(ProxySocks)", "request": "set up a socks5 proxy on 127.0.0.1 port 1080", "slots": {"host": "127.0.0.1", "port": "1080"}}
+{"family": "Network(ProxySocks)", "request": "route traffic through socks proxy 192.168.1.20 1080", "slots": {"host": "192.168.1.20", "port": "1080"}}
+{"family": "Network(ProxySocks)", "request": "I have an ssh tunnel on localhost 8080, use it as a socks proxy", "slots": {"host": "localhost", "port": "8080"}}
+{"family": "Network(ProxySocks)", "request": "socks proxy 127.0.0.1:9050", "slots": {"host": "127.0.0.1", "port": "9050"}}
+{"family": "Network(ProxySocks)", "request": "turn on socks proxy proxy.example.com 1080", "slots": {"host": "proxy.example.com", "port": "1080"}}
+{"family": "Network(ProxySocks)", "request": "use socks proxy localhost 9999", "slots": {"host": "localhost", "port": "9999"}}
+{"family": "Network(ProxySocks)", "request": "configure socks proxy 10.1.1.1 port 1081", "slots": {"host": "10.1.1.1", "port": "1081"}}
+{"family": "Network(ProxySocks)", "request": "enable socks proxy 172.16.0.2 1080", "slots": {"host": "172.16.0.2", "port": "1080"}}
+{"family": "Network(ProxySocks)", "request": "set socks proxy to localhost port 7890", "slots": {"host": "localhost", "port": "7890"}}
+{"family": "Network(ProxySocks)", "request": "use the socks proxy at 192.168.0.100 1080", "slots": {"host": "192.168.0.100", "port": "1080"}}
+{"family": "Network(ProxySocks)", "request": "socks5 proxy localhost 1086", "slots": {"host": "localhost", "port": "1086"}}
+{"family": "Network(ProxySocks)", "request": "please use socks proxy 127.0.0.1 8888", "slots": {"host": "127.0.0.1", "port": "8888"}}
+{"family": "Network(ProxySocks)", "request": "set my mac's socks proxy to vpn.office.net 1080", "slots": {"host": "vpn.office.net", "port": "1080"}}
+{"family": "Network(ProxySocks)", "request": "socks proxy at 10.0.0.1 port 3128", "slots": {"host": "10.0.0.1", "port": "3128"}}
+{"family": "Network(ProxySocks)", "request": "can you set a socks proxy localhost 1090", "slots": {"host": "localhost", "port": "1090"}}
+{"family": "Network(ProxySocks)", "request": "use socks proxy 192.168.1.5 9150", "slots": {"host": "192.168.1.5", "port": "9150"}}
+{"family": "Network(ProxySocks)", "request": "enable a socks proxy at 127.0.0.1 1337", "slots": {"host": "127.0.0.1", "port": "1337"}}
+{"family": "Network(ProxySocks)", "request": "set socks proxy gateway.local 1080", "slots": {"host": "gateway.local", "port": "1080"}}
+{"family": "Network(ProxySocks)", "request": "route everything via socks proxy localhost 2080", "slots": {"host": "localhost", "port": "2080"}}
+{"family": "Network(ProxySocks)", "request": "socks proxy 10.8.0.1 1080 please", "slots": {"host": "10.8.0.1", "port": "1080"}}
+{"family": "Network(ProxySocks)", "request": "use socks proxy 192.168.50.1 4145", "slots": {"host": "192.168.50.1", "port": "4145"}}
+{"family": "Network(ProxySocks)", "request": "set up socks proxy localhost 5555", "slots": {"host": "localhost", "port": "5555"}}
+{"family": "Network(ProxySocks)", "request": "socks proxy 172.20.10.1:1080", "slots": {"host": "172.20.10.1", "port": "1080"}}
+{"family": "Network(ProxySocks)", "request": "turn on a socks proxy at localhost 6000", "slots": {"host": "localhost", "port": "6000"}}
+{"family": "Network(ProxySocks)", "request": "use socks proxy 127.0.0.1 10808", "slots": {"host": "127.0.0.1", "port": "10808"}}
+{"family": "Network(ServiceEnable)", "request": "turn off ethernet", "slots": {"state": "off", "service": "ethernet"}}
+{"family": "Network(ServiceEnable)", "request": "switch ethernet off", "slots": {"state": "off", "service": "ethernet"}}
+{"family": "Network(ServiceEnable)", "request": "switch off the wired connection", "slots": {"state": "off", "service": "wired connection"}}
+{"family": "Network(ServiceEnable)", "request": "turn off the lan adapter", "slots": {"state": "off", "service": "lan adapter"}}
+{"family": "Network(ServiceEnable)", "request": "turn on ethernet", "slots": {"state": "on", "service": "ethernet"}}
+{"family": "Network(ServiceEnable)", "request": "can you put ethernet back on", "slots": {"state": "on", "service": "ethernet"}}
+{"family": "Network(ServiceEnable)", "request": "switch the ethernet back on", "slots": {"state": "on", "service": "ethernet"}}
+{"family": "Network(ServiceEnable)", "request": "turn on thunderbolt bridge", "slots": {"state": "on", "service": "thunderbolt bridge"}}
+{"family": "Network(ServiceEnable)", "request": "turn off thunderbolt bridge", "slots": {"state": "off", "service": "thunderbolt bridge"}}
+{"family": "Network(ServiceEnable)", "request": "ethernet off please", "slots": {"state": "off", "service": "ethernet"}}
+{"family": "Network(ServiceEnable)", "request": "my mac keeps using the cable, turn off the ethernet adapter", "slots": {"state": "off", "service": "ethernet adapter"}}
+{"family": "Network(ServiceEnable)", "request": "turn on usb lan", "slots": {"state": "on", "service": "usb lan"}}
+{"family": "Network(ServiceEnable)", "request": "turn off usb ethernet", "slots": {"state": "off", "service": "usb ethernet"}}
+{"family": "Network(ServiceEnable)", "request": "can you switch on the wired connection", "slots": {"state": "on", "service": "wired connection"}}
+{"family": "Network(ServiceEnable)", "request": "turn ethernet on", "slots": {"state": "on", "service": "ethernet"}}
+{"family": "Network(ServiceEnable)", "request": "turn the lan adapter on again", "slots": {"state": "on", "service": "lan adapter"}}
+{"family": "Network(ServiceEnable)", "request": "I want to turn off the wired connection and just use wifi", "slots": {"state": "off", "service": "wired connection"}}
+{"family": "Network(ServiceEnable)", "request": "turn off wired", "slots": {"state": "off", "service": "wired"}}
+{"family": "Network(ServiceEnable)", "request": "turn on the ethernet adapter", "slots": {"state": "on", "service": "ethernet adapter"}}
+{"family": "Network(ServiceEnable)", "request": "thunderbolt bridge off", "slots": {"state": "off", "service": "thunderbolt bridge"}}
+{"family": "Network(ServiceEnable)", "request": "switch usb ethernet on", "slots": {"state": "on", "service": "usb ethernet"}}
+{"family": "Network(ServiceEnable)", "request": "switch off ethernet for now", "slots": {"state": "off", "service": "ethernet"}}
+{"family": "Network(ServiceEnable)", "request": "turn off usb lan", "slots": {"state": "off", "service": "usb lan"}}
+{"family": "Network(ServiceEnable)", "request": "please turn on wired", "slots": {"state": "on", "service": "wired"}}
+{"family": "Network(ServiceEnable)", "request": "turn on the wired connection again", "slots": {"state": "on", "service": "wired connection"}}
+{"family": "Network(ServiceEnable)", "request": "ethernet on", "slots": {"state": "on", "service": "ethernet"}}
+{"family": "Network(ServiceEnable)", "request": "turn off the ethernet adapter please", "slots": {"state": "off", "service": "ethernet adapter"}}
+{"family": "Network(ServiceEnable)", "request": "switch on thunderbolt bridge", "slots": {"state": "on", "service": "thunderbolt bridge"}}
+{"family": "Network(ServiceEnable)", "request": "turn on usb ethernet", "slots": {"state": "on", "service": "usb ethernet"}}
+{"family": "Network(ServiceEnable)", "request": "shut off the lan adapter", "slots": {"state": "off", "service": "lan adapter"}}
+{"family": "Network(StaticIp)", "request": "set a fixed ip 192.168.1.50", "slots": {"ip": "192.168.1.50"}}
+{"family": "Network(StaticIp)", "request": "give my mac a static ip 192.168.1.60", "slots": {"ip": "192.168.1.60"}}
+{"family": "Network(StaticIp)", "request": "make my ip permanent 192.168.0.25", "slots": {"ip": "192.168.0.25"}}
+{"family": "Network(StaticIp)", "request": "use manual ip 10.0.0.25", "slots": {"ip": "10.0.0.25"}}
+{"family": "Network(StaticIp)", "request": "I need static ip 192.168.1.200 on my mac", "slots": {"ip": "192.168.1.200"}}
+{"family": "Network(StaticIp)", "request": "set static ip address 192.168.86.40", "slots": {"ip": "192.168.86.40"}}
+{"family": "Network(StaticIp)", "request": "change my ip to 192.168.1.77 permanently", "slots": {"ip": "192.168.1.77"}}
+{"family": "Network(StaticIp)", "request": "my printer setup needs a fixed ip, use 192.168.0.150", "slots": {"ip": "192.168.0.150"}}
+{"family": "Network(StaticIp)", "request": "static ip 10.0.1.15", "slots": {"ip": "10.0.1.15"}}
+{"family": "Network(StaticIp)", "request": "please give this mac the fixed address 172.16.0.20", "slots": {"ip": "172.16.0.20"}}
+{"family": "Network(StaticIp)", "request": "set my ip manually to 192.168.2.10", "slots": {"ip": "192.168.2.10"}}
+{"family": "Network(StaticIp)", "request": "lock my ip to 192.168.1.99", "slots": {"ip": "192.168.1.99"}}
+{"family": "Network(StaticIp)", "request": "I want a static ip of 10.10.0.5", "slots": {"ip": "10.10.0.5"}}
+{"family": "Network(StaticIp)", "request": "assign static ip 192.168.50.12", "slots": {"ip": "192.168.50.12"}}
+{"family": "Network(StaticIp)", "request": "set a fixed ip 192.168.4.30", "slots": {"ip": "192.168.4.30"}}
+{"family": "Network(StaticIp)", "request": "configure static ip 10.0.0.150", "slots": {"ip": "10.0.0.150"}}
+{"family": "Network(StaticIp)", "request": "make 192.168.1.42 my permanent ip", "slots": {"ip": "192.168.1.42"}}
+{"family": "Network(StaticIp)", "request": "can you set a manual ip address 192.168.0.88", "slots": {"ip": "192.168.0.88"}}
+{"family": "Network(StaticIp)", "request": "use static ip 172.20.1.10", "slots": {"ip": "172.20.1.10"}}
+{"family": "Network(StaticIp)", "request": "fixed ip 192.168.1.111 please", "slots": {"ip": "192.168.1.111"}}
+{"family": "Network(StaticIp)", "request": "give me a static ip 192.168.10.20", "slots": {"ip": "192.168.10.20"}}
+{"family": "Network(StaticIp)", "request": "my router wants me on 192.168.1.250, make it static", "slots": {"ip": "192.168.1.250"}}
+{"family": "Network(StaticIp)", "request": "set static ip 10.1.10.50", "slots": {"ip": "10.1.10.50"}}
+{"family": "Network(StaticIp)", "request": "switch to manual ip 192.168.0.12", "slots": {"ip": "192.168.0.12"}}
+{"family": "Network(StaticIp)", "request": "set my mac to always use ip 192.168.1.35", "slots": {"ip": "192.168.1.35"}}
+{"family": "Network(StaticIp)", "request": "static ip address 192.168.68.55", "slots": {"ip": "192.168.68.55"}}
+{"family": "Network(StaticIp)", "request": "set fixed ip address 10.0.0.99", "slots": {"ip": "10.0.0.99"}}
+{"family": "Network(StaticIp)", "request": "keep my ip at 192.168.1.80 permanently", "slots": {"ip": "192.168.1.80"}}
+{"family": "Network(StaticIp)", "request": "give my mac a fixed ip of 192.168.3.3", "slots": {"ip": "192.168.3.3"}}
+{"family": "Network(StaticIp)", "request": "set a static ip 192.168.1.123", "slots": {"ip": "192.168.1.123"}}
+{"family": "Settings(PrivacyReset)", "request": "reset camera permission for Zoom", "slots": {"permission": "camera", "app": "Zoom"}}
+{"family": "Settings(PrivacyReset)", "request": "make Zoom ask for camera access again", "slots": {"permission": "camera", "app": "Zoom"}}
+{"family": "Settings(PrivacyReset)", "request": "clear Slack's microphone permission", "slots": {"permission": "microphone", "app": "Slack"}}
+{"family": "Settings(PrivacyReset)", "request": "forget the camera permission for Teams", "slots": {"permission": "camera", "app": "Teams"}}
+{"family": "Settings(PrivacyReset)", "request": "reset Discord microphone access", "slots": {"permission": "microphone", "app": "Discord"}}
+{"family": "Settings(PrivacyReset)", "request": "I clicked Don't Allow on the camera for FaceTime, reset it", "slots": {"permission": "camera", "app": "FaceTime"}}
+{"family": "Settings(PrivacyReset)", "request": "reset screen recording permission for OBS", "slots": {"permission": "screen recording", "app": "OBS"}}
+{"family": "Settings(PrivacyReset)", "request": "make Chrome ask for location again", "slots": {"permission": "location", "app": "Chrome"}}
+{"family": "Settings(PrivacyReset)", "request": "reset contacts permission for WhatsApp", "slots": {"permission": "contacts", "app": "WhatsApp"}}
+{"family": "Settings(PrivacyReset)", "request": "reset photos permission for Lightroom", "slots": {"permission": "photos", "app": "Lightroom"}}
+{"family": "Settings(PrivacyReset)", "request": "reset accessibility permission for Raycast", "slots": {"permission": "accessibility", "app": "Raycast"}}
+{"family": "Settings(PrivacyReset)", "request": "Skype can't use the microphone, reset its microphone permission", "slots": {"permission": "microphone", "app": "Skype"}}
+{"family": "Settings(PrivacyReset)", "request": "clear the location permission for Maps", "slots": {"permission": "location", "app": "Maps"}}
+{"family": "Settings(PrivacyReset)", "request": "reset camera access for Brave", "slots": {"permission": "camera", "app": "Brave"}}
+{"family": "Settings(PrivacyReset)", "request": "reset screen recording for Loom", "slots": {"permission": "screen recording", "app": "Loom"}}
+{"family": "Settings(PrivacyReset)", "request": "make Webex ask for microphone access again", "slots": {"permission": "microphone", "app": "Webex"}}
+{"family": "Settings(PrivacyReset)", "request": "forget Firefox's camera permission", "slots": {"permission": "camera", "app": "Firefox"}}
+{"family": "Settings(PrivacyReset)", "request": "reset the accessibility permission for Rectangle", "slots": {"permission": "accessibility", "app": "Rectangle"}}
+{"family": "Settings(PrivacyReset)", "request": "undo the contacts permission I gave Telegram", "slots": {"permission": "contacts", "app": "Telegram"}}
+{"family": "Settings(PrivacyReset)", "request": "I denied microphone to Audacity by accident, reset it", "slots": {"permission": "microphone", "app": "Audacity"}}
+{"family": "Settings(PrivacyReset)", "request": "reset location access for Weather", "slots": {"permission": "location", "app": "Weather"}}
+{"family": "Settings(PrivacyReset)", "request": "reset photos access for Signal", "slots": {"permission": "photos", "app": "Signal"}}
+{"family": "Settings(PrivacyReset)", "request": "can you reset camera permission for Arc", "slots": {"permission": "camera", "app": "Arc"}}
+{"family": "Settings(PrivacyReset)", "request": "reset screen recording permission for Zoom", "slots": {"permission": "screen recording", "app": "Zoom"}}
+{"family": "Settings(PrivacyReset)", "request": "reset the microphone permission for GarageBand", "slots": {"permission": "microphone", "app": "GarageBand"}}
+{"family": "Settings(PrivacyReset)", "request": "make Messenger ask for contacts again", "slots": {"permission": "contacts", "app": "Messenger"}}
+{"family": "Settings(PrivacyReset)", "request": "clear accessibility permission for Alfred", "slots": {"permission": "accessibility", "app": "Alfred"}}
+{"family": "Settings(PrivacyReset)", "request": "reset camera permission for Safari", "slots": {"permission": "camera", "app": "Safari"}}
+{"family": "Settings(PrivacyReset)", "request": "reset photos permission for Canva", "slots": {"permission": "photos", "app": "Canva"}}
+{"family": "Settings(PrivacyReset)", "request": "reset microphone permission for Teams", "slots": {"permission": "microphone", "app": "Teams"}}
+{"family": "Storage(Alias(Path))", "request": "put a shortcut to this folder on my desktop", "slots": {"place": "desktop"}}
+{"family": "Storage(Alias(Path))", "request": "make an alias of this folder on the desktop", "slots": {"place": "desktop"}}
+{"family": "Storage(Alias(Path))", "request": "create a desktop shortcut for this folder", "slots": {"place": "desktop"}}
+{"family": "Storage(Alias(Path))", "request": "i want a shortcut to this file on my desktop", "slots": {"place": "desktop"}}
+{"family": "Storage(Alias(Path))", "request": "add an alias to this folder in Documents", "slots": {"place": "Documents"}}
+{"family": "Storage(Alias(Path))", "request": "make a shortcut to this in my Downloads", "slots": {"place": "Downloads"}}
+{"family": "Storage(Alias(Path))", "request": "put an alias of this in Applications", "slots": {"place": "Applications"}}
+{"family": "Storage(Alias(Path))", "request": "create a shortcut to this folder in my Documents folder", "slots": {"place": "Documents"}}
+{"family": "Storage(Alias(Path))", "request": "can you put a shortcut to this on the desktop", "slots": {"place": "desktop"}}
+{"family": "Storage(Alias(Path))", "request": "alias this folder to my Downloads", "slots": {"place": "Downloads"}}
+{"family": "Storage(Alias(Path))", "request": "I'd like an alias of this file in Documents", "slots": {"place": "Documents"}}
+{"family": "Storage(Alias(Path))", "request": "make a desktop alias for this", "slots": {"place": "desktop"}}
+{"family": "Storage(Alias(Path))", "request": "put a link to this folder on my desktop", "slots": {"place": "desktop"}}
+{"family": "Storage(Alias(Path))", "request": "add a shortcut for this to Downloads", "slots": {"place": "Downloads"}}
+{"family": "Storage(Alias(Path))", "request": "put a shortcut of the selected file in Documents", "slots": {"place": "Documents"}}
+{"family": "Storage(Alias(Path))", "request": "make an alias of this app in Applications", "slots": {"place": "Applications"}}
+{"family": "Storage(Alias(Path))", "request": "shortcut to this folder on desktop please", "slots": {"place": "desktop"}}
+{"family": "Storage(Alias(Path))", "request": "drop an alias of this into my Documents", "slots": {"place": "Documents"}}
+{"family": "Storage(Alias(Path))", "request": "create an alias of this on the desktop", "slots": {"place": "desktop"}}
+{"family": "Storage(Alias(Path))", "request": "I want to reach this folder quickly, put a shortcut on my desktop", "slots": {"place": "desktop"}}
+{"family": "Storage(Alias(Path))", "request": "put a shortcut to this file in Downloads", "slots": {"place": "Downloads"}}
+{"family": "Storage(Alias(Path))", "request": "alias of this in Documents please", "slots": {"place": "Documents"}}
+{"family": "Storage(Alias(Path))", "request": "make a shortcut on the desktop to this folder", "slots": {"place": "desktop"}}
+{"family": "Storage(Alias(Path))", "request": "create an alias in Applications for this", "slots": {"place": "Applications"}}
+{"family": "Storage(Alias(Path))", "request": "add a desktop shortcut to this", "slots": {"place": "desktop"}}
+{"family": "Storage(Alias(Path))", "request": "put an alias of this folder in my Downloads folder", "slots": {"place": "Downloads"}}
+{"family": "Storage(Alias(Path))", "request": "make an alias for the selected folder on my desktop", "slots": {"place": "desktop"}}
+{"family": "Storage(Alias(Path))", "request": "shortcut to this in Documents", "slots": {"place": "Documents"}}
+{"family": "Storage(Alias(Path))", "request": "create a shortcut for these on the desktop", "slots": {"place": "desktop"}}
+{"family": "Storage(Alias(Path))", "request": "put a shortcut to this in my Documents", "slots": {"place": "Documents"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "find duplicate photos", "slots": {"kind": "photos"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "show me duplicate pdfs", "slots": {"kind": "pdfs"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "are there any duplicate videos here", "slots": {"kind": "videos"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "find duplicate music", "slots": {"kind": "music"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "I think I have the same photos twice, find duplicate photos", "slots": {"kind": "photos"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "look for duplicate pdfs in this folder", "slots": {"kind": "pdfs"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "check for duplicate videos", "slots": {"kind": "videos"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "do I have duplicate songs", "slots": {"kind": "songs"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "find duplicate images", "slots": {"kind": "images"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "dupes check: duplicate photos", "slots": {"kind": "photos"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "find copies of the same pictures, duplicate pictures", "slots": {"kind": "pictures"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "which pdfs are duplicate pdfs", "slots": {"kind": "pdfs"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "search for duplicate movies", "slots": {"kind": "movies"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "find duplicate documents", "slots": {"kind": "documents"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "list duplicate spreadsheets", "slots": {"kind": "spreadsheets"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "any duplicate photos in here?", "slots": {"kind": "photos"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "find duplicate audio files", "slots": {"kind": "audio files"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "I want to delete duplicate videos, find them first", "slots": {"kind": "videos"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "show duplicate images in this folder", "slots": {"kind": "images"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "find duplicate mp3s", "slots": {"kind": "mp3s"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "help me find duplicate pictures", "slots": {"kind": "pictures"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "are some of my songs duplicate songs", "slots": {"kind": "songs"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "check this folder for duplicate pdfs", "slots": {"kind": "pdfs"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "find duplicate zip files", "slots": {"kind": "zip files"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "look for duplicate photos please", "slots": {"kind": "photos"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "find duplicate presentations", "slots": {"kind": "presentations"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "my drive is full of duplicate videos, find them", "slots": {"kind": "videos"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "find duplicate documents in here", "slots": {"kind": "documents"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "duplicate images?", "slots": {"kind": "images"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "can you find duplicate music in this folder", "slots": {"kind": "music"}}
+{"family": "Storage(NewFolder)", "request": "make a folder called Taxes 2026", "slots": {"name": "Taxes 2026"}}
+{"family": "Storage(NewFolder)", "request": "create a new folder named Projects", "slots": {"name": "Projects"}}
+{"family": "Storage(NewFolder)", "request": "new folder called Receipts", "slots": {"name": "Receipts"}}
+{"family": "Storage(NewFolder)", "request": "i need a folder called School stuff", "slots": {"name": "School stuff"}}
+{"family": "Storage(NewFolder)", "request": "create folder called Recipes", "slots": {"name": "Recipes"}}
+{"family": "Storage(NewFolder)", "request": "add a folder named Work", "slots": {"name": "Work"}}
+{"family": "Storage(NewFolder)", "request": "mkdir invoices", "slots": {"name": "invoices"}}
+{"family": "Storage(NewFolder)", "request": "can you make a new folder called Wedding Photos", "slots": {"name": "Wedding Photos"}}
+{"family": "Storage(NewFolder)", "request": "make me a folder named Kids Art", "slots": {"name": "Kids Art"}}
+{"family": "Storage(NewFolder)", "request": "new folder: Client Contracts", "slots": {"name": "Client Contracts"}}
+{"family": "Storage(NewFolder)", "request": "create a folder for my resumes called Job Hunt", "slots": {"name": "Job Hunt"}}
+{"family": "Storage(NewFolder)", "request": "make a folder called Old Stuff", "slots": {"name": "Old Stuff"}}
+{"family": "Storage(NewFolder)", "request": "please create a folder named Bills", "slots": {"name": "Bills"}}
+{"family": "Storage(NewFolder)", "request": "make a folder called Screenshots 2025", "slots": {"name": "Screenshots 2025"}}
+{"family": "Storage(NewFolder)", "request": "I want a new folder called Travel Plans", "slots": {"name": "Travel Plans"}}
+{"family": "Storage(NewFolder)", "request": "create a new folder called Music Lessons", "slots": {"name": "Music Lessons"}}
+{"family": "Storage(NewFolder)", "request": "make a folder named Medical", "slots": {"name": "Medical"}}
+{"family": "Storage(NewFolder)", "request": "new folder named Drafts", "slots": {"name": "Drafts"}}
+{"family": "Storage(NewFolder)", "request": "create a folder called Book Club", "slots": {"name": "Book Club"}}
+{"family": "Storage(NewFolder)", "request": "make a folder called Garden", "slots": {"name": "Garden"}}
+{"family": "Storage(NewFolder)", "request": "add a new folder called Car Documents", "slots": {"name": "Car Documents"}}
+{"family": "Storage(NewFolder)", "request": "make a directory called scripts", "slots": {"name": "scripts"}}
+{"family": "Storage(NewFolder)", "request": "make a folder called Christmas 2026", "slots": {"name": "Christmas 2026"}}
+{"family": "Storage(NewFolder)", "request": "create folder named Podcast Episodes", "slots": {"name": "Podcast Episodes"}}
+{"family": "Storage(NewFolder)", "request": "make a folder called Scans", "slots": {"name": "Scans"}}
+{"family": "Storage(NewFolder)", "request": "can I get a folder named Reports", "slots": {"name": "Reports"}}
+{"family": "Storage(NewFolder)", "request": "create a folder called Mom's Recipes", "slots": {"name": "Mom's Recipes"}}
+{"family": "Storage(NewFolder)", "request": "make a new folder called Archive", "slots": {"name": "Archive"}}
+{"family": "Storage(NewFolder)", "request": "new folder called Design Ideas please", "slots": {"name": "Design Ideas"}}
+{"family": "Storage(NewFolder)", "request": "make a folder called Insurance", "slots": {"name": "Insurance"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the newest pdf in downloads", "slots": {"kind": "pdf", "folder": "downloads"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the latest photo in Pictures", "slots": {"kind": "photo", "folder": "Pictures"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the most recent video in Movies", "slots": {"kind": "video", "folder": "Movies"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the newest spreadsheet in Documents", "slots": {"kind": "spreadsheet", "folder": "Documents"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the last pdf I downloaded in Downloads", "slots": {"kind": "pdf", "folder": "Downloads"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the newest zip in downloads", "slots": {"kind": "zip", "folder": "downloads"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open my most recent presentation in Documents", "slots": {"kind": "presentation", "folder": "Documents"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the latest song in Music", "slots": {"kind": "song", "folder": "Music"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the newest image in Downloads", "slots": {"kind": "image", "folder": "Downloads"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open newest pdf on my desktop", "slots": {"kind": "pdf", "folder": "desktop"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "show me the newest photo in Downloads", "slots": {"kind": "photo", "folder": "Downloads"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the most recent spreadsheet in Downloads", "slots": {"kind": "spreadsheet", "folder": "Downloads"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the latest video in Downloads", "slots": {"kind": "video", "folder": "Downloads"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the newest audio file in Downloads", "slots": {"kind": "audio file", "folder": "Downloads"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the most recent pdf in Documents", "slots": {"kind": "pdf", "folder": "Documents"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "I just downloaded a zip, open the newest zip in Downloads", "slots": {"kind": "zip", "folder": "Downloads"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the newest photo on the desktop", "slots": {"kind": "photo", "folder": "desktop"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the latest presentation in Downloads", "slots": {"kind": "presentation", "folder": "Downloads"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the newest image in Pictures", "slots": {"kind": "image", "folder": "Pictures"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the most recent video on my desktop", "slots": {"kind": "video", "folder": "desktop"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "pull up the newest pdf in Downloads", "slots": {"kind": "pdf", "folder": "Downloads"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the newest spreadsheet on the desktop", "slots": {"kind": "spreadsheet", "folder": "desktop"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the newest song in Downloads", "slots": {"kind": "song", "folder": "Downloads"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open my newest pdf in Documents", "slots": {"kind": "pdf", "folder": "Documents"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the latest image on my desktop", "slots": {"kind": "image", "folder": "desktop"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the newest video in Movies please", "slots": {"kind": "video", "folder": "Movies"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "can you open the newest photo in Pictures", "slots": {"kind": "photo", "folder": "Pictures"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the most recent zip on my desktop", "slots": {"kind": "zip", "folder": "desktop"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the newest presentation on the desktop", "slots": {"kind": "presentation", "folder": "desktop"}}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "open the newest pdf in my home folder", "slots": {"kind": "pdf", "folder": "home"}}
+{"family": "Storage(Rename(Names))", "request": "rename My Notes.txt to notes-old.txt", "slots": {"file": "My Notes.txt", "name": "notes-old.txt"}}
+{"family": "Storage(Rename(Names))", "request": "rename budget.xlsx to budget-2025.xlsx", "slots": {"file": "budget.xlsx", "name": "budget-2025.xlsx"}}
+{"family": "Storage(Rename(Names))", "request": "change the name of resume.pdf to Jane Doe Resume.pdf", "slots": {"file": "resume.pdf", "name": "Jane Doe Resume.pdf"}}
+{"family": "Storage(Rename(Names))", "request": "rename IMG_2041.jpg to beach.jpg", "slots": {"file": "IMG_2041.jpg", "name": "beach.jpg"}}
+{"family": "Storage(Rename(Names))", "request": "call report.docx final-report.docx instead", "slots": {"file": "report.docx", "name": "final-report.docx"}}
+{"family": "Storage(Rename(Names))", "request": "rename Untitled.pages to Letter to Landlord.pages", "slots": {"file": "Untitled.pages", "name": "Letter to Landlord.pages"}}
+{"family": "Storage(Rename(Names))", "request": "mv draft.md post.md", "slots": {"file": "draft.md", "name": "post.md"}}
+{"family": "Storage(Rename(Names))", "request": "rename invoice.pdf to invoice-march.pdf", "slots": {"file": "invoice.pdf", "name": "invoice-march.pdf"}}
+{"family": "Storage(Rename(Names))", "request": "please rename photo.png to logo.png", "slots": {"file": "photo.png", "name": "logo.png"}}
+{"family": "Storage(Rename(Names))", "request": "rename Screenshot.png to error-message.png", "slots": {"file": "Screenshot.png", "name": "error-message.png"}}
+{"family": "Storage(Rename(Names))", "request": "rename notes.txt to meeting-notes.txt", "slots": {"file": "notes.txt", "name": "meeting-notes.txt"}}
+{"family": "Storage(Rename(Names))", "request": "can you rename video.mov to birthday.mov", "slots": {"file": "video.mov", "name": "birthday.mov"}}
+{"family": "Storage(Rename(Names))", "request": "rename taxes.pdf to taxes-2025.pdf", "slots": {"file": "taxes.pdf", "name": "taxes-2025.pdf"}}
+{"family": "Storage(Rename(Names))", "request": "rename song.mp3 to intro.mp3", "slots": {"file": "song.mp3", "name": "intro.mp3"}}
+{"family": "Storage(Rename(Names))", "request": "rename data.csv to sales.csv", "slots": {"file": "data.csv", "name": "sales.csv"}}
+{"family": "Storage(Rename(Names))", "request": "rename slides.key to pitch.key", "slots": {"file": "slides.key", "name": "pitch.key"}}
+{"family": "Storage(Rename(Names))", "request": "I want contract.pdf renamed to signed-contract.pdf", "slots": {"file": "contract.pdf", "name": "signed-contract.pdf"}}
+{"family": "Storage(Rename(Names))", "request": "rename Recipe.docx to Grandma Recipe.docx", "slots": {"file": "Recipe.docx", "name": "Grandma Recipe.docx"}}
+{"family": "Storage(Rename(Names))", "request": "rename backup.zip to backup-old.zip", "slots": {"file": "backup.zip", "name": "backup-old.zip"}}
+{"family": "Storage(Rename(Names))", "request": "rename poster.pdf to poster-final.pdf", "slots": {"file": "poster.pdf", "name": "poster-final.pdf"}}
+{"family": "Storage(Rename(Names))", "request": "rename scan001.pdf to passport.pdf", "slots": {"file": "scan001.pdf", "name": "passport.pdf"}}
+{"family": "Storage(Rename(Names))", "request": "rename list.txt to shopping-list.txt", "slots": {"file": "list.txt", "name": "shopping-list.txt"}}
+{"family": "Storage(Rename(Names))", "request": "rename Document1.docx to Cover Letter.docx", "slots": {"file": "Document1.docx", "name": "Cover Letter.docx"}}
+{"family": "Storage(Rename(Names))", "request": "rename podcast.wav to episode-12.wav", "slots": {"file": "podcast.wav", "name": "episode-12.wav"}}
+{"family": "Storage(Rename(Names))", "request": "rename Plan.txt to Budget Plan.txt", "slots": {"file": "Plan.txt", "name": "Budget Plan.txt"}}
+{"family": "Storage(Rename(Names))", "request": "rename old.jpg to new.jpg", "slots": {"file": "old.jpg", "name": "new.jpg"}}
+{"family": "Storage(Rename(Names))", "request": "rename receipt.pdf to amazon-receipt.pdf", "slots": {"file": "receipt.pdf", "name": "amazon-receipt.pdf"}}
+{"family": "Storage(Rename(Names))", "request": "rename thesis.docx to thesis-final.docx", "slots": {"file": "thesis.docx", "name": "thesis-final.docx"}}
+{"family": "Storage(Rename(Names))", "request": "rename clip.mp4 to wedding-clip.mp4", "slots": {"file": "clip.mp4", "name": "wedding-clip.mp4"}}
+{"family": "Storage(Rename(Names))", "request": "rename config.json to config.backup.json", "slots": {"file": "config.json", "name": "config.backup.json"}}
+{"family": "Storage(Rename)", "request": "rename these photos to Holiday", "slots": {"name": "Holiday"}}
+{"family": "Storage(Rename)", "request": "rename these files to Invoices", "slots": {"name": "Invoices"}}
+{"family": "Storage(Rename)", "request": "rename this file to final.pdf", "slots": {"name": "final.pdf"}}
+{"family": "Storage(Rename)", "request": "call these photos Wedding", "slots": {"name": "Wedding"}}
+{"family": "Storage(Rename)", "request": "change the name of these photos to Birthday", "slots": {"name": "Birthday"}}
+{"family": "Storage(Rename)", "request": "rename these pictures to Vacation", "slots": {"name": "Vacation"}}
+{"family": "Storage(Rename)", "request": "rename this folder to Taxes", "slots": {"name": "Taxes"}}
+{"family": "Storage(Rename)", "request": "can u rename these photos to Graduation", "slots": {"name": "Graduation"}}
+{"family": "Storage(Rename)", "request": "rename the selected files to Scan", "slots": {"name": "Scan"}}
+{"family": "Storage(Rename)", "request": "rename these to Paris 2026", "slots": {"name": "Paris 2026"}}
+{"family": "Storage(Rename)", "request": "rename the selected photos to Christmas", "slots": {"name": "Christmas"}}
+{"family": "Storage(Rename)", "request": "give these images the name Product Shots", "slots": {"name": "Product Shots"}}
+{"family": "Storage(Rename)", "request": "rename these screenshots to Bug Report", "slots": {"name": "Bug Report"}}
+{"family": "Storage(Rename)", "request": "rename the selected folder to Clients", "slots": {"name": "Clients"}}
+{"family": "Storage(Rename)", "request": "rename this to resume.pdf", "slots": {"name": "resume.pdf"}}
+{"family": "Storage(Rename)", "request": "I want these photos called Baby", "slots": {"name": "Baby"}}
+{"family": "Storage(Rename)", "request": "rename these videos to Concert", "slots": {"name": "Concert"}}
+{"family": "Storage(Rename)", "request": "rename these to Receipts", "slots": {"name": "Receipts"}}
+{"family": "Storage(Rename)", "request": "please rename these files to Chapter", "slots": {"name": "Chapter"}}
+{"family": "Storage(Rename)", "request": "rename this document to Cover Letter", "slots": {"name": "Cover Letter"}}
+{"family": "Storage(Rename)", "request": "rename the selected images to Garden", "slots": {"name": "Garden"}}
+{"family": "Storage(Rename)", "request": "change these file names to Lecture", "slots": {"name": "Lecture"}}
+{"family": "Storage(Rename)", "request": "rename these pics to Beach Day", "slots": {"name": "Beach Day"}}
+{"family": "Storage(Rename)", "request": "call this file notes.txt", "slots": {"name": "notes.txt"}}
+{"family": "Storage(Rename)", "request": "rename these photos to Wedding 2025", "slots": {"name": "Wedding 2025"}}
+{"family": "Storage(Rename)", "request": "rename the selection to House", "slots": {"name": "House"}}
+{"family": "Storage(Rename)", "request": "rename these scans to Medical", "slots": {"name": "Medical"}}
+{"family": "Storage(Rename)", "request": "rename these to Camping Trip", "slots": {"name": "Camping Trip"}}
+{"family": "Storage(Rename)", "request": "rename this folder to Archive", "slots": {"name": "Archive"}}
+{"family": "Storage(Rename)", "request": "rename these recordings to Interview", "slots": {"name": "Interview"}}
+{"family": "Storage(ResizeImages)", "request": "resize these images to 800px", "slots": {"number": "800"}}
+{"family": "Storage(ResizeImages)", "request": "make these photos 1200 pixels wide", "slots": {"number": "1200"}}
+{"family": "Storage(ResizeImages)", "request": "shrink these images to 1024px", "slots": {"number": "1024"}}
+{"family": "Storage(ResizeImages)", "request": "resize the selected photos to 640px", "slots": {"number": "640"}}
+{"family": "Storage(ResizeImages)", "request": "make these pictures 1600px", "slots": {"number": "1600"}}
+{"family": "Storage(ResizeImages)", "request": "scale these images down to 1080 pixels", "slots": {"number": "1080"}}
+{"family": "Storage(ResizeImages)", "request": "resize these to 500px", "slots": {"number": "500"}}
+{"family": "Storage(ResizeImages)", "request": "I need these photos at 2000px", "slots": {"number": "2000"}}
+{"family": "Storage(ResizeImages)", "request": "resize these pics to 720px", "slots": {"number": "720"}}
+{"family": "Storage(ResizeImages)", "request": "make these images smaller, 1280px", "slots": {"number": "1280"}}
+{"family": "Storage(ResizeImages)", "request": "downsize these photos to 900px", "slots": {"number": "900"}}
+{"family": "Storage(ResizeImages)", "request": "resize these images to 300px for thumbnails", "slots": {"number": "300"}}
+{"family": "Storage(ResizeImages)", "request": "resize these to 1920px wide", "slots": {"number": "1920"}}
+{"family": "Storage(ResizeImages)", "request": "shrink these photos to 1500 pixels", "slots": {"number": "1500"}}
+{"family": "Storage(ResizeImages)", "request": "resize the selected images to 400px", "slots": {"number": "400"}}
+{"family": "Storage(ResizeImages)", "request": "can you make these photos 1000px", "slots": {"number": "1000"}}
+{"family": "Storage(ResizeImages)", "request": "resize these images to 2048px", "slots": {"number": "2048"}}
+{"family": "Storage(ResizeImages)", "request": "make these pictures 600 pixels", "slots": {"number": "600"}}
+{"family": "Storage(ResizeImages)", "request": "resize these to 1400px please", "slots": {"number": "1400"}}
+{"family": "Storage(ResizeImages)", "request": "these images are huge, resize them to 1100px", "slots": {"number": "1100"}}
+{"family": "Storage(ResizeImages)", "request": "resize the photos I selected to 850px", "slots": {"number": "850"}}
+{"family": "Storage(ResizeImages)", "request": "make these images 256px", "slots": {"number": "256"}}
+{"family": "Storage(ResizeImages)", "request": "shrink these pictures to 750px", "slots": {"number": "750"}}
+{"family": "Storage(ResizeImages)", "request": "resize these photos to 1800px", "slots": {"number": "1800"}}
+{"family": "Storage(ResizeImages)", "request": "resize these to 3000 pixels", "slots": {"number": "3000"}}
+{"family": "Storage(ResizeImages)", "request": "resize these images to 512px", "slots": {"number": "512"}}
+{"family": "Storage(ResizeImages)", "request": "scale these photos to 960px", "slots": {"number": "960"}}
+{"family": "Storage(ResizeImages)", "request": "make these images 2400px", "slots": {"number": "2400"}}
+{"family": "Storage(ResizeImages)", "request": "resize these to 700px for my website", "slots": {"number": "700"}}
+{"family": "Storage(ResizeImages)", "request": "resize these photos to 1350px", "slots": {"number": "1350"}}
+{"family": "Work(AddContact)", "request": "add Sam Lee to my contacts 555 123 4567", "slots": {"name": "Sam Lee", "phone": "555 123 4567"}}
+{"family": "Work(AddContact)", "request": "add Maria Garcia to my contacts 415 555 0199", "slots": {"name": "Maria Garcia", "phone": "415 555 0199"}}
+{"family": "Work(AddContact)", "request": "save John Smith as a contact, his number is 212 555 0142", "slots": {"name": "John Smith", "phone": "212 555 0142"}}
+{"family": "Work(AddContact)", "request": "new contact Priya Patel 650 555 0123", "slots": {"name": "Priya Patel", "phone": "650 555 0123"}}
+{"family": "Work(AddContact)", "request": "add the plumber Mike to contacts 555 867 5309", "slots": {"name": "Mike", "phone": "555 867 5309"}}
+{"family": "Work(AddContact)", "request": "put Anna Kim in my contacts with 917 555 0110", "slots": {"name": "Anna Kim", "phone": "917 555 0110"}}
+{"family": "Work(AddContact)", "request": "add Dr Jones to my contacts 310 555 0177", "slots": {"name": "Dr Jones", "phone": "310 555 0177"}}
+{"family": "Work(AddContact)", "request": "create a contact for Leo Chen, phone 408 555 0188", "slots": {"name": "Leo Chen", "phone": "408 555 0188"}}
+{"family": "Work(AddContact)", "request": "add Grandma to my contacts 555 234 5678", "slots": {"name": "Grandma", "phone": "555 234 5678"}}
+{"family": "Work(AddContact)", "request": "save Tom Baker 646 555 0133 to contacts", "slots": {"name": "Tom Baker", "phone": "646 555 0133"}}
+{"family": "Work(AddContact)", "request": "add Emma Wilson to my contacts 202 555 0156", "slots": {"name": "Emma Wilson", "phone": "202 555 0156"}}
+{"family": "Work(AddContact)", "request": "add contact Carlos Ruiz 305 555 0144", "slots": {"name": "Carlos Ruiz", "phone": "305 555 0144"}}
+{"family": "Work(AddContact)", "request": "please add Nina Rossi to my contacts, 718 555 0161", "slots": {"name": "Nina Rossi", "phone": "718 555 0161"}}
+{"family": "Work(AddContact)", "request": "add Coach Miller to contacts 512 555 0190", "slots": {"name": "Coach Miller", "phone": "512 555 0190"}}
+{"family": "Work(AddContact)", "request": "save the babysitter Lily 555 345 6789", "slots": {"name": "Lily", "phone": "555 345 6789"}}
+{"family": "Work(AddContact)", "request": "add David Brown to my contacts 773 555 0102", "slots": {"name": "David Brown", "phone": "773 555 0102"}}
+{"family": "Work(AddContact)", "request": "new contact: Sophie Martin, 617 555 0175", "slots": {"name": "Sophie Martin", "phone": "617 555 0175"}}
+{"family": "Work(AddContact)", "request": "add Ahmed Khan to my contacts 469 555 0128", "slots": {"name": "Ahmed Khan", "phone": "469 555 0128"}}
+{"family": "Work(AddContact)", "request": "add my dentist Dr Lopez 555 456 7890", "slots": {"name": "Dr Lopez", "phone": "555 456 7890"}}
+{"family": "Work(AddContact)", "request": "can you add Jake Turner to contacts 503 555 0137", "slots": {"name": "Jake Turner", "phone": "503 555 0137"}}
+{"family": "Work(AddContact)", "request": "add Rachel Green to my contacts 212 555 0198", "slots": {"name": "Rachel Green", "phone": "212 555 0198"}}
+{"family": "Work(AddContact)", "request": "store Kevin Park 425 555 0119 as a contact", "slots": {"name": "Kevin Park", "phone": "425 555 0119"}}
+{"family": "Work(AddContact)", "request": "add Aunt Jo to my contacts 555 567 8901", "slots": {"name": "Aunt Jo", "phone": "555 567 8901"}}
+{"family": "Work(AddContact)", "request": "add Olivia Scott 801 555 0164 to contacts", "slots": {"name": "Olivia Scott", "phone": "801 555 0164"}}
+{"family": "Work(AddContact)", "request": "add Mr Patel to my contacts 703 555 0181", "slots": {"name": "Mr Patel", "phone": "703 555 0181"}}
+{"family": "Work(AddContact)", "request": "save Hannah Lee's number 555 678 9012", "slots": {"name": "Hannah Lee", "phone": "555 678 9012"}}
+{"family": "Work(AddContact)", "request": "add Ben Carter to my contacts 615 555 0109", "slots": {"name": "Ben Carter", "phone": "615 555 0109"}}
+{"family": "Work(AddContact)", "request": "add a contact Mia Lopez with phone 555 789 0123", "slots": {"name": "Mia Lopez", "phone": "555 789 0123"}}
+{"family": "Work(AddContact)", "request": "add the landlord Frank to contacts 555 890 1234", "slots": {"name": "Frank", "phone": "555 890 1234"}}
+{"family": "Work(AddContact)", "request": "add Zoe Adams to my contacts 720 555 0153", "slots": {"name": "Zoe Adams", "phone": "720 555 0153"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Sam saying sounds good", "slots": {"person": "Sam", "text": "sounds good"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Anna saying I'll be there at 5", "slots": {"person": "Anna", "text": "I'll be there at 5"}}
+{"family": "Work(ReplyWith(Some))", "request": "answer Bob's email and tell him thanks, got it", "slots": {"person": "Bob", "text": "thanks, got it"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Mom saying love you too", "slots": {"person": "Mom", "text": "love you too"}}
+{"family": "Work(ReplyWith(Some))", "request": "write back to Priya: see you Monday", "slots": {"person": "Priya", "text": "see you Monday"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to David's email with I'll send it soon", "slots": {"person": "David", "text": "I'll send it soon"}}
+{"family": "Work(ReplyWith(Some))", "request": "respond to Lisa saying no problem", "slots": {"person": "Lisa", "text": "no problem"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to the email from Tom saying works for me", "slots": {"person": "Tom", "text": "works for me"}}
+{"family": "Work(ReplyWith(Some))", "request": "tell Kevin in a reply that I'm running late", "slots": {"person": "Kevin", "text": "I'm running late"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Rachel saying congrats on the new job", "slots": {"person": "Rachel", "text": "congrats on the new job"}}
+{"family": "Work(ReplyWith(Some))", "request": "email reply to Carlos: please call me", "slots": {"person": "Carlos", "text": "please call me"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Jake saying yes, Friday is fine", "slots": {"person": "Jake", "text": "yes, Friday is fine"}}
+{"family": "Work(ReplyWith(Some))", "request": "respond to Nina's email with thank you so much", "slots": {"person": "Nina", "text": "thank you so much"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Jordan saying I'll have it done by noon", "slots": {"person": "Jordan", "text": "I'll have it done by noon"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Emma saying let's do lunch next week", "slots": {"person": "Emma", "text": "let's do lunch next week"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Mike saying the invoice is attached", "slots": {"person": "Mike", "text": "the invoice is attached"}}
+{"family": "Work(ReplyWith(Some))", "request": "write back to Sophie saying sorry for the delay", "slots": {"person": "Sophie", "text": "sorry for the delay"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Coach Miller saying Leo will miss practice", "slots": {"person": "Coach Miller", "text": "Leo will miss practice"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Grandma saying we'll visit Sunday", "slots": {"person": "Grandma", "text": "we'll visit Sunday"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Alex saying count me in", "slots": {"person": "Alex", "text": "count me in"}}
+{"family": "Work(ReplyWith(Some))", "request": "answer Olivia saying I can't make it this time", "slots": {"person": "Olivia", "text": "I can't make it this time"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Ben saying looks great, ship it", "slots": {"person": "Ben", "text": "looks great, ship it"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Paul saying the rent is paid", "slots": {"person": "Paul", "text": "the rent is paid"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Hannah saying happy birthday", "slots": {"person": "Hannah", "text": "happy birthday"}}
+{"family": "Work(ReplyWith(Some))", "request": "respond to Frank saying I'll check and get back to you", "slots": {"person": "Frank", "text": "I'll check and get back to you"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Zoe saying sure, send me the details", "slots": {"person": "Zoe", "text": "sure, send me the details"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Dr Lopez saying Tuesday works", "slots": {"person": "Dr Lopez", "text": "Tuesday works"}}
+{"family": "Work(ReplyWith(Some))", "request": "quick reply to Ahmed: on my way", "slots": {"person": "Ahmed", "text": "on my way"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Maria saying approved", "slots": {"person": "Maria", "text": "approved"}}
+{"family": "Work(ReplyWith(Some))", "request": "reply to Leo saying thanks for the update", "slots": {"person": "Leo", "text": "thanks for the update"}}
+{"family": "Work(ReplyWith)", "request": "reply yes to the last email", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "reply no to the last email", "slots": {"answer": "no"}}
+{"family": "Work(ReplyWith)", "request": "answer yes to the latest email", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "say no to that last email", "slots": {"answer": "no"}}
+{"family": "Work(ReplyWith)", "request": "reply yes to my newest email", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "just reply no to the most recent email", "slots": {"answer": "no"}}
+{"family": "Work(ReplyWith)", "request": "tell the last email sender yes", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "decline the last email invite, reply no", "slots": {"answer": "no"}}
+{"family": "Work(ReplyWith)", "request": "reply decline to the last email", "slots": {"answer": "decline"}}
+{"family": "Work(ReplyWith)", "request": "write back yes to the last email I got", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "reply no to the latest email please", "slots": {"answer": "no"}}
+{"family": "Work(ReplyWith)", "request": "respond yes to the most recent email", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "can you reply yes to that email I just got", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "answer no to the last message in my inbox", "slots": {"answer": "no"}}
+{"family": "Work(ReplyWith)", "request": "send a yes reply to the last email", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "reply with a no to the newest email", "slots": {"answer": "no"}}
+{"family": "Work(ReplyWith)", "request": "the last email asked if I can come, reply yes", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "the last email is an invite I can't do, reply no", "slots": {"answer": "no"}}
+{"family": "Work(ReplyWith)", "request": "reply yes to the latest one", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "quick reply no to the last email", "slots": {"answer": "no"}}
+{"family": "Work(ReplyWith)", "request": "reply to the last email with yes", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "reply to the last email with no", "slots": {"answer": "no"}}
+{"family": "Work(ReplyWith)", "request": "say yes to the most recent email", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "politely decline the last email", "slots": {"answer": "decline"}}
+{"family": "Work(ReplyWith)", "request": "answer the newest email with a yes", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "hit reply on the last email and say no", "slots": {"answer": "no"}}
+{"family": "Work(ReplyWith)", "request": "reply yes to the email I just received", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "reply no to my latest email", "slots": {"answer": "no"}}
+{"family": "Work(ReplyWith)", "request": "tell them yes in a reply to the last email", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "reply decline to the latest email", "slots": {"answer": "decline"}}
+{"family": "Work(Schedule)", "request": "schedule a meeting with sam tomorrow at 3pm", "slots": {"person": "sam", "when": "tomorrow at 3pm"}}
+{"family": "Work(Schedule)", "request": "set up a meeting with Priya Friday at 10am", "slots": {"person": "Priya", "when": "Friday at 10am"}}
+{"family": "Work(Schedule)", "request": "book a meeting with Alex Monday at 2pm", "slots": {"person": "Alex", "when": "Monday at 2pm"}}
+{"family": "Work(Schedule)", "request": "schedule a call with Lisa tomorrow at 11am", "slots": {"person": "Lisa", "when": "tomorrow at 11am"}}
+{"family": "Work(Schedule)", "request": "I need a meeting with Tom on Tuesday at 4pm", "slots": {"person": "Tom", "when": "Tuesday at 4pm"}}
+{"family": "Work(Schedule)", "request": "schedule a meeting with the design team Wednesday at 1pm", "slots": {"person": "the design team", "when": "Wednesday at 1pm"}}
+{"family": "Work(Schedule)", "request": "set up a 1:1 with Kevin Thursday at 9am", "slots": {"person": "Kevin", "when": "Thursday at 9am"}}
+{"family": "Work(Schedule)", "request": "can you book a meeting with Rachel tomorrow at 10am", "slots": {"person": "Rachel", "when": "tomorrow at 10am"}}
+{"family": "Work(Schedule)", "request": "meeting with Carlos Friday at 3pm", "slots": {"person": "Carlos", "when": "Friday at 3pm"}}
+{"family": "Work(Schedule)", "request": "schedule a meeting with my manager Monday at 9am", "slots": {"person": "my manager", "when": "Monday at 9am"}}
+{"family": "Work(Schedule)", "request": "set a meeting with Nina tomorrow at 2pm", "slots": {"person": "Nina", "when": "tomorrow at 2pm"}}
+{"family": "Work(Schedule)", "request": "book time with David Tuesday at 11am", "slots": {"person": "David", "when": "Tuesday at 11am"}}
+{"family": "Work(Schedule)", "request": "schedule a meeting with Emma Thursday at 3pm", "slots": {"person": "Emma", "when": "Thursday at 3pm"}}
+{"family": "Work(Schedule)", "request": "invite Jake to a meeting Wednesday at 10am", "slots": {"person": "Jake", "when": "Wednesday at 10am"}}
+{"family": "Work(Schedule)", "request": "set up a meeting with Sophie tomorrow at 4pm", "slots": {"person": "Sophie", "when": "tomorrow at 4pm"}}
+{"family": "Work(Schedule)", "request": "schedule a meeting with Ahmed Friday at 1pm", "slots": {"person": "Ahmed", "when": "Friday at 1pm"}}
+{"family": "Work(Schedule)", "request": "please schedule a meeting with Olivia Monday at 11am", "slots": {"person": "Olivia", "when": "Monday at 11am"}}
+{"family": "Work(Schedule)", "request": "schedule a meeting with the client tomorrow at 9am", "slots": {"person": "the client", "when": "tomorrow at 9am"}}
+{"family": "Work(Schedule)", "request": "book a meeting with Ben Tuesday at 2pm", "slots": {"person": "Ben", "when": "Tuesday at 2pm"}}
+{"family": "Work(Schedule)", "request": "I want to meet with Hannah Thursday at 10am, schedule it", "slots": {"person": "Hannah", "when": "Thursday at 10am"}}
+{"family": "Work(Schedule)", "request": "schedule a sync with Leo Wednesday at 3pm", "slots": {"person": "Leo", "when": "Wednesday at 3pm"}}
+{"family": "Work(Schedule)", "request": "set up a meeting with Maria tomorrow at 1pm", "slots": {"person": "Maria", "when": "tomorrow at 1pm"}}
+{"family": "Work(Schedule)", "request": "schedule a meeting with Frank Friday at 11am", "slots": {"person": "Frank", "when": "Friday at 11am"}}
+{"family": "Work(Schedule)", "request": "book a meeting with Zoe Monday at 4pm", "slots": {"person": "Zoe", "when": "Monday at 4pm"}}
+{"family": "Work(Schedule)", "request": "schedule a meeting with Mike tomorrow at 5pm", "slots": {"person": "Mike", "when": "tomorrow at 5pm"}}
+{"family": "Work(Schedule)", "request": "arrange a meeting with Anna Tuesday at 10am", "slots": {"person": "Anna", "when": "Tuesday at 10am"}}
+{"family": "Work(Schedule)", "request": "schedule a meeting with Coach Miller Thursday at 6pm", "slots": {"person": "Coach Miller", "when": "Thursday at 6pm"}}
+{"family": "Work(Schedule)", "request": "put a meeting with Grace on the calendar Wednesday at 9am", "slots": {"person": "Grace", "when": "Wednesday at 9am"}}
+{"family": "Work(Schedule)", "request": "schedule a meeting with the landlord Friday at 2pm", "slots": {"person": "the landlord", "when": "Friday at 2pm"}}
+{"family": "Work(Schedule)", "request": "schedule a meeting with Dr Lopez tomorrow at 8am", "slots": {"person": "Dr Lopez", "when": "tomorrow at 8am"}}
+{"family": "Work(Text)", "request": "text sam I'm running late", "slots": {"person": "sam", "message": "I'm running late"}}
+{"family": "Work(Text)", "request": "text Mom call me when you land", "slots": {"person": "Mom", "message": "call me when you land"}}
+{"family": "Work(Text)", "request": "send a text to Lisa saying dinner is ready", "slots": {"person": "Lisa", "message": "dinner is ready"}}
+{"family": "Work(Text)", "request": "message Tom I'm outside", "slots": {"person": "Tom", "message": "I'm outside"}}
+{"family": "Work(Text)", "request": "text Dad happy birthday", "slots": {"person": "Dad", "message": "happy birthday"}}
+{"family": "Work(Text)", "request": "tell Anna by text that I'll pick up the kids", "slots": {"person": "Anna", "message": "I'll pick up the kids"}}
+{"family": "Work(Text)", "request": "imessage Priya see you at 7", "slots": {"person": "Priya", "message": "see you at 7"}}
+{"family": "Work(Text)", "request": "text Owen grab milk please", "slots": {"person": "Owen", "message": "grab milk please"}}
+{"family": "Work(Text)", "request": "send Rachel a message: running 10 minutes behind", "slots": {"person": "Rachel", "message": "running 10 minutes behind"}}
+{"family": "Work(Text)", "request": "text Kevin the meeting moved to 3", "slots": {"person": "Kevin", "message": "the meeting moved to 3"}}
+{"family": "Work(Text)", "request": "text my wife I'm on my way home", "slots": {"person": "my wife", "message": "I'm on my way home"}}
+{"family": "Work(Text)", "request": "text Carlos thanks for today", "slots": {"person": "Carlos", "message": "thanks for today"}}
+{"family": "Work(Text)", "request": "message Nina good luck on your exam", "slots": {"person": "Nina", "message": "good luck on your exam"}}
+{"family": "Work(Text)", "request": "text Grandma we'll call you tonight", "slots": {"person": "Grandma", "message": "we'll call you tonight"}}
+{"family": "Work(Text)", "request": "send a text to Ben: the door code is 4521", "slots": {"person": "Ben", "message": "the door code is 4521"}}
+{"family": "Work(Text)", "request": "text Emma did you see my note", "slots": {"person": "Emma", "message": "did you see my note"}}
+{"family": "Work(Text)", "request": "text Leo practice is canceled", "slots": {"person": "Leo", "message": "practice is canceled"}}
+{"family": "Work(Text)", "request": "can you text Sophie that I'm here", "slots": {"person": "Sophie", "message": "I'm here"}}
+{"family": "Work(Text)", "request": "text Mike the package arrived", "slots": {"person": "Mike", "message": "the package arrived"}}
+{"family": "Work(Text)", "request": "text Ruby congrats on the baby", "slots": {"person": "Ruby", "message": "congrats on the baby"}}
+{"family": "Work(Text)", "request": "message David where are you", "slots": {"person": "David", "message": "where are you"}}
+{"family": "Work(Text)", "request": "text Hannah I left the keys under the mat", "slots": {"person": "Hannah", "message": "I left the keys under the mat"}}
+{"family": "Work(Text)", "request": "text Alex sounds good", "slots": {"person": "Alex", "message": "sounds good"}}
+{"family": "Work(Text)", "request": "send Claire a text saying miss you lots", "slots": {"person": "Claire", "message": "miss you lots"}}
+{"family": "Work(Text)", "request": "text Frank the rent is in your account", "slots": {"person": "Frank", "message": "the rent is in your account"}}
+{"family": "Work(Text)", "request": "text Coach Miller Leo is sick today", "slots": {"person": "Coach Miller", "message": "Leo is sick today"}}
+{"family": "Work(Text)", "request": "text Ahmed meet me at the cafe", "slots": {"person": "Ahmed", "message": "meet me at the cafe"}}
+{"family": "Work(Text)", "request": "text Maria I'll be there in 5", "slots": {"person": "Maria", "message": "I'll be there in 5"}}
+{"family": "Work(Text)", "request": "message Jake don't forget the tickets", "slots": {"person": "Jake", "message": "don't forget the tickets"}}
+{"family": "Work(Text)", "request": "text my sister call me back", "slots": {"person": "my sister", "message": "call me back"}}

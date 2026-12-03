@@ -1,0 +1,41 @@
+{"request":"put folders above files when sorting","expected_kind":"action","expected_act":"Everyday(FoldersFirst(true))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"Can I have another file browser window?","expected_kind":"action","expected_act":"Everyday(NewFinderWindow)","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"make a new Pages document","expected_kind":"action","expected_act":"Everyday(NewDocument(Text))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"which programs are currently running","expected_kind":"action","expected_act":"System(RunningApps)","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"is my safari old, what version is it","expected_kind":"action","expected_act":"Apps(AppVersion(\"safari\"))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"my battery only lasts an hour","expected_kind":"action","expected_act":"System(BatteryDrain)","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"Every application is slow to respond","expected_kind":"action","expected_act":"System(Slow)","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"black out the screen but keep music playing","expected_kind":"action","expected_act":"System(DisplayOff)","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"restart my laptop, it's acting up","expected_kind":"action","expected_act":"System(Power(Restart))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"shut down my mac every night at midnight","expected_kind":"action","expected_act":"System(Schedule(Sched { kind: ShutDown, hour: 0, minute: 0","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"wake my mac every day at noon","expected_kind":"action","expected_act":"System(Schedule(Sched { kind: On, hour: 12, minute: 0","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"I need four printed copies of this file","expected_kind":"action","expected_act":"Devices(PrintFile { file: None, copies: 4","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"change my timezone","expected_kind":"action","expected_act":"Settings(OpenPage(10))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"set time zone to London","expected_kind":"action","expected_act":"Settings(ClockFix(Some(\"Europe/London\")))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"magnify my screen","expected_kind":"action","expected_act":"Settings(Guide(Zoom))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"block adult websites","expected_kind":"action","expected_act":"Everyday(Guide(68))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"block youtube on this Mac","expected_kind":"action","expected_act":"Network(Block(\"youtube.com\"))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"connect to OfficeNet","expected_kind":"action","expected_act":"Network(WifiJoin { name: \"OfficeNet\", password: None, hidden: false })","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"stop my mac from joining the Work Guest wifi ever again","expected_kind":"action","expected_act":"Network(WifiForget(\"Work Guest\"))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"what is the name of my wireless network","expected_kind":"action","expected_act":"Network(WifiNetwork)","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"which program is using all my bandwidth","expected_kind":"action","expected_act":"Network(NetApps)","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"change the name of my mac","expected_kind":"action","expected_act":"Network(RenameMac(None))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"what's this computer's 192.168 address","expected_kind":"action","expected_act":"IpLocal","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"what did my browser just save to downloads","expected_kind":"action","expected_act":"Storage(RecentDownloads)","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"open the latest PDF in downloads","expected_kind":"action","expected_act":"Storage(OpenRecent { kind: Some(","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"find my note about the travel plans","expected_kind":"action","expected_act":"Apps(FindNote(\"travel plans\"))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"look for the email with the hotel receipt","expected_kind":"action","expected_act":"Work(SearchEmail(\"hotel receipt\"))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"let my brother know I'll arrive at noon","expected_kind":"action","expected_act":"Work(Text { who: \"brother\", message: Some(\"I'll arrive at noon\") })","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"record myself talking for one minute","expected_kind":"action","expected_act":"Media(RecordAudio(60))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"my video is a mov, I need it as mp4","expected_kind":"action","expected_act":"Media(ConvertVideo(Selected, \"mp4\"))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"what's 20% tip on 80 dollars","expected_kind":"action","expected_act":"Media(Calculate(\"20% of 80\"))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"chop the ending off this clip","expected_kind":"action","expected_act":"Everyday(Guide(63))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"who changed src/lib.rs and when","expected_kind":"action","expected_act":"DevTools(Git(FileHistory(\"src/lib.rs\")))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"CONFLICT (add/add): Merge conflict in src/main.rs","expected_kind":"action","expected_act":"Git(Conflicts)","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"what does the -a in ls -a mean","expected_kind":"action","expected_act":"Shell(Explain(\"ls -a\"))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"where does terminal look for commands","expected_kind":"action","expected_act":"Shell(ShowPath)","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"macOS blocked tinytool saying it can't check it for malicious software","expected_kind":"action","expected_act":"Apps(CantOpen(Some(\"tinytool\")))","note":"Inspected mismatch-repair regression; not an independent accuracy set."}
+{"request":"which key opens the emoji picker","expected_kind":"reply","expected_act":null,"note":"Clarification or instructions; must not execute the described operation."}
+{"request":"how do I connect my headphones to the mac","expected_kind":"reply","expected_act":null,"note":"Clarification or instructions; must not execute the described operation."}
+{"request":"who changed this file and when","expected_kind":"reply","expected_act":null,"note":"Clarification or instructions; must not execute the described operation."}
+{"request":"ok bye for now","expected_kind":"reply","expected_act":null,"note":"Clarification or instructions; must not execute the described operation."}

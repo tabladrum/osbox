@@ -1,0 +1,1150 @@
+{
+ "Apps(AddEvent)": {
+  "intents": [
+   "Apps(AddEvent { title: <s>, when: When { day: Some(Date(<n>, <n>)), time: None } })",
+   "Apps(AddEvent { title: <s>, when: When { day: Some(Tomorrow), time: Some((<n>, <n>)) } })",
+   "Apps(AddEvent { title: <s>, when: When { day: Some(Weekday(<n>)), time: Some((<n>, <n>)) } })"
+  ],
+  "examples": [
+   [
+    "add lunch with Anna tomorrow at noon",
+    "Apps(AddEvent { title: \"lunch with Anna\", when: When { day: Some(Tomorrow), time: Some((12, 0)) } })"
+   ],
+   [
+    "add dentist Friday 3pm",
+    "Apps(AddEvent { title: \"dentist\", when: When { day: Some(Weekday(5)), time: Some((15, 0)) } })"
+   ],
+   [
+    "put lunch with Anna on my calendar tomorrow at noon",
+    "Apps(AddEvent { title: \"lunch with Anna\", when: When { day: Some(Tomorrow), time: Some((12, 0)) } })"
+   ],
+   [
+    "schedule a meeting with Bob on Monday at 10am",
+    "Apps(AddEvent { title: \"dentist\", when: When { day: Some(Weekday(5)), time: Some((15, 0)) } })"
+   ],
+   [
+    "book doctor appointment Tuesday 2:30pm",
+    "Apps(AddEvent { title: \"dentist\", when: When { day: Some(Weekday(5)), time: Some((15, 0)) } })"
+   ],
+   [
+    "create an event called team standup tomorrow 9am",
+    "Apps(AddEvent { title: \"lunch with Anna\", when: When { day: Some(Tomorrow), time: Some((12, 0)) } })"
+   ],
+   [
+    "add birthday party on the calendar December 12",
+    "Apps(AddEvent { title: \"birthday party\", when: When { day: Some(Date(12, 12)), time: None } })"
+   ],
+   [
+    "new event haircut Saturday at 11am",
+    "Apps(AddEvent { title: \"dentist\", when: When { day: Some(Weekday(5)), time: Some((15, 0)) } })"
+   ],
+   [
+    "pls add yoga class Thursday 6pm to my calendar",
+    "Apps(AddEvent { title: \"dentist\", when: When { day: Some(Weekday(5)), time: Some((15, 0)) } })"
+   ],
+   [
+    "i have a flight on Sunday at 8am, put it in my calendar",
+    "Apps(AddEvent { title: \"dentist\", when: When { day: Some(Weekday(5)), time: Some((15, 0)) } })"
+   ],
+   [
+    "add parent teacher meeting Wednesday 4pm",
+    "Apps(AddEvent { title: \"dentist\", when: When { day: Some(Weekday(5)), time: Some((15, 0)) } })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Apps(DefaultAppSet)": {
+  "intents": [
+   "Apps(DefaultAppSet { exts: [<s>], app: <s> })"
+  ],
+  "examples": [
+   [
+    "open PDFs with Preview",
+    "Apps(DefaultAppSet { exts: [\"pdf\"], app: \"Adobe Acrobat\" })"
+   ],
+   [
+    "I want PDF files to always open in Adobe Acrobat",
+    "Apps(DefaultAppSet { exts: [\"pdf\"], app: \"Adobe Acrobat\" })"
+   ],
+   [
+    "make VLC open my mp4 files",
+    "Apps(DefaultAppSet { exts: [\"pdf\"], app: \"Adobe Acrobat\" })"
+   ],
+   [
+    "change the default app for jpg to Photoshop",
+    "Apps(DefaultAppSet { exts: [\"pdf\"], app: \"Adobe Acrobat\" })"
+   ],
+   [
+    "open my mp3 files using Spotify by default",
+    "Apps(DefaultAppSet { exts: [\"pdf\"], app: \"Adobe Acrobat\" })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Apps(EmailFile(Some))": {
+  "intents": [
+   "Apps(EmailFile { file: None, to: Some(<s>) })",
+   "Apps(EmailFile { file: Some(<s>), to: Some(<s>) })"
+  ],
+  "examples": [
+   [
+    "email budget.xlsx to Maria",
+    "Apps(EmailFile { file: Some(\"report.pdf\"), to: Some(\"john@example.com\") })"
+   ],
+   [
+    "email this PDF to Sarah",
+    "Apps(EmailFile { file: None, to: Some(\"Sarah\") })"
+   ],
+   [
+    "send this file to Bob",
+    "Apps(EmailFile { file: None, to: Some(\"Sarah\") })"
+   ],
+   [
+    "mail the selected document to my boss",
+    "Apps(EmailFile { file: None, to: Some(\"Sarah\") })"
+   ],
+   [
+    "send the photo to Mom by email",
+    "Apps(EmailFile { file: None, to: Some(\"Sarah\") })"
+   ],
+   [
+    "email report.pdf to john@example.com",
+    "Apps(EmailFile { file: Some(\"report.pdf\"), to: Some(\"john@example.com\") })"
+   ],
+   [
+    "can you attach this file and send it to Anna",
+    "Apps(EmailFile { file: None, to: Some(\"Sarah\") })"
+   ],
+   [
+    "email this picture to Dad",
+    "Apps(EmailFile { file: None, to: Some(\"Sarah\") })"
+   ],
+   [
+    "send budget.xlsx to Maria",
+    "Apps(EmailFile { file: Some(\"report.pdf\"), to: Some(\"john@example.com\") })"
+   ],
+   [
+    "I need to mail this document to David",
+    "Apps(EmailFile { file: None, to: Some(\"Sarah\") })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Apps(Schedule(OpenWebsite))": {
+  "intents": [
+   "Apps(Schedule { task: OpenWebsite(<s>), repeat: Daily(<n>, <n>) })"
+  ],
+  "examples": [
+   [
+    "open nytimes.com every morning at 7am",
+    "Apps(Schedule { task: OpenWebsite(\"https://nytimes.com\"), repeat: Daily(7, 0) })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Apps(Timer)": {
+  "intents": [
+   "Apps(Timer { secs: <n>, label: <s> })"
+  ],
+  "examples": [
+   [
+    "set a timer for 10 minutes",
+    "Apps(Timer { secs: 600, label: \"Timer\" })"
+   ],
+   [
+    "timer 5 min",
+    "Apps(Timer { secs: 600, label: \"Timer\" })"
+   ],
+   [
+    "remind me in 20 minutes the pasta is done",
+    "Apps(Timer { secs: 600, label: \"Timer\" })"
+   ],
+   [
+    "I need a countdown of 45 seconds",
+    "Apps(Timer { secs: 600, label: \"Timer\" })"
+   ],
+   [
+    "start a 25 minute timer for pomodoro",
+    "Apps(Timer { secs: 600, label: \"Timer\" })"
+   ],
+   [
+    "timer for half an hour",
+    "Apps(Timer { secs: 600, label: \"Timer\" })"
+   ],
+   [
+    "set a 2 hour timer",
+    "Apps(Timer { secs: 600, label: \"Timer\" })"
+   ],
+   [
+    "can you time 15 minutes for my tea",
+    "Apps(Timer { secs: 600, label: \"Timer\" })"
+   ],
+   [
+    "start a countdown for 1 hour",
+    "Apps(Timer { secs: 600, label: \"Timer\" })"
+   ],
+   [
+    "set timer one hour thirty minutes called laundry",
+    "Apps(Timer { secs: 600, label: \"Timer\" })"
+   ],
+   [
+    "egg timer 3 minutes",
+    "Apps(Timer { secs: 600, label: \"Timer\" })"
+   ]
+  ],
+  "has_details": true
+ },
+ "DevTools(Git(Blame))": {
+  "intents": [
+   "DevTools(Git(Blame { file: <s>, from: None, to: None }))",
+   "DevTools(Git(Blame { file: <s>, from: Some(<n>), to: None }))",
+   "DevTools(Git(Blame { file: <s>, from: Some(<n>), to: Some(<n>) }))"
+  ],
+  "examples": [
+   [
+    "who wrote line 20 of app.js",
+    "DevTools(Git(Blame { file: \"app.js\", from: Some(20), to: None }))"
+   ],
+   [
+    "who changed line 5 of main.py",
+    "DevTools(Git(Blame { file: \"app.js\", from: Some(20), to: None }))"
+   ],
+   [
+    "git blame index.html",
+    "DevTools(Git(Blame { file: \"index.html\", from: None, to: None }))"
+   ],
+   [
+    "who added this line in utils.js",
+    "DevTools(Git(Blame { file: \"index.html\", from: None, to: None }))"
+   ],
+   [
+    "who wrote lines 10 to 20 of server.js",
+    "DevTools(Git(Blame { file: \"server.js\", from: Some(10), to: Some(20) }))"
+   ],
+   [
+    "who messed up line 42 of app.js",
+    "DevTools(Git(Blame { file: \"app.js\", from: Some(20), to: None }))"
+   ],
+   [
+    "blame login.py",
+    "DevTools(Git(Blame { file: \"index.html\", from: None, to: None }))"
+   ],
+   [
+    "who is responsible for line 12 of index.js",
+    "DevTools(Git(Blame { file: \"app.js\", from: Some(20), to: None }))"
+   ],
+   [
+    "who wrote lines 3 to 9 of main.py",
+    "DevTools(Git(Blame { file: \"server.js\", from: Some(10), to: Some(20) }))"
+   ]
+  ],
+  "has_details": true
+ },
+ "DevTools(Git(DeleteTag))": {
+  "intents": [
+   "DevTools(Git(DeleteTag { name: <s>, remote: false }))",
+   "DevTools(Git(DeleteTag { name: <s>, remote: true }))"
+  ],
+  "examples": [
+   [
+    "delete tag v1.0",
+    "DevTools(Git(DeleteTag { name: \"v1.0\", remote: false }))"
+   ],
+   [
+    "remove the tag v0.1",
+    "DevTools(Git(DeleteTag { name: \"v1.0\", remote: false }))"
+   ],
+   [
+    "delete tag v2.0 on github",
+    "DevTools(Git(DeleteTag { name: \"v2.0\", remote: true }))"
+   ],
+   [
+    "get rid of the v1.5 tag",
+    "DevTools(Git(DeleteTag { name: \"v1.0\", remote: false }))"
+   ],
+   [
+    "remove tag v3.0 everywhere",
+    "DevTools(Git(DeleteTag { name: \"v2.0\", remote: true }))"
+   ],
+   [
+    "delete tag v1.1-beta",
+    "DevTools(Git(DeleteTag { name: \"v1.0\", remote: false }))"
+   ],
+   [
+    "delete the v2.0 tag from github",
+    "DevTools(Git(DeleteTag { name: \"v2.0\", remote: true }))"
+   ]
+  ],
+  "has_details": true
+ },
+ "DevTools(Git(Keep(Some)))": {
+  "intents": [
+   "DevTools(Git(Keep { mine: false, file: Some(<s>) }))",
+   "DevTools(Git(Keep { mine: true, file: Some(<s>) }))"
+  ],
+  "examples": [
+   [
+    "keep my version of app.js",
+    "DevTools(Git(Keep { mine: true, file: Some(\"app.js\") }))"
+   ],
+   [
+    "use my version for the conflict in main.py",
+    "DevTools(Git(Keep { mine: true, file: Some(\"app.js\") }))"
+   ],
+   [
+    "accept mine for index.html",
+    "DevTools(Git(Keep { mine: true, file: Some(\"app.js\") }))"
+   ],
+   [
+    "keep ours for style.css",
+    "DevTools(Git(Keep { mine: true, file: Some(\"app.js\") }))"
+   ],
+   [
+    "conflict in config.js, I want my changes",
+    "DevTools(Git(Keep { mine: true, file: Some(\"app.js\") }))"
+   ],
+   [
+    "keep their version of app.js",
+    "DevTools(Git(Keep { mine: false, file: Some(\"app.js\") }))"
+   ],
+   [
+    "use theirs for main.py",
+    "DevTools(Git(Keep { mine: false, file: Some(\"app.js\") }))"
+   ],
+   [
+    "accept incoming changes for index.html",
+    "DevTools(Git(Keep { mine: false, file: Some(\"app.js\") }))"
+   ],
+   [
+    "take theirs for style.css",
+    "DevTools(Git(Keep { mine: false, file: Some(\"app.js\") }))"
+   ],
+   [
+    "keep the other version of config.js",
+    "DevTools(Git(Keep { mine: false, file: Some(\"app.js\") }))"
+   ],
+   [
+    "conflict in utils.js, use their changes",
+    "DevTools(Git(Keep { mine: false, file: Some(\"app.js\") }))"
+   ],
+   [
+    "keep my version of README.md",
+    "DevTools(Git(Keep { mine: true, file: Some(\"app.js\") }))"
+   ]
+  ],
+  "has_details": true
+ },
+ "DevTools(Git(Merge))": {
+  "intents": [
+   "DevTools(Git(Merge { branch: <s>, into: None }))",
+   "DevTools(Git(Merge { branch: <s>, into: Some(<s>) }))"
+  ],
+  "examples": [
+   [
+    "merge login into main",
+    "DevTools(Git(Merge { branch: \"login\", into: Some(\"main\") }))"
+   ],
+   [
+    "merge the signup branch into develop",
+    "DevTools(Git(Merge { branch: \"login\", into: Some(\"main\") }))"
+   ],
+   [
+    "bring my login branch into main",
+    "DevTools(Git(Merge { branch: \"login\", into: Some(\"main\") }))"
+   ],
+   [
+    "merge branch dark-mode",
+    "DevTools(Git(Merge { branch: \"dark-mode\", into: None }))"
+   ],
+   [
+    "merge feature-x into my branch",
+    "DevTools(Git(Merge { branch: \"dark-mode\", into: None }))"
+   ],
+   [
+    "combine the login branch with main",
+    "DevTools(Git(Merge { branch: \"login\", into: Some(\"main\") }))"
+   ],
+   [
+    "merge dev into main",
+    "DevTools(Git(Merge { branch: \"login\", into: Some(\"main\") }))"
+   ]
+  ],
+  "has_details": true
+ },
+ "DevTools(Git(OldVersion))": {
+  "intents": [
+   "DevTools(Git(OldVersion { file: <s>, when: <s> }))"
+  ],
+  "examples": [
+   [
+    "show app.js as it was last week",
+    "DevTools(Git(OldVersion { file: \"app.js\", when: \"1 week ago\" }))"
+   ],
+   [
+    "how did index.html look yesterday",
+    "DevTools(Git(OldVersion { file: \"app.js\", when: \"1 week ago\" }))"
+   ],
+   [
+    "show me the old version of main.py",
+    "DevTools(Git(OldVersion { file: \"app.js\", when: \"1 week ago\" }))"
+   ],
+   [
+    "show style.css as it was 3 days ago",
+    "DevTools(Git(OldVersion { file: \"app.js\", when: \"1 week ago\" }))"
+   ],
+   [
+    "previous version of config.yaml",
+    "DevTools(Git(OldVersion { file: \"app.js\", when: \"1 week ago\" }))"
+   ],
+   [
+    "what did server.js look like last month",
+    "DevTools(Git(OldVersion { file: \"app.js\", when: \"1 week ago\" }))"
+   ],
+   [
+    "how did app.js look 2 weeks ago",
+    "DevTools(Git(OldVersion { file: \"app.js\", when: \"1 week ago\" }))"
+   ]
+  ],
+  "has_details": true
+ },
+ "DevTools(Git(RenameBranch(Some)))": {
+  "intents": [
+   "DevTools(Git(RenameBranch { from: Some(<s>), to: <s> }))"
+  ],
+  "examples": [
+   [
+    "rename master to main",
+    "DevTools(Git(RenameBranch { from: Some(\"master\"), to: \"main\" }))"
+   ],
+   [
+    "change the branch name from master to main",
+    "DevTools(Git(RenameBranch { from: Some(\"master\"), to: \"main\" }))"
+   ],
+   [
+    "rename the branch old-feature to new-feature",
+    "DevTools(Git(RenameBranch { from: Some(\"master\"), to: \"main\" }))"
+   ]
+  ],
+  "has_details": true
+ },
+ "DevTools(Git(RenameBranch))": {
+  "intents": [
+   "DevTools(Git(RenameBranch { from: None, to: <s> }))"
+  ],
+  "examples": [
+   [
+    "rename this branch to login-fix",
+    "DevTools(Git(RenameBranch { from: None, to: \"login-fix\" }))"
+   ],
+   [
+    "call this branch fixes instead",
+    "DevTools(Git(RenameBranch { from: None, to: \"login-fix\" }))"
+   ],
+   [
+    "rename my branch to dev",
+    "DevTools(Git(RenameBranch { from: None, to: \"login-fix\" }))"
+   ],
+   [
+    "rename branch to release",
+    "DevTools(Git(RenameBranch { from: None, to: \"login-fix\" }))"
+   ]
+  ],
+  "has_details": true
+ },
+ "DevTools(Git(Tag))": {
+  "intents": [
+   "DevTools(Git(Tag { name: <s>, message: None }))",
+   "DevTools(Git(Tag { name: <s>, message: Some(<s>) }))"
+  ],
+  "examples": [
+   [
+    "tag this as v1.0",
+    "DevTools(Git(Tag { name: \"v1.0\", message: None }))"
+   ],
+   [
+    "mark this as v2.1",
+    "DevTools(Git(Tag { name: \"v1.0\", message: None }))"
+   ],
+   [
+    "create a tag v1.2.3",
+    "DevTools(Git(Tag { name: \"v1.0\", message: None }))"
+   ],
+   [
+    "mark a version v0.9",
+    "DevTools(Git(Tag { name: \"v1.0\", message: None }))"
+   ],
+   [
+    "label this release v3.0",
+    "DevTools(Git(Tag { name: \"v1.0\", message: None }))"
+   ],
+   [
+    "make a release tag called v1.1",
+    "DevTools(Git(Tag { name: \"v1.0\", message: None }))"
+   ],
+   [
+    "tag this as v1.0 with message \"First release\"",
+    "DevTools(Git(Tag { name: \"v1.0\", message: Some(\"First release\") }))"
+   ]
+  ],
+  "has_details": true
+ },
+ "DevTools(SaveScript)": {
+  "intents": [
+   "DevTools(SaveScript { name: <s>, commands: <s> })"
+  ],
+  "examples": [
+   [
+    "turn this into a script: npm install && npm run dev",
+    "DevTools(SaveScript { name: \"my-script\", commands: \"npm install && npm run dev\" })"
+   ],
+   [
+    "save these commands as a script: brew update && brew upgrade",
+    "DevTools(SaveScript { name: \"my-script\", commands: \"npm install && npm run dev\" })"
+   ],
+   [
+    "make a script called deploy: git pull && npm run build",
+    "DevTools(SaveScript { name: \"my-script\", commands: \"npm install && npm run dev\" })"
+   ],
+   [
+    "I want to rerun this later, save this command: docker compose up",
+    "DevTools(SaveScript { name: \"my-script\", commands: \"npm install && npm run dev\" })"
+   ],
+   [
+    "make this a script: cd ~/app && python3 main.py",
+    "DevTools(SaveScript { name: \"my-script\", commands: \"npm install && npm run dev\" })"
+   ],
+   [
+    "save as a script: rm -rf build && make",
+    "DevTools(SaveScript { name: \"my-script\", commands: \"npm install && npm run dev\" })"
+   ],
+   [
+    "script I can rerun: npm test",
+    "DevTools(SaveScript { name: \"my-script\", commands: \"npm install && npm run dev\" })"
+   ],
+   [
+    "save this command as a script: python3 app.py",
+    "DevTools(SaveScript { name: \"my-script\", commands: \"npm install && npm run dev\" })"
+   ],
+   [
+    "I want a script i can double click: npm start",
+    "DevTools(SaveScript { name: \"my-script\", commands: \"npm install && npm run dev\" })"
+   ],
+   [
+    "make a script called backup: cp -r ~/Documents ~/Backup",
+    "DevTools(SaveScript { name: \"my-script\", commands: \"npm install && npm run dev\" })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Devices(FormatForBoth(Some))": {
+  "intents": [
+   "Devices(FormatForBoth { drive: None, label: Some(<s>) })",
+   "Devices(FormatForBoth { drive: Some(<s>), label: None })"
+  ],
+  "examples": [
+   [
+    "format my usb and call it Holiday",
+    "Devices(FormatForBoth { drive: None, label: Some(\"Holiday\") })"
+   ],
+   [
+    "reformat my flash drive and label it Holiday",
+    "Devices(FormatForBoth { drive: None, label: Some(\"Holiday\") })"
+   ],
+   [
+    "erase my usb and name it Holiday",
+    "Devices(FormatForBoth { drive: None, label: Some(\"Holiday\") })"
+   ],
+   [
+    "format the drive called Lexar for both mac and windows",
+    "Devices(FormatForBoth { drive: Some(\"Lexar\"), label: None })"
+   ],
+   [
+    "reformat my Lexar usb for both mac and windows",
+    "Devices(FormatForBoth { drive: Some(\"Lexar\"), label: None })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Everyday(PowerSchedule)": {
+  "intents": [
+   "Everyday(PowerSchedule { what: Shutdown, hour: <n>, minute: <n> })"
+  ],
+  "examples": [
+   [
+    "shut down at 11pm",
+    "Everyday(PowerSchedule { what: Shutdown, hour: 23, minute: 0 })"
+   ]
+  ],
+  "has_details": true
+ },
+ "FindFiles(FileQuery(Some(Kind)))": {
+  "intents": [
+   "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>], name_has: [] }), place: Path(<s>), name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })",
+   "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>], name_has: [] }), place: Path(<s>), name: None, sort: Newest, limit: <n>, days: Some(<n>), min_bytes: <n> })",
+   "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>, <s>, <s>, <s>, <s>], name_has: [] }), place: Path(<s>), name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })",
+   "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>], name_has: [<s>, <s>] }), place: Path(<s>), name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })",
+   "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>], name_has: [] }), place: Here, name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })",
+   "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>], name_has: [] }), place: Path(<s>), name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })"
+  ],
+  "examples": [
+   [
+    "where are my pdf's",
+    "FindFiles(FileQuery { kind: Some(Kind { label: \"PDF files\", exts: [\"pdf\"], name_has: [] }), place: Path(\"/Users/tapabratapal/Downloads\"), name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })"
+   ],
+   [
+    "any pdfs here?",
+    "FindFiles(FileQuery { kind: Some(Kind { label: \"PDF files\", exts: [\"pdf\"], name_has: [] }), place: Here, name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })"
+   ],
+   [
+    "list the pdf documents in this folder",
+    "FindFiles(FileQuery { kind: Some(Kind { label: \"PDF files\", exts: [\"pdf\"], name_has: [] }), place: Here, name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })"
+   ],
+   [
+    "where are the pdfs in this folder",
+    "FindFiles(FileQuery { kind: Some(Kind { label: \"PDF files\", exts: [\"pdf\"], name_has: [] }), place: Here, name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })"
+   ],
+   [
+    "search this folder for pdfs",
+    "FindFiles(FileQuery { kind: Some(Kind { label: \"PDF files\", exts: [\"pdf\"], name_has: [] }), place: Here, name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })"
+   ],
+   [
+    "show pdf files here",
+    "FindFiles(FileQuery { kind: Some(Kind { label: \"PDF files\", exts: [\"pdf\"], name_has: [] }), place: Here, name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })"
+   ],
+   [
+    "find pdf files in this folder",
+    "FindFiles(FileQuery { kind: Some(Kind { label: \"PDF files\", exts: [\"pdf\"], name_has: [] }), place: Here, name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })"
+   ],
+   [
+    "find my pdfs in the downloads folder",
+    "FindFiles(FileQuery { kind: Some(Kind { label: \"PDF files\", exts: [\"pdf\"], name_has: [] }), place: Path(\"/Users/tapabratapal/Downloads\"), name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })"
+   ],
+   [
+    "which pdfs did I download",
+    "FindFiles(FileQuery { kind: Some(Kind { label: \"PDF files\", exts: [\"pdf\"], name_has: [] }), place: Path(\"/Users/tapabratapal/Downloads\"), name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })"
+   ],
+   [
+    "pdfs in downloads?",
+    "FindFiles(FileQuery { kind: Some(Kind { label: \"PDF files\", exts: [\"pdf\"], name_has: [] }), place: Path(\"/Users/tapabratapal/Downloads\"), name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })"
+   ],
+   [
+    "look for pdf documents in my downloads",
+    "FindFiles(FileQuery { kind: Some(Kind { label: \"PDF files\", exts: [\"pdf\"], name_has: [] }), place: Path(\"/Users/tapabratapal/Downloads\"), name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })"
+   ],
+   [
+    "find pdf files in downloads",
+    "FindFiles(FileQuery { kind: Some(Kind { label: \"PDF files\", exts: [\"pdf\"], name_has: [] }), place: Path(\"/Users/tapabratapal/Downloads\"), name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Network(ProxySocks)": {
+  "intents": [
+   "Network(ProxySocks { host: <s>, port: <n> })"
+  ],
+  "examples": [
+   [
+    "use socks proxy localhost 1080",
+    "Network(ProxySocks { host: \"localhost\", port: 1080 })"
+   ],
+   [
+    "set a socks proxy localhost 1080",
+    "Network(ProxySocks { host: \"localhost\", port: 1080 })"
+   ],
+   [
+    "socks proxy localhost:1080",
+    "Network(ProxySocks { host: \"localhost\", port: 1080 })"
+   ],
+   [
+    "enable socks proxy at localhost 1080",
+    "Network(ProxySocks { host: \"localhost\", port: 1080 })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Network(ServiceEnable)": {
+  "intents": [
+   "Network(ServiceEnable { service: <s>, on: false })",
+   "Network(ServiceEnable { service: <s>, on: true })"
+  ],
+  "examples": [
+   [
+    "turn off ethernet",
+    "Network(ServiceEnable { service: \"ethernet\", on: false })"
+   ],
+   [
+    "disable ethernet",
+    "Network(ServiceEnable { service: \"ethernet\", on: false })"
+   ],
+   [
+    "switch off the wired connection",
+    "Network(ServiceEnable { service: \"ethernet\", on: false })"
+   ],
+   [
+    "turn off the lan adapter",
+    "Network(ServiceEnable { service: \"ethernet\", on: false })"
+   ],
+   [
+    "stop using ethernet",
+    "Network(ServiceEnable { service: \"ethernet\", on: false })"
+   ],
+   [
+    "turn on ethernet",
+    "Network(ServiceEnable { service: \"ethernet\", on: true })"
+   ],
+   [
+    "enable ethernet",
+    "Network(ServiceEnable { service: \"ethernet\", on: true })"
+   ],
+   [
+    "switch on the wired network",
+    "Network(ServiceEnable { service: \"ethernet\", on: true })"
+   ],
+   [
+    "turn the ethernet back on",
+    "Network(ServiceEnable { service: \"ethernet\", on: true })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Network(StaticIp)": {
+  "intents": [
+   "Network(StaticIp { ip: <s>, service: None })"
+  ],
+  "examples": [
+   [
+    "set a fixed ip 192.168.1.50",
+    "Network(StaticIp { ip: \"192.168.1.50\", service: None })"
+   ],
+   [
+    "give my mac a static ip 192.168.1.50",
+    "Network(StaticIp { ip: \"192.168.1.50\", service: None })"
+   ],
+   [
+    "make my ip permanent 192.168.1.50",
+    "Network(StaticIp { ip: \"192.168.1.50\", service: None })"
+   ],
+   [
+    "use manual ip 192.168.1.50",
+    "Network(StaticIp { ip: \"192.168.1.50\", service: None })"
+   ],
+   [
+    "I need static ip 192.168.1.50 on my mac",
+    "Network(StaticIp { ip: \"192.168.1.50\", service: None })"
+   ],
+   [
+    "set static ip address 192.168.1.50",
+    "Network(StaticIp { ip: \"192.168.1.50\", service: None })"
+   ],
+   [
+    "change my ip to 192.168.1.50 permanently",
+    "Network(StaticIp { ip: \"192.168.1.50\", service: None })"
+   ],
+   [
+    "set a fixed ip 10.0.0.25",
+    "Network(StaticIp { ip: \"192.168.1.50\", service: None })"
+   ],
+   [
+    "static ip 10.0.0.25 for my ethernet",
+    "Network(StaticIp { ip: \"192.168.1.50\", service: None })"
+   ],
+   [
+    "set fixed ip 10.0.0.25 on wifi",
+    "Network(StaticIp { ip: \"192.168.1.50\", service: None })"
+   ],
+   [
+    "give my mac the manual ip 10.0.0.25",
+    "Network(StaticIp { ip: \"192.168.1.50\", service: None })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Settings(PrivacyReset)": {
+  "intents": [
+   "Settings(PrivacyReset { perm: <n>, app: None })",
+   "Settings(PrivacyReset { perm: <n>, app: Some(<s>) })"
+  ],
+  "examples": [
+   [
+    "reset camera permission for Zoom",
+    "Settings(PrivacyReset { perm: 1, app: Some(\"Zoom\") })"
+   ],
+   [
+    "make Zoom ask for camera access again",
+    "Settings(PrivacyReset { perm: 1, app: Some(\"Zoom\") })"
+   ],
+   [
+    "clear Zoom's camera permission",
+    "Settings(PrivacyReset { perm: 1, app: Some(\"Zoom\") })"
+   ],
+   [
+    "forget the camera permission for Zoom",
+    "Settings(PrivacyReset { perm: 1, app: Some(\"Zoom\") })"
+   ],
+   [
+    "reset Zoom camera access",
+    "Settings(PrivacyReset { perm: 1, app: Some(\"Zoom\") })"
+   ],
+   [
+    "i clicked Don't Allow on the camera for Zoom, reset it",
+    "Settings(PrivacyReset { perm: 1, app: Some(\"Zoom\") })"
+   ],
+   [
+    "reset microphone permission for Zoom",
+    "Settings(PrivacyReset { perm: 1, app: Some(\"Zoom\") })"
+   ],
+   [
+    "make Zoom ask for the microphone again",
+    "Settings(PrivacyReset { perm: 1, app: Some(\"Zoom\") })"
+   ],
+   [
+    "clear Zoom's microphone permission",
+    "Settings(PrivacyReset { perm: 1, app: Some(\"Zoom\") })"
+   ],
+   [
+    "reset Zoom mic access",
+    "Settings(PrivacyReset { perm: 1, app: Some(\"Zoom\") })"
+   ],
+   [
+    "reset screen recording permission for Zoom",
+    "Settings(PrivacyReset { perm: 1, app: Some(\"Zoom\") })"
+   ],
+   [
+    "make Zoom ask for screen recording again",
+    "Settings(PrivacyReset { perm: 1, app: Some(\"Zoom\") })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Storage(Alias(Path))": {
+  "intents": [
+   "Storage(Alias { what: Folder(Here), place: Path(<s>) })",
+   "Storage(Alias { what: Selection, place: Path(<s>) })"
+  ],
+  "examples": [
+   [
+    "make an alias",
+    "Storage(Alias { what: Selection, place: Path(\"/Users/tapabratapal/Desktop\") })"
+   ],
+   [
+    "create a shortcut to a file",
+    "Storage(Alias { what: Selection, place: Path(\"/Users/tapabratapal/Desktop\") })"
+   ],
+   [
+    "desktop shortcut for a folder",
+    "Storage(Alias { what: Selection, place: Path(\"/Users/tapabratapal/Desktop\") })"
+   ],
+   [
+    "make shortcut to app",
+    "Storage(Alias { what: Selection, place: Path(\"/Users/tapabratapal/Desktop\") })"
+   ],
+   [
+    "alias of a file",
+    "Storage(Alias { what: Selection, place: Path(\"/Users/tapabratapal/Desktop\") })"
+   ],
+   [
+    "link to folder on desktop",
+    "Storage(Alias { what: Selection, place: Path(\"/Users/tapabratapal/Desktop\") })"
+   ],
+   [
+    "put a shortcut to this folder on my desktop",
+    "Storage(Alias { what: Folder(Here), place: Path(\"/Users/tapabratapal/Desktop\") })"
+   ],
+   [
+    "make an alias of this folder on the desktop",
+    "Storage(Alias { what: Folder(Here), place: Path(\"/Users/tapabratapal/Desktop\") })"
+   ],
+   [
+    "create a desktop shortcut for this folder",
+    "Storage(Alias { what: Folder(Here), place: Path(\"/Users/tapabratapal/Desktop\") })"
+   ],
+   [
+    "i want a shortcut to this file on my desktop",
+    "Storage(Alias { what: Folder(Here), place: Path(\"/Users/tapabratapal/Desktop\") })"
+   ],
+   [
+    "add an alias to this folder on my desktop",
+    "Storage(Alias { what: Folder(Here), place: Path(\"/Users/tapabratapal/Desktop\") })"
+   ],
+   [
+    "make a shortcut to this on my desktop",
+    "Storage(Alias { what: Folder(Here), place: Path(\"/Users/tapabratapal/Desktop\") })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Storage(Duplicates(Some(Kind)))": {
+  "intents": [
+   "Storage(Duplicates { place: Here, kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>], name_has: [] }) })"
+  ],
+  "examples": [
+   [
+    "find duplicate photos",
+    "Storage(Duplicates { place: Here, kind: Some(Kind { label: \"images\", exts: [\"png\", \"jpg\", \"jpeg\", \"gif\", \"heic\", \"heif\", \"webp\", \"tif\", \"tiff\", \"bmp\", \"dng\", \"raw\", \"cr2\", \"nef\", \"arw\", \"svg\"], name_has: [] }) })"
+   ],
+   [
+    "do i have duplicate files",
+    "Storage(Duplicates { place: Here, kind: Some(Kind { label: \"images\", exts: [\"png\", \"jpg\", \"jpeg\", \"gif\", \"heic\", \"heif\", \"webp\", \"tif\", \"tiff\", \"bmp\", \"dng\", \"raw\", \"cr2\", \"nef\", \"arw\", \"svg\"], name_has: [] }) })"
+   ],
+   [
+    "find duplicates in my Downloads",
+    "Storage(Duplicates { place: Here, kind: Some(Kind { label: \"images\", exts: [\"png\", \"jpg\", \"jpeg\", \"gif\", \"heic\", \"heif\", \"webp\", \"tif\", \"tiff\", \"bmp\", \"dng\", \"raw\", \"cr2\", \"nef\", \"arw\", \"svg\"], name_has: [] }) })"
+   ],
+   [
+    "show me duplicate pdfs",
+    "Storage(Duplicates { place: Here, kind: Some(Kind { label: \"images\", exts: [\"png\", \"jpg\", \"jpeg\", \"gif\", \"heic\", \"heif\", \"webp\", \"tif\", \"tiff\", \"bmp\", \"dng\", \"raw\", \"cr2\", \"nef\", \"arw\", \"svg\"], name_has: [] }) })"
+   ],
+   [
+    "look for dupes in my documents",
+    "Storage(Duplicates { place: Here, kind: Some(Kind { label: \"images\", exts: [\"png\", \"jpg\", \"jpeg\", \"gif\", \"heic\", \"heif\", \"webp\", \"tif\", \"tiff\", \"bmp\", \"dng\", \"raw\", \"cr2\", \"nef\", \"arw\", \"svg\"], name_has: [] }) })"
+   ],
+   [
+    "are there any duplicate files on my mac",
+    "Storage(Duplicates { place: Here, kind: Some(Kind { label: \"images\", exts: [\"png\", \"jpg\", \"jpeg\", \"gif\", \"heic\", \"heif\", \"webp\", \"tif\", \"tiff\", \"bmp\", \"dng\", \"raw\", \"cr2\", \"nef\", \"arw\", \"svg\"], name_has: [] }) })"
+   ],
+   [
+    "find duplicated photos",
+    "Storage(Duplicates { place: Here, kind: Some(Kind { label: \"images\", exts: [\"png\", \"jpg\", \"jpeg\", \"gif\", \"heic\", \"heif\", \"webp\", \"tif\", \"tiff\", \"bmp\", \"dng\", \"raw\", \"cr2\", \"nef\", \"arw\", \"svg\"], name_has: [] }) })"
+   ],
+   [
+    "find duplicate files in Documents",
+    "Storage(Duplicates { place: Here, kind: Some(Kind { label: \"images\", exts: [\"png\", \"jpg\", \"jpeg\", \"gif\", \"heic\", \"heif\", \"webp\", \"tif\", \"tiff\", \"bmp\", \"dng\", \"raw\", \"cr2\", \"nef\", \"arw\", \"svg\"], name_has: [] }) })"
+   ],
+   [
+    "i think i have the same photos twice",
+    "Storage(Duplicates { place: Here, kind: Some(Kind { label: \"images\", exts: [\"png\", \"jpg\", \"jpeg\", \"gif\", \"heic\", \"heif\", \"webp\", \"tif\", \"tiff\", \"bmp\", \"dng\", \"raw\", \"cr2\", \"nef\", \"arw\", \"svg\"], name_has: [] }) })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Storage(NewFolder)": {
+  "intents": [
+   "Storage(NewFolder { name: <s>, place: Here })"
+  ],
+  "examples": [
+   [
+    "make a folder called test here",
+    "Storage(NewFolder { name: \"Taxes 2026\", place: Here })"
+   ],
+   [
+    "create a folder",
+    "Storage(NewFolder { name: \"Taxes 2026\", place: Here })"
+   ],
+   [
+    "make a new folder",
+    "Storage(NewFolder { name: \"Taxes 2026\", place: Here })"
+   ],
+   [
+    "new folder on desktop",
+    "Storage(NewFolder { name: \"Taxes 2026\", place: Here })"
+   ],
+   [
+    "how do i make a folder",
+    "Storage(NewFolder { name: \"Taxes 2026\", place: Here })"
+   ],
+   [
+    "add a folder in documents",
+    "Storage(NewFolder { name: \"Taxes 2026\", place: Here })"
+   ],
+   [
+    "create directory",
+    "Storage(NewFolder { name: \"Taxes 2026\", place: Here })"
+   ],
+   [
+    "make a folder called Taxes 2026",
+    "Storage(NewFolder { name: \"Taxes 2026\", place: Here })"
+   ],
+   [
+    "create a new folder named Taxes 2026",
+    "Storage(NewFolder { name: \"Taxes 2026\", place: Here })"
+   ],
+   [
+    "new folder called Projects",
+    "Storage(NewFolder { name: \"Taxes 2026\", place: Here })"
+   ],
+   [
+    "i need a folder called Receipts on my desktop",
+    "Storage(NewFolder { name: \"Taxes 2026\", place: Here })"
+   ],
+   [
+    "make a new folder named Photos 2026 in Documents",
+    "Storage(NewFolder { name: \"Taxes 2026\", place: Here })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Storage(Rename(Names))": {
+  "intents": [
+   "Storage(Rename { what: Names([<s>]), to: <s> })"
+  ],
+  "examples": [
+   [
+    "rename My Notes.txt to notes-old.txt",
+    "Storage(Rename { what: Names([\"My Notes.txt\"]), to: \"notes-old.txt\" })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Storage(Rename)": {
+  "intents": [
+   "Storage(Rename { what: Selection, to: <s> })"
+  ],
+  "examples": [
+   [
+    "rename these photos to Holiday",
+    "Storage(Rename { what: Selection, to: \"Holiday\" })"
+   ],
+   [
+    "rename these files to Holiday",
+    "Storage(Rename { what: Selection, to: \"Holiday\" })"
+   ],
+   [
+    "rename this file to final.pdf",
+    "Storage(Rename { what: Selection, to: \"Holiday\" })"
+   ],
+   [
+    "call these photos Holiday",
+    "Storage(Rename { what: Selection, to: \"Holiday\" })"
+   ],
+   [
+    "change the name of these photos to Holiday",
+    "Storage(Rename { what: Selection, to: \"Holiday\" })"
+   ],
+   [
+    "rename these pictures to Vacation",
+    "Storage(Rename { what: Selection, to: \"Holiday\" })"
+   ],
+   [
+    "rename this folder to Taxes",
+    "Storage(Rename { what: Selection, to: \"Holiday\" })"
+   ],
+   [
+    "can u rename these photos to Birthday",
+    "Storage(Rename { what: Selection, to: \"Holiday\" })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Storage(ResizeImages)": {
+  "intents": [
+   "Storage(ResizeImages { what: Selection, pixels: <n> })"
+  ],
+  "examples": [
+   [
+    "reduce the size of this photo",
+    "Storage(ResizeImages { what: Selection, pixels: 1600 })"
+   ],
+   [
+    "photos are too big to email",
+    "Storage(ResizeImages { what: Selection, pixels: 1600 })"
+   ],
+   [
+    "make these photos smaller for email",
+    "Storage(ResizeImages { what: Selection, pixels: 1600 })"
+   ],
+   [
+    "resize these photos",
+    "Storage(ResizeImages { what: Selection, pixels: 1600 })"
+   ],
+   [
+    "shrink these images so i can email them",
+    "Storage(ResizeImages { what: Selection, pixels: 1600 })"
+   ],
+   [
+    "these pictures are too big to send, make them smaller",
+    "Storage(ResizeImages { what: Selection, pixels: 1600 })"
+   ],
+   [
+    "reduce the size of these photos",
+    "Storage(ResizeImages { what: Selection, pixels: 1600 })"
+   ],
+   [
+    "downsize these images",
+    "Storage(ResizeImages { what: Selection, pixels: 1600 })"
+   ],
+   [
+    "make these pics smaller",
+    "Storage(ResizeImages { what: Selection, pixels: 1600 })"
+   ],
+   [
+    "resize these images to 800px",
+    "Storage(ResizeImages { what: Selection, pixels: 1600 })"
+   ],
+   [
+    "photos are too large for email, shrink them",
+    "Storage(ResizeImages { what: Selection, pixels: 1600 })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Work(AddContact)": {
+  "intents": [
+   "Work(AddContact { name: <s>, phone: Some(<s>), email: None })"
+  ],
+  "examples": [
+   [
+    "add Sam Lee to my contacts 555 123 4567",
+    "Work(AddContact { name: \"Sam Lee\", phone: Some(\"555 123 4567\"), email: None })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Work(ReplyWith(Some))": {
+  "intents": [
+   "Work(ReplyWith { from: Some(<s>), text: <s> })"
+  ],
+  "examples": [
+   [
+    "reply to Sam saying sounds good",
+    "Work(ReplyWith { from: Some(\"Sam\"), text: \"sounds good\" })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Work(ReplyWith)": {
+  "intents": [
+   "Work(ReplyWith { from: None, text: <s> })"
+  ],
+  "examples": [
+   [
+    "reply yes to the last email",
+    "Work(ReplyWith { from: None, text: \"Yes, that works for me. Thanks!\" })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Work(Schedule)": {
+  "intents": [
+   "Work(Schedule { title: <s>, when: When { day: Some(Tomorrow), time: Some((<n>, <n>)) }, minutes: <n>, with: [<s>] })",
+   "Work(Schedule { title: <s>, when: When { day: Some(Weekday(<n>)), time: Some((<n>, <n>)) }, minutes: <n>, with: [<s>] })"
+  ],
+  "examples": [
+   [
+    "schedule a meeting with sam tomorrow at 3pm",
+    "Work(Schedule { title: \"Meeting with sam\", when: When { day: Some(Tomorrow), time: Some((15, 0)) }, minutes: 30, with: [\"sam\"] })"
+   ],
+   [
+    "book lunch with Alex friday at noon",
+    "Work(Schedule { title: \"Lunch with Alex\", when: When { day: Some(Weekday(5)), time: Some((12, 0)) }, minutes: 30, with: [\"Alex\"] })"
+   ]
+  ],
+  "has_details": true
+ },
+ "Work(Text)": {
+  "intents": [
+   "Work(Text { who: <s>, message: None })",
+   "Work(Text { who: <s>, message: Some(<s>) })"
+  ],
+  "examples": [
+   [
+    "text sam I'm running late",
+    "Work(Text { who: \"sam\", message: Some(\"I'm running late\") })"
+   ],
+   [
+    "message mom",
+    "Work(Text { who: \"mom\", message: None })"
+   ]
+  ],
+  "has_details": true
+ }
+}

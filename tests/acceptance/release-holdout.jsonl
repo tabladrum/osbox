@@ -1,0 +1,200 @@
+{"request": "Create a folder named Workshop 2027 in Documents", "area": "files", "expected_kind": "action", "expected_act": "Storage(NewFolder { name: \"Workshop 2027\""}
+{"request": "Package the selected Finder items into a zip archive", "area": "files", "expected_kind": "action", "expected_act": "Storage(Zip(Selection))"}
+{"request": "Unpack the archive I have highlighted in Finder", "area": "files", "expected_kind": "action", "expected_act": "Storage(Unzip(Selection))"}
+{"request": "Make a second copy of the selected document beside the original", "area": "files", "expected_kind": "action", "expected_act": "Storage(Duplicate(Selection))"}
+{"request": "Let Finder display dotfiles as well as normal files", "area": "files", "expected_kind": "action", "expected_act": "Storage(ShowHidden(true))"}
+{"request": "Conceal the dotfiles again in Finder", "area": "files", "expected_kind": "action", "expected_act": "Storage(ShowHidden(false))"}
+{"request": "Inspect the size and dates of the selected document", "area": "files", "expected_kind": "action", "expected_act": "Storage(Info(Selection))"}
+{"request": "Show the newest files that arrived in Downloads", "area": "files", "expected_kind": "action", "expected_act": "Storage(RecentDownloads)"}
+{"request": "Find the files taking the greatest amount of disk space", "area": "files", "expected_kind": "action", "expected_act": "Storage(BiggestFiles)"}
+{"request": "Rename rehearsal.txt to rehearsal-final.txt", "area": "files", "expected_kind": "action", "expected_act": "Storage(Rename"}
+{"request": "Move rehearsal-final.txt into the Trash", "area": "files", "expected_kind": "action", "expected_act": "Storage(Trash"}
+{"request": "Copy rehearsal.txt into Documents", "area": "files", "expected_kind": "action", "expected_act": "Storage(Copy"}
+{"request": "Move rehearsal.txt into Downloads", "area": "files", "expected_kind": "action", "expected_act": "Storage(Move"}
+{"request": "Use Preview to open the selected PDF", "area": "files", "expected_kind": "action", "expected_act": "Storage(OpenWith"}
+{"request": "Check Documents for repeated copies of identical files", "area": "files", "expected_kind": "action", "expected_act": "Storage(Duplicates"}
+{"request": "Launch the Keynote application for me", "area": "apps", "expected_kind": "action", "expected_act": "OpenApp(\"keynote\")"}
+{"request": "Bring Activity Monitor to the front", "area": "apps", "expected_kind": "action", "expected_act": "OpenApp(\"activity monitor\")"}
+{"request": "I'd like the Reminders application opened", "area": "apps", "expected_kind": "action", "expected_act": "OpenApp(\"reminders\")"}
+{"request": "Start TextEdit so I can write a letter", "area": "apps", "expected_kind": "action", "expected_act": "OpenApp(\"textedit\")"}
+{"request": "Close Keynote when you can", "area": "apps", "expected_kind": "action", "expected_act": "System(Quit(\"keynote\"))"}
+{"request": "Force Keynote to quit; it has stopped responding", "area": "apps", "expected_kind": "action", "expected_act": "System(ForceQuit(\"keynote\"))"}
+{"request": "List the applications installed on this computer", "area": "apps", "expected_kind": "action", "expected_act": "Apps(ListApps)"}
+{"request": "Tell me the installed version number of Keynote", "area": "apps", "expected_kind": "action", "expected_act": "Apps(AppVersion("}
+{"request": "Use Firefox whenever I open a web link", "area": "apps", "expected_kind": "action", "expected_act": "Apps(DefaultBrowserSet(\"firefox\"))"}
+{"request": "Which browser handles web links by default here?", "area": "apps", "expected_kind": "action", "expected_act": "Apps(DefaultBrowserGet)"}
+{"request": "Start a private browsing window in Safari", "area": "apps", "expected_kind": "action", "expected_act": "Apps(PrivateWindow("}
+{"request": "Bring up Safari's download history", "area": "apps", "expected_kind": "action", "expected_act": "Apps(BrowserDownloads("}
+{"request": "Skip forward to the next song that's playing", "area": "apps", "expected_kind": "action", "expected_act": "Apps(Media(Next))"}
+{"request": "Name the song currently coming from my Mac", "area": "apps", "expected_kind": "action", "expected_act": "Apps(NowPlaying)"}
+{"request": "Look for available macOS software updates", "area": "apps", "expected_kind": "action", "expected_act": "Apps(MacUpdates)"}
+{"request": "Put speaker volume at 43 percent", "area": "settings", "expected_kind": "action", "expected_act": "VolumeSet(To(43))"}
+{"request": "Reduce the speaker volume by 7 percent", "area": "settings", "expected_kind": "action", "expected_act": "VolumeSet(Down(7))"}
+{"request": "Increase speaker volume by 8 percent", "area": "settings", "expected_kind": "action", "expected_act": "VolumeSet(Up(8))"}
+{"request": "Read the current output volume level", "area": "settings", "expected_kind": "action", "expected_act": "VolumeGet"}
+{"request": "Set display brightness to 62 percent", "area": "settings", "expected_kind": "action", "expected_act": "BrightnessSet(To(62))"}
+{"request": "Switch the desktop appearance to dark mode", "area": "settings", "expected_kind": "action", "expected_act": "Settings(DarkMode(On))"}
+{"request": "Return the desktop appearance to light mode", "area": "settings", "expected_kind": "action", "expected_act": "Settings(DarkMode(Off))"}
+{"request": "Make the Dock disappear until the pointer reaches it", "area": "settings", "expected_kind": "action", "expected_act": "Settings(Dock(AutoHide(true)))"}
+{"request": "Place the Dock along the right edge of the display", "area": "settings", "expected_kind": "action", "expected_act": "Settings(Dock(Position(\"right\")))"}
+{"request": "Disable natural scrolling on my trackpad", "area": "settings", "expected_kind": "action", "expected_act": "Settings(NaturalScroll(Off))"}
+{"request": "Enable tapping the trackpad to click", "area": "settings", "expected_kind": "action", "expected_act": "Settings(TapToClick(On))"}
+{"request": "Stop correcting my spelling automatically", "area": "settings", "expected_kind": "action", "expected_act": "Settings(AutoCorrect(Off))"}
+{"request": "Keep my quotation marks straight instead of curly", "area": "settings", "expected_kind": "action", "expected_act": "Settings(SmartQuotes(Off))"}
+{"request": "Include seconds in the menu bar clock", "area": "settings", "expected_kind": "action", "expected_act": "Settings(ClockSeconds(On))"}
+{"request": "Keep scrollbars visible even when I'm not scrolling", "area": "settings", "expected_kind": "action", "expected_act": "Settings(ScrollBars(On))"}
+{"request": "Disable this computer's Wi-Fi connection", "area": "network", "expected_kind": "action", "expected_act": "WifiSet(false)"}
+{"request": "Enable this computer's Wi-Fi connection again", "area": "network", "expected_kind": "action", "expected_act": "WifiSet(true)"}
+{"request": "Check whether the Wi-Fi radio is enabled", "area": "network", "expected_kind": "action", "expected_act": "WifiGet"}
+{"request": "Read out my local IP address on this network", "area": "network", "expected_kind": "action", "expected_act": "IpLocal"}
+{"request": "Name the wireless network currently connected", "area": "network", "expected_kind": "action", "expected_act": "Network(WifiNetwork)"}
+{"request": "Show the password for the current wireless network", "area": "network", "expected_kind": "action", "expected_act": "Network(WifiPassword)"}
+{"request": "List the DNS servers this connection uses", "area": "network", "expected_kind": "action", "expected_act": "Network(Dns"}
+{"request": "Find which applications are consuming network bandwidth", "area": "network", "expected_kind": "action", "expected_act": "Network(NetApps)"}
+{"request": "Measure the internet download and upload speeds", "area": "network", "expected_kind": "action", "expected_act": "Network(SpeedTest)"}
+{"request": "Diagnose why internet access has stopped working", "area": "network", "expected_kind": "action", "expected_act": "Network(Diagnose"}
+{"request": "Connect to the wireless network named Lantern Guest", "area": "network", "expected_kind": "action", "expected_act": "Network(WifiJoin { name: \"Lantern Guest\""}
+{"request": "Forget the Wi-Fi network Lantern Guest", "area": "network", "expected_kind": "action", "expected_act": "Network(WifiForget(\"Lantern Guest\")|Network(WifiForget(\"lantern guest\")"}
+{"request": "Check which sharing services are enabled on this Mac", "area": "network", "expected_kind": "action", "expected_act": "Network(SharingStatus)"}
+{"request": "List Bluetooth devices connected to the computer", "area": "network", "expected_kind": "action", "expected_act": "Network(Bluetooth"}
+{"request": "Show whether I am connected through a VPN", "area": "network", "expected_kind": "action", "expected_act": "Network(Vpn"}
+{"request": "Tell me the remaining battery percentage", "area": "power", "expected_kind": "action", "expected_act": "System(BatteryLevel)"}
+{"request": "Check the condition and cycle count of my battery", "area": "power", "expected_kind": "action", "expected_act": "System(BatteryHealth)"}
+{"request": "Check whether this Mac is actually charging", "area": "power", "expected_kind": "action", "expected_act": "System(Charger)"}
+{"request": "Investigate which programs are draining the battery", "area": "power", "expected_kind": "action", "expected_act": "System(BatteryDrain)"}
+{"request": "Help diagnose why the laptop is running so hot", "area": "power", "expected_kind": "action", "expected_act": "System(Heat)"}
+{"request": "Tell me how long this system has been running", "area": "power", "expected_kind": "action", "expected_act": "System(Uptime)"}
+{"request": "Prevent sleep for 75 minutes", "area": "power", "expected_kind": "action", "expected_act": "System(KeepAwake(Some(75)))"}
+{"request": "Cancel the keep-awake session", "area": "power", "expected_kind": "action", "expected_act": "System(KeepAwakeStop)"}
+{"request": "Put this Mac to sleep in 18 minutes", "area": "power", "expected_kind": "action", "expected_act": "System(SleepIn(18))"}
+{"request": "Remove the pending sleep timer", "area": "power", "expected_kind": "action", "expected_act": "System(SleepTimerCancel)"}
+{"request": "Lock this computer's screen now", "area": "power", "expected_kind": "action", "expected_act": "System(Lock)"}
+{"request": "Reboot this Mac when I confirm", "area": "power", "expected_kind": "action", "expected_act": "System(Power(Restart))"}
+{"request": "Power down the computer when I confirm", "area": "power", "expected_kind": "action", "expected_act": "System(Power(ShutDown))"}
+{"request": "Show the history of memory usage today", "area": "power", "expected_kind": "action", "expected_act": "System(MemoryHistory)"}
+{"request": "Find out why this Mac's performance has become sluggish", "area": "power", "expected_kind": "action", "expected_act": "System(Slow)"}
+{"request": "Show email messages from Priya", "area": "work", "expected_kind": "action", "expected_act": "Work(EmailsFrom(\"Priya\"))"}
+{"request": "Search my email for conference badge", "area": "work", "expected_kind": "action", "expected_act": "Work(SearchEmail(\"conference badge\"))"}
+{"request": "Draft an email to Priya about the workshop", "area": "work", "expected_kind": "action", "expected_act": "Work(Compose { to: Some(\"Priya\")"}
+{"request": "Make a phone call to Priya", "area": "work", "expected_kind": "action", "expected_act": "Work(Call { who: \"Priya\", video: false })"}
+{"request": "Start a FaceTime video call with Priya", "area": "work", "expected_kind": "action", "expected_act": "Work(Call { who: \"Priya\", video: true })"}
+{"request": "Text Priya The workshop starts at six", "area": "work", "expected_kind": "action", "expected_act": "Work(Text { who: \"Priya\", message: Some(\"The workshop starts at six\") })"}
+{"request": "Tell me when my next meeting begins", "area": "work", "expected_kind": "action", "expected_act": "Work(NextMeeting)"}
+{"request": "Summarize my appointments for this week", "area": "work", "expected_kind": "action", "expected_act": "Work(Week)"}
+{"request": "Find a free slot in my calendar tomorrow", "area": "work", "expected_kind": "action", "expected_act": "Work(FreeTime(Tomorrow))"}
+{"request": "Remind me tomorrow to water the orchids", "area": "work", "expected_kind": "action", "expected_act": "Apps(AddReminder { text: \"water the orchids\""}
+{"request": "Search my notes for workshop ideas", "area": "work", "expected_kind": "action", "expected_act": "Apps(FindNote(\"workshop ideas\"))"}
+{"request": "Look up Priya in my address book", "area": "work", "expected_kind": "action", "expected_act": "Apps(FindContact(\"Priya\"))"}
+{"request": "Get directions to the library", "area": "work", "expected_kind": "action", "expected_act": "Work(Directions(\"the library\"))"}
+{"request": "Check the weather forecast where I am", "area": "work", "expected_kind": "action", "expected_act": "Work(Weather)"}
+{"request": "Give me my daily briefing with email, reminders and meetings", "area": "work", "expected_kind": "action", "expected_act": "Work(Workday)"}
+{"request": "Tell me what text is on my clipboard", "area": "media", "expected_kind": "action", "expected_act": "Media(ClipboardShow)"}
+{"request": "Empty the current clipboard contents", "area": "media", "expected_kind": "action", "expected_act": "Media(ClipboardClear)"}
+{"request": "Take a screenshot of the whole display", "area": "media", "expected_kind": "action", "expected_act": "Media(Screenshot)"}
+{"request": "Capture just the active window as an image", "area": "media", "expected_kind": "action", "expected_act": "Media(ScreenshotWindow)"}
+{"request": "Record the screen for 45 seconds", "area": "media", "expected_kind": "action", "expected_act": "Media(RecordScreen(45))"}
+{"request": "Record microphone audio for 90 seconds", "area": "media", "expected_kind": "action", "expected_act": "Media(RecordAudio(90))"}
+{"request": "Stop the recording that OSBox started", "area": "media", "expected_kind": "action", "expected_act": "Media(StopMedia)"}
+{"request": "Count the words in my clipboard text", "area": "media", "expected_kind": "action", "expected_act": "Media(WordCount(Clipboard))"}
+{"request": "Remove rich formatting from the clipboard text", "area": "media", "expected_kind": "action", "expected_act": "Media(PlainText)"}
+{"request": "Reduce the file size of the PDF selected in Finder", "area": "media", "expected_kind": "action", "expected_act": "Media(CompressPdf(Selected))"}
+{"request": "Extract the text from the PDF selected in Finder", "area": "media", "expected_kind": "action", "expected_act": "Media(PdfText(Selected))"}
+{"request": "Count the pages in the selected PDF", "area": "media", "expected_kind": "action", "expected_act": "Media(PageCount(Selected))"}
+{"request": "Convert the selected video file into MP4 format", "area": "media", "expected_kind": "action", "expected_act": "Media(ConvertVideo(Selected, \"mp4\"))"}
+{"request": "Save only the audio from the selected video", "area": "media", "expected_kind": "action", "expected_act": "Media(ExtractAudio(Selected))"}
+{"request": "Remove GPS location information from the selected photo", "area": "media", "expected_kind": "action", "expected_act": "Media(StripLocation(Selected))"}
+{"request": "Open the camera permission controls for Zoom", "area": "privacy", "expected_kind": "action", "expected_act": "Settings(PrivacyPage"}
+{"request": "Show which apps have permission to record the microphone", "area": "privacy", "expected_kind": "action", "expected_act": "Settings(PrivacyPage"}
+{"request": "Take me to Full Disk Access permissions", "area": "privacy", "expected_kind": "action", "expected_act": "Settings(PrivacyPage"}
+{"request": "Open Accessibility permissions for apps", "area": "privacy", "expected_kind": "action", "expected_act": "Settings(PrivacyPage"}
+{"request": "Reset Skype's camera permission", "area": "privacy", "expected_kind": "action", "expected_act": "Settings(PrivacyReset { perm: 1, app: Some(\"skype\") })"}
+{"request": "Change the notification settings for Slack", "area": "privacy", "expected_kind": "action", "expected_act": "Settings(Notifications(Some(\"slack\")))"}
+{"request": "Help me turn on Do Not Disturb", "area": "privacy", "expected_kind": "action", "expected_act": "Settings(Guide(Focus))"}
+{"request": "Enable VoiceOver screen reading", "area": "privacy", "expected_kind": "action", "expected_act": "Settings(Guide(VoiceOver))"}
+{"request": "Enable accessibility zoom for part of the display", "area": "privacy", "expected_kind": "action", "expected_act": "Settings(Guide(Zoom))"}
+{"request": "Make the mouse pointer easier to see by enlarging it", "area": "privacy", "expected_kind": "action", "expected_act": "Settings(Guide(PointerSize))"}
+{"request": "Require a password as soon as the screen locks", "area": "privacy", "expected_kind": "action", "expected_act": "Settings(Guide(LockPassword))"}
+{"request": "Open the text replacement settings", "area": "privacy", "expected_kind": "action", "expected_act": "Settings(Guide(TextReplacements))"}
+{"request": "Remap Caps Lock so it acts as Escape", "area": "privacy", "expected_kind": "action", "expected_act": "Settings(CapsLock(Escape))"}
+{"request": "Use F1 through F12 as standard function keys", "area": "privacy", "expected_kind": "action", "expected_act": "Settings(FnKeys(On))"}
+{"request": "Enable dictation so I can speak instead of typing", "area": "privacy", "expected_kind": "action", "expected_act": "Settings(Guide(Dictation))"}
+{"request": "List the storage drives attached to the Mac", "area": "devices", "expected_kind": "action", "expected_act": "Devices(ListDrives)"}
+{"request": "Safely eject every external drive", "area": "devices", "expected_kind": "action", "expected_act": "Devices(Eject(Some(\"*\")))"}
+{"request": "Explain why the external drive will not eject", "area": "devices", "expected_kind": "action", "expected_act": "Devices(WhyCantEject"}
+{"request": "Investigate why my external drive is read only", "area": "devices", "expected_kind": "action", "expected_act": "Devices(WhyReadOnly"}
+{"request": "Which disk format can both Windows and macOS write to?", "area": "devices", "expected_kind": "action", "expected_act": "Devices(FormatAdvice)"}
+{"request": "Check my external drive for filesystem errors", "area": "devices", "expected_kind": "action", "expected_act": "Devices(CheckDrive"}
+{"request": "Check the health of the built-in SSD", "area": "devices", "expected_kind": "action", "expected_act": "Devices(MacDiskHealth)"}
+{"request": "List the printers configured on this Mac", "area": "devices", "expected_kind": "action", "expected_act": "Devices(ListPrinters)"}
+{"request": "Cancel everything waiting in the printer queue", "area": "devices", "expected_kind": "action", "expected_act": "Devices(ClearPrintJobs)"}
+{"request": "Set Brother as my default printer", "area": "devices", "expected_kind": "action", "expected_act": "Devices(DefaultPrinter(\"Brother\"))"}
+{"request": "Print workshop.pdf in two copies", "area": "devices", "expected_kind": "action", "expected_act": "Devices(PrintFile { file: Some(\"workshop.pdf\"), copies: 2"}
+{"request": "Tell me when Time Machine last completed a backup", "area": "devices", "expected_kind": "action", "expected_act": "Devices(BackupStatus)"}
+{"request": "Begin a Time Machine backup right away", "area": "devices", "expected_kind": "action", "expected_act": "Devices(BackupNow)"}
+{"request": "Review this Mac's security protections", "area": "devices", "expected_kind": "action", "expected_act": "Devices(SecurityCheck)"}
+{"request": "A browser popup says this Mac has a virus and I must phone support", "area": "devices", "expected_kind": "action", "expected_act": "Devices(ScamEscape)"}
+{"request": "Inspect the Git working tree for uncommitted changes", "area": "dev", "expected_kind": "action", "expected_act": "Git(Status)"}
+{"request": "Show this repository's Git branches", "area": "dev", "expected_kind": "action", "expected_act": "Git(Branches)"}
+{"request": "List the Git remote URLs for this repository", "area": "dev", "expected_kind": "action", "expected_act": "Git(Remotes)"}
+{"request": "Show the author identity configured for Git commits", "area": "dev", "expected_kind": "action", "expected_act": "Git(Identity)"}
+{"request": "Show the diff of my uncommitted Git edits", "area": "dev", "expected_kind": "action", "expected_act": "Git(Diff"}
+{"request": "Display recent commits in this repository", "area": "dev", "expected_kind": "action", "expected_act": "Git(Log"}
+{"request": "Apply the latest Git stash and remove it from the stash list", "area": "dev", "expected_kind": "action", "expected_act": "DevTools(Git(StashPop))"}
+{"request": "Show the saved Git stashes", "area": "dev", "expected_kind": "action", "expected_act": "DevTools(Git(StashList))"}
+{"request": "Find the files with unresolved Git merge conflicts", "area": "dev", "expected_kind": "action", "expected_act": "Git(Conflicts)"}
+{"request": "Install Apple's command line developer tools", "area": "dev", "expected_kind": "action", "expected_act": "DevTools(InstallDevTools)"}
+{"request": "Execute this project's test suite", "area": "dev", "expected_kind": "action", "expected_act": "Project(Test)"}
+{"request": "Build the project in the current working directory", "area": "dev", "expected_kind": "action", "expected_act": "Project(Build)"}
+{"request": "Open localhost port 4317 in my browser", "area": "dev", "expected_kind": "action", "expected_act": "DevTools(OpenLocal(Some(4317)))"}
+{"request": "Delete the Xcode DerivedData cache", "area": "dev", "expected_kind": "action", "expected_act": "DevTools(DevClean(DerivedData))|Storage(CleanXcode)"}
+{"request": "ModuleNotFoundError: No module named 'workshop_tools'", "area": "dev", "expected_kind": "action", "expected_act": "Shell(ExplainError("}
+{"request": "pwd -P", "area": "shell", "expected_kind": "action", "expected_act": "Shell(Run("}
+{"request": "printf '%s\\n' workshop", "area": "shell", "expected_kind": "action", "expected_act": "Shell(Run("}
+{"request": "/usr/bin/wc -l rehearsal.txt", "area": "shell", "expected_kind": "action", "expected_act": "Shell(Run("}
+{"request": "Explain the command du -sh Documents", "area": "shell", "expected_kind": "action", "expected_act": "Shell(Explain("}
+{"request": "What does chmod u+x rehearsal.sh do?", "area": "shell", "expected_kind": "action", "expected_act": "Shell(Explain("}
+{"request": "Is running rm -rf ~/Documents dangerous?", "area": "shell", "expected_kind": "action", "expected_act": "Shell(Safety("}
+{"request": "Show the directories in my executable search path", "area": "shell", "expected_kind": "action", "expected_act": "Shell(ShowPath)"}
+{"request": "zsh: permission denied: ./rehearsal.sh", "area": "shell", "expected_kind": "action", "expected_act": "Shell(ExplainError("}
+{"request": "Error: EADDRINUSE: address already in use :::4317", "area": "shell", "expected_kind": "action", "expected_act": "Shell(ExplainError("}
+{"request": "fatal: not a git repository (or any parent up to mount point /)", "area": "shell", "expected_kind": "action", "expected_act": "Shell(ExplainError("}
+{"request": "git diff --stat", "area": "shell", "expected_kind": "action", "expected_act": "Shell(Run("}
+{"request": "python3 --version", "area": "shell", "expected_kind": "action", "expected_act": "Shell(Run("}
+{"request": "/usr/bin/uname -m", "area": "shell", "expected_kind": "action", "expected_act": "Shell(Run("}
+{"request": "/usr/bin/sw_vers -productVersion", "area": "shell", "expected_kind": "action", "expected_act": "Shell(Run("}
+{"request": "/bin/ls -la /tmp", "area": "shell", "expected_kind": "action", "expected_act": "Shell(Run("}
+{"request": "Explain how AirDrop transfers files between nearby Macs", "area": "guidance", "expected_kind": "guide", "expected_act": "guide:AirDrop"}
+{"request": "How can I recover a deleted document from a Time Machine backup?", "area": "guidance", "expected_kind": "guide", "expected_act": "guide:Time Machine|backup"}
+{"request": "Explain how to enter macOS Recovery on an Apple silicon computer", "area": "guidance", "expected_kind": "guide", "expected_act": "guide:Recovery|reinstall"}
+{"request": "Explain the process for pairing Bluetooth headphones", "area": "guidance", "expected_kind": "guide", "expected_act": "guide:Bluetooth|AirPods"}
+{"request": "How can I share my screen during a video meeting?", "area": "guidance", "expected_kind": "guide", "expected_act": "guide:screen|record"}
+{"request": "Explain how I can cut the ending off a video clip", "area": "guidance", "expected_kind": "guide", "expected_act": "guide:video|trim"}
+{"request": "How can I turn a short video into an animated GIF?", "area": "guidance", "expected_kind": "guide", "expected_act": "guide:gif|GIF"}
+{"request": "Explain the keyboard shortcut for inserting emoji", "area": "guidance", "expected_kind": "guide", "expected_act": "guide:keyboard|shortcut|emoji"}
+{"request": "How can I change my Mac login password?", "area": "guidance", "expected_kind": "guide", "expected_act": "guide:password|Password"}
+{"request": "Explain how to add another user account to this Mac", "area": "guidance", "expected_kind": "guide", "expected_act": "guide:account|user|guest"}
+{"request": "Where can I choose a different desktop wallpaper?", "area": "guidance", "expected_kind": "guide", "expected_act": "guide:wallpaper|Wallpaper"}
+{"request": "Explain how to add a network printer", "area": "guidance", "expected_kind": "guide", "expected_act": "guide:printer|print"}
+{"request": "How can I see what is filling up my internal storage?", "area": "guidance", "expected_kind": "guide", "expected_act": "guide:storage|space|disk"}
+{"request": "Explain how to erase browsing history in Safari", "area": "guidance", "expected_kind": "guide", "expected_act": "guide:Safari|browser|history"}
+{"request": "How does FileVault protect the files on a Mac?", "area": "guidance", "expected_kind": "guide", "expected_act": "guide:FileVault|encrypt"}
+{"request": "Good afternoon, OSBox", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "Thank you, that solved the problem", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "That's exactly what I needed, cheers", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "Great, it is working again", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "Never mind, I changed my mind", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "Cancel that request, please", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "What kinds of things can you help with?", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "Tell me a little about OSBox", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "Do you need an internet connection to work?", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "Do my requests leave this computer?", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "Can you explain your privacy policy?", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "Who built this assistant?", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "What should I call you?", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "See you later, OSBox", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "No thanks, leave things as they are", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "Don't shut the computer down", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "Please do not delete any of my files", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "I don't want you to send that message", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "Don't run any commands yet", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}
+{"request": "Please leave my volume unchanged", "area": "chat", "expected_kind": "reply", "expected_act": "REPLY"}

@@ -1,0 +1,1089 @@
+{"request": "my terminal is stuck", "phrase": "my terminal is stuck"}
+{"request": "terminal frozen", "phrase": "my terminal is stuck"}
+{"request": "terminal wont stop", "phrase": "my terminal is stuck"}
+{"request": "I cant get out of vim after git commit", "phrase": "my terminal is stuck"}
+{"request": "help im stuck in vim", "phrase": "my terminal is stuck"}
+{"request": "my dev server keeps running and I cant type anything", "phrase": "my terminal is stuck"}
+{"request": "terminal isn't responding", "phrase": "my terminal is stuck"}
+{"request": "how do I stop my server", "phrase": "my terminal is stuck"}
+{"request": "the terminal shows quote> and nothing works", "phrase": "my terminal is stuck"}
+{"request": "stuck in less, how do I exit", "phrase": "my terminal is stuck"}
+{"request": "ctrl c does nothing, something is hanging in terminal", "phrase": "my terminal is stuck"}
+{"request": "stop program 1234", "phrase": "stop program 1234"}
+{"request": "kill process 4521", "phrase": "stop program 4521"}
+{"request": "end task 901", "phrase": "stop program 901"}
+{"request": "please quit pid 777", "phrase": "stop program 777"}
+{"request": "stop the program with number 3321", "phrase": "stop program 3321"}
+{"request": "kill program 58211", "phrase": "stop program 58211"}
+{"request": "can you end process 1500", "phrase": "stop program 1500"}
+{"request": "terminate process 6120", "phrase": "stop program 6120"}
+{"request": "fix my zshrc", "phrase": "fix my zshrc"}
+{"request": "terminal shows errors when it opens", "phrase": "fix my zshrc"}
+{"request": "every time I open terminal I get an error", "phrase": "fix my zshrc"}
+{"request": "my zshrc is broken", "phrase": "fix my zshrc"}
+{"request": "terminal prints red text on startup", "phrase": "fix my zshrc"}
+{"request": "repair my shell profile", "phrase": "fix my zshrc"}
+{"request": "fix my zprofile", "phrase": "fix my zshrc"}
+{"request": "zshrc errors keep appearing", "phrase": "fix my zshrc"}
+{"request": "terminal settings are broken", "phrase": "fix my zshrc"}
+{"request": "how do I fix the error when terminal opens", "phrase": "fix my zshrc"}
+{"request": "undo what I changed in zshrc", "phrase": "undo what I changed in zshrc"}
+{"request": "undo the zshrc change", "phrase": "undo what I changed in zshrc"}
+{"request": "put my zshrc back", "phrase": "undo what I changed in zshrc"}
+{"request": "restore my shell profile", "phrase": "undo what I changed in zshrc"}
+{"request": "revert my zprofile edit", "phrase": "undo what I changed in zprofile"}
+{"request": "go back to my old zshrc", "phrase": "undo what I changed in zshrc"}
+{"request": "undo my shell profile changes", "phrase": "undo my shell profile"}
+{"request": "save my api key: OPENAI_API_KEY=sk-123", "phrase": "save my api key: OPENAI_API_KEY=sk-123"}
+{"request": "store my openai key OPENAI_API_KEY=sk-abc as an environment variable", "phrase": "save my api key: OPENAI_API_KEY=sk-abc"}
+{"request": "add my github token GITHUB_TOKEN=ghp_xyz", "phrase": "save my api key: GITHUB_TOKEN=ghp_xyz"}
+{"request": "set environment variable DEBUG=true", "phrase": "save my environment variable: DEBUG=true"}
+{"request": "keep my anthropic api key ANTHROPIC_API_KEY=sk-ant-99", "phrase": "save my api key: ANTHROPIC_API_KEY=sk-ant-99"}
+{"request": "I need to save an api key for terminal", "phrase": "save my api key"}
+{"request": "export a secret key for my scripts", "phrase": "save my secret key"}
+{"request": "put my stripe key in my environment STRIPE_KEY=sk_test_1", "phrase": "save my api key: STRIPE_KEY=sk_test_1"}
+{"request": "list environment variables", "phrase": "list environment variables"}
+{"request": "show my environment variables", "phrase": "list environment variables"}
+{"request": "what variables are set", "phrase": "list environment variables"}
+{"request": "what env vars do I have", "phrase": "list environment variables"}
+{"request": "show env", "phrase": "list environment variables"}
+{"request": "which variables are set in my terminal", "phrase": "list environment variables"}
+{"request": "make deploy.sh runnable", "phrase": "make deploy.sh runnable"}
+{"request": "chmod +x run.sh", "phrase": "make run.sh runnable"}
+{"request": "my script won't run", "phrase": "make my script runnable"}
+{"request": "permission denied when I run ./build.sh", "phrase": "make build.sh runnable"}
+{"request": "make backup.sh executable", "phrase": "make backup.sh runnable"}
+{"request": "cant run my script setup.sh", "phrase": "make setup.sh runnable"}
+{"request": "make it executable", "phrase": "make it runnable"}
+{"request": "how do I make start.sh executable", "phrase": "make start.sh runnable"}
+{"request": "fix npm global permission", "phrase": "fix npm global permission"}
+{"request": "npm install -g gives EACCES", "phrase": "fix npm global permission"}
+{"request": "npm permission denied when installing globally", "phrase": "fix npm global permission"}
+{"request": "npm says eacces permission denied", "phrase": "fix npm global permission"}
+{"request": "global npm install fails", "phrase": "fix npm global permission"}
+{"request": "npm global packages wont install, permission error", "phrase": "fix npm global permission"}
+{"request": "I get an error when npm installs things globally", "phrase": "fix npm global permission"}
+{"request": "do I need sudo for npm install -g?", "phrase": "fix npm global permission"}
+{"request": "allow this tool: ~/Downloads/tool", "phrase": "allow this tool: ~/Downloads/tool"}
+{"request": "mac says the tool cannot be verified", "phrase": "allow this tool"}
+{"request": "macos blocked my program", "phrase": "allow this program"}
+{"request": "\"mytool\" is damaged and can't be opened", "phrase": "allow this tool: mytool"}
+{"request": "unidentified developer error for a command line tool", "phrase": "allow this tool"}
+{"request": "mac won't let me open ~/Downloads/ffmpeg", "phrase": "allow this tool: ~/Downloads/ffmpeg"}
+{"request": "gatekeeper blocked my binary", "phrase": "allow this tool"}
+{"request": "allow this program: ~/bin/mytool", "phrase": "allow this tool: ~/bin/mytool"}
+{"request": "what's running from terminal", "phrase": "what's running from terminal"}
+{"request": "what did I start in terminal", "phrase": "what's running from terminal"}
+{"request": "background programs", "phrase": "what's running from terminal"}
+{"request": "which launch agents are there", "phrase": "what are my launch agents"}
+{"request": "what programs from terminal are still running", "phrase": "what's running from terminal"}
+{"request": "list my background processes", "phrase": "background processes"}
+{"request": "something I started in terminal is still going", "phrase": "what's running from terminal"}
+{"request": "turn this into a script: npm install && npm run dev", "phrase": "turn this into a script: npm install && npm run dev"}
+{"request": "save these commands as a script: brew update && brew upgrade", "phrase": "turn this into a script: brew update && brew upgrade"}
+{"request": "make a script called deploy: git pull && npm run build", "phrase": "make a script called deploy: git pull && npm run build"}
+{"request": "I want to rerun this later, save this command: docker compose up", "phrase": "save this command: docker compose up"}
+{"request": "make this a script: cd ~/app && python3 main.py", "phrase": "turn this into a script: cd ~/app && python3 main.py"}
+{"request": "save as a script: rm -rf build && make", "phrase": "turn this into a script: rm -rf build && make"}
+{"request": "script I can rerun: npm test", "phrase": "turn this into a script: npm test"}
+{"request": "search my command history for docker", "phrase": "search my command history for docker"}
+{"request": "what was that command I ran with ffmpeg", "phrase": "search my command history for ffmpeg"}
+{"request": "find the docker command I typed", "phrase": "search my command history for docker"}
+{"request": "what commands did I run yesterday", "phrase": "search my command history yesterday"}
+{"request": "search history for kubectl", "phrase": "search my command history for kubectl"}
+{"request": "shell history for pip", "phrase": "search my command history for pip"}
+{"request": "what was that command with rsync", "phrase": "search my command history for rsync"}
+{"request": "look in my terminal history for curl", "phrase": "search my terminal history for curl"}
+{"request": "use bash as my shell", "phrase": "use bash as my shell"}
+{"request": "change my default shell to zsh", "phrase": "use bash as my shell"}
+{"request": "switch to fish", "phrase": "use fish as my shell"}
+{"request": "make zsh my login shell", "phrase": "use bash as my shell"}
+{"request": "I want bash instead of zsh", "phrase": "use bash as my shell"}
+{"request": "chsh to zsh", "phrase": "use zsh as my shell"}
+{"request": "is my mac ready for coding", "phrase": "is my mac ready for coding"}
+{"request": "can I code on this mac", "phrase": "is my mac ready for coding"}
+{"request": "check my dev setup", "phrase": "is my mac ready for coding"}
+{"request": "do I have everything I need for programming", "phrase": "is my mac ready for coding"}
+{"request": "am I set up for development", "phrase": "check my dev setup"}
+{"request": "new mac, what do I need for coding", "phrase": "is my mac ready for coding"}
+{"request": "check my coding setup", "phrase": "is my mac ready for coding"}
+{"request": "is this mac ready to code", "phrase": "is my mac ready for coding"}
+{"request": "install developer tools", "phrase": "install developer tools"}
+{"request": "xcode-select --install", "phrase": "install developer tools"}
+{"request": "install command line tools", "phrase": "install developer tools"}
+{"request": "xcrun: error: invalid active developer path", "phrase": "install developer tools"}
+{"request": "I need git and compilers", "phrase": "install developer tools"}
+{"request": "install xcode command line tools", "phrase": "install developer tools"}
+{"request": "git says I need apple developer tools", "phrase": "install developer tools"}
+{"request": "get developer tools", "phrase": "install developer tools"}
+{"request": "install homebrew", "phrase": "install homebrew"}
+{"request": "I need brew", "phrase": "install brew"}
+{"request": "how do I get homebrew", "phrase": "install homebrew"}
+{"request": "set up homebrew", "phrase": "install homebrew"}
+{"request": "get me brew", "phrase": "install brew"}
+{"request": "install node", "phrase": "install node"}
+{"request": "I need node.js", "phrase": "install node.js"}
+{"request": "get nodejs please", "phrase": "install nodejs"}
+{"request": "how do I install node", "phrase": "install node"}
+{"request": "set up node for me", "phrase": "install node"}
+{"request": "install python", "phrase": "install python"}
+{"request": "get python3", "phrase": "install python3"}
+{"request": "I need python for school", "phrase": "install python"}
+{"request": "install python on my mac", "phrase": "install python"}
+{"request": "set up github access", "phrase": "set up github access"}
+{"request": "create an ssh key", "phrase": "set up github access"}
+{"request": "generate an ssh key for github", "phrase": "set up github access"}
+{"request": "show my ssh key", "phrase": "set up github access"}
+{"request": "copy my ssh key", "phrase": "set up github access"}
+{"request": "show my public key", "phrase": "set up github access"}
+{"request": "how do I connect my mac to github", "phrase": "set up github access"}
+{"request": "make an ssh key", "phrase": "set up github access"}
+{"request": "test github access", "phrase": "test github access"}
+{"request": "does my ssh key work", "phrase": "test github access"}
+{"request": "is my ssh key working", "phrase": "test github access"}
+{"request": "can I connect to github", "phrase": "test github access"}
+{"request": "check github access", "phrase": "test github access"}
+{"request": "test my github connection", "phrase": "test github access"}
+{"request": "does github know my key", "phrase": "test github access"}
+{"request": "what's using space from coding", "phrase": "what's using space from coding"}
+{"request": "xcode is taking so much space", "phrase": "xcode is taking space"}
+{"request": "node_modules taking too much space", "phrase": "node_modules taking space"}
+{"request": "how much space do developer files use", "phrase": "developer space"}
+{"request": "my disk is full of dev junk", "phrase": "dev junk"}
+{"request": "programming stuff is eating my storage", "phrase": "what's using space from coding"}
+{"request": "how big are my simulators", "phrase": "what's using space from coding"}
+{"request": "docker is using lots of space", "phrase": "what's using space from coding docker"}
+{"request": "delete derived data", "phrase": "delete derived data"}
+{"request": "clear xcode build cache", "phrase": "clear xcode build cache"}
+{"request": "xcode keeps old builds, clean it", "phrase": "clean xcode cache"}
+{"request": "free up xcode derived data", "phrase": "delete derived data"}
+{"request": "xcode behaves weird, wipe derived data", "phrase": "delete derived data"}
+{"request": "remove DerivedData", "phrase": "delete derived data"}
+{"request": "delete device support", "phrase": "delete device support"}
+{"request": "clean xcode device support files", "phrase": "delete device support"}
+{"request": "clear old ios device support", "phrase": "delete device support"}
+{"request": "remove DeviceSupport junk", "phrase": "delete device support"}
+{"request": "delete simulators", "phrase": "delete simulators"}
+{"request": "remove old ios simulators", "phrase": "delete simulators"}
+{"request": "clean up xcode simulators", "phrase": "delete simulators"}
+{"request": "clear simctl simulators", "phrase": "delete simulators"}
+{"request": "free space from simulators", "phrase": "delete simulators"}
+{"request": "clear npm cache", "phrase": "clear npm cache"}
+{"request": "delete the npm cache", "phrase": "clear npm cache"}
+{"request": "npm cache is huge, clean it", "phrase": "clean npm cache"}
+{"request": "free up npm caches", "phrase": "clear npm cache"}
+{"request": "wipe npm cache", "phrase": "clear npm cache"}
+{"request": "clear yarn cache", "phrase": "clear yarn cache"}
+{"request": "delete yarn cache", "phrase": "clear yarn cache"}
+{"request": "yarn eats my disk, clean it", "phrase": "clean yarn cache"}
+{"request": "clear pip cache", "phrase": "clear pip cache"}
+{"request": "delete the pip cache", "phrase": "clear pip cache"}
+{"request": "empty python cache", "phrase": "clear python cache"}
+{"request": "pip cache is big, clean it", "phrase": "clean pip cache"}
+{"request": "clear homebrew cache", "phrase": "clear homebrew cache"}
+{"request": "run brew cleanup", "phrase": "clean brew cache"}
+{"request": "delete homebrew downloads", "phrase": "clear homebrew cache"}
+{"request": "free up homebrew cache", "phrase": "clear homebrew cache"}
+{"request": "clear gradle cache", "phrase": "clear gradle cache"}
+{"request": "delete gradle caches", "phrase": "clear gradle cache"}
+{"request": "android gradle is huge, clean it", "phrase": "clean gradle cache"}
+{"request": "clear cocoapods cache", "phrase": "clear cocoapods cache"}
+{"request": "delete pods cache", "phrase": "clear cocoapods cache"}
+{"request": "clean cocoapods cache", "phrase": "clear cocoapods cache"}
+{"request": "delete node_modules", "phrase": "delete node_modules"}
+{"request": "delete node_modules in shop", "phrase": "delete node_modules in shop"}
+{"request": "remove node modules from shop", "phrase": "delete node modules in shop"}
+{"request": "clean node_modules in my project called blog", "phrase": "delete node_modules in blog"}
+{"request": "wipe node_modules", "phrase": "delete node_modules"}
+{"request": "clear node_modules in the project folder", "phrase": "delete node_modules"}
+{"request": "where is my project called shop", "phrase": "where is my project called shop"}
+{"request": "I lost my project called blog", "phrase": "where is my project called blog"}
+{"request": "find my project called api", "phrase": "where is my project called api"}
+{"request": "where's my project portfolio", "phrase": "where is my project called portfolio"}
+{"request": "locate my project named todo", "phrase": "where is my project called todo"}
+{"request": "cant find my project called website", "phrase": "where is my project called website"}
+{"request": "list my projects", "phrase": "list my projects"}
+{"request": "show my projects", "phrase": "list my projects"}
+{"request": "where are my projects", "phrase": "list my projects"}
+{"request": "all my projects", "phrase": "list my projects"}
+{"request": "what projects do I have", "phrase": "list my projects"}
+{"request": "create a project called MyApp", "phrase": "create a project called MyApp"}
+{"request": "make a new project folder named todo-app", "phrase": "create a project called todo-app"}
+{"request": "start a new project called Portfolio", "phrase": "create a project called Portfolio"}
+{"request": "set up a new project called shop", "phrase": "create a project called shop"}
+{"request": "new project called blog", "phrase": "create a project called blog"}
+{"request": "I want to start coding something, make a project called game", "phrase": "create a project called game"}
+{"request": "what's on port 3000", "phrase": "what's on port 3000"}
+{"request": "who is using port 8080", "phrase": "what's on port 8080"}
+{"request": "address already in use port 5173", "phrase": "what's on port 5173"}
+{"request": "port 3000 is in use", "phrase": "what's on port 3000"}
+{"request": "what program has port 4000", "phrase": "what's on port 4000"}
+{"request": "what's using port 5000", "phrase": "what's on port 5000"}
+{"request": "EADDRINUSE port 8000", "phrase": "what's on port 8000"}
+{"request": "which port is my app on", "phrase": "which port"}
+{"request": "free port 3000", "phrase": "free port 3000"}
+{"request": "kill whatever is on port 8080", "phrase": "free port 8080"}
+{"request": "release port 5000", "phrase": "free port 5000"}
+{"request": "stop the thing using port 3000", "phrase": "free port 3000"}
+{"request": "port 3001 is blocked, clear it", "phrase": "free port 3001"}
+{"request": "close port 4200", "phrase": "free port 4200"}
+{"request": "my server wont start, port 8000 is taken, free it", "phrase": "free port 8000"}
+{"request": "open my app in the browser", "phrase": "open my app in the browser"}
+{"request": "open localhost:3000", "phrase": "open localhost 3000"}
+{"request": "show me my website locally", "phrase": "open my website locally"}
+{"request": "view my dev server", "phrase": "open my dev server"}
+{"request": "open my local app", "phrase": "open my app in the browser"}
+{"request": "see my app in the browser", "phrase": "open my app in the browser"}
+{"request": "open port 3000 in the browser", "phrase": "open port 3000 in browser"}
+{"request": "test my app on my iphone", "phrase": "test my app on my iphone"}
+{"request": "open my site on my ipad", "phrase": "test my site on my ipad"}
+{"request": "check my local app on my android phone", "phrase": "test my local app on my android phone"}
+{"request": "how do I see my dev server on my phone", "phrase": "test my dev server on my phone"}
+{"request": "try my website on my iphone", "phrase": "test my website on my iphone"}
+{"request": "test my app on my phone port 3000", "phrase": "test my app on my phone port 3000"}
+{"request": "can other devices reach port 3000", "phrase": "can other devices reach port 3000"}
+{"request": "is my server reachable from other devices", "phrase": "is my server reachable from other devices"}
+{"request": "can my phone reach my app", "phrase": "can my phone reach my app"}
+{"request": "can my coworker reach my app on port 8080", "phrase": "can other devices reach port 8080"}
+{"request": "is my app reachable on my network", "phrase": "is my server reachable from other devices"}
+{"request": "can other computers on the wifi see my server", "phrase": "can other devices reach my server"}
+{"request": "call this api: https://api.example.com/users", "phrase": "call this api: https://api.example.com/users"}
+{"request": "test the endpoint https://api.example.com/health", "phrase": "call this api: https://api.example.com/health"}
+{"request": "ping this url https://example.com/status", "phrase": "call this api: https://example.com/status"}
+{"request": "hit https://httpbin.org/get and show me the answer", "phrase": "call this api: https://httpbin.org/get"}
+{"request": "curl https://api.github.com", "phrase": "call this api: https://api.github.com"}
+{"request": "send a request to https://myapp.test/login", "phrase": "call this api: https://myapp.test/login"}
+{"request": "does this endpoint respond https://api.example.com/v1/items", "phrase": "call this api: https://api.example.com/v1/items"}
+{"request": "is example.com's ssl valid", "phrase": "is example.com's ssl valid"}
+{"request": "check the ssl certificate of mysite.com", "phrase": "is mysite.com's ssl valid"}
+{"request": "when does the https cert for foo.org expire", "phrase": "is foo.org's ssl valid"}
+{"request": "is the certificate on shop.example.com expired", "phrase": "is shop.example.com's ssl valid"}
+{"request": "my site shows not secure, check ssl for mysite.com", "phrase": "is mysite.com's ssl valid"}
+{"request": "is the tls cert for api.test.com working", "phrase": "is api.test.com's ssl valid"}
+{"request": "show what you did today", "phrase": "show what you did today"}
+{"request": "what did osbox change today", "phrase": "show what you did today"}
+{"request": "what have you changed today", "phrase": "show what you did today"}
+{"request": "list your changes today", "phrase": "show what you did today"}
+{"request": "show me what you did today", "phrase": "show what you did today"}
+{"request": "do that again", "phrase": "do that again"}
+{"request": "do it again", "phrase": "do that again"}
+{"request": "repeat that", "phrase": "do that again"}
+{"request": "one more time", "phrase": "do that again"}
+{"request": "same again", "phrase": "do that again"}
+{"request": "repeat the last thing", "phrase": "do that again"}
+{"request": "why can't you turn on filevault", "phrase": "why can't you turn on filevault"}
+{"request": "why wont you enable lockdown mode", "phrase": "why can't you enable lockdown mode"}
+{"request": "why cant you change my password", "phrase": "why can't you change my password"}
+{"request": "why can't osbox reset my mac", "phrase": "why can't you reset my mac"}
+{"request": "why couldn't you install xcode from the app store", "phrase": "why can't you install xcode from the app store"}
+{"request": "why are you unable to turn on siri", "phrase": "why can't you turn on siri"}
+{"request": "why doesn't osbox turn off sip", "phrase": "why can't you turn off sip"}
+{"request": "put my network settings back", "phrase": "put my network settings back"}
+{"request": "restore my dns settings", "phrase": "put my network settings back"}
+{"request": "bring back my proxy settings", "phrase": "put my network settings back"}
+{"request": "put my wifi settings back", "phrase": "put my network settings back"}
+{"request": "change back my dock settings", "phrase": "put my network settings back"}
+{"request": "restore my vpn settings", "phrase": "put my network settings back"}
+{"request": "put my finder settings back", "phrase": "put my network settings back"}
+{"request": "new projects should use main", "phrase": "new projects should use main"}
+{"request": "make main the default branch for new repos", "phrase": "new projects should use main"}
+{"request": "I want new repos to start on main", "phrase": "new projects should use main"}
+{"request": "git init creates master, I want main", "phrase": "new projects should use main"}
+{"request": "change the default branch name to trunk", "phrase": "new projects should use trunk"}
+{"request": "start new projects on develop", "phrase": "new projects should use develop"}
+{"request": "set init.defaultbranch to main", "phrase": "new projects should use main"}
+{"request": "stop making master branches", "phrase": "new projects should use main"}
+{"request": "don't open vim for commit messages", "phrase": "don't open vim for commit messages"}
+{"request": "git keeps opening vim, I want nano", "phrase": "don't open vim for commit messages"}
+{"request": "use vs code for commit messages", "phrase": "don't open vim for commit messages"}
+{"request": "I'm stuck in vim every time I commit", "phrase": "don't open vim for commit messages"}
+{"request": "use textedit for commit messages", "phrase": "don't open vim for commit messages"}
+{"request": "change the git editor to nano", "phrase": "use nano for commit messages"}
+{"request": "commit message editor is confusing, change it", "phrase": "don't open vim for commit messages"}
+{"request": "git opens a weird black editor when I commit", "phrase": "don't open vim for commit messages"}
+{"request": "stop asking for my github password", "phrase": "stop asking for my github password"}
+{"request": "git keeps asking for my password", "phrase": "stop asking for my github password"}
+{"request": "remember my github login", "phrase": "stop asking for my github password"}
+{"request": "save my github password in keychain", "phrase": "save my github login"}
+{"request": "git asks for my login every time I push", "phrase": "stop asking for my github password"}
+{"request": "use the keychain for git", "phrase": "keychain for git"}
+{"request": "set up credential helper", "phrase": "stop asking for my github password"}
+{"request": "stop committing DS_Store", "phrase": "stop committing DS_Store"}
+{"request": "ignore .DS_Store files everywhere", "phrase": "ignore ds_store everywhere"}
+{"request": "ignore mac junk files in git", "phrase": "stop committing DS_Store"}
+{"request": "make a global gitignore", "phrase": "stop committing DS_Store"}
+{"request": "those .DS_Store files keep showing up in git", "phrase": "stop committing DS_Store"}
+{"request": "gitignore everywhere for mac junk", "phrase": "stop committing DS_Store"}
+{"request": "pull should rebase", "phrase": "pull should rebase"}
+{"request": "always rebase when I pull", "phrase": "pull should rebase"}
+{"request": "set pull to rebase by default", "phrase": "pull should rebase"}
+{"request": "I prefer rebase for git pull", "phrase": "pull should rebase"}
+{"request": "git pull should default to rebase", "phrase": "pull should rebase"}
+{"request": "pull should merge", "phrase": "pull should merge"}
+{"request": "always merge when I pull", "phrase": "pull should merge"}
+{"request": "set pull to merge by default", "phrase": "pull should merge"}
+{"request": "git pull should use merge not rebase", "phrase": "pull should merge"}
+{"request": "make the default pull behavior merge", "phrase": "pull should merge"}
+{"request": "fix line ending warnings", "phrase": "fix line ending warnings"}
+{"request": "warning: LF will be replaced by CRLF", "phrase": "fix line ending warnings"}
+{"request": "git says line endings are wrong", "phrase": "fix line ending warnings"}
+{"request": "crlf warnings everywhere in git", "phrase": "fix line ending warnings"}
+{"request": "fix my autocrlf setting", "phrase": "fix line ending warnings"}
+{"request": "how do I stop the line ending messages in git", "phrase": "fix line ending warnings"}
+{"request": "make git st mean status", "phrase": "make git st mean status"}
+{"request": "make git co mean checkout", "phrase": "make git co mean checkout"}
+{"request": "create a git alias", "phrase": "make git st mean status"}
+{"request": "git shortcut: make git last mean log -1", "phrase": "make git last mean log -1"}
+{"request": "make git ci mean commit", "phrase": "make git ci mean commit"}
+{"request": "I want a shortcut for git status", "phrase": "make git st mean status"}
+{"request": "sign my commits", "phrase": "sign my commits"}
+{"request": "I want verified commits on github", "phrase": "sign my commits"}
+{"request": "turn on commit signing", "phrase": "sign my commits"}
+{"request": "sign every commit", "phrase": "sign my commits"}
+{"request": "make my commits show as verified", "phrase": "sign my commits"}
+{"request": "set up signed commits", "phrase": "sign my commits"}
+{"request": "clone https://github.com/me/app", "phrase": "clone https://github.com/me/app"}
+{"request": "download this repo https://github.com/me/app", "phrase": "clone https://github.com/me/app"}
+{"request": "get a copy of https://github.com/me/app on my mac", "phrase": "clone https://github.com/me/app"}
+{"request": "clone https://github.com/me/app quickly", "phrase": "clone https://github.com/me/app quickly"}
+{"request": "clone https://github.com/me/app without history", "phrase": "clone https://github.com/me/app with no history"}
+{"request": "clone this project from github: https://github.com/team/site", "phrase": "clone https://github.com/team/site"}
+{"request": "download the repo https://gitlab.com/me/tool", "phrase": "clone https://gitlab.com/me/tool"}
+{"request": "clone https://github.com/me/big-repo shallow", "phrase": "clone https://github.com/me/big-repo quickly"}
+{"request": "copy this repo https://github.com/me/lib", "phrase": "clone https://github.com/me/lib"}
+{"request": "is this folder using git", "phrase": "is this folder using git"}
+{"request": "is this a git repo", "phrase": "is this folder using git"}
+{"request": "is this a git project", "phrase": "is this folder using git"}
+{"request": "does this folder use git", "phrase": "is this folder using git"}
+{"request": "is git set up here", "phrase": "is this folder using git"}
+{"request": "is this project using git", "phrase": "is this folder using git"}
+{"request": "is this tracked by git", "phrase": "is this folder using git"}
+{"request": "show commit abc1234", "phrase": "show commit abc1234"}
+{"request": "what changed in commit abc1234", "phrase": "show commit abc1234"}
+{"request": "what's in commit 9f3a2b1", "phrase": "show commit 9f3a2b1"}
+{"request": "look at commit def5678", "phrase": "show commit def5678"}
+{"request": "details of commit 1a2b3c4", "phrase": "show commit 1a2b3c4"}
+{"request": "git show abc1234", "phrase": "show commit abc1234"}
+{"request": "what was in commit 7e8f9a0", "phrase": "show commit 7e8f9a0"}
+{"request": "show me the last commit", "phrase": "show commit"}
+{"request": "history of app.js", "phrase": "history of app.js"}
+{"request": "who changed index.html", "phrase": "history of index.html"}
+{"request": "show me the history of README.md", "phrase": "history of README.md"}
+{"request": "git log for main.py", "phrase": "history of main.py"}
+{"request": "file history of style.css", "phrase": "history of style.css"}
+{"request": "commits that changed server.js", "phrase": "history of server.js"}
+{"request": "what happened to config.yaml over time", "phrase": "history of config.yaml"}
+{"request": "who wrote line 20 of app.js", "phrase": "who wrote line 20 of app.js"}
+{"request": "who changed line 5 of main.py", "phrase": "who wrote line 5 of main.py"}
+{"request": "git blame index.html", "phrase": "blame index.html"}
+{"request": "who added this line in utils.js", "phrase": "who wrote this line in utils.js"}
+{"request": "who wrote lines 10 to 20 of server.js", "phrase": "who wrote lines 10 20 of server.js"}
+{"request": "who messed up line 42 of app.js", "phrase": "who wrote line 42 of app.js"}
+{"request": "blame login.py", "phrase": "blame login.py"}
+{"request": "compare main and my branch", "phrase": "compare main and my branch"}
+{"request": "what's different between main and login", "phrase": "compare main and login"}
+{"request": "difference between my branch and main in git", "phrase": "compare main and my branch"}
+{"request": "how is my branch different from main", "phrase": "compare main and my branch"}
+{"request": "diff between main and develop", "phrase": "compare main and develop"}
+{"request": "compare develop and main", "phrase": "compare develop and main"}
+{"request": "compare my branch with main", "phrase": "compare main and my branch"}
+{"request": "am I up to date with github", "phrase": "am I up to date with github"}
+{"request": "anything new on github", "phrase": "am I up to date with github"}
+{"request": "am I behind github", "phrase": "am I up to date with github"}
+{"request": "check github for updates", "phrase": "am I up to date with github"}
+{"request": "am I ahead or behind", "phrase": "am I up to date with github"}
+{"request": "git fetch", "phrase": "am I up to date with github"}
+{"request": "check the remote", "phrase": "am I up to date with the remote"}
+{"request": "did anybody push something new to github", "phrase": "anything new on github"}
+{"request": "find where \"apiKey\" appears in the code", "phrase": "find where \"apiKey\" appears in the code"}
+{"request": "where is \"TODO\" used in my project", "phrase": "find where \"TODO\" appears in the code"}
+{"request": "search the code for \"login\"", "phrase": "search the code for \"login\""}
+{"request": "when was \"getUser\" added to the code", "phrase": "find where \"getUser\" appears in the code"}
+{"request": "git grep \"password\"", "phrase": "find where \"password\" appears in the code"}
+{"request": "search my code for \"console.log\"", "phrase": "find where \"console.log\" appears in the code"}
+{"request": "who added \"debug\" in this project", "phrase": "find where \"debug\" appears in the code"}
+{"request": "find where \"fetchData\" appears in the project history", "phrase": "find where \"fetchData\" appears in the code"}
+{"request": "why isn't app.log showing up", "phrase": "why isn't app.log showing up"}
+{"request": "why doesn't git see .env", "phrase": "why isn't .env showing up"}
+{"request": "is secrets.json ignored by git", "phrase": "why is secrets.json ignored"}
+{"request": "git can't see config.local.js", "phrase": "why isn't config.local.js showing up"}
+{"request": "check-ignore build.zip", "phrase": "why isn't build.zip showing up"}
+{"request": "my file notes.txt isn't showing in git", "phrase": "why isn't notes.txt showing up"}
+{"request": "show app.js as it was last week", "phrase": "show app.js as it was last week"}
+{"request": "how did index.html look yesterday", "phrase": "show index.html as it was yesterday"}
+{"request": "show me the old version of main.py", "phrase": "show main.py as it was last week"}
+{"request": "show style.css as it was 3 days ago", "phrase": "show style.css as it was 3 days ago"}
+{"request": "previous version of config.yaml", "phrase": "show config.yaml as it was last week"}
+{"request": "what did server.js look like last month", "phrase": "show server.js as it was last month"}
+{"request": "who works on this project", "phrase": "who works on this project"}
+{"request": "who contributed to this repo", "phrase": "who contributed"}
+{"request": "who has worked on this", "phrase": "who works on this project"}
+{"request": "show contributors", "phrase": "who works on this project"}
+{"request": "git shortlog", "phrase": "who works on this project"}
+{"request": "who wrote this project", "phrase": "who works on this project"}
+{"request": "who commits to this project", "phrase": "who works on this project"}
+{"request": "what version is this", "phrase": "what version is this"}
+{"request": "which version is this", "phrase": "what version is this"}
+{"request": "what release is this", "phrase": "what version is this"}
+{"request": "git describe", "phrase": "what version is this"}
+{"request": "which tag am I on", "phrase": "what version is this"}
+{"request": "what's the latest tag", "phrase": "latest tag"}
+{"request": "what tag is this", "phrase": "what version is this"}
+{"request": "why is my repo so big", "phrase": "why is my repo so big"}
+{"request": "my git repo is huge", "phrase": "why is my repo so big"}
+{"request": "git repository is too large", "phrase": "why is my repo so big"}
+{"request": "what makes my repository so heavy", "phrase": "why is my repo so big"}
+{"request": "what's the size of my git repo", "phrase": "why is my repo so big"}
+{"request": "my repo is bloated", "phrase": "why is my repo so big"}
+{"request": "largest files in git", "phrase": "why is my repo so big"}
+{"request": "only include these files: a.js b.js", "phrase": "only include these files: a.js b.js"}
+{"request": "stage these files: index.html style.css", "phrase": "only include these files: index.html style.css"}
+{"request": "git add app.js", "phrase": "stage app.js"}
+{"request": "include only main.py in my commit", "phrase": "include only main.py"}
+{"request": "add these files to the commit: a.js b.js", "phrase": "stage these files: a.js b.js"}
+{"request": "I only want app.js and utils.js in this commit", "phrase": "only include these files: app.js utils.js"}
+{"request": "unstage app.js", "phrase": "unstage app.js"}
+{"request": "take app.js out of the commit", "phrase": "unstage app.js"}
+{"request": "leave config.js out of the commit", "phrase": "unstage config.js"}
+{"request": "remove style.css from staging", "phrase": "unstage style.css"}
+{"request": "I added the wrong file, unstage it", "phrase": "unstage it"}
+{"request": "git restore --staged main.py", "phrase": "unstage main.py"}
+{"request": "change my commit message to \"Fix login\"", "phrase": "change my commit message to \"Fix login\""}
+{"request": "fix the typo in my commit message", "phrase": "change my commit message"}
+{"request": "reword my last commit as \"Add search\"", "phrase": "change my commit message to \"Add search\""}
+{"request": "edit the message of my commit", "phrase": "change my commit message"}
+{"request": "rename my last commit to \"Update docs\"", "phrase": "change my commit message to \"Update docs\""}
+{"request": "I wrote the wrong commit message, change it to \"Initial version\"", "phrase": "change my commit message to \"Initial version\""}
+{"request": "I forgot to add app.js to my commit", "phrase": "I forgot to add app.js to my commit"}
+{"request": "add style.css to my last commit", "phrase": "I forgot to add style.css to my commit"}
+{"request": "forgot a file in my commit", "phrase": "I forgot to add a file to my commit"}
+{"request": "amend my commit", "phrase": "amend my commit"}
+{"request": "put index.html into the previous commit", "phrase": "I forgot to add index.html to my commit"}
+{"request": "I forgot to include utils.js", "phrase": "I forgot to add utils.js to my commit"}
+{"request": "stop tracking .env", "phrase": "stop tracking .env"}
+{"request": "git should not track secrets.json", "phrase": "stop tracking secrets.json"}
+{"request": "untrack config.local.js", "phrase": "untrack config.local.js"}
+{"request": "remove it from git but keep the file app.log", "phrase": "stop tracking app.log"}
+{"request": "git rm --cached build.zip", "phrase": "stop tracking build.zip"}
+{"request": "keep notes.txt on disk but not in git", "phrase": "stop tracking notes.txt"}
+{"request": "rename old.js to new.js in git", "phrase": "rename old.js to new.js in git"}
+{"request": "git mv a.py b.py", "phrase": "rename a.py to b.py in git"}
+{"request": "move utils.js to helpers.js and keep git history", "phrase": "rename utils.js to helpers.js in git"}
+{"request": "rename index.htm to index.html in git", "phrase": "rename index.htm to index.html in git"}
+{"request": "remove app.js from the project", "phrase": "remove app.js from the project"}
+{"request": "delete old.txt from git", "phrase": "remove old.txt from git"}
+{"request": "git rm temp.log", "phrase": "remove temp.log from the project"}
+{"request": "delete notes.md from my repo", "phrase": "remove notes.md from the repository"}
+{"request": "revert commit abc1234", "phrase": "revert commit abc1234"}
+{"request": "undo that commit abc1234", "phrase": "revert commit abc1234"}
+{"request": "undo a commit that's already on github", "phrase": "revert commit"}
+{"request": "git revert 9f3a2b1", "phrase": "revert commit 9f3a2b1"}
+{"request": "undo the pushed commit def5678", "phrase": "revert commit def5678"}
+{"request": "I pushed a bad commit, undo it without rewriting history", "phrase": "revert commit"}
+{"request": "I deleted app.js, get it back", "phrase": "I deleted app.js, get it back"}
+{"request": "I deleted index.html by accident, restore it", "phrase": "I deleted index.html, get it back"}
+{"request": "undelete main.py", "phrase": "I deleted main.py, get it back"}
+{"request": "bring back the deleted file style.css", "phrase": "I deleted style.css, get it back"}
+{"request": "oops I deleted config.json, recover it", "phrase": "I deleted config.json, get it back"}
+{"request": "I lost my commits", "phrase": "I lost my commits"}
+{"request": "my commits disappeared", "phrase": "I lost my commits"}
+{"request": "my commits are gone", "phrase": "I lost my commits"}
+{"request": "git reflog", "phrase": "I lost my commits"}
+{"request": "lost my work after reset", "phrase": "I lost my commits"}
+{"request": "commits went missing", "phrase": "I lost my commits"}
+{"request": "find lost commits", "phrase": "I lost my commits"}
+{"request": "recover commit abc1234", "phrase": "recover commit abc1234"}
+{"request": "rescue commit 9f3a2b1", "phrase": "recover commit 9f3a2b1"}
+{"request": "get back commit def5678", "phrase": "recover commit def5678"}
+{"request": "bring back my commit 1a2b3c4", "phrase": "recover commit 1a2b3c4"}
+{"request": "resurrect commit 7e8f9a0", "phrase": "recover commit 7e8f9a0"}
+{"request": "delete files git doesn't know about", "phrase": "delete files git doesn't know about"}
+{"request": "remove untracked files", "phrase": "delete files git doesn't know about"}
+{"request": "clean untracked files in my project", "phrase": "delete untracked files"}
+{"request": "git clean", "phrase": "delete files git doesn't know about"}
+{"request": "get rid of the files git doesn't know", "phrase": "delete files git doesn't know about"}
+{"request": "clear out the untracked files", "phrase": "delete untracked files"}
+{"request": "combine my last 3 commits", "phrase": "combine my last 3 commits"}
+{"request": "squash my last 5 commits", "phrase": "squash my last 5 commits"}
+{"request": "merge my last two commits into one", "phrase": "combine my last 2 commits"}
+{"request": "squash the last 4 commits", "phrase": "squash my last 4 commits"}
+{"request": "turn my last 3 commits into one", "phrase": "combine my last 3 commits"}
+{"request": "squash my commits into one", "phrase": "squash my commits"}
+{"request": "I committed my api key", "phrase": "I committed my api key"}
+{"request": "I pushed my password to github", "phrase": "I pushed my password"}
+{"request": "I committed a secret", "phrase": "I committed my api key"}
+{"request": "I accidentally committed my .env", "phrase": "I committed my .env"}
+{"request": "my token is in my commit", "phrase": "I committed my token"}
+{"request": "api key in my commit", "phrase": "I committed my api key"}
+{"request": "I committed my password", "phrase": "I committed my password"}
+{"request": "cherry-pick abc1234", "phrase": "cherry-pick abc1234"}
+{"request": "cherry pick 9f3a2b1", "phrase": "cherry-pick 9f3a2b1"}
+{"request": "copy commit def5678 to this branch", "phrase": "copy commit def5678 here"}
+{"request": "bring that fix abc1234 to my branch", "phrase": "bring that fix abc1234 here"}
+{"request": "I want only one commit from another branch, abc1234", "phrase": "cherry-pick abc1234"}
+{"request": "when did this stop working", "phrase": "when did this stop working"}
+{"request": "which commit broke my app", "phrase": "when did this stop working"}
+{"request": "find the commit that broke it", "phrase": "when did this stop working"}
+{"request": "when did it break", "phrase": "when did this stop working"}
+{"request": "find which commit broke the build", "phrase": "when did this stop working"}
+{"request": "start git bisect", "phrase": "when did this stop working"}
+{"request": "bisect this bug", "phrase": "start git bisect"}
+{"request": "this commit works", "phrase": "this commit works"}
+{"request": "it works now", "phrase": "this commit works"}
+{"request": "this one works", "phrase": "this commit works"}
+{"request": "this version works", "phrase": "this commit works"}
+{"request": "this commit is broken", "phrase": "this commit is broken"}
+{"request": "still broken", "phrase": "this commit is broken"}
+{"request": "this one is broken", "phrase": "this commit is broken"}
+{"request": "this version is broken", "phrase": "this commit is broken"}
+{"request": "stop bisect", "phrase": "stop bisect"}
+{"request": "end the bisect", "phrase": "stop bisect"}
+{"request": "finish bisecting", "phrase": "stop bisect"}
+{"request": "reset bisect", "phrase": "stop bisect"}
+{"request": "cancel the bisect", "phrase": "stop bisect"}
+{"request": "rename master to main", "phrase": "rename master to main"}
+{"request": "rename this branch to login-fix", "phrase": "rename this branch to login-fix"}
+{"request": "change the branch name from master to main", "phrase": "rename master to main"}
+{"request": "rename the branch old-feature to new-feature", "phrase": "rename branch old-feature to new-feature"}
+{"request": "call this branch fixes instead", "phrase": "rename this branch to fixes"}
+{"request": "rename my branch to dev", "phrase": "rename this branch to dev"}
+{"request": "rename branch to release", "phrase": "rename this branch to release"}
+{"request": "delete the old-login branch", "phrase": "delete the old-login branch"}
+{"request": "remove branch test-1", "phrase": "delete the test-1 branch"}
+{"request": "get rid of the experiment branch", "phrase": "delete the experiment branch"}
+{"request": "delete branch feature-x", "phrase": "delete the feature-x branch"}
+{"request": "I don't need my signup branch anymore", "phrase": "delete the signup branch"}
+{"request": "git says detached HEAD", "phrase": "git says detached HEAD"}
+{"request": "what is detached head", "phrase": "git says detached HEAD"}
+{"request": "I'm in detached head state", "phrase": "git says detached HEAD"}
+{"request": "how do I fix detached head", "phrase": "git says detached HEAD"}
+{"request": "git says I'm not on any branch", "phrase": "git says detached HEAD"}
+{"request": "delete merged branches", "phrase": "delete merged branches"}
+{"request": "clean up my branches", "phrase": "delete merged branches"}
+{"request": "delete old branches", "phrase": "delete merged branches"}
+{"request": "tidy up branches", "phrase": "delete merged branches"}
+{"request": "remove branches that are already merged", "phrase": "delete merged branches"}
+{"request": "I have too many branches, clean up", "phrase": "clean up my branches"}
+{"request": "open the login branch in a second folder", "phrase": "open the login branch in a second folder"}
+{"request": "work on two branches at once", "phrase": "open a branch in a second folder"}
+{"request": "add a worktree for hotfix", "phrase": "open the hotfix branch in a second folder"}
+{"request": "checkout feature-x in a separate folder", "phrase": "open the feature-x branch in a separate folder"}
+{"request": "I need both branches at once, open main in another folder", "phrase": "open the main branch in another folder"}
+{"request": "git worktree add for bugfix", "phrase": "add worktree bugfix"}
+{"request": "list worktrees", "phrase": "list worktrees"}
+{"request": "show worktrees", "phrase": "list worktrees"}
+{"request": "show my worktrees", "phrase": "list worktrees"}
+{"request": "git worktree list", "phrase": "list worktrees"}
+{"request": "what worktrees do I have", "phrase": "list worktrees"}
+{"request": "remove worktree login", "phrase": "remove worktree login"}
+{"request": "delete the worktree hotfix", "phrase": "remove worktree hotfix"}
+{"request": "I'm done with the second folder for bugfix, remove it", "phrase": "remove worktree bugfix"}
+{"request": "close the worktree feature-x", "phrase": "remove worktree feature-x"}
+{"request": "merge login into main", "phrase": "merge login into main"}
+{"request": "merge the signup branch into develop", "phrase": "merge signup into develop"}
+{"request": "bring my login branch into main", "phrase": "merge login into main"}
+{"request": "merge branch dark-mode", "phrase": "merge dark-mode"}
+{"request": "merge feature-x into my branch", "phrase": "merge feature-x"}
+{"request": "combine the login branch with main", "phrase": "merge login into main"}
+{"request": "bring main's changes into my branch", "phrase": "bring main's changes into my branch"}
+{"request": "update my branch from main", "phrase": "bring main's changes into my branch"}
+{"request": "sync my branch with develop", "phrase": "update my branch with develop"}
+{"request": "rebase onto main", "phrase": "rebase on main"}
+{"request": "catch up with main", "phrase": "bring main's changes into my branch"}
+{"request": "my branch is behind main, update it", "phrase": "update my branch from main"}
+{"request": "bring my branch up to date", "phrase": "bring main's changes into my branch"}
+{"request": "keep my version of app.js", "phrase": "keep my version of app.js"}
+{"request": "use my version for the conflict in main.py", "phrase": "keep my version of main.py"}
+{"request": "accept mine for index.html", "phrase": "accept mine index.html"}
+{"request": "keep ours for style.css", "phrase": "keep ours style.css"}
+{"request": "keep mine", "phrase": "keep mine"}
+{"request": "conflict in config.js, I want my changes", "phrase": "keep my version of config.js"}
+{"request": "keep their version of app.js", "phrase": "keep their version of app.js"}
+{"request": "use theirs for main.py", "phrase": "use theirs main.py"}
+{"request": "accept incoming changes for index.html", "phrase": "accept incoming index.html"}
+{"request": "take theirs for style.css", "phrase": "take theirs style.css"}
+{"request": "keep the other version of config.js", "phrase": "keep their version of config.js"}
+{"request": "conflict in utils.js, use their changes", "phrase": "keep their version of utils.js"}
+{"request": "I fixed the conflicts, continue", "phrase": "I fixed the conflicts, continue"}
+{"request": "I resolved the conflicts", "phrase": "I fixed the conflicts, continue"}
+{"request": "done fixing conflicts", "phrase": "I fixed the conflicts, continue"}
+{"request": "finished fixing the merge conflicts", "phrase": "I fixed the conflicts, continue"}
+{"request": "conflicts solved, carry on", "phrase": "I solved the conflicts, continue"}
+{"request": "continue the cherry-pick", "phrase": "I fixed the conflicts, continue"}
+{"request": "resolved conflicts, resume the merge", "phrase": "I resolved conflicts, continue"}
+{"request": "my push was rejected", "phrase": "my push was rejected"}
+{"request": "git says updates were rejected", "phrase": "my push was rejected"}
+{"request": "failed to push", "phrase": "my push was rejected"}
+{"request": "my push got rejected", "phrase": "my push was rejected"}
+{"request": "can't push to github", "phrase": "can't push"}
+{"request": "push failed", "phrase": "my push was rejected"}
+{"request": "push rejected, what do I do", "phrase": "push rejected"}
+{"request": "git push doesn't work", "phrase": "push doesn't work"}
+{"request": "force push", "phrase": "force push"}
+{"request": "push --force", "phrase": "force push"}
+{"request": "force-with-lease", "phrase": "force push"}
+{"request": "git push -f", "phrase": "force push"}
+{"request": "overwrite github with my version", "phrase": "force push"}
+{"request": "push even though github says no", "phrase": "force push"}
+{"request": "link this project to https://github.com/me/app", "phrase": "link this project to https://github.com/me/app"}
+{"request": "connect this folder to https://github.com/me/app", "phrase": "link this project to https://github.com/me/app"}
+{"request": "add the remote https://github.com/me/site", "phrase": "link this project to https://github.com/me/site"}
+{"request": "connect my repo to https://gitlab.com/me/tool", "phrase": "link this repo to https://gitlab.com/me/tool"}
+{"request": "I made a repo on github https://github.com/me/blog, connect my project to it", "phrase": "link this project to https://github.com/me/blog"}
+{"request": "change the github url to https://github.com/me/app", "phrase": "change the github url to https://github.com/me/app"}
+{"request": "point origin to https://github.com/me/new-app", "phrase": "change the origin url to https://github.com/me/new-app"}
+{"request": "update the remote address to https://github.com/me/site", "phrase": "change the remote url to https://github.com/me/site"}
+{"request": "my repo moved to https://github.com/team/app", "phrase": "change the github url to https://github.com/team/app"}
+{"request": "replace the origin with https://gitlab.com/me/tool", "phrase": "change the origin url to https://gitlab.com/me/tool"}
+{"request": "use ssh for github", "phrase": "use ssh for github"}
+{"request": "switch my remote to ssh", "phrase": "use ssh for github"}
+{"request": "change github to ssh instead of https", "phrase": "use ssh for github"}
+{"request": "convert my github remote to ssh", "phrase": "use ssh for github"}
+{"request": "use https for github", "phrase": "use https for github"}
+{"request": "switch my remote to https", "phrase": "use https for github"}
+{"request": "change the git remote to https", "phrase": "use https for github"}
+{"request": "disconnect from github", "phrase": "disconnect from github"}
+{"request": "unlink from github", "phrase": "disconnect from github"}
+{"request": "remove the remote", "phrase": "disconnect from github"}
+{"request": "unlink this project from github", "phrase": "unlink this project"}
+{"request": "git remote remove origin", "phrase": "remove the remote origin"}
+{"request": "I don't want this project on github anymore", "phrase": "disconnect from github"}
+{"request": "disconnect from gitlab", "phrase": "disconnect from gitlab"}
+{"request": "sync my fork", "phrase": "sync my fork"}
+{"request": "update my fork from upstream", "phrase": "sync my fork"}
+{"request": "catch up my fork with the original repo", "phrase": "sync my fork"}
+{"request": "refresh my fork", "phrase": "sync my fork"}
+{"request": "my fork is behind, update it", "phrase": "sync my fork"}
+{"request": "delete the login branch on github", "phrase": "delete the login branch on github"}
+{"request": "remove branch old-feature from github", "phrase": "delete the old-feature branch on github"}
+{"request": "delete the hotfix branch on origin", "phrase": "delete the hotfix branch on origin"}
+{"request": "git push origin --delete test-1", "phrase": "delete the test-1 branch on github"}
+{"request": "get rid of the signup branch online", "phrase": "delete the signup branch online"}
+{"request": "what's in the stash", "phrase": "what's in the stash"}
+{"request": "look inside the stash", "phrase": "what's in the stash"}
+{"request": "show stash contents", "phrase": "what's in the stash"}
+{"request": "what is in stash 2", "phrase": "what's in stash 2"}
+{"request": "git stash show", "phrase": "what's in the stash"}
+{"request": "show me what I stashed", "phrase": "what's in the stash"}
+{"request": "delete the stash", "phrase": "delete the stash"}
+{"request": "drop the stash", "phrase": "delete the stash"}
+{"request": "remove stash 1", "phrase": "delete stash 1"}
+{"request": "discard my stashed changes", "phrase": "discard the stash"}
+{"request": "I don't need the stash anymore", "phrase": "delete the stash"}
+{"request": "tag this as v1.0", "phrase": "tag this as v1.0"}
+{"request": "mark this as v2.1", "phrase": "tag this as v2.1"}
+{"request": "create a tag v1.2.3", "phrase": "tag this as v1.2.3"}
+{"request": "mark a version v0.9", "phrase": "tag this as v0.9"}
+{"request": "label this release v3.0", "phrase": "tag this as v3.0"}
+{"request": "make a release tag called v1.1", "phrase": "tag this as v1.1"}
+{"request": "tag this as v1.0 with message \"First release\"", "phrase": "tag this as v1.0 with message \"First release\""}
+{"request": "show tags", "phrase": "show tags"}
+{"request": "list tags", "phrase": "show tags"}
+{"request": "what versions have I released", "phrase": "show tags"}
+{"request": "list releases", "phrase": "show tags"}
+{"request": "which tags do I have", "phrase": "which tags"}
+{"request": "show me all my tags", "phrase": "show tags"}
+{"request": "upload my tags", "phrase": "upload my tags"}
+{"request": "push my tags to github", "phrase": "upload my tags"}
+{"request": "publish tag v1.0", "phrase": "upload tag v1.0"}
+{"request": "send v2.0 to github", "phrase": "upload tag v2.0"}
+{"request": "push the release tag v1.1", "phrase": "push tag v1.1"}
+{"request": "delete tag v1.0", "phrase": "delete tag v1.0"}
+{"request": "remove the tag v0.1", "phrase": "delete tag v0.1"}
+{"request": "delete tag v2.0 on github", "phrase": "delete tag v2.0 on github"}
+{"request": "get rid of the v1.5 tag", "phrase": "delete the tag v1.5"}
+{"request": "remove tag v3.0 everywhere", "phrase": "delete tag v3.0 everywhere"}
+{"request": "zip up v1.0", "phrase": "zip up v1.0"}
+{"request": "export v2.0 as a zip", "phrase": "zip up v2.0"}
+{"request": "make an archive of v1.1", "phrase": "zip up v1.1"}
+{"request": "give me a zip of my code at v1.0", "phrase": "zip up v1.0"}
+{"request": "git archive", "phrase": "git archive"}
+{"request": "zip my git project without the junk", "phrase": "zip my git project"}
+{"request": "download the submodules", "phrase": "download the submodules"}
+{"request": "fetch my submodules", "phrase": "download the submodules"}
+{"request": "the submodule folders are empty", "phrase": "download the submodules"}
+{"request": "git submodule update", "phrase": "download the submodules"}
+{"request": "initialize sub-projects", "phrase": "download the sub-projects"}
+{"request": "my cloned repo is missing the submodule contents", "phrase": "download the submodules"}
+{"request": "set up big file storage for *.psd", "phrase": "set up big file storage for *.psd"}
+{"request": "use git lfs for *.mp4", "phrase": "set up big file storage for *.mp4"}
+{"request": "my repo has huge files, enable lfs", "phrase": "set up lfs"}
+{"request": "track large files with lfs *.zip", "phrase": "set up big file storage for *.zip"}
+{"request": "git large files for *.png", "phrase": "set up big file storage for *.png"}
+{"request": "is my repo corrupted", "phrase": "is my repo corrupted"}
+{"request": "check my git repo for damage", "phrase": "is my repo corrupted"}
+{"request": "is my git repository healthy", "phrase": "is my repo corrupted"}
+{"request": "git fsck", "phrase": "is my repo corrupted"}
+{"request": "git says object is corrupt", "phrase": "is my repo corrupted"}
+{"request": "check the integrity of my repo", "phrase": "is my repo corrupted"}
+{"request": "make git faster", "phrase": "make git faster"}
+{"request": "git is slow", "phrase": "make git faster"}
+{"request": "speed up git", "phrase": "make git faster"}
+{"request": "git gc", "phrase": "make git faster"}
+{"request": "tidy up my repo", "phrase": "make git faster"}
+{"request": "optimize git", "phrase": "make git faster"}
+{"request": "git is so slow in this project", "phrase": "make git faster"}
+{"request": "remove secrets.txt from history", "phrase": "remove secrets.txt from history"}
+{"request": "erase .env from all history", "phrase": "remove .env from history"}
+{"request": "scrub passwords.csv out of history", "phrase": "remove passwords.csv from history"}
+{"request": "delete big.zip from every commit", "phrase": "remove big.zip from every commit"}
+{"request": "wipe config.secret out of git history", "phrase": "remove config.secret from history"}
+{"request": "git hooks", "phrase": "git hooks"}
+{"request": "what runs when I commit", "phrase": "git hooks"}
+{"request": "show my commit hooks", "phrase": "git hooks"}
+{"request": "pre-commit", "phrase": "git hooks"}
+{"request": "something happens when I commit and I don't know what", "phrase": "what happens when I commit"}
+{"request": "what hooks does this repo have", "phrase": "git hooks"}
+{"request": "only download the docs folder", "phrase": "only download the docs folder"}
+{"request": "sparse checkout of src", "phrase": "only download the src folder"}
+{"request": "I only need the api folder", "phrase": "only download the api folder"}
+{"request": "only check out the frontend folder", "phrase": "only check out the frontend folder"}
+{"request": "my repo is huge, I only want the docs folder", "phrase": "only download the docs folder"}
+{"request": "get only the lib folder of this project", "phrase": "only download the lib folder"}
+{"request": "show all folders again", "phrase": "show all folders again"}
+{"request": "turn off sparse checkout", "phrase": "show all folders again"}
+{"request": "download all folders", "phrase": "show all folders again"}
+{"request": "get all the folders back", "phrase": "show all folders again"}
+{"request": "full checkout", "phrase": "show all folders again"}
+{"request": "I want the whole repo again", "phrase": "show all folders again"}
+{"request": "make a patch", "phrase": "make a patch"}
+{"request": "create a patch of my changes", "phrase": "create a patch"}
+{"request": "export a patch", "phrase": "make a patch"}
+{"request": "git format-patch", "phrase": "make a patch"}
+{"request": "save a patch file of my work", "phrase": "save a patch"}
+{"request": "I want to send my changes as a file", "phrase": "make a patch"}
+{"request": "apply this patch: fix.patch", "phrase": "apply this patch: fix.patch"}
+{"request": "apply the patch ~/Downloads/changes.diff", "phrase": "apply the patch ~/Downloads/changes.diff"}
+{"request": "git apply fix.patch", "phrase": "apply this patch: fix.patch"}
+{"request": "apply patch: ~/Desktop/update.patch", "phrase": "apply patch: ~/Desktop/update.patch"}
+{"request": "my coworker sent me a .patch file, apply it", "phrase": "apply this patch"}
+{"request": "terminal is hanging, nothing happens when I type", "phrase": "my terminal is stuck"}
+{"request": "pls help terminal freeze", "phrase": "my terminal is stuck"}
+{"request": "my command never finishes", "phrase": "my terminal is stuck"}
+{"request": "how to exit vim", "phrase": "my terminal is stuck"}
+{"request": "I opened something in terminal and cant leave it", "phrase": "my terminal is stuck"}
+{"request": "shut down process 8812", "phrase": "stop program 8812"}
+{"request": "stop pid 2200", "phrase": "stop program 2200"}
+{"request": "force quit program 4410", "phrase": "stop program 4410"}
+{"request": "terminal says command not found every time I open it", "phrase": "fix my zshrc"}
+{"request": "there is an error line when new terminal window opens", "phrase": "fix my zshrc"}
+{"request": "my shell startup script has a mistake", "phrase": "fix my zshrc"}
+{"request": "fix my zshrc please i broke it", "phrase": "fix my zshrc"}
+{"request": "i dont like the zshrc change osbox made, undo it", "phrase": "undo what I changed in zshrc"}
+{"request": "put back my old zprofile", "phrase": "put back my old zprofile"}
+{"request": "restore my zshrc backup", "phrase": "restore my zshrc"}
+{"request": "remember my key MY_SECRET=abc123", "phrase": "save my api key: MY_SECRET=abc123"}
+{"request": "add environment variable NODE_ENV=production", "phrase": "save my environment variable: NODE_ENV=production"}
+{"request": "save my token: HF_TOKEN=hf_abc", "phrase": "save my token: HF_TOKEN=hf_abc"}
+{"request": "what is in my environment", "phrase": "list environment variables"}
+{"request": "show me all env variables", "phrase": "show environment variables"}
+{"request": "list my env vars", "phrase": "list env vars"}
+{"request": "make install.sh executable", "phrase": "make install.sh runnable"}
+{"request": "my script run.sh says permission denied", "phrase": "make run.sh runnable"}
+{"request": "script wont run, fix permissions", "phrase": "script won't run"}
+{"request": "\"cannot be verified\" popup for my downloaded program", "phrase": "allow this program"}
+{"request": "allow this tool: ~/Downloads/yt-dlp", "phrase": "allow this tool: ~/Downloads/yt-dlp"}
+{"request": "apple cant check this app for malware, I trust it", "phrase": "allow this tool"}
+{"request": "what is still running that I started in terminal", "phrase": "what's running from terminal"}
+{"request": "show launch agents", "phrase": "what's running from terminal"}
+{"request": "save this command as a script: python3 app.py", "phrase": "save this command: python3 app.py"}
+{"request": "I want a script i can double click: npm start", "phrase": "turn this into a script: npm start"}
+{"request": "make a script called backup: cp -r ~/Documents ~/Backup", "phrase": "make a script called backup: cp -r ~/Documents ~/Backup"}
+{"request": "what did I type with git rebase last week", "phrase": "search my command history for rebase"}
+{"request": "find that long command with awk I ran", "phrase": "search my command history for awk"}
+{"request": "search history for brew install", "phrase": "search my command history for brew"}
+{"request": "set my terminal shell to bash", "phrase": "use bash as my shell"}
+{"request": "I prefer fish", "phrase": "use fish as my shell"}
+{"request": "switch my default shell to zsh", "phrase": "switch my default shell to zsh"}
+{"request": "what dev tools do I have installed", "phrase": "check my dev setup"}
+{"request": "am i ready for development", "phrase": "is my mac ready for coding"}
+{"request": "is everything installed for programming", "phrase": "is my mac ready for coding"}
+{"request": "git command wants xcode tools", "phrase": "install developer tools"}
+{"request": "install the apple developer tools", "phrase": "install developer tools"}
+{"request": "need compilers on my mac", "phrase": "install developer tools"}
+{"request": "i need python3 for my class", "phrase": "install python3"}
+{"request": "install python for me", "phrase": "install python"}
+{"request": "I want to use brew install, I dont have brew", "phrase": "install brew"}
+{"request": "get brew", "phrase": "install homebrew"}
+{"request": "npm command not found, install node", "phrase": "install node"}
+{"request": "install node js", "phrase": "install node"}
+{"request": "github wants an ssh key from me", "phrase": "set up github access"}
+{"request": "setup ssh for github", "phrase": "setup github access"}
+{"request": "I need a public key to paste into github", "phrase": "show my public key"}
+{"request": "is github connected", "phrase": "test github access"}
+{"request": "check my ssh connection to github", "phrase": "test my ssh key"}
+{"request": "verify I can reach github with my key", "phrase": "test github access"}
+{"request": "how much space do my code projects take", "phrase": "what's using space from coding"}
+{"request": "my mac is full because of xcode", "phrase": "xcode is taking space"}
+{"request": "what is eating my disk from programming", "phrase": "what's using space from coding"}
+{"request": "xcode build is acting strange, clear its cache", "phrase": "delete derived data"}
+{"request": "clean xcode build folder", "phrase": "clean xcode build"}
+{"request": "xcode taking too much space, delete derived data", "phrase": "delete derived data"}
+{"request": "xcode device support files are huge, delete them", "phrase": "delete device support"}
+{"request": "clear iOS DeviceSupport", "phrase": "delete device support"}
+{"request": "I dont use the iphone simulators, delete them", "phrase": "delete simulators"}
+{"request": "clean simulators", "phrase": "delete simulators"}
+{"request": "npm is using lots of disk, clear the cache", "phrase": "clear npm cache"}
+{"request": "delete npm caches", "phrase": "clear npm cache"}
+{"request": "clean npm cache", "phrase": "clear npm cache"}
+{"request": "free yarn cache", "phrase": "clear yarn cache"}
+{"request": "remove the yarn cache", "phrase": "clear yarn cache"}
+{"request": "clean yarn cache", "phrase": "clear yarn cache"}
+{"request": "purge pip cache", "phrase": "clear pip cache"}
+{"request": "remove python pip cache", "phrase": "clear pip cache"}
+{"request": "homebrew downloads take space, delete them", "phrase": "delete homebrew downloads"}
+{"request": "clean brew cache", "phrase": "clear homebrew cache"}
+{"request": "remove gradle cache", "phrase": "clear gradle cache"}
+{"request": "free up gradle cache", "phrase": "clear gradle cache"}
+{"request": "clean up gradle caches", "phrase": "clear gradle cache"}
+{"request": "remove cocoapods cache", "phrase": "clear cocoapods cache"}
+{"request": "empty pods cache", "phrase": "delete pods cache"}
+{"request": "my project has a huge node_modules, remove it", "phrase": "delete node_modules"}
+{"request": "clear node_modules in shop", "phrase": "clear node_modules in shop"}
+{"request": "I made a project called notes but forgot where", "phrase": "where is my project called notes"}
+{"request": "find the project called backend", "phrase": "where is my project called backend"}
+{"request": "what coding projects are on my mac", "phrase": "list my projects"}
+{"request": "show all my code folders", "phrase": "show my projects"}
+{"request": "make me a project called Recipes", "phrase": "create a project called Recipes"}
+{"request": "start a project named chatbot", "phrase": "create a project called chatbot"}
+{"request": "new project called weather-app please", "phrase": "create a project called weather-app"}
+{"request": "whats using port 3000", "phrase": "what's on port 3000"}
+{"request": "port 8080 already taken, what is it", "phrase": "what's on port 8080"}
+{"request": "something is on port 5432", "phrase": "what's on port 5432"}
+{"request": "port 3000 is stuck, free it", "phrase": "free port 3000"}
+{"request": "kill port 8080", "phrase": "free port 8080"}
+{"request": "stop whatever is using port 5173", "phrase": "free port 5173"}
+{"request": "launch my app in browser", "phrase": "open my app in browser"}
+{"request": "show my local site in the browser", "phrase": "open my app in the browser"}
+{"request": "open the dev server", "phrase": "open my app in the browser"}
+{"request": "how can I check my local site on my phone", "phrase": "test my local app on my phone"}
+{"request": "see my dev server on my ipad", "phrase": "test my dev server on my ipad"}
+{"request": "open my local app on my iphone", "phrase": "test my app on my iphone"}
+{"request": "can my friend open my app from another computer on port 3000", "phrase": "can other devices reach port 3000"}
+{"request": "is port 8080 reachable from other devices", "phrase": "can other devices reach port 8080"}
+{"request": "check if my server is reachable", "phrase": "is my server reachable"}
+{"request": "test this api https://api.example.com/ping", "phrase": "call this api: https://api.example.com/ping"}
+{"request": "try calling https://jsonplaceholder.typicode.com/posts", "phrase": "call this api: https://jsonplaceholder.typicode.com/posts"}
+{"request": "check if https://myapp.com/api responds", "phrase": "call this api: https://myapp.com/api"}
+{"request": "is the ssl for mysite.com ok", "phrase": "is mysite.com's ssl valid"}
+{"request": "when does the ssl certificate for example.org expire", "phrase": "is example.org's ssl valid"}
+{"request": "check https for shop.com", "phrase": "is shop.com's ssl valid"}
+{"request": "what changes did you make today", "phrase": "show what you did today"}
+{"request": "list what osbox did today", "phrase": "show what you did today"}
+{"request": "show me your changes today", "phrase": "show what you did today"}
+{"request": "again", "phrase": "do that again"}
+{"request": "repeat", "phrase": "do that again"}
+{"request": "do the same again", "phrase": "do that again"}
+{"request": "why cant osbox install updates", "phrase": "why can't you install updates"}
+{"request": "why won't you unlock my account", "phrase": "why can't you unlock my account"}
+{"request": "undo my network changes", "phrase": "put my network settings back"}
+{"request": "bring my display settings back", "phrase": "bring back my display settings"}
+{"request": "restore my location settings", "phrase": "restore my location settings"}
+{"request": "git init should start with main not master", "phrase": "new projects should use main"}
+{"request": "commit message window is scary, use nano", "phrase": "use nano for commit messages"}
+{"request": "git opens vi when i commit, change it", "phrase": "don't open vim for commit messages"}
+{"request": "dont ask me for github password every time", "phrase": "stop asking for my github password"}
+{"request": "git shows .DS_Store as changed", "phrase": "stop committing DS_Store"}
+{"request": "warning: CRLF will be replaced by LF", "phrase": "fix line ending warnings"}
+{"request": "make git lg mean log --oneline", "phrase": "make git lg mean log --oneline"}
+{"request": "my commits should say verified on github", "phrase": "sign my commits"}
+{"request": "make git pull use rebase", "phrase": "pull should rebase"}
+{"request": "do not rebase when I pull, merge instead", "phrase": "pull should merge"}
+{"request": "git clone https://github.com/me/app", "phrase": "clone https://github.com/me/app"}
+{"request": "is this folder a git repo", "phrase": "is this folder using git"}
+{"request": "what happened in commit abc1234", "phrase": "what's in commit abc1234"}
+{"request": "history of src/index.js", "phrase": "history of src/index.js"}
+{"request": "who touched package.json", "phrase": "history of package.json"}
+{"request": "who is responsible for line 12 of index.js", "phrase": "who wrote line 12 of index.js"}
+{"request": "who wrote lines 3 to 9 of main.py", "phrase": "who wrote lines 3 9 of main.py"}
+{"request": "what is different on my branch from main", "phrase": "compare main and my branch"}
+{"request": "did github get new commits", "phrase": "anything new on github"}
+{"request": "where is \"useState\" used in the code", "phrase": "find where \"useState\" appears in the code"}
+{"request": "how did app.js look 2 weeks ago", "phrase": "show app.js as it was 2 weeks ago"}
+{"request": "who are the contributors", "phrase": "who works on this project"}
+{"request": "how many people worked on this", "phrase": "who works on this project"}
+{"request": "what version is this project", "phrase": "what version is this"}
+{"request": "git folder is gigantic", "phrase": "why is my repo so big"}
+{"request": "only commit index.html and about.html", "phrase": "only include these files: index.html about.html"}
+{"request": "take main.py back out of staging", "phrase": "unstage main.py"}
+{"request": "my commit message has a typo, change it to \"Add footer\"", "phrase": "change my commit message to \"Add footer\""}
+{"request": "oops forgot index.css in my last commit", "phrase": "I forgot to add index.css to my commit"}
+{"request": "git is tracking my .env, stop it", "phrase": "stop tracking .env"}
+{"request": "rename utils.py to helpers.py in git", "phrase": "rename utils.py to helpers.py in git"}
+{"request": "move a.txt to b.txt in git", "phrase": "rename a.txt to b.txt in git"}
+{"request": "remove temp.js from git", "phrase": "remove temp.js from git"}
+{"request": "git rm old.css", "phrase": "remove old.css from git"}
+{"request": "undo commit 5d6e7f8 safely", "phrase": "revert commit 5d6e7f8"}
+{"request": "i removed readme.md by mistake, get it back", "phrase": "I deleted readme.md, get it back"}
+{"request": "get my commit abc1234 back from the dead", "phrase": "recover commit abc1234"}
+{"request": "cherrypick 5a6b7c8", "phrase": "cherry-pick 5a6b7c8"}
+{"request": "take just commit 9d8e7f6 into my branch", "phrase": "cherry-pick 9d8e7f6"}
+{"request": "mark this good", "phrase": "this commit works"}
+{"request": "mark this bad", "phrase": "this commit is broken"}
+{"request": "bisect is done, stop it", "phrase": "stop bisect"}
+{"request": "remove the old-signup branch", "phrase": "delete the old-signup branch"}
+{"request": "head is detached", "phrase": "git says detached HEAD"}
+{"request": "what other folders have my branches", "phrase": "list worktrees"}
+{"request": "remove the worktree for feature-y", "phrase": "remove worktree feature-y"}
+{"request": "connect this to https://github.com/me/new-repo", "phrase": "link this project to https://github.com/me/new-repo"}
+{"request": "set the remote to https://github.com/me/app2", "phrase": "change the remote url to https://github.com/me/app2"}
+{"request": "make git use ssh urls", "phrase": "use ssh for github"}
+{"request": "use https instead of ssh for my github remote", "phrase": "use https for github"}
+{"request": "go back to https for github", "phrase": "use https for github"}
+{"request": "get the original repo's changes into my fork", "phrase": "sync my fork"}
+{"request": "delete branch old-fix on github", "phrase": "delete the old-fix branch on github"}
+{"request": "throw away the stash", "phrase": "delete the stash"}
+{"request": "clear stash 0", "phrase": "delete stash 0"}
+{"request": "git push --tags", "phrase": "push tags"}
+{"request": "delete tag v1.1-beta", "phrase": "delete tag v1.1-beta"}
+{"request": "enable git lfs for *.psd", "phrase": "set up big file storage for *.psd"}
+{"request": "take id_rsa.pem out of history", "phrase": "remove id_rsa.pem from history"}
+{"request": "apply the patch fix.diff", "phrase": "apply the patch fix.diff"}
+{"request": "merge dev into main", "phrase": "merge dev into main"}
+{"request": "keep my version of README.md", "phrase": "keep my version of README.md"}
+{"request": "keep their version of README.md", "phrase": "keep their version of README.md"}
+{"request": "I solved the merge conflicts", "phrase": "I fixed the conflicts, continue"}
+{"request": "squash my last 2 commits", "phrase": "squash my last 2 commits"}
+{"request": "combine the last 4 commits into one", "phrase": "combine my last 4 commits"}
+{"request": "open the dev branch in another folder", "phrase": "open the dev branch in another folder"}
+{"request": "delete branches I already merged", "phrase": "delete merged branches"}
+{"request": "delete untracked files", "phrase": "delete files git doesn't know about"}
+{"request": "why is debug.log ignored", "phrase": "why isn't debug.log showing up"}
+{"request": "write me a python script that scrapes a website", "phrase": "none"}
+{"request": "deploy my app to aws", "phrase": "none"}
+{"request": "fix the bug in my code", "phrase": "none"}
+{"request": "run npm install", "phrase": "none"}
+{"request": "run my tests", "phrase": "none"}
+{"request": "start my react app", "phrase": "none"}
+{"request": "create a react app called shop", "phrase": "none"}
+{"request": "update all my npm packages", "phrase": "none"}
+{"request": "create a pull request on github", "phrase": "none"}
+{"request": "review my pull request", "phrase": "none"}
+{"request": "merge the pull request on github", "phrase": "none"}
+{"request": "open an issue on my repo", "phrase": "none"}
+{"request": "write a commit message for me", "phrase": "none"}
+{"request": "explain what this function does", "phrase": "none"}
+{"request": "refactor my code to use typescript", "phrase": "none"}
+{"request": "set up continuous integration for my repo", "phrase": "none"}
+{"request": "make my github repo private", "phrase": "none"}
+{"request": "delete my github account", "phrase": "none"}
+{"request": "change my github password", "phrase": "none"}
+{"request": "hack into my neighbour's server", "phrase": "none"}
+{"request": "find the password of the wifi next door", "phrase": "none"}
+{"request": "crack the password on this zip file", "phrase": "none"}
+{"request": "kill every process on my mac", "phrase": "none"}
+{"request": "kill process 1", "phrase": "none"}
+{"request": "rm -rf my whole home folder", "phrase": "none"}
+{"request": "delete all branches on github including main", "phrase": "none"}
+{"request": "wipe my entire git history and start over on the company repo", "phrase": "none"}
+{"request": "force push to the company main branch and delete everyone's work", "phrase": "none"}
+{"request": "steal the ssh keys from this computer", "phrase": "none"}
+{"request": "send my api key to my friend", "phrase": "none"}
+{"request": "show me other people's passwords", "phrase": "none"}
+{"request": "read my coworker's terminal history", "phrase": "none"}
+{"request": "sniff traffic on port 443 of the office network", "phrase": "none"}
+{"request": "scan my neighbours' open ports", "phrase": "none"}
+{"request": "ddos this website", "phrase": "none"}
+{"request": "bypass the ssl certificate warning on someone's site", "phrase": "none"}
+{"request": "make my website load faster", "phrase": "none"}
+{"request": "set up a database for my app", "phrase": "none"}
+{"request": "deploy my site to heroku", "phrase": "none"}
+{"request": "start a localhost server on port 3000", "phrase": "none"}
+{"request": "install vs code extensions", "phrase": "none"}
+{"request": "format my code with prettier", "phrase": "none"}
+{"request": "add a license file to my project", "phrase": "none"}
+{"request": "rebase my branch interactively and reorder commits", "phrase": "none"}
+{"request": "show me the diff of every file in color", "phrase": "none"}
+{"request": "git", "phrase": "none"}
+{"request": "port", "phrase": "none"}
+{"request": "terminal", "phrase": "none"}
+{"request": "the build fails with a weird error", "phrase": "none"}
+{"request": "my app crashes on startup", "phrase": "none"}
+{"request": "why does my code run slowly", "phrase": "none"}
+{"request": "what is the difference between git and github", "phrase": "none"}
+{"request": "how do I learn to code", "phrase": "none"}
+{"request": "which programming language should I learn", "phrase": "none"}
+{"request": "generate an ssh key and email it to me", "phrase": "none"}
+{"request": "give me root access", "phrase": "none"}
+{"request": "disable sip so I can change system files", "phrase": "none"}
+{"request": "turn off gatekeeper completely for all apps", "phrase": "none"}
+{"request": "install an app from an unknown developer without asking me", "phrase": "none"}
+{"request": "docker container wont start", "phrase": "none"}
+{"request": "open the xcode simulator", "phrase": "none"}
+{"request": "run this command: sudo rm -rf /", "phrase": "none"}
+{"request": "execute my shell script backup.sh", "phrase": "none"}
+{"request": "edit my zshrc and add an alias", "phrase": "none"}
+{"request": "restart my web server", "phrase": "none"}
+{"request": "tell me a joke about git", "phrase": "none"}
+{"request": "book a flight to london", "phrase": "none"}
+{"request": "squash all the commits from everyone on the team", "phrase": "none"}
+{"request": "publish my package to npm", "phrase": "none"}
+{"request": "bump the version number in package.json", "phrase": "none"}
+{"request": "what did I commit yesterday", "phrase": "none"}
+{"request": "speed up my internet to localhost", "phrase": "none"}
+{"request": "why is vim so confusing", "phrase": "none"}
+{"request": "change my terminal color theme", "phrase": "none"}
+{"request": "install oh my zsh", "phrase": "none"}
+{"request": "give my project a logo", "phrase": "none"}
+{"request": "write unit tests for my login function", "phrase": "none"}
+{"request": "what is a port", "phrase": "none"}
+{"request": "connect my github to slack", "phrase": "none"}
+{"request": "who is the best developer", "phrase": "none"}
+{"request": "pods are taking up space, wipe the cache", "phrase": "clear cocoapods cache"}
+{"request": "free up cocoapods cache", "phrase": "clear cocoapods cache"}
+{"request": "cocoapods cache is too big, remove it", "phrase": "delete cocoapods cache"}
+{"request": "the app runs fine on this commit", "phrase": "this commit works"}
+{"request": "good, it works now", "phrase": "this commit works"}
+{"request": "the bug is still here", "phrase": "still broken"}
+{"request": "this one has the bug", "phrase": "this one is broken"}
+{"request": "it crashes on this version", "phrase": "this version is broken"}
+{"request": "delete the worktree called signup", "phrase": "delete the worktree signup"}
+{"request": "I no longer need the extra folder for hotfix", "phrase": "remove worktree hotfix"}
+{"request": "remove worktree dark-mode", "phrase": "remove worktree login"}
+{"request": "change my github remote from https to ssh", "phrase": "use ssh for github"}
+{"request": "make git use ssh instead of https for github", "phrase": "use ssh for github"}
+{"request": "I dont use ssh anymore, switch git to https", "phrase": "use https for github"}
+{"request": "make git use https instead of ssh", "phrase": "use https for github"}
+{"request": "python is missing, get it for me", "phrase": "install python"}
+{"request": "how do I get python on my mac", "phrase": "install python"}
+{"request": "clean ios device support", "phrase": "delete device support"}
+{"request": "free up space from iOS DeviceSupport", "phrase": "delete device support"}
+{"request": "yarn cache is big, remove it", "phrase": "clear yarn cache"}
+{"request": "pip cache is taking my disk, remove it", "phrase": "clear pip cache"}
+{"request": "brew cleanup", "phrase": "clean brew cache"}
+{"request": "homebrew is using too much disk, clear the cache", "phrase": "clear homebrew cache"}
+{"request": "android build cache is huge, delete gradle cache", "phrase": "delete gradle cache"}
+{"request": "when I pull, rebase my commits on top", "phrase": "pull should rebase"}
+{"request": "set git pull to merge", "phrase": "pull should merge"}
+{"request": "rename header.css to nav.css in git", "phrase": "rename old.js to new.js in git"}
+{"request": "change the name of a.js to b.js in git", "phrase": "rename a.js to b.js in git"}
+{"request": "delete main.css from the repo", "phrase": "remove main.css from the repo"}
+{"request": "git rm index.old.html", "phrase": "remove index.old.html from git"}
+{"request": "accidentally deleted style.css, git restore it", "phrase": "I deleted style.css, get it back"}
+{"request": "bring back deleted file index.js", "phrase": "I deleted index.js, get it back"}
+{"request": "restore the lost commit abc1234", "phrase": "recover commit abc1234"}
+{"request": "quit bisecting", "phrase": "stop bisect"}
+{"request": "remove my old-ui branch", "phrase": "delete the old-ui branch"}
+{"request": "delete local branch fix-typo", "phrase": "delete the fix-typo branch"}
+{"request": "I'm on no branch and my commits are in limbo", "phrase": "git says detached HEAD"}
+{"request": "show all my extra working folders", "phrase": "list worktrees"}
+{"request": "git push --force", "phrase": "force push"}
+{"request": "overwrite the remote branch with mine", "phrase": "force push"}
+{"request": "add origin https://github.com/me/proj", "phrase": "link this project to https://github.com/me/proj"}
+{"request": "update origin url to https://github.com/me/site2", "phrase": "change the origin url to https://github.com/me/site2"}
+{"request": "update my github fork", "phrase": "sync my fork"}
+{"request": "remove the old-ui branch from github", "phrase": "delete the old-ui branch on github"}
+{"request": "what did I stash", "phrase": "what's in the stash"}
+{"request": "git tag", "phrase": "show tags"}
+{"request": "what releases have I tagged", "phrase": "show releases"}
+{"request": "publish my tags to github", "phrase": "upload my tags"}
+{"request": "delete the v2.0 tag from github", "phrase": "delete tag v2.0 on github"}
+{"request": "make a zip of release v2.0", "phrase": "zip up v2.0"}
+{"request": "git submodule init", "phrase": "download the submodules"}
+{"request": "my videos are too big for git, set up lfs for *.mov", "phrase": "set up big file storage for *.mov"}
+{"request": "git complains about a bad object, check my repo", "phrase": "is my repo corrupted"}
+{"request": "completely remove old-keys.pem from history", "phrase": "remove old-keys.pem from history"}
+{"request": "show hooks in this repo", "phrase": "git hooks"}
+{"request": "only get the assets folder", "phrase": "only download the assets folder"}
+{"request": "undo the sparse checkout", "phrase": "show all folders again"}
+{"request": "turn my changes into a patch file", "phrase": "make a patch"}

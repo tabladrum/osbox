@@ -1,0 +1,196 @@
+{
+  "dev": {
+    "confusion_expected_by_predicted": {
+      "drivers": {
+        "drivers": 2
+      },
+      "help": {
+        "help": 2
+      },
+      "hostname": {
+        "hostname": 2
+      },
+      "network": {
+        "network": 2
+      },
+      "powerplans": {
+        "powerplans": 1,
+        "reject": 1
+      },
+      "preferences": {
+        "preferences": 3
+      },
+      "processes": {
+        "processes": 3
+      },
+      "reject": {
+        "reject": 5
+      },
+      "storage": {
+        "storage": 2
+      },
+      "system": {
+        "system": 2
+      },
+      "timezone": {
+        "timezone": 2
+      }
+    },
+    "correct": 26,
+    "errors": [
+      {
+        "actual": "reject",
+        "expected": "powerplans",
+        "margin": 437,
+        "text": "what power plans can I choose",
+        "top_score": 437
+      }
+    ],
+    "supported_declined": 1,
+    "total": 27,
+    "unsupported_accepted": 0,
+    "wrong_supported_action": 0
+  },
+  "margin": 100,
+  "model_bytes": 8475,
+  "platform": "windows",
+  "regression": {
+    "confusion_expected_by_predicted": {
+      "drivers": {
+        "drivers": 2
+      },
+      "help": {
+        "help": 2
+      },
+      "hostname": {
+        "hostname": 1,
+        "reject": 1
+      },
+      "network": {
+        "network": 2
+      },
+      "powerplans": {
+        "powerplans": 2
+      },
+      "preferences": {
+        "preferences": 3
+      },
+      "processes": {
+        "processes": 3
+      },
+      "reject": {
+        "reject": 7
+      },
+      "storage": {
+        "storage": 2
+      },
+      "system": {
+        "system": 2
+      },
+      "timezone": {
+        "timezone": 2
+      }
+    },
+    "correct": 28,
+    "errors": [
+      {
+        "actual": "reject",
+        "expected": "hostname",
+        "margin": 68,
+        "text": "what is my computer called",
+        "top_score": 190
+      }
+    ],
+    "supported_declined": 1,
+    "total": 29,
+    "unsupported_accepted": 0,
+    "wrong_supported_action": 0
+  },
+  "schema": 2,
+  "test": {
+    "confusion_expected_by_predicted": {
+      "drivers": {
+        "drivers": 2
+      },
+      "help": {
+        "help": 1,
+        "reject": 1
+      },
+      "hostname": {
+        "hostname": 1,
+        "reject": 1
+      },
+      "network": {
+        "network": 1,
+        "reject": 1
+      },
+      "powerplans": {
+        "powerplans": 2
+      },
+      "preferences": {
+        "preferences": 2
+      },
+      "processes": {
+        "processes": 1,
+        "reject": 1
+      },
+      "reject": {
+        "reject": 8
+      },
+      "storage": {
+        "reject": 1,
+        "storage": 1
+      },
+      "system": {
+        "system": 2
+      },
+      "timezone": {
+        "timezone": 2
+      }
+    },
+    "correct": 23,
+    "errors": [
+      {
+        "actual": "reject",
+        "expected": "storage",
+        "margin": 180,
+        "text": "how much capacity remains on my disk",
+        "top_score": 229
+      },
+      {
+        "actual": "reject",
+        "expected": "processes",
+        "margin": 250,
+        "text": "let me see all the running programs",
+        "top_score": 299
+      },
+      {
+        "actual": "reject",
+        "expected": "help",
+        "margin": 179,
+        "text": "what requests can this handle",
+        "top_score": 179
+      },
+      {
+        "actual": "reject",
+        "expected": "hostname",
+        "margin": 191,
+        "text": "show me this machine's hostname",
+        "top_score": 240
+      },
+      {
+        "actual": "reject",
+        "expected": "network",
+        "margin": 62,
+        "text": "list interfaces on this machine",
+        "top_score": 153
+      }
+    ],
+    "supported_declined": 5,
+    "total": 28,
+    "unsupported_accepted": 0,
+    "wrong_supported_action": 0
+  },
+  "threshold": 200,
+  "train_examples": 130
+}

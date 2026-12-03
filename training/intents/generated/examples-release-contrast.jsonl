@@ -1,0 +1,76 @@
+{"family": "Apps(DefaultAppSet)", "request": "Use Adobe Acrobat whenever I open a pdf file", "slots": {"kind": "pdf", "app": "Adobe Acrobat"}}
+{"family": "Apps(DefaultAppSet)", "request": "Set Adobe Acrobat as the default application for pdf documents", "slots": {"kind": "pdf", "app": "Adobe Acrobat"}}
+{"family": "Apps(DefaultAppSet)", "request": "Change the default handler for pdf files to Adobe Acrobat", "slots": {"kind": "pdf", "app": "Adobe Acrobat"}}
+{"family": "Apps(DefaultAppSet)", "request": "From now on, pdf files should launch Adobe Acrobat", "slots": {"kind": "pdf", "app": "Adobe Acrobat"}}
+{"family": "Apps(DefaultAppSet)", "request": "Associate the pdf file type with Adobe Acrobat", "slots": {"kind": "pdf", "app": "Adobe Acrobat"}}
+{"family": "Apps(DefaultAppSet)", "request": "I want Adobe Acrobat to handle all pdf documents by default", "slots": {"kind": "pdf", "app": "Adobe Acrobat"}}
+{"family": "Apps(DefaultAppSet)", "request": "Make Adobe Acrobat the standard app for opening pdf files", "slots": {"kind": "pdf", "app": "Adobe Acrobat"}}
+{"family": "Apps(DefaultAppSet)", "request": "When I double click a pdf document, use Adobe Acrobat", "slots": {"kind": "pdf", "app": "Adobe Acrobat"}}
+{"family": "Apps(DefaultAppSet)", "request": "Use Preview whenever I open a pdf file", "slots": {"kind": "pdf", "app": "Preview"}}
+{"family": "Apps(DefaultAppSet)", "request": "Set Preview as the default application for pdf documents", "slots": {"kind": "pdf", "app": "Preview"}}
+{"family": "Apps(DefaultAppSet)", "request": "Change the default handler for pdf files to Preview", "slots": {"kind": "pdf", "app": "Preview"}}
+{"family": "Apps(DefaultAppSet)", "request": "From now on, pdf files should launch Preview", "slots": {"kind": "pdf", "app": "Preview"}}
+{"family": "Apps(DefaultAppSet)", "request": "Associate the pdf file type with Preview", "slots": {"kind": "pdf", "app": "Preview"}}
+{"family": "Apps(DefaultAppSet)", "request": "I want Preview to handle all pdf documents by default", "slots": {"kind": "pdf", "app": "Preview"}}
+{"family": "Apps(DefaultAppSet)", "request": "Make Preview the standard app for opening pdf files", "slots": {"kind": "pdf", "app": "Preview"}}
+{"family": "Apps(DefaultAppSet)", "request": "When I double click a pdf document, use Preview", "slots": {"kind": "pdf", "app": "Preview"}}
+{"family": "Apps(DefaultAppSet)", "request": "Use TextEdit whenever I open a txt file", "slots": {"kind": "txt", "app": "TextEdit"}}
+{"family": "Apps(DefaultAppSet)", "request": "Set TextEdit as the default application for txt documents", "slots": {"kind": "txt", "app": "TextEdit"}}
+{"family": "Apps(DefaultAppSet)", "request": "Change the default handler for txt files to TextEdit", "slots": {"kind": "txt", "app": "TextEdit"}}
+{"family": "Apps(DefaultAppSet)", "request": "From now on, txt files should launch TextEdit", "slots": {"kind": "txt", "app": "TextEdit"}}
+{"family": "Apps(DefaultAppSet)", "request": "Associate the txt file type with TextEdit", "slots": {"kind": "txt", "app": "TextEdit"}}
+{"family": "Apps(DefaultAppSet)", "request": "I want TextEdit to handle all txt documents by default", "slots": {"kind": "txt", "app": "TextEdit"}}
+{"family": "Apps(DefaultAppSet)", "request": "Make TextEdit the standard app for opening txt files", "slots": {"kind": "txt", "app": "TextEdit"}}
+{"family": "Apps(DefaultAppSet)", "request": "When I double click a txt document, use TextEdit", "slots": {"kind": "txt", "app": "TextEdit"}}
+{"family": "Apps(DefaultAppSet)", "request": "Use Firefox whenever I open a html file", "slots": {"kind": "html", "app": "Firefox"}}
+{"family": "Apps(DefaultAppSet)", "request": "Set Firefox as the default application for html documents", "slots": {"kind": "html", "app": "Firefox"}}
+{"family": "Apps(DefaultAppSet)", "request": "Change the default handler for html files to Firefox", "slots": {"kind": "html", "app": "Firefox"}}
+{"family": "Apps(DefaultAppSet)", "request": "From now on, html files should launch Firefox", "slots": {"kind": "html", "app": "Firefox"}}
+{"family": "Apps(DefaultAppSet)", "request": "Associate the html file type with Firefox", "slots": {"kind": "html", "app": "Firefox"}}
+{"family": "Apps(DefaultAppSet)", "request": "I want Firefox to handle all html documents by default", "slots": {"kind": "html", "app": "Firefox"}}
+{"family": "Apps(DefaultAppSet)", "request": "Make Firefox the standard app for opening html files", "slots": {"kind": "html", "app": "Firefox"}}
+{"family": "Apps(DefaultAppSet)", "request": "When I double click a html document, use Firefox", "slots": {"kind": "html", "app": "Firefox"}}
+{"family": "Git(Diff)", "request": "Show the diff of the changes Claude made in this repository", "slots": {}}
+{"family": "Git(Diff)", "request": "What code edits has Claude left in my working tree", "slots": {}}
+{"family": "Git(Diff)", "request": "Display the uncommitted changes made by Claude Code", "slots": {}}
+{"family": "Git(Diff)", "request": "Review the code modifications Cursor made", "slots": {}}
+{"family": "Git(Diff)", "request": "Show the patch created by the coding assistant", "slots": {}}
+{"family": "Git(Diff)", "request": "What did the AI assistant edit in this git repository", "slots": {}}
+{"family": "Git(Diff)", "request": "Compare the code before and after the assistant worked on it", "slots": {}}
+{"family": "Git(Diff)", "request": "Show the lines Claude modified since my last commit", "slots": {}}
+{"family": "Git(Diff)", "request": "I need to inspect what the agent changed in the code", "slots": {}}
+{"family": "Git(Diff)", "request": "Display the uncommitted patch from my coding agent", "slots": {}}
+{"family": "Git(Diff)", "request": "Show a git diff of the AI edits", "slots": {}}
+{"family": "Git(Diff)", "request": "Let me see how Claude changed the source files", "slots": {}}
+{"family": "Git(Discard(None))", "request": "Discard all the uncommitted code edits Claude made", "slots": {}}
+{"family": "Git(Discard(None))", "request": "Get rid of all the changes the coding assistant made", "slots": {}}
+{"family": "Git(Discard(None))", "request": "Throw out every uncommitted edit from the AI agent", "slots": {}}
+{"family": "Git(Discard(None))", "request": "Revert all the modifications Cursor left in this repository", "slots": {}}
+{"family": "Git(Discard(None))", "request": "Reset the working tree to before Claude edited it", "slots": {}}
+{"family": "Git(Discard(None))", "request": "Undo all of the coding agents uncommitted changes", "slots": {}}
+{"family": "Git(Discard(None))", "request": "Discard the patch the assistant made and go back to my last commit", "slots": {}}
+{"family": "Git(Discard(None))", "request": "Remove all uncommitted edits from my git working tree", "slots": {}}
+{"family": "Git(Discard(None))", "request": "Abandon the uncommitted code changes made by Claude Code", "slots": {}}
+{"family": "Git(Discard(None))", "request": "Undo everything the coding assistant changed in this repo", "slots": {}}
+{"family": "Git(Discard(None))", "request": "Discard the entire set of AI code edits", "slots": {}}
+{"family": "Git(Discard(None))", "request": "Get back to my last commit and discard the agents changes", "slots": {}}
+{"family": "GUIDE", "request": "Reset all the network settings on this laptop", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Reset the network configuration on my Mac", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Reset these network settings to a clean state", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "I need to reset the Mac network preferences", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Reset the whole networking setup on this computer", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "I want to reset every network preference on macOS", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Help reset the system networking configuration", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Reset all of my Mac networking settings from scratch", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Start fresh with the network configuration", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Wipe the network configuration back to factory defaults", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Reset my Mac network setup to its defaults", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Perform a complete network settings reset", "slots": {}, "train_weight": 8}
+{"family": "Storage(Info(Selection))", "request": "What is the selected file size", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "Tell me how large the selected file is", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "Get file info for the selected document", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "Show this files size and timestamps", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "Give me information about the selected Finder file", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "How much space does this selected file occupy", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "Show the byte size of this file", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "Show me the selected files metadata", "slots": {}}

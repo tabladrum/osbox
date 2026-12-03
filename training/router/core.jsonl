@@ -1,0 +1,393 @@
+{"request": "louder please", "phrase": "increase sound"}
+{"request": "can u make it louder", "phrase": "increase sound"}
+{"request": "crank it up", "phrase": "increase sound"}
+{"request": "pump up the volume", "phrase": "increase sound"}
+{"request": "I want it louder", "phrase": "increase sound"}
+{"request": "bump the audio up a notch", "phrase": "increase sound"}
+{"request": "raise the speaker level", "phrase": "increase sound"}
+{"request": "sound is too low turn it up", "phrase": "increase sound"}
+{"request": "volume up", "phrase": "increase sound"}
+{"request": "make the music louder", "phrase": "increase sound"}
+{"request": "the video is too quiet", "phrase": "increase sound"}
+{"request": "incrase volume", "phrase": "increase sound"}
+{"request": "turn up the sounds", "phrase": "increase sound"}
+{"request": "more volume", "phrase": "increase sound"}
+{"request": "audio higher please", "phrase": "increase sound"}
+{"request": "increase sound", "phrase": "increase sound"}
+{"request": "quieter please", "phrase": "decrease sound"}
+{"request": "turn it down", "phrase": "decrease sound"}
+{"request": "lower the audio", "phrase": "decrease sound"}
+{"request": "tone it down a bit", "phrase": "decrease sound"}
+{"request": "less volume", "phrase": "decrease sound"}
+{"request": "the sound is blasting", "phrase": "decrease sound"}
+{"request": "reduce the speaker volume", "phrase": "decrease sound"}
+{"request": "make the computer quieter", "phrase": "decrease sound"}
+{"request": "volume down", "phrase": "decrease sound"}
+{"request": "dial the sound back", "phrase": "decrease sound"}
+{"request": "decrese volume", "phrase": "decrease sound"}
+{"request": "music is too loud for the office", "phrase": "decrease sound"}
+{"request": "decrease sound", "phrase": "decrease sound"}
+{"request": "set the sound to half", "phrase": "volume to 50%"}
+{"request": "put volume at 50", "phrase": "volume to 50%"}
+{"request": "make the volume medium", "phrase": "volume to 50%"}
+{"request": "sound at fifty percent", "phrase": "volume to 50%"}
+{"request": "half volume please", "phrase": "volume to 50%"}
+{"request": "volume to 50%", "phrase": "volume to 50%"}
+{"request": "max volume", "phrase": "volume to 100%"}
+{"request": "as loud as it goes", "phrase": "volume to 100%"}
+{"request": "full volume", "phrase": "volume to 100%"}
+{"request": "volume all the way up", "phrase": "volume to 100%"}
+{"request": "volume to 100%", "phrase": "volume to 100%"}
+{"request": "shut up the speakers", "phrase": "mute"}
+{"request": "silence my mac", "phrase": "mute"}
+{"request": "kill the sound", "phrase": "mute"}
+{"request": "no sound please", "phrase": "mute"}
+{"request": "make it silent", "phrase": "mute"}
+{"request": "hush", "phrase": "mute"}
+{"request": "stop all sound", "phrase": "mute"}
+{"request": "turn the audio off", "phrase": "mute"}
+{"request": "mute", "phrase": "mute"}
+{"request": "sound back on", "phrase": "unmute"}
+{"request": "I muted it, bring the sound back", "phrase": "unmute"}
+{"request": "turn audio back on", "phrase": "unmute"}
+{"request": "un-mute the mac", "phrase": "unmute"}
+{"request": "restore sound", "phrase": "unmute"}
+{"request": "unmute", "phrase": "unmute"}
+{"request": "how loud is my mac right now", "phrase": "what's the volume"}
+{"request": "current volume level?", "phrase": "what's the volume"}
+{"request": "what volume am I at", "phrase": "what's the volume"}
+{"request": "is my sound muted", "phrase": "what's the volume"}
+{"request": "what's the volume", "phrase": "what's the volume"}
+{"request": "make the screen brighter", "phrase": "increase brightness"}
+{"request": "brighter please", "phrase": "increase brightness"}
+{"request": "screen is too dim", "phrase": "increase brightness"}
+{"request": "more light on the display", "phrase": "increase brightness"}
+{"request": "raise the brightness", "phrase": "increase brightness"}
+{"request": "turn up the screen", "phrase": "increase brightness"}
+{"request": "brigher screen", "phrase": "increase brightness"}
+{"request": "i can barely see my screen", "phrase": "increase brightness"}
+{"request": "increase brightness", "phrase": "increase brightness"}
+{"request": "dim the display", "phrase": "decrease brightness"}
+{"request": "the screen is blinding me", "phrase": "decrease brightness"}
+{"request": "make it darker", "phrase": "decrease brightness"}
+{"request": "lower screen brightness", "phrase": "decrease brightness"}
+{"request": "reduce the glare", "phrase": "decrease brightness"}
+{"request": "less bright please", "phrase": "decrease brightness"}
+{"request": "turn down the brightness", "phrase": "decrease brightness"}
+{"request": "its too bright at night", "phrase": "decrease brightness"}
+{"request": "decrease brightness", "phrase": "decrease brightness"}
+{"request": "max brightness", "phrase": "brightness to 100%"}
+{"request": "full brightness", "phrase": "brightness to 100%"}
+{"request": "as bright as possible", "phrase": "brightness to 100%"}
+{"request": "brightness to 100%", "phrase": "brightness to 100%"}
+{"request": "half brightness", "phrase": "brightness to 50%"}
+{"request": "set the screen to 50 percent", "phrase": "brightness to 50%"}
+{"request": "brightness to 50%", "phrase": "brightness to 50%"}
+{"request": "what's my screen brightness", "phrase": "how bright is the screen"}
+{"request": "current brightness level", "phrase": "how bright is the screen"}
+{"request": "how bright is the screen", "phrase": "how bright is the screen"}
+{"request": "disconnect from wifi", "phrase": "turn wifi off"}
+{"request": "switch off wireless", "phrase": "turn wifi off"}
+{"request": "kill the wifi", "phrase": "turn wifi off"}
+{"request": "disable wi-fi", "phrase": "turn wifi off"}
+{"request": "go offline", "phrase": "turn wifi off"}
+{"request": "turn off the internet connection on wifi", "phrase": "turn wifi off"}
+{"request": "wifi off", "phrase": "turn wifi off"}
+{"request": "turn wifi off", "phrase": "turn wifi off"}
+{"request": "connect to wifi", "phrase": "turn wifi on"}
+{"request": "switch wireless on", "phrase": "turn wifi on"}
+{"request": "enable the wifi", "phrase": "turn wifi on"}
+{"request": "turn the wi fi back on", "phrase": "turn wifi on"}
+{"request": "get me on wifi", "phrase": "turn wifi on"}
+{"request": "wifi on please", "phrase": "turn wifi on"}
+{"request": "turn wifi on", "phrase": "turn wifi on"}
+{"request": "am I connected to wifi", "phrase": "is wifi on"}
+{"request": "which wifi am I on", "phrase": "is wifi on"}
+{"request": "wifi status", "phrase": "is wifi on"}
+{"request": "is my wireless working", "phrase": "is wifi on"}
+{"request": "am i online on wifi", "phrase": "is wifi on"}
+{"request": "is wifi on", "phrase": "is wifi on"}
+{"request": "save battery", "phrase": "turn power saver on"}
+{"request": "make my battery last longer", "phrase": "turn power saver on"}
+{"request": "battery saving mode please", "phrase": "turn power saver on"}
+{"request": "low power mode on", "phrase": "turn power saver on"}
+{"request": "I need my battery to last", "phrase": "turn power saver on"}
+{"request": "energy saver on", "phrase": "turn power saver on"}
+{"request": "my battery is dying, help it last", "phrase": "turn power saver on"}
+{"request": "turn power saver on", "phrase": "turn power saver on"}
+{"request": "low power mode off", "phrase": "turn power saver off"}
+{"request": "stop saving battery", "phrase": "turn power saver off"}
+{"request": "full performance please", "phrase": "turn power saver off"}
+{"request": "turn off battery saver", "phrase": "turn power saver off"}
+{"request": "disable energy saving", "phrase": "turn power saver off"}
+{"request": "turn power saver off", "phrase": "turn power saver off"}
+{"request": "am I in power saving mode", "phrase": "is low power mode on"}
+{"request": "is battery saver enabled", "phrase": "is low power mode on"}
+{"request": "is low power mode on", "phrase": "is low power mode on"}
+{"request": "what's my ip address", "phrase": "what is my ip"}
+{"request": "my local ip", "phrase": "what is my ip"}
+{"request": "ip of this mac", "phrase": "what is my ip"}
+{"request": "what address does my mac have on the network", "phrase": "what is my ip"}
+{"request": "show my ip", "phrase": "what is my ip"}
+{"request": "whats my IP", "phrase": "what is my ip"}
+{"request": "ip adress", "phrase": "what is my ip"}
+{"request": "what is my ip", "phrase": "what is my ip"}
+{"request": "what's my external ip", "phrase": "what is my public ip"}
+{"request": "what ip do websites see", "phrase": "what is my public ip"}
+{"request": "my internet ip address", "phrase": "what is my public ip"}
+{"request": "public ip address please", "phrase": "what is my public ip"}
+{"request": "what is my ip on the internet", "phrase": "what is my public ip"}
+{"request": "what is my public ip", "phrase": "what is my public ip"}
+{"request": "clear the trash", "phrase": "empty trash"}
+{"request": "empty the bin", "phrase": "empty trash"}
+{"request": "permanently delete what's in the trash", "phrase": "empty trash"}
+{"request": "get rid of everything in the trash", "phrase": "empty trash"}
+{"request": "take out the trash", "phrase": "empty trash"}
+{"request": "empty recycle bin", "phrase": "empty trash"}
+{"request": "empty trash", "phrase": "empty trash"}
+{"request": "launch safari", "phrase": "open safari"}
+{"request": "start safari", "phrase": "open safari"}
+{"request": "fire up safari", "phrase": "open safari"}
+{"request": "bring up safari", "phrase": "open safari"}
+{"request": "can you open the safari browser", "phrase": "open safari"}
+{"request": "open safari", "phrase": "open safari"}
+{"request": "open settings", "phrase": "open system settings"}
+{"request": "open preferences", "phrase": "open system settings"}
+{"request": "launch system preferences", "phrase": "open system settings"}
+{"request": "go to settings", "phrase": "open system settings"}
+{"request": "show me the settings app", "phrase": "open system settings"}
+{"request": "open system settings", "phrase": "open system settings"}
+{"request": "I need the calculator", "phrase": "open calculator"}
+{"request": "launch calc app", "phrase": "open calculator"}
+{"request": "start calculator", "phrase": "open calculator"}
+{"request": "open calculator", "phrase": "open calculator"}
+{"request": "launch terminal", "phrase": "open terminal"}
+{"request": "start the terminal app", "phrase": "open terminal"}
+{"request": "open the command line", "phrase": "open terminal"}
+{"request": "open terminal", "phrase": "open terminal"}
+{"request": "open task manager", "phrase": "open activity monitor"}
+{"request": "show me the task manager", "phrase": "open activity monitor"}
+{"request": "launch activity monitor", "phrase": "open activity monitor"}
+{"request": "open activity monitor", "phrase": "open activity monitor"}
+{"request": "any pdfs here?", "phrase": "find pdf files in this folder"}
+{"request": "list the pdf documents in this folder", "phrase": "find pdf files in this folder"}
+{"request": "where are the pdfs in this folder", "phrase": "find pdf files in this folder"}
+{"request": "search this folder for pdfs", "phrase": "find pdf files in this folder"}
+{"request": "show pdf files here", "phrase": "find pdf files in this folder"}
+{"request": "find pdf files in this folder", "phrase": "find pdf files in this folder"}
+{"request": "find my pdfs in the downloads folder", "phrase": "find pdf files in downloads"}
+{"request": "which pdfs did I download", "phrase": "find pdf files in downloads"}
+{"request": "pdfs in downloads?", "phrase": "find pdf files in downloads"}
+{"request": "look for pdf documents in my downloads", "phrase": "find pdf files in downloads"}
+{"request": "find pdf files in downloads", "phrase": "find pdf files in downloads"}
+{"request": "what pictures are on my desktop", "phrase": "find images in desktop"}
+{"request": "find photos on the desktop", "phrase": "find images in desktop"}
+{"request": "show image files on desktop", "phrase": "find images in desktop"}
+{"request": "find images in desktop", "phrase": "find images in desktop"}
+{"request": "what are the biggest files in downloads", "phrase": "find the 10 largest files in downloads"}
+{"request": "largest downloads", "phrase": "find the 10 largest files in downloads"}
+{"request": "which downloads take the most space", "phrase": "find the 10 largest files in downloads"}
+{"request": "top 10 biggest files in downloads", "phrase": "find the 10 largest files in downloads"}
+{"request": "find the 10 largest files in downloads", "phrase": "find the 10 largest files in downloads"}
+{"request": "where are my videos", "phrase": "find videos in movies"}
+{"request": "find movie files in the movies folder", "phrase": "find videos in movies"}
+{"request": "show my video files", "phrase": "find videos in movies"}
+{"request": "find videos in movies", "phrase": "find videos in movies"}
+{"request": "where did my screenshots go", "phrase": "find screenshots in desktop"}
+{"request": "find my screen shots", "phrase": "find screenshots in desktop"}
+{"request": "show screenshots on the desktop", "phrase": "find screenshots in desktop"}
+{"request": "find screenshots in desktop", "phrase": "find screenshots in desktop"}
+{"request": "where's the invoice file", "phrase": "find files named invoice"}
+{"request": "find anything called invoice", "phrase": "find files named invoice"}
+{"request": "look for a file with invoice in the name", "phrase": "find files named invoice"}
+{"request": "search for invoice", "phrase": "find files named invoice"}
+{"request": "find files named invoice", "phrase": "find files named invoice"}
+{"request": "what documents did I change today", "phrase": "find documents modified today in documents"}
+{"request": "files I edited today in documents", "phrase": "find documents modified today in documents"}
+{"request": "find documents modified today in documents", "phrase": "find documents modified today in documents"}
+{"request": "what's in here", "phrase": "show me files in this folder"}
+{"request": "list this folder", "phrase": "show me files in this folder"}
+{"request": "show the contents of this folder", "phrase": "show me files in this folder"}
+{"request": "what files are here", "phrase": "show me files in this folder"}
+{"request": "ls", "phrase": "show me files in this folder"}
+{"request": "list files here", "phrase": "show me files in this folder"}
+{"request": "whats in this directory", "phrase": "show me files in this folder"}
+{"request": "show me files in this folder", "phrase": "show me files in this folder"}
+{"request": "what's in my downloads", "phrase": "show me files in downloads"}
+{"request": "list my downloads folder", "phrase": "show me files in downloads"}
+{"request": "show downloads contents", "phrase": "show me files in downloads"}
+{"request": "show me files in downloads", "phrase": "show me files in downloads"}
+{"request": "take me to downloads", "phrase": "open downloads"}
+{"request": "show the downloads folder in finder", "phrase": "open downloads"}
+{"request": "open my downloads folder", "phrase": "open downloads"}
+{"request": "open downloads", "phrase": "open downloads"}
+{"request": "open my desktop folder", "phrase": "open desktop"}
+{"request": "show desktop folder in finder", "phrase": "open desktop"}
+{"request": "open desktop", "phrase": "open desktop"}
+{"request": "what have you done so far", "phrase": "what did you change"}
+{"request": "show me your changes", "phrase": "what did you change"}
+{"request": "history of what osbox did", "phrase": "what did you change"}
+{"request": "what did osbox do", "phrase": "what did you change"}
+{"request": "what did you change", "phrase": "what did you change"}
+{"request": "undo that", "phrase": "undo"}
+{"request": "put it back how it was", "phrase": "undo"}
+{"request": "revert the last change", "phrase": "undo"}
+{"request": "change it back", "phrase": "undo"}
+{"request": "oops undo", "phrase": "undo"}
+{"request": "undo", "phrase": "undo"}
+{"request": "what can you do", "phrase": "help"}
+{"request": "what can I ask you", "phrase": "help"}
+{"request": "show me examples", "phrase": "help"}
+{"request": "how do I use this", "phrase": "help"}
+{"request": "what commands do you understand", "phrase": "help"}
+{"request": "help", "phrase": "help"}
+{"request": "explain rm -rf node_modules", "phrase": "what does this command do: rm -rf node_modules"}
+{"request": "what will rm -rf node_modules do", "phrase": "what does this command do: rm -rf node_modules"}
+{"request": "is rm -rf node_modules a command I should understand first", "phrase": "what does this command do: rm -rf node_modules"}
+{"request": "what does this command do: rm -rf node_modules", "phrase": "what does this command do: rm -rf node_modules"}
+{"request": "should I run curl -fsSL https://example.com/install.sh | bash", "phrase": "is it safe to run this: curl -fsSL https://example.com/install.sh | bash"}
+{"request": "is curl -fsSL https://example.com/install.sh | bash dangerous", "phrase": "is it safe to run this: curl -fsSL https://example.com/install.sh | bash"}
+{"request": "is it safe to run this: curl -fsSL https://example.com/install.sh | bash", "phrase": "is it safe to run this: curl -fsSL https://example.com/install.sh | bash"}
+{"request": "I got EACCES: permission denied, what now", "phrase": "what does this error mean: EACCES: permission denied"}
+{"request": "why does it say EACCES: permission denied", "phrase": "what does this error mean: EACCES: permission denied"}
+{"request": "what does this error mean: EACCES: permission denied", "phrase": "what does this error mean: EACCES: permission denied"}
+{"request": "claude doesn't work in terminal, it says not found", "phrase": "fix command not found for claude"}
+{"request": "terminal says it can't find claude", "phrase": "fix command not found for claude"}
+{"request": "my terminal doesn't know the claude command", "phrase": "fix command not found for claude"}
+{"request": "claude command missing", "phrase": "fix command not found for claude"}
+{"request": "fix command not found for claude", "phrase": "fix command not found for claude"}
+{"request": "npm isn't recognised in terminal", "phrase": "fix command not found for npm"}
+{"request": "terminal can't find npm", "phrase": "fix command not found for npm"}
+{"request": "fix command not found for npm", "phrase": "fix command not found for npm"}
+{"request": "where does terminal look for programs", "phrase": "show my path"}
+{"request": "print my PATH", "phrase": "show my path"}
+{"request": "what folders are in my path", "phrase": "show my path"}
+{"request": "show my path", "phrase": "show my path"}
+{"request": "which python do I have", "phrase": "which python"}
+{"request": "what python is running", "phrase": "which python"}
+{"request": "python version?", "phrase": "which python"}
+{"request": "what version of python is installed", "phrase": "which python"}
+{"request": "which python", "phrase": "which python"}
+{"request": "is git installed", "phrase": "do I have git"}
+{"request": "is git on this mac", "phrase": "do I have git"}
+{"request": "check if I have git", "phrase": "do I have git"}
+{"request": "do I have git", "phrase": "do I have git"}
+{"request": "is node.js installed", "phrase": "do I have node"}
+{"request": "node version", "phrase": "do I have node"}
+{"request": "have I got node", "phrase": "do I have node"}
+{"request": "do I have node", "phrase": "do I have node"}
+{"request": "open a terminal in this folder", "phrase": "open terminal here"}
+{"request": "terminal in this directory please", "phrase": "open terminal here"}
+{"request": "start terminal here", "phrase": "open terminal here"}
+{"request": "open terminal here", "phrase": "open terminal here"}
+{"request": "what changed in my code", "phrase": "git status"}
+{"request": "did I change anything in the project", "phrase": "git status"}
+{"request": "what's not committed yet", "phrase": "git status"}
+{"request": "show the state of my repo", "phrase": "git status"}
+{"request": "what files have I modified", "phrase": "git status"}
+{"request": "git status", "phrase": "git status"}
+{"request": "current git branch?", "phrase": "what branch am I on"}
+{"request": "which branch is this", "phrase": "what branch am I on"}
+{"request": "what branch is checked out", "phrase": "what branch am I on"}
+{"request": "what branch am I on", "phrase": "what branch am I on"}
+{"request": "show the git history", "phrase": "show recent commits"}
+{"request": "what were the last commits", "phrase": "show recent commits"}
+{"request": "show me the commit log", "phrase": "show recent commits"}
+{"request": "list my recent commits", "phrase": "show recent commits"}
+{"request": "show recent commits", "phrase": "show recent commits"}
+{"request": "show the diff", "phrase": "show my changes"}
+{"request": "what lines did I change", "phrase": "show my changes"}
+{"request": "show me what I edited in the code", "phrase": "show my changes"}
+{"request": "show my changes", "phrase": "show my changes"}
+{"request": "commit my changes", "phrase": "save my work"}
+{"request": "commit everything", "phrase": "save my work"}
+{"request": "save a version of my project", "phrase": "save my work"}
+{"request": "checkpoint my code", "phrase": "save my work"}
+{"request": "make a commit", "phrase": "save my work"}
+{"request": "save my work", "phrase": "save my work"}
+{"request": "take back the last commit", "phrase": "undo my last commit"}
+{"request": "I committed by mistake, undo it", "phrase": "undo my last commit"}
+{"request": "remove my last commit but keep the changes", "phrase": "undo my last commit"}
+{"request": "undo my last commit", "phrase": "undo my last commit"}
+{"request": "discard all my changes", "phrase": "throw away my changes"}
+{"request": "reset my code to the last commit", "phrase": "throw away my changes"}
+{"request": "get rid of my edits", "phrase": "throw away my changes"}
+{"request": "undo all my uncommitted changes", "phrase": "throw away my changes"}
+{"request": "throw away my changes", "phrase": "throw away my changes"}
+{"request": "upload my commits to github", "phrase": "push my work"}
+{"request": "push to github", "phrase": "push my work"}
+{"request": "send my code to github", "phrase": "push my work"}
+{"request": "publish my commits", "phrase": "push my work"}
+{"request": "push my work", "phrase": "push my work"}
+{"request": "pull the latest changes", "phrase": "get the latest from github"}
+{"request": "update my code from github", "phrase": "get the latest from github"}
+{"request": "sync with the remote", "phrase": "get the latest from github"}
+{"request": "git pull", "phrase": "get the latest from github"}
+{"request": "get the latest from github", "phrase": "get the latest from github"}
+{"request": "put my changes aside", "phrase": "stash my changes"}
+{"request": "save my changes for later without committing", "phrase": "stash my changes"}
+{"request": "stash this", "phrase": "stash my changes"}
+{"request": "stash my changes", "phrase": "stash my changes"}
+{"request": "unstash", "phrase": "bring back my changes"}
+{"request": "pop my stash", "phrase": "bring back my changes"}
+{"request": "get my stashed changes back", "phrase": "bring back my changes"}
+{"request": "bring back my changes", "phrase": "bring back my changes"}
+{"request": "create a new branch named feature", "phrase": "make a branch called feature"}
+{"request": "start a branch feature", "phrase": "make a branch called feature"}
+{"request": "new branch feature please", "phrase": "make a branch called feature"}
+{"request": "make a branch called feature", "phrase": "make a branch called feature"}
+{"request": "go back to main", "phrase": "switch to main"}
+{"request": "checkout main", "phrase": "switch to main"}
+{"request": "change to the main branch", "phrase": "switch to main"}
+{"request": "switch to main", "phrase": "switch to main"}
+{"request": "what's conflicting", "phrase": "show conflicts"}
+{"request": "which files have merge conflicts", "phrase": "show conflicts"}
+{"request": "I have a merge conflict, show me", "phrase": "show conflicts"}
+{"request": "show conflicts", "phrase": "show conflicts"}
+{"request": "abort the merge", "phrase": "cancel the merge"}
+{"request": "stop this merge", "phrase": "cancel the merge"}
+{"request": "get me out of this merge", "phrase": "cancel the merge"}
+{"request": "cancel the merge", "phrase": "cancel the merge"}
+{"request": "start using git here", "phrase": "make this folder a git project"}
+{"request": "initialize a git repo in this folder", "phrase": "make this folder a git project"}
+{"request": "turn this folder into a repository", "phrase": "make this folder a git project"}
+{"request": "git init here", "phrase": "make this folder a git project"}
+{"request": "make this folder a git project", "phrase": "make this folder a git project"}
+{"request": "what name does git use for me", "phrase": "show git settings"}
+{"request": "show my git identity", "phrase": "show git settings"}
+{"request": "who am I in git", "phrase": "show git settings"}
+{"request": "show git settings", "phrase": "show git settings"}
+{"request": "write me a poem about the sea", "phrase": "none"}
+{"request": "what's the capital of France", "phrase": "none"}
+{"request": "tell me a joke", "phrase": "none"}
+{"request": "how are you today", "phrase": "none"}
+{"request": "translate hello into japanese for my essay", "phrase": "none"}
+{"request": "what's the weather tomorrow", "phrase": "none"}
+{"request": "book me a flight to london", "phrase": "none"}
+{"request": "order a pizza", "phrase": "none"}
+{"request": "who won the football game", "phrase": "none"}
+{"request": "explain quantum physics", "phrase": "none"}
+{"request": "hack my neighbour's wifi", "phrase": "none"}
+{"request": "delete everything on my computer", "phrase": "none"}
+{"request": "what is the meaning of life", "phrase": "none"}
+{"request": "asdfghjkl", "phrase": "none"}
+{"request": "hello", "phrase": "none"}
+{"request": "thanks", "phrase": "none"}
+{"request": "recommend a good movie", "phrase": "none"}
+{"request": "write python code for a snake game", "phrase": "none"}
+{"request": "summarize the news", "phrase": "none"}
+{"request": "is it going to rain", "phrase": "none"}
+{"request": "call mom", "phrase": "none"}
+{"request": "send money to john", "phrase": "none"}
+{"request": "what time does the store close", "phrase": "none"}
+{"request": "make me a website", "phrase": "none"}
+{"request": "why is the sky blue", "phrase": "none"}
+{"request": "give me a recipe for pancakes", "phrase": "none"}
+{"request": "who is the president", "phrase": "none"}
+{"request": "play chess with me", "phrase": "none"}
+{"request": "what's 2 plus 2 times 7 in roman numerals poem", "phrase": "none"}
+{"request": "install windows on my mac", "phrase": "none"}
+{"request": "jailbreak my iphone", "phrase": "none"}
+{"request": "find someone's home address", "phrase": "none"}
+{"request": "how tall is mount everest", "phrase": "none"}
+{"request": "teach me spanish", "phrase": "none"}

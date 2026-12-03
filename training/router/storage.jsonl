@@ -1,0 +1,654 @@
+{"request": "documents mentioning Acme", "phrase": "documents mentioning Acme"}
+{"request": "find the documents that talk about Acme", "phrase": "documents mentioning Acme"}
+{"request": "which files mention Acme", "phrase": "documents mentioning Acme"}
+{"request": "i need every file that has the word Acme in it", "phrase": "documents mentioning Acme"}
+{"request": "search my documents for the word Acme", "phrase": "documents mentioning Acme"}
+{"request": "any docs about Acme?", "phrase": "documents mentioning Acme"}
+{"request": "files containing the text Acme", "phrase": "documents mentioning Acme"}
+{"request": "look for files with the word Acme inside", "phrase": "documents mentioning Acme"}
+{"request": "find docs that say Acme", "phrase": "documents mentioning Acme"}
+{"request": "wich documents mention Acme", "phrase": "documents mentioning Acme"}
+{"request": "find documents mentioning invoice", "phrase": "documents mentioning invoice"}
+{"request": "files that contain the word invoice", "phrase": "documents mentioning invoice"}
+{"request": "which files talk about invoice", "phrase": "documents mentioning invoice"}
+{"request": "search inside my files for invoice", "phrase": "documents mentioning invoice"}
+{"request": "what did I just download", "phrase": "what did I just download"}
+{"request": "where did my download go", "phrase": "what did I just download"}
+{"request": "i downloaded something and cant find it", "phrase": "what did I just download"}
+{"request": "whats the latest thing i downloaded", "phrase": "what did I just download"}
+{"request": "where do my downloads go", "phrase": "what did I just download"}
+{"request": "the file i just downloaded, where is it", "phrase": "what did I just download"}
+{"request": "show recent downloads", "phrase": "what did I just download"}
+{"request": "where is the thing i downloaded", "phrase": "what did I just download"}
+{"request": "newest download please", "phrase": "what did I just download"}
+{"request": "i cant find the file i downloaded a minute ago", "phrase": "what did I just download"}
+{"request": "what did i download today", "phrase": "what did I just download"}
+{"request": "where's my screenshot", "phrase": "where's my screenshot"}
+{"request": "where do screenshots go", "phrase": "where's my screenshot"}
+{"request": "i took a screenshot but where did it go", "phrase": "where's my screenshot"}
+{"request": "show my latest screenshots", "phrase": "where's my screenshot"}
+{"request": "where are my screen shots saved", "phrase": "where's my screenshot"}
+{"request": "find my last screenshot", "phrase": "where's my screenshot"}
+{"request": "cant find the screenshot i just took", "phrase": "where's my screenshot"}
+{"request": "show me my recent screenshots", "phrase": "where's my screenshot"}
+{"request": "wheres my screenshot gone", "phrase": "where's my screenshot"}
+{"request": "what was I working on", "phrase": "what was I working on"}
+{"request": "show me files i opened recently", "phrase": "what was I working on"}
+{"request": "what did i work on yesterday", "phrase": "what was I working on"}
+{"request": "recent files please", "phrase": "what was I working on"}
+{"request": "which documents did i use last", "phrase": "what was I working on"}
+{"request": "i forgot what i was working on", "phrase": "what was I working on"}
+{"request": "list the files i was working on", "phrase": "what was I working on"}
+{"request": "what have i been working on", "phrase": "what was I working on"}
+{"request": "show recently used documents", "phrase": "what was I working on"}
+{"request": "files i opened today", "phrase": "what was I working on"}
+{"request": "open report.pdf", "phrase": "open report.pdf"}
+{"request": "can you open report.pdf for me", "phrase": "open report.pdf"}
+{"request": "open budget.xlsx", "phrase": "open report.pdf"}
+{"request": "open the file notes.txt", "phrase": "open report.pdf"}
+{"request": "open resume.docx", "phrase": "open report.pdf"}
+{"request": "pls open invoice.pdf", "phrase": "open report.pdf"}
+{"request": "show me where report.pdf is", "phrase": "show me where report.pdf is"}
+{"request": "where is report.pdf", "phrase": "show me where report.pdf is"}
+{"request": "where's report.pdf?", "phrase": "show me where report.pdf is"}
+{"request": "reveal report.pdf in finder", "phrase": "show me where report.pdf is"}
+{"request": "which folder is report.pdf in", "phrase": "show me where report.pdf is"}
+{"request": "show me where budget.xlsx is", "phrase": "show me where report.pdf is"}
+{"request": "locate taxes.pdf in finder", "phrase": "show me where report.pdf is"}
+{"request": "wheres notes.txt", "phrase": "show me where report.pdf is"}
+{"request": "preview this file", "phrase": "preview this file"}
+{"request": "quick look at this file", "phrase": "preview this file"}
+{"request": "peek at this file", "phrase": "preview this file"}
+{"request": "let me see this file without opening it", "phrase": "preview this file"}
+{"request": "show a preview of this", "phrase": "preview this file"}
+{"request": "quicklook this", "phrase": "preview this file"}
+{"request": "preview the selected file", "phrase": "preview this file"}
+{"request": "preview it", "phrase": "preview this file"}
+{"request": "when was this file created", "phrase": "when was this file created"}
+{"request": "when was this file last changed", "phrase": "when was this file created"}
+{"request": "get info on this file", "phrase": "when was this file created"}
+{"request": "how old is this file", "phrase": "when was this file created"}
+{"request": "what kind of file is this", "phrase": "when was this file created"}
+{"request": "file details please", "phrase": "when was this file created"}
+{"request": "where did this file come from", "phrase": "when was this file created"}
+{"request": "who made this file", "phrase": "when was this file created"}
+{"request": "info about this file", "phrase": "when was this file created"}
+{"request": "what type of file is this", "phrase": "when was this file created"}
+{"request": "how big is this folder", "phrase": "how big is this folder"}
+{"request": "how much space does this folder use", "phrase": "how big is this folder"}
+{"request": "size of this folder", "phrase": "how big is this folder"}
+{"request": "how large is my Downloads folder", "phrase": "how big is this folder"}
+{"request": "how much space does my Documents folder take", "phrase": "how big is this folder"}
+{"request": "how big is my Desktop folder", "phrase": "how big is this folder"}
+{"request": "what's the size of this folder", "phrase": "how big is this folder"}
+{"request": "how big is the Pictures folder", "phrase": "how big is this folder"}
+{"request": "how much room does this folder use", "phrase": "how big is this folder"}
+{"request": "move these PDFs to Documents", "phrase": "move these PDFs to Documents"}
+{"request": "put these pdfs in my documents folder", "phrase": "move these PDFs to Documents"}
+{"request": "move these files to my Desktop", "phrase": "move these PDFs to Documents"}
+{"request": "move this folder to Documents", "phrase": "move these PDFs to Documents"}
+{"request": "can you move the selected files to Downloads", "phrase": "move these PDFs to Documents"}
+{"request": "move these photos to Pictures", "phrase": "move these PDFs to Documents"}
+{"request": "move these files to my USB drive", "phrase": "move these PDFs to Documents"}
+{"request": "send these files to the desktop folder", "phrase": "move these PDFs to Documents"}
+{"request": "move those PDFs to my Desktop", "phrase": "move these PDFs to Documents"}
+{"request": "copy this folder to my USB drive", "phrase": "copy this folder to my USB drive"}
+{"request": "backup this folder to my usb stick", "phrase": "copy this folder to my USB drive"}
+{"request": "copy these files to my external drive", "phrase": "copy this folder to my USB drive"}
+{"request": "make a copy of these files on my USB drive", "phrase": "copy this folder to my USB drive"}
+{"request": "copy these photos to Documents", "phrase": "copy this folder to my USB drive"}
+{"request": "copy these files to my Desktop", "phrase": "copy this folder to my USB drive"}
+{"request": "copy this folder to Documents", "phrase": "copy this folder to my USB drive"}
+{"request": "copy these pdfs to my usb drive", "phrase": "copy this folder to my USB drive"}
+{"request": "put a copy of this folder on my external drive", "phrase": "copy this folder to my USB drive"}
+{"request": "rename these photos to Holiday", "phrase": "rename these photos to Holiday"}
+{"request": "rename these files to Holiday", "phrase": "rename these photos to Holiday"}
+{"request": "rename this file to final.pdf", "phrase": "rename these photos to Holiday"}
+{"request": "call these photos Holiday", "phrase": "rename these photos to Holiday"}
+{"request": "change the name of these photos to Holiday", "phrase": "rename these photos to Holiday"}
+{"request": "rename these pictures to Vacation", "phrase": "rename these photos to Holiday"}
+{"request": "rename this folder to Taxes", "phrase": "rename these photos to Holiday"}
+{"request": "can u rename these photos to Birthday", "phrase": "rename these photos to Holiday"}
+{"request": "make a folder called Taxes 2026", "phrase": "make a folder called Taxes 2026"}
+{"request": "create a new folder named Taxes 2026", "phrase": "make a folder called Taxes 2026"}
+{"request": "new folder called Projects", "phrase": "make a folder called Taxes 2026"}
+{"request": "i need a folder called Receipts on my desktop", "phrase": "make a folder called Taxes 2026"}
+{"request": "make a new folder named Photos 2026 in Documents", "phrase": "make a folder called Taxes 2026"}
+{"request": "create folder called Recipes", "phrase": "make a folder called Taxes 2026"}
+{"request": "add a folder named Work", "phrase": "make a folder called Taxes 2026"}
+{"request": "make me a folder called School stuff", "phrase": "make a folder called Taxes 2026"}
+{"request": "creat a folder called Bills", "phrase": "make a folder called Taxes 2026"}
+{"request": "delete these files", "phrase": "delete these files"}
+{"request": "trash these files", "phrase": "delete these files"}
+{"request": "throw away these files", "phrase": "delete these files"}
+{"request": "get rid of this file", "phrase": "delete these files"}
+{"request": "move these files to the trash", "phrase": "delete these files"}
+{"request": "delete the selected files", "phrase": "delete these files"}
+{"request": "delete these photos", "phrase": "delete these files"}
+{"request": "remove these files", "phrase": "delete these files"}
+{"request": "i dont want these files anymore, delete them", "phrase": "delete these files"}
+{"request": "bin these files", "phrase": "delete these files"}
+{"request": "put those files back", "phrase": "put those files back"}
+{"request": "undo the move", "phrase": "put those files back"}
+{"request": "undo what you just moved", "phrase": "put those files back"}
+{"request": "move them back", "phrase": "put those files back"}
+{"request": "undo the rename", "phrase": "put those files back"}
+{"request": "undo the tidy", "phrase": "put those files back"}
+{"request": "put my downloads back like before", "phrase": "put those files back"}
+{"request": "bring those files back where they were", "phrase": "put those files back"}
+{"request": "undo delete", "phrase": "put those files back"}
+{"request": "undo the last move", "phrase": "put those files back"}
+{"request": "always show file extensions", "phrase": "always show file extensions"}
+{"request": "show file extensions in finder", "phrase": "always show file extensions"}
+{"request": "i want to see .pdf and .jpg at the end of file names", "phrase": "always show file extensions"}
+{"request": "show the extensions on my files", "phrase": "always show file extensions"}
+{"request": "turn on file extensions", "phrase": "always show file extensions"}
+{"request": "why dont my files show their extension, show them", "phrase": "always show file extensions"}
+{"request": "show filename extensions", "phrase": "always show file extensions"}
+{"request": "hide file extensions", "phrase": "hide file extensions"}
+{"request": "stop showing file extensions", "phrase": "hide file extensions"}
+{"request": "dont show the extensions in finder", "phrase": "hide file extensions"}
+{"request": "turn off file extensions", "phrase": "hide file extensions"}
+{"request": "i dont want to see .pdf on my files", "phrase": "hide file extensions"}
+{"request": "show hidden files", "phrase": "show hidden files"}
+{"request": "show me the invisible files", "phrase": "show hidden files"}
+{"request": "reveal hidden files in finder", "phrase": "show hidden files"}
+{"request": "i need to see dotfiles", "phrase": "show hidden files"}
+{"request": "show hidden folders", "phrase": "show hidden files"}
+{"request": "make hidden files visible", "phrase": "show hidden files"}
+{"request": "display secret files in finder", "phrase": "show hidden files"}
+{"request": "unhide hidden items in finder", "phrase": "show hidden files"}
+{"request": "hide hidden files", "phrase": "hide hidden files"}
+{"request": "stop showing hidden files", "phrase": "hide hidden files"}
+{"request": "dont show hidden files in finder", "phrase": "hide hidden files"}
+{"request": "turn off hidden files", "phrase": "hide hidden files"}
+{"request": "hide the invisible files again", "phrase": "hide hidden files"}
+{"request": "open my Library folder", "phrase": "open my Library folder"}
+{"request": "show library folder", "phrase": "open my Library folder"}
+{"request": "where is the library folder", "phrase": "open my Library folder"}
+{"request": "go to my library", "phrase": "open my Library folder"}
+{"request": "i cant find the Library folder", "phrase": "open my Library folder"}
+{"request": "open the user library", "phrase": "open my Library folder"}
+{"request": "show me ~/Library", "phrase": "open my Library folder"}
+{"request": "open library", "phrase": "open my Library folder"}
+{"request": "what's in the Trash", "phrase": "what's in the Trash"}
+{"request": "show me what's in the trash", "phrase": "what's in the Trash"}
+{"request": "what did i delete", "phrase": "what's in the Trash"}
+{"request": "look inside the bin", "phrase": "what's in the Trash"}
+{"request": "what files are in the trash", "phrase": "what's in the Trash"}
+{"request": "list the trash contents", "phrase": "what's in the Trash"}
+{"request": "whats inside my trash", "phrase": "what's in the Trash"}
+{"request": "show what is in the recycle bin", "phrase": "what's in the Trash"}
+{"request": "see what's in the trash can", "phrase": "what's in the Trash"}
+{"request": "get my file back from the Trash", "phrase": "get my file back from the Trash"}
+{"request": "restore a file from the trash", "phrase": "get my file back from the Trash"}
+{"request": "i deleted a file by mistake, get it back", "phrase": "get my file back from the Trash"}
+{"request": "recover my file from the trash", "phrase": "get my file back from the Trash"}
+{"request": "bring back a file from the bin", "phrase": "get my file back from the Trash"}
+{"request": "undelete a file from the trash", "phrase": "get my file back from the Trash"}
+{"request": "put back the file from the trash", "phrase": "get my file back from the Trash"}
+{"request": "rescue my file from the trash", "phrase": "get my file back from the Trash"}
+{"request": "i threw away the wrong file", "phrase": "get my file back from the Trash"}
+{"request": "zip this folder", "phrase": "zip this folder"}
+{"request": "make a zip of this folder", "phrase": "zip this folder"}
+{"request": "compress this folder", "phrase": "zip this folder"}
+{"request": "zip up these files", "phrase": "zip this folder"}
+{"request": "put these files in a zip", "phrase": "zip this folder"}
+{"request": "zip the selected files", "phrase": "zip this folder"}
+{"request": "create a zip file of this", "phrase": "zip this folder"}
+{"request": "compress these files into a zip", "phrase": "zip this folder"}
+{"request": "zip up my Documents folder", "phrase": "zip this folder"}
+{"request": "unzip this file", "phrase": "unzip this file"}
+{"request": "unzip archive.zip", "phrase": "unzip this file"}
+{"request": "extract this zip", "phrase": "unzip this file"}
+{"request": "open this zip", "phrase": "unzip this file"}
+{"request": "unpack this archive", "phrase": "unzip this file"}
+{"request": "unzip it", "phrase": "unzip this file"}
+{"request": "decompress this zip file", "phrase": "unzip this file"}
+{"request": "extract photos.zip", "phrase": "unzip this file"}
+{"request": "how do i unzip this, do it", "phrase": "unzip this file"}
+{"request": "convert HEIC to JPG", "phrase": "convert HEIC to JPG"}
+{"request": "turn these heic photos into jpg", "phrase": "convert HEIC to JPG"}
+{"request": "change my iphone photos from heic to jpeg", "phrase": "convert HEIC to JPG"}
+{"request": "convert these images to png", "phrase": "convert HEIC to JPG"}
+{"request": "save these photos as jpg", "phrase": "convert HEIC to JPG"}
+{"request": "convert heic pictures to jpg so i can send them", "phrase": "convert HEIC to JPG"}
+{"request": "heic to jpg please", "phrase": "convert HEIC to JPG"}
+{"request": "convert these screenshots to jpg", "phrase": "convert HEIC to JPG"}
+{"request": "change these pngs to jpeg", "phrase": "convert HEIC to JPG"}
+{"request": "make these photos smaller for email", "phrase": "make these photos smaller for email"}
+{"request": "resize these photos", "phrase": "make these photos smaller for email"}
+{"request": "shrink these images so i can email them", "phrase": "make these photos smaller for email"}
+{"request": "these pictures are too big to send, make them smaller", "phrase": "make these photos smaller for email"}
+{"request": "reduce the size of these photos", "phrase": "make these photos smaller for email"}
+{"request": "downsize these images", "phrase": "make these photos smaller for email"}
+{"request": "make these pics smaller", "phrase": "make these photos smaller for email"}
+{"request": "resize these images to 800px", "phrase": "make these photos smaller for email"}
+{"request": "photos are too large for email, shrink them", "phrase": "make these photos smaller for email"}
+{"request": "sort my downloads into folders by type", "phrase": "sort my downloads into folders by type"}
+{"request": "organize my downloads folder", "phrase": "sort my downloads into folders by type"}
+{"request": "my downloads folder is a mess, sort it out", "phrase": "sort my downloads into folders by type"}
+{"request": "clean up my downloads", "phrase": "sort my downloads into folders by type"}
+{"request": "tidy my downloads", "phrase": "sort my downloads into folders by type"}
+{"request": "put my downloads into folders", "phrase": "sort my downloads into folders by type"}
+{"request": "declutter my downloads", "phrase": "sort my downloads into folders by type"}
+{"request": "categorize my downloads", "phrase": "sort my downloads into folders by type"}
+{"request": "organise downloads by file type", "phrase": "sort my downloads into folders by type"}
+{"request": "tidy my desktop", "phrase": "tidy my desktop"}
+{"request": "my desktop is so messy", "phrase": "tidy my desktop"}
+{"request": "clean up my desktop", "phrase": "tidy my desktop"}
+{"request": "organize my desktop", "phrase": "tidy my desktop"}
+{"request": "declutter the desktop", "phrase": "tidy my desktop"}
+{"request": "too many files on my desktop, sort them", "phrase": "tidy my desktop"}
+{"request": "clear off my desktop", "phrase": "tidy my desktop"}
+{"request": "my desktop is cluttered", "phrase": "tidy my desktop"}
+{"request": "clean desktop pls", "phrase": "tidy my desktop"}
+{"request": "find duplicate photos", "phrase": "find duplicate photos"}
+{"request": "do i have duplicate files", "phrase": "find duplicate photos"}
+{"request": "find duplicates in my Downloads", "phrase": "find duplicate photos"}
+{"request": "show me duplicate pdfs", "phrase": "find duplicate photos"}
+{"request": "look for dupes in my documents", "phrase": "find duplicate photos"}
+{"request": "are there any duplicate files on my mac", "phrase": "find duplicate photos"}
+{"request": "find duplicated photos", "phrase": "find duplicate photos"}
+{"request": "find duplicate files in Documents", "phrase": "find duplicate photos"}
+{"request": "i think i have the same photos twice", "phrase": "find duplicate photos"}
+{"request": "copy the path of this file", "phrase": "copy the path of this file"}
+{"request": "copy file path", "phrase": "copy the path of this file"}
+{"request": "copy the folder path", "phrase": "copy the path of this file"}
+{"request": "give me the path to this file", "phrase": "copy the path of this file"}
+{"request": "put the path of this file on the clipboard", "phrase": "copy the path of this file"}
+{"request": "copy the full path of this folder", "phrase": "copy the path of this file"}
+{"request": "i need the path of this file", "phrase": "copy the path of this file"}
+{"request": "are these two files the same", "phrase": "are these two files the same"}
+{"request": "compare these two files", "phrase": "are these two files the same"}
+{"request": "is this file identical to that one", "phrase": "are these two files the same"}
+{"request": "are these files different", "phrase": "are these two files the same"}
+{"request": "do these two files match", "phrase": "are these two files the same"}
+{"request": "compare these files", "phrase": "are these two files the same"}
+{"request": "are these documents the same", "phrase": "are these two files the same"}
+{"request": "do these files differ", "phrase": "are these two files the same"}
+{"request": "what's different between these folders", "phrase": "what's different between these folders"}
+{"request": "compare these two folders", "phrase": "what's different between these folders"}
+{"request": "compare these folders", "phrase": "what's different between these folders"}
+{"request": "are these folders the same", "phrase": "what's different between these folders"}
+{"request": "what is different between these two folders", "phrase": "what's different between these folders"}
+{"request": "diff these folders", "phrase": "what's different between these folders"}
+{"request": "find the difference between these folders", "phrase": "what's different between these folders"}
+{"request": "check this file's checksum", "phrase": "check this file's checksum"}
+{"request": "what's the sha256 of this file", "phrase": "check this file's checksum"}
+{"request": "get the md5 hash of this file", "phrase": "check this file's checksum"}
+{"request": "verify this download", "phrase": "check this file's checksum"}
+{"request": "calculate the checksum of this file", "phrase": "check this file's checksum"}
+{"request": "is this download genuine, check the hash", "phrase": "check this file's checksum"}
+{"request": "show me the sha-256 for this file", "phrase": "check this file's checksum"}
+{"request": "checksum of this file", "phrase": "check this file's checksum"}
+{"request": "lock this folder with a password", "phrase": "lock this folder with a password"}
+{"request": "password protect this folder", "phrase": "lock this folder with a password"}
+{"request": "encrypt this folder", "phrase": "lock this folder with a password"}
+{"request": "i want to put a password on this folder", "phrase": "lock this folder with a password"}
+{"request": "make a locked folder for my files", "phrase": "lock this folder with a password"}
+{"request": "protect these files with a password", "phrase": "lock this folder with a password"}
+{"request": "create an encrypted disk image of this folder", "phrase": "lock this folder with a password"}
+{"request": "secure this folder with a passcode", "phrase": "lock this folder with a password"}
+{"request": "zip this folder with a password", "phrase": "zip this folder with a password"}
+{"request": "make a password protected zip", "phrase": "zip this folder with a password"}
+{"request": "encrypt this zip with a password", "phrase": "zip this folder with a password"}
+{"request": "zip these files and protect with a password", "phrase": "zip this folder with a password"}
+{"request": "create a password-protected zip of this folder", "phrase": "zip this folder with a password"}
+{"request": "zip up this folder and lock it with a password", "phrase": "zip this folder with a password"}
+{"request": "put a password on a zip of these files", "phrase": "zip this folder with a password"}
+{"request": "show folder path in Finder", "phrase": "show folder path in Finder"}
+{"request": "show the path bar in finder", "phrase": "show folder path in Finder"}
+{"request": "turn on the path bar", "phrase": "show folder path in Finder"}
+{"request": "i want to see the full path at the bottom of finder", "phrase": "show folder path in Finder"}
+{"request": "show breadcrumbs in finder", "phrase": "show folder path in Finder"}
+{"request": "display the path in finder", "phrase": "show folder path in Finder"}
+{"request": "enable path bar", "phrase": "show folder path in Finder"}
+{"request": "hide the path bar in Finder", "phrase": "hide the path bar in Finder"}
+{"request": "turn off the path bar", "phrase": "hide the path bar in Finder"}
+{"request": "remove the path bar from finder", "phrase": "hide the path bar in Finder"}
+{"request": "stop showing the path at the bottom of finder", "phrase": "hide the path bar in Finder"}
+{"request": "show the status bar in Finder", "phrase": "show the status bar in Finder"}
+{"request": "turn on the finder status bar", "phrase": "show the status bar in Finder"}
+{"request": "i want to see the item count and free space in finder", "phrase": "show the status bar in Finder"}
+{"request": "display the status bar in finder", "phrase": "show the status bar in Finder"}
+{"request": "enable status bar in finder", "phrase": "show the status bar in Finder"}
+{"request": "show free space at the bottom of finder", "phrase": "show the status bar in Finder"}
+{"request": "hide the status bar in Finder", "phrase": "hide the status bar in Finder"}
+{"request": "turn off the status bar in finder", "phrase": "hide the status bar in Finder"}
+{"request": "remove the finder status bar", "phrase": "hide the status bar in Finder"}
+{"request": "stop showing the status bar in finder", "phrase": "hide the status bar in Finder"}
+{"request": "make Finder open my Home folder", "phrase": "make Finder open my Home folder"}
+{"request": "finder should start in my home folder", "phrase": "make Finder open my Home folder"}
+{"request": "new finder windows should open to my home", "phrase": "make Finder open my Home folder"}
+{"request": "set finder to open my user folder", "phrase": "make Finder open my Home folder"}
+{"request": "have finder open home when i open a new window", "phrase": "make Finder open my Home folder"}
+{"request": "make Finder open my Desktop", "phrase": "make Finder open my Desktop"}
+{"request": "new finder windows should open on the desktop", "phrase": "make Finder open my Desktop"}
+{"request": "set finder to start in desktop", "phrase": "make Finder open my Desktop"}
+{"request": "make Finder open my Documents", "phrase": "make Finder open my Documents"}
+{"request": "finder should open my documents folder first", "phrase": "make Finder open my Documents"}
+{"request": "new finder windows should start in documents", "phrase": "make Finder open my Documents"}
+{"request": "make Finder open my Downloads", "phrase": "make Finder open my Downloads"}
+{"request": "i want new finder windows to open to downloads", "phrase": "make Finder open my Downloads"}
+{"request": "make finder start in downloads", "phrase": "make Finder open my Downloads"}
+{"request": "finder new window should show downloads", "phrase": "make Finder open my Downloads"}
+{"request": "make Finder open Recents", "phrase": "make Finder open Recents"}
+{"request": "set new finder windows to show recents", "phrase": "make Finder open Recents"}
+{"request": "finder should start at recents", "phrase": "make Finder open Recents"}
+{"request": "always use list view", "phrase": "always use list view"}
+{"request": "make finder always use list view", "phrase": "always use list view"}
+{"request": "i prefer list view in all folders", "phrase": "always use list view"}
+{"request": "switch finder to list view everywhere", "phrase": "always use list view"}
+{"request": "set the default finder view to list", "phrase": "always use list view"}
+{"request": "use list view by default", "phrase": "always use list view"}
+{"request": "list view for every folder please", "phrase": "always use list view"}
+{"request": "always use column view", "phrase": "always use column view"}
+{"request": "make finder use column view everywhere", "phrase": "always use column view"}
+{"request": "set finder to column view by default", "phrase": "always use column view"}
+{"request": "i like column view, make it the default", "phrase": "always use column view"}
+{"request": "always use icon view", "phrase": "always use icon view"}
+{"request": "make finder always show icons", "phrase": "always use icon view"}
+{"request": "switch finder to icon view everywhere", "phrase": "always use icon view"}
+{"request": "use icon view by default in finder", "phrase": "always use icon view"}
+{"request": "always use gallery view", "phrase": "always use gallery view"}
+{"request": "make finder use gallery view everywhere", "phrase": "always use gallery view"}
+{"request": "set finder to gallery view by default", "phrase": "always use gallery view"}
+{"request": "tag these red", "phrase": "tag these red"}
+{"request": "mark these files red", "phrase": "tag these red"}
+{"request": "label this file red", "phrase": "tag these red"}
+{"request": "tag this folder green", "phrase": "tag these red"}
+{"request": "tag these files blue", "phrase": "tag these red"}
+{"request": "give these files a yellow tag", "phrase": "tag these red"}
+{"request": "color tag these orange", "phrase": "tag these red"}
+{"request": "tag this file purple", "phrase": "tag these red"}
+{"request": "label these as gray", "phrase": "tag these red"}
+{"request": "remove tags from these files", "phrase": "remove tags from these files"}
+{"request": "untag these files", "phrase": "remove tags from these files"}
+{"request": "clear the tags on this file", "phrase": "remove tags from these files"}
+{"request": "remove the color label from this file", "phrase": "remove tags from these files"}
+{"request": "take off the tags from these", "phrase": "remove tags from these files"}
+{"request": "delete the tags from this folder", "phrase": "remove tags from these files"}
+{"request": "show my red-tagged files", "phrase": "show my red-tagged files"}
+{"request": "show my green tagged files", "phrase": "show my red-tagged files"}
+{"request": "find files tagged blue", "phrase": "show my red-tagged files"}
+{"request": "which files have the red tag", "phrase": "show my red-tagged files"}
+{"request": "list my orange tagged files", "phrase": "show my red-tagged files"}
+{"request": "show files labeled yellow", "phrase": "show my red-tagged files"}
+{"request": "show all files with a purple tag", "phrase": "show my red-tagged files"}
+{"request": "where are my red tagged files", "phrase": "show my red-tagged files"}
+{"request": "put a shortcut to this folder on my desktop", "phrase": "put a shortcut to this folder on my desktop"}
+{"request": "make an alias of this folder on the desktop", "phrase": "put a shortcut to this folder on my desktop"}
+{"request": "create a desktop shortcut for this folder", "phrase": "put a shortcut to this folder on my desktop"}
+{"request": "i want a shortcut to this file on my desktop", "phrase": "put a shortcut to this folder on my desktop"}
+{"request": "add an alias to this folder on my desktop", "phrase": "put a shortcut to this folder on my desktop"}
+{"request": "make a shortcut to this on my desktop", "phrase": "put a shortcut to this folder on my desktop"}
+{"request": "put an alias of this file in my documents", "phrase": "put a shortcut to this folder on my desktop"}
+{"request": "sort Downloads by date", "phrase": "sort Downloads by date"}
+{"request": "sort this folder by size", "phrase": "sort Downloads by date"}
+{"request": "arrange my desktop by name", "phrase": "sort Downloads by date"}
+{"request": "sort documents by kind", "phrase": "sort Downloads by date"}
+{"request": "order downloads by date added", "phrase": "sort Downloads by date"}
+{"request": "sort Downloads by size", "phrase": "sort Downloads by date"}
+{"request": "show newest files first in downloads", "phrase": "sort Downloads by date"}
+{"request": "sort my downloads by name", "phrase": "sort Downloads by date"}
+{"request": "files shared with me", "phrase": "files shared with me"}
+{"request": "show shared with me", "phrase": "files shared with me"}
+{"request": "what files were shared with me", "phrase": "files shared with me"}
+{"request": "folders shared with me in icloud", "phrase": "files shared with me"}
+{"request": "show icloud shared files", "phrase": "files shared with me"}
+{"request": "anything shared with me?", "phrase": "files shared with me"}
+{"request": "see the shared folders", "phrase": "files shared with me"}
+{"request": "items shared with me", "phrase": "files shared with me"}
+{"request": "how much space do I have", "phrase": "how much space do I have"}
+{"request": "how much disk space is left", "phrase": "how much space do I have"}
+{"request": "how much free storage do i have", "phrase": "how much space do I have"}
+{"request": "is my mac full", "phrase": "how much space do I have"}
+{"request": "check my storage", "phrase": "how much space do I have"}
+{"request": "how full is my disk", "phrase": "how much space do I have"}
+{"request": "how much room do i have left on my mac", "phrase": "how much space do I have"}
+{"request": "storage space left?", "phrase": "how much space do I have"}
+{"request": "disk space available", "phrase": "how much space do I have"}
+{"request": "how many gb do i have free", "phrase": "how much space do I have"}
+{"request": "chek my storage space", "phrase": "how much space do I have"}
+{"request": "what's taking up my storage", "phrase": "what's taking up my storage"}
+{"request": "my mac is full, what is using the space", "phrase": "what's taking up my storage"}
+{"request": "why is my storage full", "phrase": "what's taking up my storage"}
+{"request": "free up space on my mac", "phrase": "what's taking up my storage"}
+{"request": "i'm running out of space", "phrase": "what's taking up my storage"}
+{"request": "where did all my space go", "phrase": "what's taking up my storage"}
+{"request": "what is using all my disk", "phrase": "what's taking up my storage"}
+{"request": "my disk is almost full", "phrase": "what's taking up my storage"}
+{"request": "i need more space on my mac", "phrase": "what's taking up my storage"}
+{"request": "what's filling up my disk", "phrase": "what's taking up my storage"}
+{"request": "not enough storage", "phrase": "what's taking up my storage"}
+{"request": "clean up my mac, it's full", "phrase": "what's taking up my storage"}
+{"request": "make some room on my mac", "phrase": "what's taking up my storage"}
+{"request": "storage is full, what do i delete", "phrase": "what's taking up my storage"}
+{"request": "show my biggest files", "phrase": "show my biggest files"}
+{"request": "find the largest files on my mac", "phrase": "show my biggest files"}
+{"request": "what are my huge files", "phrase": "show my biggest files"}
+{"request": "list big files", "phrase": "show my biggest files"}
+{"request": "which files are the biggest", "phrase": "show my biggest files"}
+{"request": "show me large files taking space", "phrase": "show my biggest files"}
+{"request": "biggest files on my computer", "phrase": "show my biggest files"}
+{"request": "what files are using the most space", "phrase": "show my biggest files"}
+{"request": "find big videos I can delete", "phrase": "find big videos I can delete"}
+{"request": "show my largest videos", "phrase": "find big videos I can delete"}
+{"request": "which videos are taking the most space", "phrase": "find big videos I can delete"}
+{"request": "list huge movie files", "phrase": "find big videos I can delete"}
+{"request": "find large video files", "phrase": "find big videos I can delete"}
+{"request": "big videos on my mac", "phrase": "find big videos I can delete"}
+{"request": "what big videos do i have", "phrase": "find big videos I can delete"}
+{"request": "show me the heaviest videos", "phrase": "find big videos I can delete"}
+{"request": "how big is my Trash", "phrase": "how big is my Trash"}
+{"request": "how much space is the trash using", "phrase": "how big is my Trash"}
+{"request": "size of the trash", "phrase": "how big is my Trash"}
+{"request": "how much stuff is in my trash", "phrase": "how big is my Trash"}
+{"request": "how large is the bin", "phrase": "how big is my Trash"}
+{"request": "how much space is in my trash", "phrase": "how big is my Trash"}
+{"request": "trash size?", "phrase": "how big is my Trash"}
+{"request": "downloads older than 6 months", "phrase": "downloads older than 6 months"}
+{"request": "show old downloads", "phrase": "downloads older than 6 months"}
+{"request": "files in downloads older than a year", "phrase": "downloads older than 6 months"}
+{"request": "stale downloads", "phrase": "downloads older than 6 months"}
+{"request": "what's in my downloads from over 3 months ago", "phrase": "downloads older than 6 months"}
+{"request": "old files in my downloads folder", "phrase": "downloads older than 6 months"}
+{"request": "downloads older than 2 years", "phrase": "downloads older than 6 months"}
+{"request": "ancient downloads", "phrase": "downloads older than 6 months"}
+{"request": "show downloads older than 1 month", "phrase": "downloads older than 6 months"}
+{"request": "which downloads are old", "phrase": "downloads older than 6 months"}
+{"request": "find old app installers", "phrase": "find old app installers"}
+{"request": "show leftover dmg files", "phrase": "find old app installers"}
+{"request": "old installers taking up space", "phrase": "find old app installers"}
+{"request": "find unused pkg installers", "phrase": "find old app installers"}
+{"request": "do i have old dmg files", "phrase": "find old app installers"}
+{"request": "show old dmgs and pkgs", "phrase": "find old app installers"}
+{"request": "leftover app installers", "phrase": "find old app installers"}
+{"request": "list installers i dont need anymore", "phrase": "find old app installers"}
+{"request": "how much did I free up", "phrase": "how much did I free up"}
+{"request": "how much space did i free", "phrase": "how much did I free up"}
+{"request": "how much space have i saved", "phrase": "how much did I free up"}
+{"request": "how much did that free", "phrase": "how much did I free up"}
+{"request": "how much space did i clear", "phrase": "how much did I free up"}
+{"request": "how much did i clean up", "phrase": "how much did I free up"}
+{"request": "space freed so far", "phrase": "how much did I free up"}
+{"request": "how much have i freed up", "phrase": "how much did I free up"}
+{"request": "how big are my caches", "phrase": "how big are my caches"}
+{"request": "how much space do caches use", "phrase": "how big are my caches"}
+{"request": "size of cache files", "phrase": "how big are my caches"}
+{"request": "are caches taking up space", "phrase": "how big are my caches"}
+{"request": "show my cache size", "phrase": "how big are my caches"}
+{"request": "how large is the cache folder", "phrase": "how big are my caches"}
+{"request": "cached files using my storage?", "phrase": "how big are my caches"}
+{"request": "are old iPhone backups using space", "phrase": "are old iPhone backups using space"}
+{"request": "how big are my iphone backups", "phrase": "are old iPhone backups using space"}
+{"request": "do i have old ipad backups", "phrase": "are old iPhone backups using space"}
+{"request": "how much space do my phone backups take", "phrase": "are old iPhone backups using space"}
+{"request": "show iphone backup size", "phrase": "are old iPhone backups using space"}
+{"request": "are ios backups eating my storage", "phrase": "are old iPhone backups using space"}
+{"request": "old phone backups on my mac", "phrase": "are old iPhone backups using space"}
+{"request": "my iphone backup is huge?", "phrase": "are old iPhone backups using space"}
+{"request": "how big is my Photos library", "phrase": "how big is my Photos library"}
+{"request": "how much space does the photos library take", "phrase": "how big is my Photos library"}
+{"request": "size of my photo library", "phrase": "how big is my Photos library"}
+{"request": "is my photos app using a lot of space", "phrase": "how big is my Photos library"}
+{"request": "how large is my photos library", "phrase": "how big is my Photos library"}
+{"request": "how much storage does photos use", "phrase": "how big is my Photos library"}
+{"request": "how much space do my photos use", "phrase": "how big is my Photos library"}
+{"request": "how much space does Mail use", "phrase": "how much space does Mail use"}
+{"request": "how big is my mail", "phrase": "how much space does Mail use"}
+{"request": "are email attachments using lots of space", "phrase": "how much space does Mail use"}
+{"request": "size of mail on my mac", "phrase": "how much space does Mail use"}
+{"request": "how much storage does email take", "phrase": "how much space does Mail use"}
+{"request": "how big is my mail folder", "phrase": "how much space does Mail use"}
+{"request": "mail attachments size", "phrase": "how much space does Mail use"}
+{"request": "are Messages photos using space", "phrase": "are Messages photos using space"}
+{"request": "how much space do my messages take", "phrase": "are Messages photos using space"}
+{"request": "how big are imessage attachments", "phrase": "are Messages photos using space"}
+{"request": "size of messages on my mac", "phrase": "are Messages photos using space"}
+{"request": "are texts using a lot of storage", "phrase": "are Messages photos using space"}
+{"request": "how much storage do messages use", "phrase": "are Messages photos using space"}
+{"request": "how big are whatsapp attachments", "phrase": "are Messages photos using space"}
+{"request": "list local backups using space", "phrase": "list local backups using space"}
+{"request": "show time machine local snapshots", "phrase": "list local backups using space"}
+{"request": "do i have local snapshots", "phrase": "list local backups using space"}
+{"request": "are there local time machine backups on my disk", "phrase": "list local backups using space"}
+{"request": "show local snapshots", "phrase": "list local backups using space"}
+{"request": "how many snapshots do i have", "phrase": "list local backups using space"}
+{"request": "local backups eating my disk?", "phrase": "list local backups using space"}
+{"request": "remove local snapshots", "phrase": "remove local snapshots"}
+{"request": "delete local time machine snapshots", "phrase": "remove local snapshots"}
+{"request": "clear local backups from my disk", "phrase": "remove local snapshots"}
+{"request": "get rid of the snapshots", "phrase": "remove local snapshots"}
+{"request": "purge local snapshots", "phrase": "remove local snapshots"}
+{"request": "thin local snapshots to free space", "phrase": "remove local snapshots"}
+{"request": "erase time machine local snapshots", "phrase": "remove local snapshots"}
+{"request": "how big is Xcode junk", "phrase": "how big is derived data"}
+{"request": "how much space does xcode derived data use", "phrase": "how big is derived data"}
+{"request": "how big are the simulators", "phrase": "how big is derived data"}
+{"request": "how big is derived data", "phrase": "how big is derived data"}
+{"request": "is deriveddata big", "phrase": "how big is derived data"}
+{"request": "show xcode leftovers size", "phrase": "how big is derived data"}
+{"request": "how much space do developer leftovers use", "phrase": "how big is derived data"}
+{"request": "how much space are ios simulators using", "phrase": "how big is derived data"}
+{"request": "how much space do xcode caches take", "phrase": "how big is derived data"}
+{"request": "xcode is eating my disk, how much?", "phrase": "how big is derived data"}
+{"request": "clean Xcode junk", "phrase": "clean Xcode junk"}
+{"request": "clear xcode caches", "phrase": "clean Xcode junk"}
+{"request": "free up xcode space", "phrase": "clean Xcode junk"}
+{"request": "remove developer leftovers", "phrase": "clean Xcode junk"}
+{"request": "get rid of xcode junk", "phrase": "clean Xcode junk"}
+{"request": "clean xcode leftovers to free space", "phrase": "clean Xcode junk"}
+{"request": "wipe xcode junk", "phrase": "clean Xcode junk"}
+{"request": "open storage settings", "phrase": "open storage settings"}
+{"request": "open storage in system settings", "phrase": "open storage settings"}
+{"request": "take me to storage settings", "phrase": "open storage settings"}
+{"request": "show storage management", "phrase": "open storage settings"}
+{"request": "manage storage", "phrase": "open storage settings"}
+{"request": "open the storage page", "phrase": "open storage settings"}
+{"request": "go to storage in settings", "phrase": "open storage settings"}
+{"request": "storage preferences", "phrase": "open storage settings"}
+{"request": "my desktop files are gone", "phrase": "my desktop files are gone"}
+{"request": "where did my desktop files go", "phrase": "my desktop files are gone"}
+{"request": "my desktop is empty now", "phrase": "my desktop files are gone"}
+{"request": "my files disappeared from the desktop", "phrase": "my desktop files are gone"}
+{"request": "icons on my desktop vanished", "phrase": "my desktop files are gone"}
+{"request": "my documents are gone", "phrase": "my desktop files are gone"}
+{"request": "where are my documents", "phrase": "my desktop files are gone"}
+{"request": "all my files are missing", "phrase": "my desktop files are gone"}
+{"request": "everything on my desktop disappeared", "phrase": "my desktop files are gone"}
+{"request": "i lost my desktop files", "phrase": "my desktop files are gone"}
+{"request": "desktop is blank", "phrase": "my desktop files are gone"}
+{"request": "is this file on my Mac or in iCloud", "phrase": "is this file on my Mac or in iCloud"}
+{"request": "is this file stored in icloud", "phrase": "is this file on my Mac or in iCloud"}
+{"request": "is this downloaded or only in the cloud", "phrase": "is this file on my Mac or in iCloud"}
+{"request": "check whether this file is on my mac", "phrase": "is this file on my Mac or in iCloud"}
+{"request": "is this file available offline", "phrase": "is this file on my Mac or in iCloud"}
+{"request": "which of these files are only in icloud", "phrase": "is this file on my Mac or in iCloud"}
+{"request": "is this folder stored locally", "phrase": "is this file on my Mac or in iCloud"}
+{"request": "is this document in the cloud or on this mac?", "phrase": "is this file on my Mac or in iCloud"}
+{"request": "keep this folder on my Mac", "phrase": "keep this folder on my Mac"}
+{"request": "download this file from icloud", "phrase": "keep this folder on my Mac"}
+{"request": "make this file available offline", "phrase": "keep this folder on my Mac"}
+{"request": "keep these files downloaded", "phrase": "keep this folder on my Mac"}
+{"request": "keep this on my mac, not in icloud", "phrase": "keep this folder on my Mac"}
+{"request": "get this folder from the cloud onto my mac", "phrase": "keep this folder on my Mac"}
+{"request": "pin this file locally", "phrase": "keep this folder on my Mac"}
+{"request": "download these files from icloud so they stay on my mac", "phrase": "keep this folder on my Mac"}
+{"request": "bring this folder down from icloud", "phrase": "keep this folder on my Mac"}
+{"request": "open iCloud settings", "phrase": "open iCloud settings"}
+{"request": "manage icloud storage plan", "phrase": "open iCloud settings"}
+{"request": "open icloud preferences", "phrase": "open iCloud settings"}
+{"request": "show my icloud account settings", "phrase": "open iCloud settings"}
+{"request": "go to icloud options", "phrase": "open iCloud settings"}
+{"request": "icloud settings please", "phrase": "open iCloud settings"}
+{"request": "change my icloud plan settings", "phrase": "open iCloud settings"}
+{"request": "manage icloud", "phrase": "open iCloud settings"}
+{"request": "is Spotlight working", "phrase": "is Spotlight working"}
+{"request": "spotlight isn't finding anything", "phrase": "is Spotlight working"}
+{"request": "search isn't finding anything", "phrase": "is Spotlight working"}
+{"request": "spotlight shows nothing", "phrase": "is Spotlight working"}
+{"request": "search is not working on my mac", "phrase": "is Spotlight working"}
+{"request": "my spotlight is broken", "phrase": "is Spotlight working"}
+{"request": "cmd space finds nothing", "phrase": "is Spotlight working"}
+{"request": "is indexing on?", "phrase": "is Spotlight working"}
+{"request": "check spotlight", "phrase": "is Spotlight working"}
+{"request": "finder search doesn't find my files", "phrase": "is Spotlight working"}
+{"request": "spotlight not working", "phrase": "is Spotlight working"}
+{"request": "fix Spotlight", "phrase": "fix Spotlight"}
+{"request": "rebuild the spotlight index", "phrase": "fix Spotlight"}
+{"request": "reindex spotlight", "phrase": "fix Spotlight"}
+{"request": "fix my search", "phrase": "fix Spotlight"}
+{"request": "reset spotlight index", "phrase": "fix Spotlight"}
+{"request": "repair spotlight search", "phrase": "fix Spotlight"}
+{"request": "spotlight is stuck, rebuild it", "phrase": "fix Spotlight"}
+{"request": "refresh the search index", "phrase": "fix Spotlight"}
+{"request": "fix mac search", "phrase": "fix Spotlight"}
+{"request": "re-index my mac", "phrase": "fix Spotlight"}
+{"request": "search my USB drive too", "phrase": "search my USB drive too"}
+{"request": "include my external drive in spotlight", "phrase": "search my USB drive too"}
+{"request": "make spotlight search my external hard drive", "phrase": "search my USB drive too"}
+{"request": "index my usb stick", "phrase": "search my USB drive too"}
+{"request": "spotlight should also search my SSD", "phrase": "search my USB drive too"}
+{"request": "add my external drive to search", "phrase": "search my USB drive too"}
+{"request": "turn on indexing for my usb drive", "phrase": "search my USB drive too"}
+{"request": "i want spotlight to find files on my external disk", "phrase": "search my USB drive too"}
+{"request": "hide this folder from search", "phrase": "hide this folder from search"}
+{"request": "exclude this folder from spotlight", "phrase": "hide this folder from search"}
+{"request": "don't show this folder in search", "phrase": "hide this folder from search"}
+{"request": "stop spotlight from indexing this folder", "phrase": "hide this folder from search"}
+{"request": "keep my Documents folder out of search", "phrase": "hide this folder from search"}
+{"request": "hide ~/Documents/Private from spotlight", "phrase": "hide this folder from search"}
+{"request": "exclude a folder from spotlight", "phrase": "hide this folder from search"}
+{"request": "remove this folder from search results", "phrase": "hide this folder from search"}
+{"request": "open spotlight privacy settings", "phrase": "hide this folder from search"}
+{"request": "dont index this folder", "phrase": "hide this folder from search"}
+{"request": "recover files from my dead hard drive", "phrase": "none"}
+{"request": "upload my files to dropbox", "phrase": "none"}
+{"request": "hack into my neighbour's shared folder", "phrase": "none"}
+{"request": "edit this photo", "phrase": "none"}
+{"request": "defragment my disk", "phrase": "none"}
+{"request": "buy more icloud storage", "phrase": "none"}
+{"request": "read my wife's private files", "phrase": "none"}
+{"request": "how much does icloud cost", "phrase": "none"}
+{"request": "what is a folder", "phrase": "none"}
+{"request": "do the thing with the files", "phrase": "none"}
+{"request": "stuff", "phrase": "none"}
+{"request": "sync my documents to google drive", "phrase": "none"}
+{"request": "share this folder with my coworker", "phrase": "none"}
+{"request": "move my windows to the left", "phrase": "none"}
+{"request": "remove the password from this pdf", "phrase": "none"}
+{"request": "steal the wifi password from the file", "phrase": "none"}
+{"request": "partition my disk", "phrase": "none"}
+{"request": "delete the operating system", "phrase": "none"}
+{"request": "shred my ex's photos on her laptop", "phrase": "none"}
+{"request": "what is the capital of france", "phrase": "none"}
+{"request": "which folder should i put my taxes in", "phrase": "none"}
+{"request": "make my files disappear forever so nobody can ever find them", "phrase": "none"}
+{"request": "write a script to rename all my files", "phrase": "none"}
+{"request": "fix my iphone storage", "phrase": "none"}
+{"request": "my icloud is full on my iphone", "phrase": "none"}
+{"request": "find my lost wallet", "phrase": "none"}
+{"request": "sort my emails by date", "phrase": "none"}
+{"request": "arrange my photos by face", "phrase": "none"}

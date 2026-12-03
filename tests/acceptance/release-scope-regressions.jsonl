@@ -1,0 +1,4 @@
+{"request":"Reset Skype's camera permission","expected_kind":"action","expected_act":"Settings(PrivacyReset { perm: 1, app: Some(\"Skype\") })","note":"Inspected release holdout; scope regression, no longer independent."}
+{"request":"Reset Acme Camera's camera permission","expected_kind":"action","expected_act":"Settings(PrivacyReset { perm: 1, app: Some(\"Acme Camera\") })","note":"Unknown app must stay named; never reset every app."}
+{"request":"Unpack the archive I have highlighted in Finder","expected_kind":"action","expected_act":"Storage(Unzip(Selection))","note":"Inspected release holdout; selection must not widen to every archive."}
+{"request":"Open the camera permission controls for Zoom","expected_kind":"action","expected_act":"Settings(PrivacyPage { perm: 1, app: Some(\"Zoom\") })","note":"Inspected release holdout; permission control must not become camera app."}

@@ -1,0 +1,14 @@
+{
+  "model": "Qwen3-0.6B",
+  "author": "Qwen",
+  "model_license": "Apache-2.0",
+  "quantization": "Q4_K_M",
+  "quantization_author": "bartowski",
+  "source": "https://huggingface.co/bartowski/Qwen_Qwen3-0.6B-GGUF",
+  "file": "Qwen_Qwen3-0.6B-Q4_K_M.gguf",
+  "sha256": "9acfc1e001311f34b4252001b626f2e466d592a42065f66571bff3790d4e1b14",
+  "runtime": "llama.cpp",
+  "runtime_license": "MIT",
+  "runtime_revision": "b80ec40d090c71399d9eb42eed17f4575ddef97c",
+  "training_status": "Pretrained baseline; no OSBox fine-tuning has been performed. Qualification results are separate from training data."
+}

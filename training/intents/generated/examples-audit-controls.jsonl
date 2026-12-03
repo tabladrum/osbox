@@ -1,0 +1,56 @@
+{"family":"Settings(DarkMode(On))","request":"Give the Mac interface a darker appearance","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(On))","request":"Use a dark appearance for all my windows","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(On))","request":"I'd prefer a dark theme across my Mac","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(On))","request":"Switch the entire interface to its dark style","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(On))","request":"Make the menus and windows use dark colors","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(On))","request":"I want the whole desktop interface in dark mode","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(On))","request":"Enable the dark theme for this computer","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(On))","request":"The light appearance is too bright, switch to dark","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(On))","request":"Use black backgrounds throughout the interface","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(On))","request":"Change the appearance from light to dark","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(On))","request":"Make the Mac use a dark color scheme","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(On))","request":"Put the system interface in its darker theme","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(Off))","request":"Switch the entire interface to its light style","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(Off))","request":"Use a light appearance for all my windows","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(Off))","request":"The dark appearance is too dim, switch to light","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(Off))","request":"Change the appearance from dark to light","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(Off))","request":"Give the Mac interface a lighter appearance","slots":{},"train_weight":6}
+{"family":"Settings(DarkMode(Off))","request":"Make the Mac use a light color scheme","slots":{},"train_weight":6}
+{"family":"Media(SplitPdf(Some))","request":"Save just pages 3 through 7 of this PDF to another file","slots":{"start":"3","end":"7"},"train_weight":6}
+{"family":"Media(SplitPdf(Some))","request":"I want a separate document containing PDF pages 3 to 7","slots":{"start":"3","end":"7"},"train_weight":6}
+{"family":"Media(SplitPdf(Some))","request":"Pull pages 3-7 out of the selected PDF","slots":{"start":"3","end":"7"},"train_weight":6}
+{"family":"Media(SplitPdf(Some))","request":"Create a new PDF from pages 3 through 7 of this document","slots":{"start":"3","end":"7"},"train_weight":6}
+{"family":"Media(SplitPdf(Some))","request":"Save just pages 1 through 5 of this PDF to another file","slots":{"start":"1","end":"5"},"train_weight":6}
+{"family":"Media(SplitPdf(Some))","request":"I want a separate document containing PDF pages 1 to 5","slots":{"start":"1","end":"5"},"train_weight":6}
+{"family":"Media(SplitPdf(Some))","request":"Pull pages 1-5 out of the selected PDF","slots":{"start":"1","end":"5"},"train_weight":6}
+{"family":"Media(SplitPdf(Some))","request":"Create a new PDF from pages 1 through 5 of this document","slots":{"start":"1","end":"5"},"train_weight":6}
+{"family":"Media(SplitPdf(Some))","request":"Save just pages 6 through 9 of this PDF to another file","slots":{"start":"6","end":"9"},"train_weight":6}
+{"family":"Media(SplitPdf(Some))","request":"I want a separate document containing PDF pages 6 to 9","slots":{"start":"6","end":"9"},"train_weight":6}
+{"family":"Media(SplitPdf(Some))","request":"Pull pages 6-9 out of the selected PDF","slots":{"start":"6","end":"9"},"train_weight":6}
+{"family":"Media(SplitPdf(Some))","request":"Create a new PDF from pages 6 through 9 of this document","slots":{"start":"6","end":"9"},"train_weight":6}
+{"family":"OpenFolder(Path)","request":"Show my home folder in a Finder window","slots":{"folder":"home"},"train_weight":6}
+{"family":"OpenFolder(Path)","request":"Bring up a Finder window for the home directory","slots":{"folder":"home"},"train_weight":6}
+{"family":"OpenFolder(Path)","request":"I need Finder to show the contents of my home folder","slots":{"folder":"home"},"train_weight":6}
+{"family":"OpenFolder(Path)","request":"Please navigate to my home directory in Finder","slots":{"folder":"home"},"train_weight":6}
+{"family":"OpenFolder(Path)","request":"Show my downloads folder in a Finder window","slots":{"folder":"downloads"},"train_weight":6}
+{"family":"OpenFolder(Path)","request":"Bring up a Finder window for the downloads directory","slots":{"folder":"downloads"},"train_weight":6}
+{"family":"OpenFolder(Path)","request":"I need Finder to show the contents of my downloads folder","slots":{"folder":"downloads"},"train_weight":6}
+{"family":"OpenFolder(Path)","request":"Please navigate to my downloads directory in Finder","slots":{"folder":"downloads"},"train_weight":6}
+{"family":"OpenFolder(Path)","request":"Show my documents folder in a Finder window","slots":{"folder":"documents"},"train_weight":6}
+{"family":"OpenFolder(Path)","request":"Bring up a Finder window for the documents directory","slots":{"folder":"documents"},"train_weight":6}
+{"family":"OpenFolder(Path)","request":"I need Finder to show the contents of my documents folder","slots":{"folder":"documents"},"train_weight":6}
+{"family":"OpenFolder(Path)","request":"Please navigate to my documents directory in Finder","slots":{"folder":"documents"},"train_weight":6}
+{"family":"OpenFolder(Path)","request":"Show my desktop folder in a Finder window","slots":{"folder":"desktop"},"train_weight":6}
+{"family":"OpenFolder(Path)","request":"Bring up a Finder window for the desktop directory","slots":{"folder":"desktop"},"train_weight":6}
+{"family":"OpenFolder(Path)","request":"I need Finder to show the contents of my desktop folder","slots":{"folder":"desktop"},"train_weight":6}
+{"family":"OpenFolder(Path)","request":"Please navigate to my desktop directory in Finder","slots":{"folder":"desktop"},"train_weight":6}
+{"family":"GUIDE","request":"I've lost the password that logs into my Mac","slots":{},"train_weight":6}
+{"family":"GUIDE","request":"I cannot remember the password for this Mac account","slots":{},"train_weight":6}
+{"family":"GUIDE","request":"How can I recover access after forgetting my login password?","slots":{},"train_weight":6}
+{"family":"GUIDE","request":"Which setting reverses my mouse wheel direction?","slots":{},"train_weight":6}
+{"family":"GUIDE","request":"Where can I change the scrolling direction of my mouse?","slots":{},"train_weight":6}
+{"family":"GUIDE","request":"Where is the option for reversing scrolling?","slots":{},"train_weight":6}
+{"family":"GUIDE","request":"How has your afternoon been?","slots":{},"train_weight":6}
+{"family":"GUIDE","request":"How are things going with you today?","slots":{},"train_weight":6}
+{"family":"GUIDE","request":"Hope you are having a nice day","slots":{},"train_weight":6}
+{"family":"GUIDE","request":"How are you feeling this morning?","slots":{},"train_weight":6}

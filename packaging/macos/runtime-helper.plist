@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>CFBundleIdentifier</key><string>local.osbox.runtime.pim</string>
+  <key>CFBundleName</key><string>OSBox Runtime</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>NSContactsUsageDescription</key><string>OSBox looks up or changes contacts only for actions you request.</string>
+  <key>NSCalendarsUsageDescription</key><string>OSBox reads and changes calendar events for actions you request.</string>
+  <key>NSCalendarsFullAccessUsageDescription</key><string>OSBox reads and changes calendar events for actions you request.</string>
+  <key>NSRemindersUsageDescription</key><string>OSBox reads and changes reminders for actions you request.</string>
+  <key>NSRemindersFullAccessUsageDescription</key><string>OSBox reads and changes reminders for actions you request.</string>
+</dict></plist>

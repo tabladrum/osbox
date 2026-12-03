@@ -1,0 +1,25 @@
+/target/
+/builds/
+__pycache__/
+.DS_Store
+*.pyc
+.env
+.env.*
+!.env.example
+
+# Local machine inventories, command output and repeated bulk audit dumps.
+# Preserve the small evaluation inputs and selected reviewed evidence below.
+/validation/**
+!/validation/**/
+!/validation/README.md
+!/validation/official-training/frozen-probes.json
+!/validation/release-readiness/holdout-manifest.json
+!/validation/broad-training/parent-provenance.json
+!/validation/independent-products/release.json
+!/validation/independent-products/lifecycle.json
+!/validation/mismatch40/review.md
+!/validation/mismatch40/label-review.json
+!/validation/mismatch40/remaining-corpus-failures.md
+!/validation/mismatch90/review.md
+!/validation/mismatch90/label-review.json
+!/validation/release-readiness/remaining-failures.md

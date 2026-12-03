@@ -1,0 +1,13 @@
+{"request":"I can't open a program I installed","expected_kind":"action","expected_act":"Apps(CantOpen(None))","note":"Inspected corpus regression control; not independent evaluation and not new model training."}
+{"request":"I downloaded installer.sh and it won't start","expected_kind":"action","expected_act":"DevTools(MakeRunnable(\"installer.sh\"))","note":"Inspected corpus regression control; not independent evaluation and not new model training."}
+{"request":"macOS won't open ~/Downloads/age","expected_kind":"action","expected_act":"DevTools(Unquarantine(\"~/Downloads/age\"))","note":"Inspected corpus regression control; not independent evaluation and not new model training."}
+{"request":"save battery","expected_kind":"action","expected_act":"LowPowerSet(true)","note":"Inspected corpus regression control; not independent evaluation and not new model training."}
+{"request":"the app I built won't launch","expected_kind":"action","expected_act":"Project(Explain(","note":"Inspected corpus regression control; not independent evaluation and not new model training."}
+{"request":"the app won't launch after the update","expected_kind":"action","expected_act":"Project(Explain(","note":"Inspected corpus regression control; not independent evaluation and not new model training."}
+{"request":"Launchpad won't open, fix the Dock","expected_kind":"action","expected_act":"System(DockStuck(false))","note":"Inspected corpus regression control; not independent evaluation and not new model training."}
+{"request":"my Finder windows won't open","expected_kind":"action","expected_act":"System(FinderStuck)","note":"Inspected corpus regression control; not independent evaluation and not new model training."}
+{"request":"stop joining this wifi","expected_kind":"guide","expected_act":null,"note":"Inspected corpus regression control; not independent evaluation and not new model training."}
+{"request":"block websites for kids","expected_kind":"action","expected_act":"Everyday(Guide(68))","note":"Inspected corpus regression control; not independent evaluation and not new model training."}
+{"request":"bluetooth drains my battery, turn it off","expected_kind":"action","expected_act":"Network(BluetoothSet(false))","note":"Inspected corpus regression control; not independent evaluation and not new model training."}
+{"request":"am i running out of battery","expected_kind":"action","expected_act":"System(BatteryLevel)","note":"Inspected corpus regression control; not independent evaluation and not new model training."}
+{"request":"I want my battery to stop at 80% to make it last longer","expected_kind":"action","expected_act":"System(ChargeLimit)","note":"Inspected corpus regression control; not independent evaluation and not new model training."}

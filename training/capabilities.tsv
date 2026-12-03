@@ -1,0 +1,16 @@
+platform	label	program	arguments
+both	help	builtin	help
+both	storage	builtin	storage
+both	processes	builtin	processes
+both	system	builtin	system
+both	preferences	builtin	preferences
+macos	hostname	/bin/hostname	
+windows	hostname	hostname.exe	
+macos	timezone	/bin/date	+%Z %z
+windows	timezone	tzutil.exe	/g
+macos	network	/sbin/ifconfig	-a
+windows	network	ipconfig.exe	
+macos	battery	/usr/bin/pmset	-g|batt
+macos	mac_version	/usr/bin/sw_vers	
+windows	powerplans	powercfg.exe	/list
+windows	drivers	driverquery.exe	/FO|TABLE

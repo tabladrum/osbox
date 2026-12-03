@@ -1,0 +1,4 @@
+* text=auto
+*.tsv text eol=lf
+*.model text eol=lf
+*.json text eol=lf

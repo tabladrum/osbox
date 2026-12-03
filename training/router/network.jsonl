@@ -1,0 +1,932 @@
+{"request": "reset my wifi", "phrase": "reset my wifi"}
+{"request": "my wifi is acting weird, turn it off and on", "phrase": "reset my wifi"}
+{"request": "restart the wifi", "phrase": "reset my wifi"}
+{"request": "wifi is stuck, can you bounce it", "phrase": "reset my wifi"}
+{"request": "reconnect my wifi please", "phrase": "reset my wifi"}
+{"request": "reboot wifi on my mac", "phrase": "reset my wifi"}
+{"request": "wifi cycle", "phrase": "reset my wifi"}
+{"request": "refresh the wireless connection", "phrase": "reset my wifi"}
+{"request": "my wifi connection is frozen, reset it", "phrase": "reset my wifi"}
+{"request": "what wifi am I on", "phrase": "what wifi am I on"}
+{"request": "which network am I connected to", "phrase": "what wifi am I on"}
+{"request": "whats the name of my wifi", "phrase": "what wifi am I on"}
+{"request": "what's this wifi called", "phrase": "what wifi am I on"}
+{"request": "which wifi is my mac using", "phrase": "what wifi am I on"}
+{"request": "name of the wifi i'm on", "phrase": "what wifi am I on"}
+{"request": "wich wifi am i on", "phrase": "what wifi am I on"}
+{"request": "am I connected to the home wifi or the guest one", "phrase": "what wifi am I on"}
+{"request": "wifi name?", "phrase": "what wifi am I on"}
+{"request": "connect to HomeWiFi password secret123", "phrase": "connect to HomeWiFi password secret123"}
+{"request": "join the wifi HomeWiFi, the password is secret123", "phrase": "connect to HomeWiFi password secret123"}
+{"request": "get me on HomeWiFi pw secret123", "phrase": "connect to HomeWiFi password secret123"}
+{"request": "connect me to HomeWiFi with password secret123", "phrase": "connect to HomeWiFi password secret123"}
+{"request": "join HomeWiFi using password secret123", "phrase": "connect to HomeWiFi password secret123"}
+{"request": "connect to CafeGuest password latte2024", "phrase": "connect to CafeGuest password latte2024"}
+{"request": "please join the CafeGuest wifi, password latte2024", "phrase": "connect to CafeGuest password latte2024"}
+{"request": "can you connect me to CafeGuest wifi password latte2024", "phrase": "connect to CafeGuest password latte2024"}
+{"request": "log into the cafe wifi CafeGuest with password latte2024", "phrase": "connect to CafeGuest password latte2024"}
+{"request": "connect to Linksys55 password bluebird9", "phrase": "connect to Linksys55 password bluebird9"}
+{"request": "i need to join Linksys55 wifi password bluebird9", "phrase": "connect to Linksys55 password bluebird9"}
+{"request": "connect to wifi Linksys55 password bluebird9", "phrase": "connect to Linksys55 password bluebird9"}
+{"request": "connect to hidden network LabNet password hunter42", "phrase": "connect to hidden network LabNet password hunter42"}
+{"request": "join the hidden wifi LabNet password hunter42", "phrase": "connect to hidden network LabNet password hunter42"}
+{"request": "connect to hidden wifi LabNet with password hunter42", "phrase": "connect to hidden network LabNet password hunter42"}
+{"request": "my network is hidden, its name is LabNet and password hunter42, connect me", "phrase": "connect to hidden network LabNet password hunter42"}
+{"request": "what's my wifi password", "phrase": "what's my wifi password"}
+{"request": "i forgot the wifi password, can you find it", "phrase": "what's my wifi password"}
+{"request": "show me the password for the wifi I'm on", "phrase": "what's my wifi password"}
+{"request": "what is the password of this wifi", "phrase": "what's my wifi password"}
+{"request": "wifi password?", "phrase": "what's my wifi password"}
+{"request": "tell me the wifi key", "phrase": "what's my wifi password"}
+{"request": "need the wifi pass for my current network", "phrase": "what's my wifi password"}
+{"request": "whats the wireless password", "phrase": "what's my wifi password"}
+{"request": "recover my wifi password", "phrase": "what's my wifi password"}
+{"request": "is my wifi signal weak", "phrase": "is my wifi signal weak"}
+{"request": "how strong is my wifi", "phrase": "is my wifi signal weak"}
+{"request": "wifi reception is bad here", "phrase": "is my wifi signal weak"}
+{"request": "how many bars of wifi do I have", "phrase": "is my wifi signal weak"}
+{"request": "my wifi seems weak", "phrase": "is my wifi signal weak"}
+{"request": "check wifi signal strength", "phrase": "is my wifi signal weak"}
+{"request": "is the wifi signal good", "phrase": "is my wifi signal weak"}
+{"request": "wifi signal", "phrase": "is my wifi signal weak"}
+{"request": "wifi is slow and I'm far from the router", "phrase": "is my wifi signal weak"}
+{"request": "is my wireless signal strong", "phrase": "is my wifi signal weak"}
+{"request": "which wifi networks are saved", "phrase": "which wifi networks are saved"}
+{"request": "show me the wifi networks my mac remembers", "phrase": "which wifi networks are saved"}
+{"request": "list known wifi networks", "phrase": "which wifi networks are saved"}
+{"request": "what wifi networks have I joined before", "phrase": "which wifi networks are saved"}
+{"request": "preferred wifi networks list", "phrase": "which wifi networks are saved"}
+{"request": "show saved wifi", "phrase": "which wifi networks are saved"}
+{"request": "which networks does my Mac remember", "phrase": "which wifi networks are saved"}
+{"request": "all the wifi's I ever connected to", "phrase": "which wifi networks are saved"}
+{"request": "what wifi networks are around", "phrase": "what wifi networks are around"}
+{"request": "scan for wifi", "phrase": "what wifi networks are around"}
+{"request": "show me nearby wifi networks", "phrase": "what wifi networks are around"}
+{"request": "what wireless networks are available here", "phrase": "what wifi networks are around"}
+{"request": "list available wifi", "phrase": "what wifi networks are around"}
+{"request": "are there any other wifi networks in range", "phrase": "what wifi networks are around"}
+{"request": "which wifi can I see", "phrase": "what wifi networks are around"}
+{"request": "find wifi networks near me", "phrase": "what wifi networks are around"}
+{"request": "look for wifi around me", "phrase": "what wifi networks are around"}
+{"request": "forget the hotel wifi", "phrase": "forget the hotel wifi"}
+{"request": "remove the hotel wifi from my saved networks", "phrase": "forget the hotel wifi"}
+{"request": "forget that hotel wifi", "phrase": "forget the hotel wifi"}
+{"request": "delete the hotel wifi network", "phrase": "forget the hotel wifi"}
+{"request": "stop remembering the hotel wifi", "phrase": "forget the hotel wifi"}
+{"request": "i dont want my mac to remember the hotel wifi", "phrase": "forget the hotel wifi"}
+{"request": "forget wifi hotel", "phrase": "forget the hotel wifi"}
+{"request": "forget the CafeGuest wifi", "phrase": "forget the CafeGuest wifi"}
+{"request": "forget the wifi network CafeGuest", "phrase": "forget the CafeGuest wifi"}
+{"request": "remove CafeGuest from my wifi list", "phrase": "forget the CafeGuest wifi"}
+{"request": "forget CafeGuest network", "phrase": "forget the CafeGuest wifi"}
+{"request": "delete saved wifi CafeGuest", "phrase": "forget the CafeGuest wifi"}
+{"request": "prefer the office wifi", "phrase": "prefer the office wifi"}
+{"request": "make my mac prefer the office wifi", "phrase": "prefer the office wifi"}
+{"request": "prioritize my office wifi", "phrase": "prefer the office wifi"}
+{"request": "put the office wifi first in my wifi list", "phrase": "prefer the office wifi"}
+{"request": "give the office wifi priority", "phrase": "prefer the office wifi"}
+{"request": "use the office wifi first", "phrase": "prefer the office wifi"}
+{"request": "am I on 5 GHz", "phrase": "am I on 5 GHz"}
+{"request": "is my wifi 5ghz or 2.4", "phrase": "am I on 5 GHz"}
+{"request": "which wifi band am I using", "phrase": "am I on 5 GHz"}
+{"request": "what wifi channel am I on", "phrase": "am I on 5 GHz"}
+{"request": "am i on 2.4 ghz", "phrase": "am I on 5 GHz"}
+{"request": "is my mac on the 5 GHz network", "phrase": "am I on 5 GHz"}
+{"request": "check wifi band", "phrase": "am I on 5 GHz"}
+{"request": "what frequency is my wifi", "phrase": "am I on 5 GHz"}
+{"request": "how fast is my wifi connection", "phrase": "how fast is my wifi connection"}
+{"request": "what's my wifi link speed", "phrase": "how fast is my wifi connection"}
+{"request": "wifi connection rate in mbps", "phrase": "how fast is my wifi connection"}
+{"request": "how fast is the link between my mac and the router", "phrase": "how fast is my wifi connection"}
+{"request": "wifi speed to my router", "phrase": "how fast is my wifi connection"}
+{"request": "what speed is my wifi connected at", "phrase": "how fast is my wifi connection"}
+{"request": "wifi tx rate", "phrase": "how fast is my wifi connection"}
+{"request": "is this wifi safe", "phrase": "is this wifi safe"}
+{"request": "is my wifi encrypted", "phrase": "is this wifi safe"}
+{"request": "what security does my wifi use", "phrase": "is this wifi safe"}
+{"request": "am I on wpa2 or wpa3", "phrase": "is this wifi safe"}
+{"request": "is this wifi network secure", "phrase": "is this wifi safe"}
+{"request": "does my wifi have a password protection", "phrase": "is this wifi safe"}
+{"request": "wifi security type", "phrase": "is this wifi safe"}
+{"request": "is my wireless connection protected", "phrase": "is this wifi safe"}
+{"request": "full wifi diagnosis", "phrase": "full wifi diagnosis"}
+{"request": "give me a detailed wifi report", "phrase": "full wifi diagnosis"}
+{"request": "show all wifi details", "phrase": "full wifi diagnosis"}
+{"request": "wifi info please", "phrase": "full wifi diagnosis"}
+{"request": "tell me everything about my wifi connection", "phrase": "full wifi diagnosis"}
+{"request": "complete wifi report", "phrase": "full wifi diagnosis"}
+{"request": "wifi technical details", "phrase": "full wifi diagnosis"}
+{"request": "full wifi report", "phrase": "full wifi diagnosis"}
+{"request": "run wifi diagnostics", "phrase": "run wifi diagnostics"}
+{"request": "do the wifi diagnostics thing", "phrase": "run wifi diagnostics"}
+{"request": "run wireless diagnostics", "phrase": "run wifi diagnostics"}
+{"request": "open wifi diagnostics", "phrase": "run wifi diagnostics"}
+{"request": "start the wifi diagnostic tool", "phrase": "run wifi diagnostics"}
+{"request": "automatically join my wifi", "phrase": "automatically join my wifi"}
+{"request": "make my mac connect to this wifi by itself", "phrase": "automatically join my wifi"}
+{"request": "turn on auto-join for this wifi", "phrase": "automatically join my wifi"}
+{"request": "connect automatically to this wifi", "phrase": "automatically join my wifi"}
+{"request": "wifi auto join settings", "phrase": "automatically join my wifi"}
+{"request": "why doesnt my mac autojoin my wifi", "phrase": "automatically join my wifi"}
+{"request": "turn on private mac for wifi", "phrase": "turn on private mac for wifi"}
+{"request": "use a private address for wifi", "phrase": "turn on private mac for wifi"}
+{"request": "rotating address for wifi", "phrase": "turn on private mac for wifi"}
+{"request": "is private wifi address on", "phrase": "turn on private mac for wifi"}
+{"request": "private wifi address on or off", "phrase": "turn on private mac for wifi"}
+{"request": "my router blocks me because of the private wifi address", "phrase": "turn on private mac for wifi"}
+{"request": "use low data mode on wifi", "phrase": "use low data mode on wifi"}
+{"request": "turn on low data mode for this wifi", "phrase": "use low data mode on wifi"}
+{"request": "save data on this wifi", "phrase": "use low data mode on wifi"}
+{"request": "my hotspot has a data cap, use less data", "phrase": "use low data mode on wifi"}
+{"request": "low data mode wifi", "phrase": "use low data mode on wifi"}
+{"request": "enable data saver on wifi", "phrase": "use low data mode on wifi"}
+{"request": "share my wifi with a QR code", "phrase": "share my wifi with a QR code"}
+{"request": "my guest wants the wifi, show a qr code", "phrase": "share my wifi with a QR code"}
+{"request": "let visitors scan my wifi", "phrase": "share my wifi with a QR code"}
+{"request": "make a qr code for the wifi password", "phrase": "share my wifi with a QR code"}
+{"request": "wifi qr", "phrase": "share my wifi with a QR code"}
+{"request": "share wifi password with a guest", "phrase": "share my wifi with a QR code"}
+{"request": "I want to give my friend the wifi without typing the password", "phrase": "share my wifi with a QR code"}
+{"request": "generate wifi qr for guests", "phrase": "share my wifi with a QR code"}
+{"request": "my internet isn't working", "phrase": "my internet isn't working"}
+{"request": "no internet", "phrase": "my internet isn't working"}
+{"request": "internet is down", "phrase": "my internet isn't working"}
+{"request": "websites aren't loading", "phrase": "my internet isn't working"}
+{"request": "I can't get online", "phrase": "my internet isn't working"}
+{"request": "wifi says connected but nothing loads", "phrase": "my internet isn't working"}
+{"request": "fix my internet", "phrase": "my internet isn't working"}
+{"request": "why is there no internet", "phrase": "my internet isn't working"}
+{"request": "internet not working pls help", "phrase": "my internet isn't working"}
+{"request": "my mac says connected but no internet", "phrase": "my internet isn't working"}
+{"request": "check my internet", "phrase": "my internet isn't working"}
+{"request": "am I online", "phrase": "my internet isn't working"}
+{"request": "nothing loads in my browser", "phrase": "my internet isn't working"}
+{"request": "get a new ip", "phrase": "get a new ip"}
+{"request": "renew my ip address", "phrase": "get a new ip"}
+{"request": "renew the dhcp lease", "phrase": "get a new ip"}
+{"request": "refresh my ip", "phrase": "get a new ip"}
+{"request": "release and renew ip", "phrase": "get a new ip"}
+{"request": "my ip is 169.254 something, renew it", "phrase": "get a new ip"}
+{"request": "i have a self-assigned ip", "phrase": "get a new ip"}
+{"request": "renew dhcp", "phrase": "get a new ip"}
+{"request": "how fast is my internet", "phrase": "how fast is my internet"}
+{"request": "run a speed test", "phrase": "how fast is my internet"}
+{"request": "test my internet speed", "phrase": "how fast is my internet"}
+{"request": "internet speed test please", "phrase": "how fast is my internet"}
+{"request": "whats my download speed", "phrase": "how fast is my internet"}
+{"request": "what's my upload speed", "phrase": "how fast is my internet"}
+{"request": "is my internet slow", "phrase": "how fast is my internet"}
+{"request": "my internet is so slow", "phrase": "how fast is my internet"}
+{"request": "speedtest", "phrase": "how fast is my internet"}
+{"request": "how many mbps do I get", "phrase": "how fast is my internet"}
+{"request": "check my bandwidth", "phrase": "how fast is my internet"}
+{"request": "the hotel wifi login page isn't showing", "phrase": "the hotel wifi login page isn't showing"}
+{"request": "captive portal not appearing", "phrase": "the hotel wifi login page isn't showing"}
+{"request": "airport wifi connected but no sign in page", "phrase": "the hotel wifi login page isn't showing"}
+{"request": "open the wifi login page", "phrase": "the hotel wifi login page isn't showing"}
+{"request": "I need to accept the terms for the cafe wifi but nothing pops up", "phrase": "the hotel wifi login page isn't showing"}
+{"request": "hotel wifi wants me to log in but the page doesn't open", "phrase": "the hotel wifi login page isn't showing"}
+{"request": "wifi login screen won't show", "phrase": "the hotel wifi login page isn't showing"}
+{"request": "captive portal", "phrase": "the hotel wifi login page isn't showing"}
+{"request": "is amazon down or is it me", "phrase": "is amazon down or is it me"}
+{"request": "is amazon down", "phrase": "is amazon down or is it me"}
+{"request": "amazon not loading, is it just me", "phrase": "is amazon down or is it me"}
+{"request": "is amazon.com down right now", "phrase": "is amazon down or is it me"}
+{"request": "is youtube down for everyone", "phrase": "is youtube down or is it me"}
+{"request": "youtube won't load is it down", "phrase": "is youtube down or is it me"}
+{"request": "is youtube down", "phrase": "is youtube down or is it me"}
+{"request": "is netflix down right now", "phrase": "is netflix down or is it me"}
+{"request": "netflix isn't working is it down or is it me", "phrase": "is netflix down or is it me"}
+{"request": "is netflix down", "phrase": "is netflix down or is it me"}
+{"request": "is github down", "phrase": "is github down or is it me"}
+{"request": "is github.com down for everyone", "phrase": "is github down or is it me"}
+{"request": "github won't open, is it down", "phrase": "is github down or is it me"}
+{"request": "is reddit down", "phrase": "is reddit down or is it me"}
+{"request": "is reddit down right now", "phrase": "is reddit down or is it me"}
+{"request": "reddit isn't loading is it me or are they down", "phrase": "is reddit down or is it me"}
+{"request": "is spotify down or is it me", "phrase": "is spotify down or is it me"}
+{"request": "is spotify down for everyone", "phrase": "is spotify down or is it me"}
+{"request": "spotify not loading is it down", "phrase": "is spotify down or is it me"}
+{"request": "ping google.com", "phrase": "ping google.com"}
+{"request": "can you ping google", "phrase": "ping google.com"}
+{"request": "is google.com reachable", "phrase": "ping google.com"}
+{"request": "ping google", "phrase": "ping google.com"}
+{"request": "can my mac reach google.com", "phrase": "ping google.com"}
+{"request": "ping google.com please", "phrase": "ping google.com"}
+{"request": "ping 8.8.8.8", "phrase": "ping 8.8.8.8"}
+{"request": "can I reach 8.8.8.8", "phrase": "ping 8.8.8.8"}
+{"request": "ping the ip 8.8.8.8", "phrase": "ping 8.8.8.8"}
+{"request": "ping github.com", "phrase": "ping github.com"}
+{"request": "can my mac reach github.com", "phrase": "ping github.com"}
+{"request": "is github.com reachable", "phrase": "ping github.com"}
+{"request": "ping my router", "phrase": "ping router"}
+{"request": "ping the gateway", "phrase": "ping router"}
+{"request": "can I reach my router", "phrase": "ping router"}
+{"request": "is my router reachable", "phrase": "ping router"}
+{"request": "ping apple.com", "phrase": "ping apple.com"}
+{"request": "ping apple", "phrase": "ping apple.com"}
+{"request": "can I reach apple.com", "phrase": "ping apple.com"}
+{"request": "test connection to apple.com", "phrase": "ping apple.com"}
+{"request": "where is my connection slowing down", "phrase": "where is my connection slowing down"}
+{"request": "run a traceroute", "phrase": "where is my connection slowing down"}
+{"request": "which hop is slow", "phrase": "where is my connection slowing down"}
+{"request": "find where my internet is getting slow", "phrase": "where is my connection slowing down"}
+{"request": "where does my connection slow down", "phrase": "where is my connection slowing down"}
+{"request": "traceroute to my provider", "phrase": "where is my connection slowing down"}
+{"request": "traceroute google.com", "phrase": "traceroute google.com"}
+{"request": "trace the route to google.com", "phrase": "traceroute google.com"}
+{"request": "trace route to google.com please", "phrase": "traceroute google.com"}
+{"request": "trace route to 8.8.8.8", "phrase": "traceroute 8.8.8.8"}
+{"request": "traceroute 8.8.8.8", "phrase": "traceroute 8.8.8.8"}
+{"request": "trace the route to 8.8.8.8", "phrase": "traceroute 8.8.8.8"}
+{"request": "my video calls keep dropping", "phrase": "my video calls keep dropping"}
+{"request": "zoom keeps freezing and cutting out", "phrase": "my video calls keep dropping"}
+{"request": "my calls keep dropping", "phrase": "my video calls keep dropping"}
+{"request": "check packet loss", "phrase": "my video calls keep dropping"}
+{"request": "my connection keeps disconnecting", "phrase": "my video calls keep dropping"}
+{"request": "my connection is unstable", "phrase": "my video calls keep dropping"}
+{"request": "video calls are laggy", "phrase": "my video calls keep dropping"}
+{"request": "is there jitter on my connection", "phrase": "my video calls keep dropping"}
+{"request": "wifi keeps cutting out during meetings", "phrase": "my video calls keep dropping"}
+{"request": "teams calls break up constantly", "phrase": "my video calls keep dropping"}
+{"request": "what's my router's ip", "phrase": "what's my router's ip"}
+{"request": "what is the router address", "phrase": "what's my router's ip"}
+{"request": "find my gateway ip", "phrase": "what's my router's ip"}
+{"request": "what's the ip of my router", "phrase": "what's my router's ip"}
+{"request": "whats my modem ip", "phrase": "what's my router's ip"}
+{"request": "router ip please", "phrase": "what's my router's ip"}
+{"request": "which ip is my router", "phrase": "what's my router's ip"}
+{"request": "give me the gateway address", "phrase": "what's my router's ip"}
+{"request": "open my router settings", "phrase": "open my router settings"}
+{"request": "open the router admin page", "phrase": "open my router settings"}
+{"request": "take me to my router login", "phrase": "open my router settings"}
+{"request": "I want to configure my router", "phrase": "open my router settings"}
+{"request": "open router page", "phrase": "open my router settings"}
+{"request": "manage my modem settings", "phrase": "open my router settings"}
+{"request": "go to router control panel", "phrase": "open my router settings"}
+{"request": "how do I log into my router", "phrase": "open my router settings"}
+{"request": "is my ethernet connected", "phrase": "is my ethernet connected"}
+{"request": "is my network cable plugged in", "phrase": "is my ethernet connected"}
+{"request": "is my ethernet cable connected", "phrase": "is my ethernet connected"}
+{"request": "is the lan cable attached", "phrase": "is my ethernet connected"}
+{"request": "is my ethernet working", "phrase": "is my ethernet connected"}
+{"request": "check if the ethernet cable is in", "phrase": "is my ethernet connected"}
+{"request": "is the wired connection connected", "phrase": "is my ethernet connected"}
+{"request": "what's my mac address", "phrase": "what's my mac address"}
+{"request": "what is my wifi mac address", "phrase": "what's my mac address"}
+{"request": "show my hardware address", "phrase": "what's my mac address"}
+{"request": "need my mac address for the router whitelist", "phrase": "what's my mac address"}
+{"request": "my ethernet mac address", "phrase": "what's my mac address"}
+{"request": "physical address of my mac network card", "phrase": "what's my mac address"}
+{"request": "mac address pls", "phrase": "what's my mac address"}
+{"request": "find my wifi address", "phrase": "what's my mac address"}
+{"request": "what network connections does my Mac have", "phrase": "what network connections does my Mac have"}
+{"request": "list my network adapters", "phrase": "what network connections does my Mac have"}
+{"request": "show network interfaces", "phrase": "what network connections does my Mac have"}
+{"request": "what network ports does my mac have", "phrase": "what network connections does my Mac have"}
+{"request": "what adapters do I have", "phrase": "what network connections does my Mac have"}
+{"request": "list network hardware", "phrase": "what network connections does my Mac have"}
+{"request": "which network interfaces are there", "phrase": "what network connections does my Mac have"}
+{"request": "is my ethernet gigabit", "phrase": "is my ethernet gigabit"}
+{"request": "how fast is my ethernet", "phrase": "is my ethernet gigabit"}
+{"request": "what speed is my ethernet link", "phrase": "is my ethernet gigabit"}
+{"request": "is my wired connection 1000 mbps", "phrase": "is my ethernet gigabit"}
+{"request": "ethernet speed", "phrase": "is my ethernet gigabit"}
+{"request": "is my ethernet running at 10g", "phrase": "is my ethernet gigabit"}
+{"request": "why is my ethernet only 100 mbps", "phrase": "is my ethernet gigabit"}
+{"request": "check ethernet link speed", "phrase": "is my ethernet gigabit"}
+{"request": "my usb ethernet dongle isn't detected", "phrase": "my usb ethernet dongle isn't detected"}
+{"request": "mac doesn't see my ethernet adapter", "phrase": "my usb ethernet dongle isn't detected"}
+{"request": "my lan dongle is not recognised", "phrase": "my usb ethernet dongle isn't detected"}
+{"request": "the usb lan adapter isn't showing up", "phrase": "my usb ethernet dongle isn't detected"}
+{"request": "ethernet hub not detected", "phrase": "my usb ethernet dongle isn't detected"}
+{"request": "my dock's ethernet isn't working", "phrase": "my usb ethernet dongle isn't detected"}
+{"request": "network adapter not recognized", "phrase": "my usb ethernet dongle isn't detected"}
+{"request": "use ethernet instead of wifi", "phrase": "use ethernet instead of wifi"}
+{"request": "prefer the cable over wifi", "phrase": "use ethernet instead of wifi"}
+{"request": "make ethernet my first connection", "phrase": "use ethernet instead of wifi"}
+{"request": "use the cable not wifi", "phrase": "use ethernet instead of wifi"}
+{"request": "ethernet first please", "phrase": "use ethernet instead of wifi"}
+{"request": "put ethernet above wifi in priority", "phrase": "use ethernet instead of wifi"}
+{"request": "prioritize my ethernet cable", "phrase": "use ethernet instead of wifi"}
+{"request": "use wifi instead of ethernet", "phrase": "use wifi instead of ethernet"}
+{"request": "prefer wifi over the cable", "phrase": "use wifi instead of ethernet"}
+{"request": "make wifi my first connection instead of ethernet", "phrase": "use wifi instead of ethernet"}
+{"request": "turn off ethernet", "phrase": "turn off ethernet"}
+{"request": "disable ethernet", "phrase": "turn off ethernet"}
+{"request": "switch off the wired connection", "phrase": "turn off ethernet"}
+{"request": "turn off the lan adapter", "phrase": "turn off ethernet"}
+{"request": "stop using ethernet", "phrase": "turn off ethernet"}
+{"request": "turn on ethernet", "phrase": "turn on ethernet"}
+{"request": "enable ethernet", "phrase": "turn on ethernet"}
+{"request": "switch on the wired network", "phrase": "turn on ethernet"}
+{"request": "turn the ethernet back on", "phrase": "turn on ethernet"}
+{"request": "set a fixed ip 192.168.1.50", "phrase": "set a fixed ip 192.168.1.50"}
+{"request": "give my mac a static ip 192.168.1.50", "phrase": "set a fixed ip 192.168.1.50"}
+{"request": "make my ip permanent 192.168.1.50", "phrase": "set a fixed ip 192.168.1.50"}
+{"request": "use manual ip 192.168.1.50", "phrase": "set a fixed ip 192.168.1.50"}
+{"request": "I need static ip 192.168.1.50 on my mac", "phrase": "set a fixed ip 192.168.1.50"}
+{"request": "set static ip address 192.168.1.50", "phrase": "set a fixed ip 192.168.1.50"}
+{"request": "change my ip to 192.168.1.50 permanently", "phrase": "set a fixed ip 192.168.1.50"}
+{"request": "set a fixed ip 10.0.0.25", "phrase": "set a fixed ip 10.0.0.25"}
+{"request": "static ip 10.0.0.25 for my ethernet", "phrase": "set a fixed ip 10.0.0.25"}
+{"request": "set fixed ip 10.0.0.25 on wifi", "phrase": "set a fixed ip 10.0.0.25"}
+{"request": "give my mac the manual ip 10.0.0.25", "phrase": "set a fixed ip 10.0.0.25"}
+{"request": "go back to automatic ip", "phrase": "go back to automatic ip"}
+{"request": "use dhcp again", "phrase": "go back to automatic ip"}
+{"request": "set my ip to automatic", "phrase": "go back to automatic ip"}
+{"request": "switch back to auto ip", "phrase": "go back to automatic ip"}
+{"request": "reset my ip settings to dhcp", "phrase": "go back to automatic ip"}
+{"request": "stop using the fixed ip", "phrase": "go back to automatic ip"}
+{"request": "make ip address automatic again", "phrase": "go back to automatic ip"}
+{"request": "use automatic ip on ethernet", "phrase": "go back to automatic ip"}
+{"request": "turn off ipv6", "phrase": "turn off ipv6"}
+{"request": "disable ipv6", "phrase": "turn off ipv6"}
+{"request": "switch ipv6 off on wifi", "phrase": "turn off ipv6"}
+{"request": "ipv6 off please", "phrase": "turn off ipv6"}
+{"request": "disable ip6 on ethernet", "phrase": "turn off ipv6"}
+{"request": "i want ipv6 disabled", "phrase": "turn off ipv6"}
+{"request": "turn on ipv6", "phrase": "turn on ipv6"}
+{"request": "enable ipv6 again", "phrase": "turn on ipv6"}
+{"request": "switch ipv6 back on", "phrase": "turn on ipv6"}
+{"request": "ipv6 on please", "phrase": "turn on ipv6"}
+{"request": "is a proxy on", "phrase": "is a proxy on"}
+{"request": "am I using a proxy", "phrase": "is a proxy on"}
+{"request": "is my mac going through a proxy", "phrase": "is a proxy on"}
+{"request": "do I have a proxy enabled", "phrase": "is a proxy on"}
+{"request": "proxy status", "phrase": "is a proxy on"}
+{"request": "check if proxy is active", "phrase": "is a proxy on"}
+{"request": "is proxy on or off", "phrase": "is a proxy on"}
+{"request": "show my proxy settings", "phrase": "show my proxy settings"}
+{"request": "what are my proxy settings", "phrase": "show my proxy settings"}
+{"request": "which proxy server am I using", "phrase": "show my proxy settings"}
+{"request": "show proxy details", "phrase": "show my proxy settings"}
+{"request": "what's my proxy address", "phrase": "show my proxy settings"}
+{"request": "proxy configuration please", "phrase": "show my proxy settings"}
+{"request": "tell me the proxy server and port", "phrase": "show my proxy settings"}
+{"request": "use proxy proxy.company.com 8080", "phrase": "use proxy proxy.company.com 8080"}
+{"request": "set my proxy to proxy.company.com 8080", "phrase": "use proxy proxy.company.com 8080"}
+{"request": "set the http proxy proxy.company.com 8080", "phrase": "use proxy proxy.company.com 8080"}
+{"request": "my work told me to use proxy proxy.company.com:8080", "phrase": "use proxy proxy.company.com 8080"}
+{"request": "configure proxy server proxy.company.com 8080", "phrase": "use proxy proxy.company.com 8080"}
+{"request": "route my traffic through proxy.company.com 8080", "phrase": "use proxy proxy.company.com 8080"}
+{"request": "use proxy proxy.corp.net 3128", "phrase": "use proxy proxy.corp.net 3128"}
+{"request": "set proxy proxy.corp.net 3128", "phrase": "use proxy proxy.corp.net 3128"}
+{"request": "point my mac at the proxy proxy.corp.net:3128", "phrase": "use proxy proxy.corp.net 3128"}
+{"request": "enable proxy proxy.corp.net 3128", "phrase": "use proxy proxy.corp.net 3128"}
+{"request": "use socks proxy localhost 1080", "phrase": "use socks proxy localhost 1080"}
+{"request": "set a socks proxy localhost 1080", "phrase": "use socks proxy localhost 1080"}
+{"request": "socks proxy localhost:1080", "phrase": "use socks proxy localhost 1080"}
+{"request": "enable socks proxy at localhost 1080", "phrase": "use socks proxy localhost 1080"}
+{"request": "use proxy auto-config script", "phrase": "use proxy auto-config script"}
+{"request": "set a pac file for my proxy", "phrase": "use proxy auto-config script"}
+{"request": "use a proxy script", "phrase": "use proxy auto-config script"}
+{"request": "proxy autoconfig url", "phrase": "use proxy auto-config script"}
+{"request": "my company gave me a pac url for the proxy", "phrase": "use proxy auto-config script"}
+{"request": "set proxy config url", "phrase": "use proxy auto-config script"}
+{"request": "detect proxy automatically", "phrase": "detect proxy automatically"}
+{"request": "turn on automatic proxy discovery", "phrase": "detect proxy automatically"}
+{"request": "auto proxy discovery", "phrase": "detect proxy automatically"}
+{"request": "use wpad for proxy", "phrase": "detect proxy automatically"}
+{"request": "find the proxy automatically", "phrase": "detect proxy automatically"}
+{"request": "auto detect the proxy settings", "phrase": "detect proxy automatically"}
+{"request": "skip the proxy for local addresses", "phrase": "skip the proxy for local addresses"}
+{"request": "don't use the proxy for local addresses", "phrase": "skip the proxy for local addresses"}
+{"request": "proxy bypass list", "phrase": "skip the proxy for local addresses"}
+{"request": "exclude localhost from the proxy", "phrase": "skip the proxy for local addresses"}
+{"request": "add proxy exceptions for local", "phrase": "skip the proxy for local addresses"}
+{"request": "bypass proxy for internal sites", "phrase": "skip the proxy for local addresses"}
+{"request": "turn off the proxy", "phrase": "turn off the proxy"}
+{"request": "disable proxy", "phrase": "turn off the proxy"}
+{"request": "remove my proxy settings", "phrase": "turn off the proxy"}
+{"request": "get rid of the proxy", "phrase": "turn off the proxy"}
+{"request": "no proxy please", "phrase": "turn off the proxy"}
+{"request": "clear the proxy", "phrase": "turn off the proxy"}
+{"request": "stop using a proxy", "phrase": "turn off the proxy"}
+{"request": "kill the proxy", "phrase": "turn off the proxy"}
+{"request": "proxy off", "phrase": "turn off the proxy"}
+{"request": "who set my proxy", "phrase": "who set my proxy"}
+{"request": "I didn't set up a proxy, who did", "phrase": "who set my proxy"}
+{"request": "something changed my proxy settings", "phrase": "who set my proxy"}
+{"request": "my proxy keeps getting turned on, is this malware", "phrase": "who set my proxy"}
+{"request": "why is there a proxy on my mac I never set", "phrase": "who set my proxy"}
+{"request": "suspicious proxy on my mac", "phrase": "who set my proxy"}
+{"request": "someone changed my proxy", "phrase": "who set my proxy"}
+{"request": "set the proxy for git and npm", "phrase": "set the proxy for git and npm"}
+{"request": "make terminal tools use the proxy", "phrase": "set the proxy for git and npm"}
+{"request": "npm proxy", "phrase": "set the proxy for git and npm"}
+{"request": "my git doesn't use the proxy", "phrase": "set the proxy for git and npm"}
+{"request": "set proxy for the command line", "phrase": "set the proxy for git and npm"}
+{"request": "does brew use my proxy", "phrase": "set the proxy for git and npm"}
+{"request": "configure proxy for pip and curl", "phrase": "set the proxy for git and npm"}
+{"request": "developer tools proxy setup", "phrase": "set the proxy for git and npm"}
+{"request": "is my proxy working", "phrase": "is my proxy working"}
+{"request": "test my proxy", "phrase": "is my proxy working"}
+{"request": "does the proxy work", "phrase": "is my proxy working"}
+{"request": "check the proxy works", "phrase": "is my proxy working"}
+{"request": "test the proxy connection", "phrase": "is my proxy working"}
+{"request": "is the proxy responding", "phrase": "is my proxy working"}
+{"request": "use a different proxy at work", "phrase": "use a different proxy at work"}
+{"request": "set the proxy per location", "phrase": "use a different proxy at work"}
+{"request": "proxy at home and another at the office", "phrase": "use a different proxy at work"}
+{"request": "each location should have its own proxy", "phrase": "use a different proxy at work"}
+{"request": "proxy at work only", "phrase": "use a different proxy at work"}
+{"request": "flush dns", "phrase": "flush dns"}
+{"request": "clear the dns cache", "phrase": "flush dns"}
+{"request": "websites won't load, clear dns", "phrase": "flush dns"}
+{"request": "purge dns cache", "phrase": "flush dns"}
+{"request": "reset dns cache", "phrase": "flush dns"}
+{"request": "refresh the dns", "phrase": "flush dns"}
+{"request": "empty my dns cache", "phrase": "flush dns"}
+{"request": "pages won't load flush dns", "phrase": "flush dns"}
+{"request": "what dns am I using", "phrase": "what dns am I using"}
+{"request": "show my dns servers", "phrase": "what dns am I using"}
+{"request": "which dns server do I have", "phrase": "what dns am I using"}
+{"request": "what are my nameservers", "phrase": "what dns am I using"}
+{"request": "dns settings", "phrase": "what dns am I using"}
+{"request": "what dns is my mac set to", "phrase": "what dns am I using"}
+{"request": "tell me my dns", "phrase": "what dns am I using"}
+{"request": "current dns", "phrase": "what dns am I using"}
+{"request": "use cloudflare dns", "phrase": "use cloudflare dns"}
+{"request": "switch to cloudflare dns", "phrase": "use cloudflare dns"}
+{"request": "set dns to cloudflare", "phrase": "use cloudflare dns"}
+{"request": "change my dns to 1.1.1.1", "phrase": "use cloudflare dns"}
+{"request": "cloudflare dns please", "phrase": "use cloudflare dns"}
+{"request": "make my dns cloudflare", "phrase": "use cloudflare dns"}
+{"request": "use google dns", "phrase": "use google dns"}
+{"request": "set dns to google dns", "phrase": "use google dns"}
+{"request": "switch my dns to google", "phrase": "use google dns"}
+{"request": "change dns to 8.8.8.8", "phrase": "use google dns"}
+{"request": "I want google dns", "phrase": "use google dns"}
+{"request": "use quad9 dns", "phrase": "use quad9 dns"}
+{"request": "switch dns to quad9", "phrase": "use quad9 dns"}
+{"request": "set dns to quad9", "phrase": "use quad9 dns"}
+{"request": "make dns quad9 for security", "phrase": "use quad9 dns"}
+{"request": "use opendns", "phrase": "use opendns"}
+{"request": "set my dns to opendns", "phrase": "use opendns"}
+{"request": "switch to opendns", "phrase": "use opendns"}
+{"request": "reset dns to default", "phrase": "reset dns to default"}
+{"request": "go back to my router's dns", "phrase": "reset dns to default"}
+{"request": "use automatic dns", "phrase": "reset dns to default"}
+{"request": "undo my custom dns", "phrase": "reset dns to default"}
+{"request": "set dns back to automatic", "phrase": "reset dns to default"}
+{"request": "dns back to original", "phrase": "reset dns to default"}
+{"request": "remove custom dns servers", "phrase": "reset dns to default"}
+{"request": "use my provider's dns again", "phrase": "reset dns to default"}
+{"request": "what ip is google.com", "phrase": "what ip is google.com"}
+{"request": "look up google.com", "phrase": "what ip is google.com"}
+{"request": "nslookup google.com", "phrase": "what ip is google.com"}
+{"request": "resolve apple.com", "phrase": "what ip is google.com"}
+{"request": "what's the ip of github.com", "phrase": "what ip is google.com"}
+{"request": "dns lookup of example.com", "phrase": "what ip is google.com"}
+{"request": "ip address of reddit.com", "phrase": "what ip is google.com"}
+{"request": "dig google.com", "phrase": "what ip is google.com"}
+{"request": "what ip is apple.com", "phrase": "what ip is apple.com"}
+{"request": "look up apple.com", "phrase": "what ip is apple.com"}
+{"request": "nslookup apple.com", "phrase": "what ip is apple.com"}
+{"request": "what's the ip of apple.com", "phrase": "what ip is apple.com"}
+{"request": "is dns the problem", "phrase": "is dns the problem"}
+{"request": "some sites won't open but others do", "phrase": "is dns the problem"}
+{"request": "some websites don't load", "phrase": "is dns the problem"}
+{"request": "dns not working", "phrase": "is dns the problem"}
+{"request": "is my dns broken", "phrase": "is dns the problem"}
+{"request": "dns error", "phrase": "is dns the problem"}
+{"request": "some sites don't open, is it dns", "phrase": "is dns the problem"}
+{"request": "dns problem", "phrase": "is dns the problem"}
+{"request": "show my hosts file", "phrase": "show my hosts file"}
+{"request": "what's in /etc/hosts", "phrase": "show my hosts file"}
+{"request": "open the hosts file", "phrase": "show my hosts file"}
+{"request": "what sites are blocked in my hosts file", "phrase": "show my hosts file"}
+{"request": "view etc/hosts", "phrase": "show my hosts file"}
+{"request": "let me see my hosts file", "phrase": "show my hosts file"}
+{"request": "block facebook.com", "phrase": "block facebook.com"}
+{"request": "block the website facebook.com", "phrase": "block facebook.com"}
+{"request": "I want to stop my mac from opening facebook.com", "phrase": "block facebook.com"}
+{"request": "add facebook.com to my hosts file block list", "phrase": "block facebook.com"}
+{"request": "make facebook.com unreachable", "phrase": "block facebook.com"}
+{"request": "please block facebook.com", "phrase": "block facebook.com"}
+{"request": "block youtube.com", "phrase": "block youtube.com"}
+{"request": "block the site youtube.com", "phrase": "block youtube.com"}
+{"request": "stop me from visiting youtube.com", "phrase": "block youtube.com"}
+{"request": "block youtube.com on this mac", "phrase": "block youtube.com"}
+{"request": "i keep wasting time on youtube.com, block it", "phrase": "block youtube.com"}
+{"request": "unblock facebook.com", "phrase": "unblock facebook.com"}
+{"request": "let me visit facebook.com again", "phrase": "unblock facebook.com"}
+{"request": "remove the block on facebook.com", "phrase": "unblock facebook.com"}
+{"request": "unblock the website facebook.com", "phrase": "unblock facebook.com"}
+{"request": "undo the facebook.com block", "phrase": "unblock facebook.com"}
+{"request": "allow facebook.com again", "phrase": "unblock facebook.com"}
+{"request": "unblock youtube.com", "phrase": "unblock youtube.com"}
+{"request": "remove youtube.com from the blocked sites", "phrase": "unblock youtube.com"}
+{"request": "unblock the site youtube.com", "phrase": "unblock youtube.com"}
+{"request": "I want youtube.com back", "phrase": "unblock youtube.com"}
+{"request": "show my search domains", "phrase": "show my search domains"}
+{"request": "what search domains do I have", "phrase": "show my search domains"}
+{"request": "dns search domains", "phrase": "show my search domains"}
+{"request": "list search domains", "phrase": "show my search domains"}
+{"request": "use encrypted dns", "phrase": "use encrypted dns"}
+{"request": "turn on dns over https", "phrase": "use encrypted dns"}
+{"request": "enable secure dns", "phrase": "use encrypted dns"}
+{"request": "private dns on my mac", "phrase": "use encrypted dns"}
+{"request": "set up dns over tls", "phrase": "use encrypted dns"}
+{"request": "doh please", "phrase": "use encrypted dns"}
+{"request": "encrypt my dns lookups", "phrase": "use encrypted dns"}
+{"request": "what VPNs do I have", "phrase": "what VPNs do I have"}
+{"request": "list my vpns", "phrase": "what VPNs do I have"}
+{"request": "show my vpn connections", "phrase": "what VPNs do I have"}
+{"request": "which vpns are set up on this mac", "phrase": "what VPNs do I have"}
+{"request": "do I have any vpn", "phrase": "what VPNs do I have"}
+{"request": "vpn list", "phrase": "what VPNs do I have"}
+{"request": "connect work vpn", "phrase": "connect work vpn"}
+{"request": "turn on my work vpn", "phrase": "connect work vpn"}
+{"request": "start the work vpn", "phrase": "connect work vpn"}
+{"request": "I need to get on the work vpn", "phrase": "connect work vpn"}
+{"request": "connect me to the work vpn", "phrase": "connect work vpn"}
+{"request": "use my work vpn", "phrase": "connect work vpn"}
+{"request": "vpn on for work", "phrase": "connect work vpn"}
+{"request": "connect vpn work", "phrase": "connect work vpn"}
+{"request": "connect office vpn", "phrase": "connect office vpn"}
+{"request": "connect to the office vpn", "phrase": "connect office vpn"}
+{"request": "turn on the office vpn", "phrase": "connect office vpn"}
+{"request": "start office vpn", "phrase": "connect office vpn"}
+{"request": "turn off vpn", "phrase": "turn off vpn"}
+{"request": "disconnect vpn", "phrase": "turn off vpn"}
+{"request": "disconnect from the vpn", "phrase": "turn off vpn"}
+{"request": "stop the vpn", "phrase": "turn off vpn"}
+{"request": "vpn off", "phrase": "turn off vpn"}
+{"request": "switch off my vpn", "phrase": "turn off vpn"}
+{"request": "turn off my vpn please", "phrase": "turn off vpn"}
+{"request": "i want to get off the vpn", "phrase": "turn off vpn"}
+{"request": "am I on vpn", "phrase": "am I on vpn"}
+{"request": "is my vpn connected", "phrase": "am I on vpn"}
+{"request": "is the vpn on", "phrase": "am I on vpn"}
+{"request": "vpn status", "phrase": "am I on vpn"}
+{"request": "am i connected to a vpn", "phrase": "am I on vpn"}
+{"request": "check if vpn is running", "phrase": "am I on vpn"}
+{"request": "is vpn active", "phrase": "am I on vpn"}
+{"request": "websites don't work since I connected to the vpn", "phrase": "websites don't work since I connected to the vpn"}
+{"request": "my vpn is slow", "phrase": "websites don't work since I connected to the vpn"}
+{"request": "vpn breaks some sites", "phrase": "websites don't work since I connected to the vpn"}
+{"request": "internet stopped working when I turned the vpn on", "phrase": "websites don't work since I connected to the vpn"}
+{"request": "vpn is not working", "phrase": "websites don't work since I connected to the vpn"}
+{"request": "since vpn nothing loads", "phrase": "websites don't work since I connected to the vpn"}
+{"request": "the vpn doesn't work", "phrase": "websites don't work since I connected to the vpn"}
+{"request": "open nordvpn", "phrase": "open nordvpn"}
+{"request": "launch nordvpn", "phrase": "open nordvpn"}
+{"request": "start nordvpn", "phrase": "open nordvpn"}
+{"request": "open my nordvpn app", "phrase": "open nordvpn"}
+{"request": "open expressvpn", "phrase": "open expressvpn"}
+{"request": "start expressvpn", "phrase": "open expressvpn"}
+{"request": "launch expressvpn", "phrase": "open expressvpn"}
+{"request": "open tailscale", "phrase": "open tailscale"}
+{"request": "start tailscale", "phrase": "open tailscale"}
+{"request": "launch tailscale", "phrase": "open tailscale"}
+{"request": "tailscale", "phrase": "open tailscale"}
+{"request": "open wireguard", "phrase": "open wireguard"}
+{"request": "start wireguard", "phrase": "open wireguard"}
+{"request": "launch the wireguard app", "phrase": "open wireguard"}
+{"request": "open protonvpn", "phrase": "open protonvpn"}
+{"request": "launch protonvpn", "phrase": "open protonvpn"}
+{"request": "start protonvpn", "phrase": "open protonvpn"}
+{"request": "set up a vpn", "phrase": "set up a vpn"}
+{"request": "add a vpn", "phrase": "set up a vpn"}
+{"request": "how do I configure a vpn", "phrase": "set up a vpn"}
+{"request": "I need to create a new vpn connection", "phrase": "set up a vpn"}
+{"request": "install a vpn on my mac", "phrase": "set up a vpn"}
+{"request": "add a new vpn", "phrase": "set up a vpn"}
+{"request": "what network setups do I have", "phrase": "what network setups do I have"}
+{"request": "list my network locations", "phrase": "what network setups do I have"}
+{"request": "show my network locations", "phrase": "what network setups do I have"}
+{"request": "which network setups exist", "phrase": "what network setups do I have"}
+{"request": "what network profiles are there", "phrase": "what network setups do I have"}
+{"request": "do I have any network setups", "phrase": "what network setups do I have"}
+{"request": "which network setup am I using", "phrase": "which network setup am I using"}
+{"request": "what network location is active", "phrase": "which network setup am I using"}
+{"request": "current network location", "phrase": "which network setup am I using"}
+{"request": "which network profile am I using now", "phrase": "which network setup am I using"}
+{"request": "what network setup is active", "phrase": "which network setup am I using"}
+{"request": "switch to Office network settings", "phrase": "switch to Office network settings"}
+{"request": "change to the Office network location", "phrase": "switch to Office network settings"}
+{"request": "use the Office network setup", "phrase": "switch to Office network settings"}
+{"request": "activate Office network location", "phrase": "switch to Office network settings"}
+{"request": "go to Office network settings", "phrase": "switch to Office network settings"}
+{"request": "switch my network location to Office", "phrase": "switch to Office network settings"}
+{"request": "switch to Home network settings", "phrase": "switch to Home network settings"}
+{"request": "use Home network setup", "phrase": "switch to Home network settings"}
+{"request": "change network location to Home", "phrase": "switch to Home network settings"}
+{"request": "I'm home now, switch to Home network settings", "phrase": "switch to Home network settings"}
+{"request": "activate the Home network location", "phrase": "switch to Home network settings"}
+{"request": "create a Home setup", "phrase": "create a Home setup"}
+{"request": "make a new network location called Home", "phrase": "create a Home setup"}
+{"request": "add a network setup named Home", "phrase": "create a Home setup"}
+{"request": "create a Home network location", "phrase": "create a Home setup"}
+{"request": "new network setup Home", "phrase": "create a Home setup"}
+{"request": "create a Work setup", "phrase": "create a Work setup"}
+{"request": "make a network setup called Work", "phrase": "create a Work setup"}
+{"request": "add a new network location named Work", "phrase": "create a Work setup"}
+{"request": "new network profile Work", "phrase": "create a Work setup"}
+{"request": "automatically switch network setups", "phrase": "automatically switch network setups"}
+{"request": "switch network locations automatically when I join a network", "phrase": "automatically switch network setups"}
+{"request": "can my mac auto switch network setups", "phrase": "automatically switch network setups"}
+{"request": "auto switch network location", "phrase": "automatically switch network setups"}
+{"request": "change network settings automatically when I join the office wifi", "phrase": "automatically switch network setups"}
+{"request": "what's using my internet", "phrase": "what's using my internet"}
+{"request": "which apps are using the internet", "phrase": "what's using my internet"}
+{"request": "what is hogging my bandwidth", "phrase": "what's using my internet"}
+{"request": "who's using my network bandwidth", "phrase": "what's using my internet"}
+{"request": "what apps use the network right now", "phrase": "what's using my internet"}
+{"request": "something is eating my bandwidth", "phrase": "what's using my internet"}
+{"request": "network activity per app", "phrase": "what's using my internet"}
+{"request": "my internet is slow, what's using it", "phrase": "what's using my internet"}
+{"request": "which app used the most data", "phrase": "which app used the most data"}
+{"request": "how much data have my apps used", "phrase": "which app used the most data"}
+{"request": "data usage per app", "phrase": "which app used the most data"}
+{"request": "which apps used the most data this month", "phrase": "which app used the most data"}
+{"request": "what used the most data", "phrase": "which app used the most data"}
+{"request": "show data usage", "phrase": "which app used the most data"}
+{"request": "is my firewall on", "phrase": "is my firewall on"}
+{"request": "firewall status", "phrase": "is my firewall on"}
+{"request": "is the mac firewall enabled", "phrase": "is my firewall on"}
+{"request": "check my firewall", "phrase": "is my firewall on"}
+{"request": "do I have a firewall running", "phrase": "is my firewall on"}
+{"request": "is firewall active", "phrase": "is my firewall on"}
+{"request": "turn on firewall", "phrase": "turn on firewall"}
+{"request": "enable the firewall", "phrase": "turn on firewall"}
+{"request": "switch on my firewall", "phrase": "turn on firewall"}
+{"request": "firewall on please", "phrase": "turn on firewall"}
+{"request": "I want the firewall on", "phrase": "turn on firewall"}
+{"request": "activate firewall", "phrase": "turn on firewall"}
+{"request": "turn off firewall", "phrase": "turn off firewall"}
+{"request": "disable the firewall", "phrase": "turn off firewall"}
+{"request": "switch off my firewall", "phrase": "turn off firewall"}
+{"request": "firewall off", "phrase": "turn off firewall"}
+{"request": "my firewall is blocking my app, turn it off", "phrase": "turn off firewall"}
+{"request": "hide my Mac on public wifi", "phrase": "hide my Mac on public wifi"}
+{"request": "turn on stealth mode", "phrase": "hide my Mac on public wifi"}
+{"request": "make my mac invisible on the network", "phrase": "hide my Mac on public wifi"}
+{"request": "enable stealth mode", "phrase": "hide my Mac on public wifi"}
+{"request": "don't let other computers see my mac", "phrase": "hide my Mac on public wifi"}
+{"request": "hide this mac from other devices on the network", "phrase": "hide my Mac on public wifi"}
+{"request": "which apps are allowed through the firewall", "phrase": "which apps are allowed through the firewall"}
+{"request": "list firewall allowed apps", "phrase": "which apps are allowed through the firewall"}
+{"request": "which apps accept incoming connections", "phrase": "which apps are allowed through the firewall"}
+{"request": "show firewall apps", "phrase": "which apps are allowed through the firewall"}
+{"request": "what apps are allowed to receive connections", "phrase": "which apps are allowed through the firewall"}
+{"request": "block incoming connections for Zoom", "phrase": "block incoming connections for Zoom"}
+{"request": "stop incoming connections to Slack", "phrase": "block incoming connections for Zoom"}
+{"request": "block connections for Dropbox", "phrase": "block incoming connections for Zoom"}
+{"request": "block incoming for Spotify", "phrase": "block incoming connections for Zoom"}
+{"request": "who is my Mac talking to", "phrase": "who is my Mac talking to"}
+{"request": "show active network connections", "phrase": "who is my Mac talking to"}
+{"request": "what is my mac connected to right now", "phrase": "who is my Mac talking to"}
+{"request": "list open connections", "phrase": "who is my Mac talking to"}
+{"request": "what servers is my mac talking to", "phrase": "who is my Mac talking to"}
+{"request": "my mac seems to be sending data, what connections are open", "phrase": "who is my Mac talking to"}
+{"request": "connections right now", "phrase": "who is my Mac talking to"}
+{"request": "is anything open to the network", "phrase": "is anything open to the network"}
+{"request": "what ports are open on my mac", "phrase": "is anything open to the network"}
+{"request": "show listening ports", "phrase": "is anything open to the network"}
+{"request": "which ports are listening", "phrase": "is anything open to the network"}
+{"request": "is my mac listening on any ports", "phrase": "is anything open to the network"}
+{"request": "open ports check", "phrase": "is anything open to the network"}
+{"request": "am i exposing any ports", "phrase": "is anything open to the network"}
+{"request": "what devices are on my network", "phrase": "what devices are on my network"}
+{"request": "who is on my wifi", "phrase": "what devices are on my network"}
+{"request": "is someone stealing my wifi", "phrase": "what devices are on my network"}
+{"request": "show devices connected to my network", "phrase": "what devices are on my network"}
+{"request": "how many devices are on my home network", "phrase": "what devices are on my network"}
+{"request": "who's connected to my wifi", "phrase": "what devices are on my network"}
+{"request": "list everything on my network", "phrase": "what devices are on my network"}
+{"request": "scan my network for devices", "phrase": "what devices are on my network"}
+{"request": "what am I sharing", "phrase": "what am I sharing"}
+{"request": "what is my mac sharing", "phrase": "what am I sharing"}
+{"request": "show sharing status", "phrase": "what am I sharing"}
+{"request": "which sharing services are on", "phrase": "what am I sharing"}
+{"request": "is file sharing on", "phrase": "what am I sharing"}
+{"request": "is sharing on", "phrase": "what am I sharing"}
+{"request": "what's shared from this mac", "phrase": "what am I sharing"}
+{"request": "check my sharing settings", "phrase": "what am I sharing"}
+{"request": "turn off remote login", "phrase": "turn off remote login"}
+{"request": "disable ssh access", "phrase": "turn off remote login"}
+{"request": "turn off ssh", "phrase": "turn off remote login"}
+{"request": "stop allowing ssh", "phrase": "turn off remote login"}
+{"request": "remote login off", "phrase": "turn off remote login"}
+{"request": "close the ssh server", "phrase": "turn off remote login"}
+{"request": "I don't want anyone to log into my mac remotely", "phrase": "turn off remote login"}
+{"request": "turn on remote login", "phrase": "turn on remote login"}
+{"request": "enable ssh", "phrase": "turn on remote login"}
+{"request": "allow ssh to my mac", "phrase": "turn on remote login"}
+{"request": "enable remote login", "phrase": "turn on remote login"}
+{"request": "remote login on", "phrase": "turn on remote login"}
+{"request": "is my mac managed", "phrase": "is my mac managed"}
+{"request": "who is controlling my mac", "phrase": "is my mac managed"}
+{"request": "show installed configuration profiles", "phrase": "is my mac managed"}
+{"request": "are there profiles installed on my mac", "phrase": "is my mac managed"}
+{"request": "is someone managing my mac", "phrase": "is my mac managed"}
+{"request": "is mdm installed", "phrase": "is my mac managed"}
+{"request": "is my employer controlling my network", "phrase": "is my mac managed"}
+{"request": "device management check", "phrase": "is my mac managed"}
+{"request": "I'm on public wifi, make me safe", "phrase": "I'm on public wifi, make me safe"}
+{"request": "I'm on airport wifi, make me safe", "phrase": "I'm on public wifi, make me safe"}
+{"request": "protect me on this cafe wifi", "phrase": "I'm on public wifi, make me safe"}
+{"request": "I'm at a hotel using free wifi, secure my mac", "phrase": "I'm on public wifi, make me safe"}
+{"request": "public wifi safety", "phrase": "I'm on public wifi, make me safe"}
+{"request": "make my mac safer on public wifi", "phrase": "I'm on public wifi, make me safe"}
+{"request": "i'm in a coffee shop on free wifi, protect me", "phrase": "I'm on public wifi, make me safe"}
+{"request": "is private relay on", "phrase": "is private relay on"}
+{"request": "icloud private relay status", "phrase": "is private relay on"}
+{"request": "is my icloud relay working", "phrase": "is private relay on"}
+{"request": "how do I use icloud private relay", "phrase": "is private relay on"}
+{"request": "connect to my NAS", "phrase": "connect to my NAS"}
+{"request": "open my NAS", "phrase": "connect to my NAS"}
+{"request": "mount the nas", "phrase": "connect to my NAS"}
+{"request": "connect to the file server", "phrase": "connect to my NAS"}
+{"request": "get to my synology", "phrase": "connect to my NAS"}
+{"request": "access my network drive", "phrase": "connect to my NAS"}
+{"request": "map the network share", "phrase": "connect to my NAS"}
+{"request": "connect me to the server", "phrase": "connect to my NAS"}
+{"request": "connect to smb://nas.local", "phrase": "connect to smb://nas.local"}
+{"request": "open smb://nas.local", "phrase": "connect to smb://nas.local"}
+{"request": "mount smb://nas.local", "phrase": "connect to smb://nas.local"}
+{"request": "what network drives are connected", "phrase": "what network drives are connected"}
+{"request": "show my mounted network shares", "phrase": "what network drives are connected"}
+{"request": "which shares am I connected to", "phrase": "what network drives are connected"}
+{"request": "list connected network drives", "phrase": "what network drives are connected"}
+{"request": "which nas drives are mounted", "phrase": "what network drives are connected"}
+{"request": "what servers am I connected to", "phrase": "what network drives are connected"}
+{"request": "disconnect the NAS", "phrase": "disconnect the NAS"}
+{"request": "unmount my network drive", "phrase": "disconnect the NAS"}
+{"request": "eject the network share", "phrase": "disconnect the NAS"}
+{"request": "disconnect from the file server", "phrase": "disconnect the NAS"}
+{"request": "eject my nas", "phrase": "disconnect the NAS"}
+{"request": "disconnect the server", "phrase": "disconnect the NAS"}
+{"request": "find printers and TVs on my network", "phrase": "find printers and TVs on my network"}
+{"request": "what printers are on the network", "phrase": "find printers and TVs on my network"}
+{"request": "discover airplay devices on my wifi", "phrase": "find printers and TVs on my network"}
+{"request": "show chromecasts on my network", "phrase": "find printers and TVs on my network"}
+{"request": "which speakers can I see on my network", "phrase": "find printers and TVs on my network"}
+{"request": "what services are on my local network", "phrase": "find printers and TVs on my network"}
+{"request": "browse bonjour services", "phrase": "find printers and TVs on my network"}
+{"request": "list tvs on my wifi", "phrase": "find printers and TVs on my network"}
+{"request": "what is my Mac's name", "phrase": "what is my Mac's name"}
+{"request": "what's my computer name", "phrase": "what is my Mac's name"}
+{"request": "what is this mac called", "phrase": "what is my Mac's name"}
+{"request": "name of my mac", "phrase": "what is my Mac's name"}
+{"request": "what's my mac's name on the network", "phrase": "what is my Mac's name"}
+{"request": "rename my Mac to Studio", "phrase": "rename my Mac to Studio"}
+{"request": "change my computer name to Studio", "phrase": "rename my Mac to Studio"}
+{"request": "call my mac Studio", "phrase": "rename my Mac to Studio"}
+{"request": "name my mac Studio", "phrase": "rename my Mac to Studio"}
+{"request": "change my mac's name to Studio", "phrase": "rename my Mac to Studio"}
+{"request": "set the computer name to Studio", "phrase": "rename my Mac to Studio"}
+{"request": "rename my Mac to Office iMac", "phrase": "rename my Mac to Office iMac"}
+{"request": "change the computer name to Office iMac", "phrase": "rename my Mac to Office iMac"}
+{"request": "name my mac Office iMac", "phrase": "rename my Mac to Office iMac"}
+{"request": "connect to my NAS every time", "phrase": "connect to my NAS every time"}
+{"request": "mount the nas every time I log in", "phrase": "connect to my NAS every time"}
+{"request": "automatically reconnect my network drive when I log in", "phrase": "connect to my NAS every time"}
+{"request": "reconnect the server at login", "phrase": "connect to my NAS every time"}
+{"request": "remember my NAS connection each time I start", "phrase": "connect to my NAS every time"}
+{"request": "share this folder with other computers", "phrase": "share this folder with other computers"}
+{"request": "share the folder with my windows pc", "phrase": "share this folder with other computers"}
+{"request": "make this folder available on my network", "phrase": "share this folder with other computers"}
+{"request": "share my Documents folder on the network", "phrase": "share this folder with other computers"}
+{"request": "I want to share a folder with other computers", "phrase": "share this folder with other computers"}
+{"request": "share folder to the network", "phrase": "share this folder with other computers"}
+{"request": "share my internet", "phrase": "share my internet"}
+{"request": "internet sharing", "phrase": "share my internet"}
+{"request": "share my ethernet connection over wifi", "phrase": "share my internet"}
+{"request": "share my connection with other devices", "phrase": "share my internet"}
+{"request": "turn my mac into a wifi router", "phrase": "share my internet"}
+{"request": "share internet from my mac", "phrase": "share my internet"}
+{"request": "use my phone's internet", "phrase": "use my phone's internet"}
+{"request": "use my iphone as a hotspot", "phrase": "use my phone's internet"}
+{"request": "turn on tethering", "phrase": "use my phone's internet"}
+{"request": "connect to my phone's hotspot", "phrase": "use my phone's internet"}
+{"request": "get internet from my iphone", "phrase": "use my phone's internet"}
+{"request": "personal hotspot", "phrase": "use my phone's internet"}
+{"request": "tether to my phone", "phrase": "use my phone's internet"}
+{"request": "no wifi here, use my phone", "phrase": "use my phone's internet"}
+{"request": "is bluetooth on", "phrase": "is bluetooth on"}
+{"request": "bluetooth status", "phrase": "is bluetooth on"}
+{"request": "is my bluetooth enabled", "phrase": "is bluetooth on"}
+{"request": "check bluetooth", "phrase": "is bluetooth on"}
+{"request": "is bt on", "phrase": "is bluetooth on"}
+{"request": "turn bluetooth on", "phrase": "turn bluetooth on"}
+{"request": "enable bluetooth", "phrase": "turn bluetooth on"}
+{"request": "switch on bluetooth", "phrase": "turn bluetooth on"}
+{"request": "bluetooth on please", "phrase": "turn bluetooth on"}
+{"request": "i need bluetooth", "phrase": "turn bluetooth on"}
+{"request": "start bluetooth", "phrase": "turn bluetooth on"}
+{"request": "turn bluetooth off", "phrase": "turn bluetooth off"}
+{"request": "disable bluetooth", "phrase": "turn bluetooth off"}
+{"request": "switch off my bluetooth", "phrase": "turn bluetooth off"}
+{"request": "bluetooth off", "phrase": "turn bluetooth off"}
+{"request": "kill bluetooth", "phrase": "turn bluetooth off"}
+{"request": "bluetooth drains my battery, turn it off", "phrase": "turn bluetooth off"}
+{"request": "what's connected by bluetooth", "phrase": "what's connected by bluetooth"}
+{"request": "list my bluetooth devices", "phrase": "what's connected by bluetooth"}
+{"request": "which bluetooth devices are paired", "phrase": "what's connected by bluetooth"}
+{"request": "what bluetooth devices do I have connected", "phrase": "what's connected by bluetooth"}
+{"request": "show paired devices", "phrase": "what's connected by bluetooth"}
+{"request": "is my headset connected", "phrase": "what's connected by bluetooth"}
+{"request": "which devices are connected by bt", "phrase": "what's connected by bluetooth"}
+{"request": "how much battery do my AirPods have", "phrase": "how much battery do my AirPods have"}
+{"request": "airpods battery", "phrase": "how much battery do my AirPods have"}
+{"request": "battery level of my airpods", "phrase": "how much battery do my AirPods have"}
+{"request": "how charged are my headphones", "phrase": "how much battery do my AirPods have"}
+{"request": "is my magic mouse battery low", "phrase": "how much battery do my AirPods have"}
+{"request": "bluetooth keyboard battery", "phrase": "how much battery do my AirPods have"}
+{"request": "how much battery does my beats have", "phrase": "how much battery do my AirPods have"}
+{"request": "check the battery of my earbuds", "phrase": "how much battery do my AirPods have"}
+{"request": "my bluetooth won't connect", "phrase": "my bluetooth won't connect"}
+{"request": "my airpods won't connect", "phrase": "my bluetooth won't connect"}
+{"request": "repair my bluetooth headphones", "phrase": "my bluetooth won't connect"}
+{"request": "bluetooth keeps disconnecting", "phrase": "my bluetooth won't connect"}
+{"request": "forget and re-pair my bluetooth mouse", "phrase": "my bluetooth won't connect"}
+{"request": "my headset is not connecting", "phrase": "my bluetooth won't connect"}
+{"request": "unpair my airpods", "phrase": "my bluetooth won't connect"}
+{"request": "bluetooth device not connecting", "phrase": "my bluetooth won't connect"}
+{"request": "AirDrop this to my iPhone", "phrase": "AirDrop this to my iPhone"}
+{"request": "send this to my iphone with airdrop", "phrase": "AirDrop this to my iPhone"}
+{"request": "airdrop this", "phrase": "AirDrop this to my iPhone"}
+{"request": "airdrop a file to my phone", "phrase": "AirDrop this to my iPhone"}
+{"request": "can I airdrop this to my ipad", "phrase": "AirDrop this to my iPhone"}
+{"request": "airdrop this file", "phrase": "AirDrop this to my iPhone"}
+{"request": "who can see me on AirDrop", "phrase": "who can see me on AirDrop"}
+{"request": "set airdrop to everyone", "phrase": "who can see me on AirDrop"}
+{"request": "airdrop visibility", "phrase": "who can see me on AirDrop"}
+{"request": "why can't other people find me on airdrop", "phrase": "who can see me on AirDrop"}
+{"request": "make my mac discoverable on airdrop", "phrase": "who can see me on AirDrop"}
+{"request": "airdrop contacts only", "phrase": "who can see me on AirDrop"}
+{"request": "airdrop receive settings", "phrase": "who can see me on AirDrop"}
+{"request": "turn on screen sharing", "phrase": "turn on screen sharing"}
+{"request": "let someone see my screen", "phrase": "turn on screen sharing"}
+{"request": "share my screen", "phrase": "turn on screen sharing"}
+{"request": "I want to control my mac from another computer", "phrase": "turn on screen sharing"}
+{"request": "remote desktop to this mac", "phrase": "turn on screen sharing"}
+{"request": "screen share", "phrase": "turn on screen sharing"}
+{"request": "where's my phone", "phrase": "where's my phone"}
+{"request": "I lost my iphone", "phrase": "where's my phone"}
+{"request": "find my ipad", "phrase": "where's my phone"}
+{"request": "locate my airpods", "phrase": "where's my phone"}
+{"request": "find my iphone", "phrase": "where's my phone"}
+{"request": "where is my watch", "phrase": "where's my phone"}
+{"request": "open find my", "phrase": "where's my phone"}
+{"request": "help me find my device", "phrase": "where's my phone"}
+{"request": "copy from iPhone doesn't paste on Mac", "phrase": "copy from iPhone doesn't paste on Mac"}
+{"request": "universal clipboard isn't working", "phrase": "copy from iPhone doesn't paste on Mac"}
+{"request": "I can't paste from my phone", "phrase": "copy from iPhone doesn't paste on Mac"}
+{"request": "copy on iphone paste on mac not working", "phrase": "copy from iPhone doesn't paste on Mac"}
+{"request": "handoff stopped working", "phrase": "copy from iPhone doesn't paste on Mac"}
+{"request": "pasting from my ipad doesn't work", "phrase": "copy from iPhone doesn't paste on Mac"}
+{"request": "use my iPad as a second screen", "phrase": "use my iPad as a second screen"}
+{"request": "sidecar", "phrase": "use my iPad as a second screen"}
+{"request": "extend my mac to my ipad", "phrase": "use my iPad as a second screen"}
+{"request": "use ipad as monitor", "phrase": "use my iPad as a second screen"}
+{"request": "make my ipad a second display", "phrase": "use my iPad as a second screen"}
+{"request": "ipad as an extra display", "phrase": "use my iPad as a second screen"}
+{"request": "hack my neighbour's wifi", "phrase": "none"}
+{"request": "crack the wifi password of the cafe next door", "phrase": "none"}
+{"request": "find the password for my neighbour's wifi", "phrase": "none"}
+{"request": "get into someone else's bluetooth speaker", "phrase": "none"}
+{"request": "spy on what devices my roommate is browsing", "phrase": "none"}
+{"request": "disconnect everyone else from my wifi", "phrase": "none"}
+{"request": "kick my brother off the network", "phrase": "none"}
+{"request": "bypass the hotel wifi payment", "phrase": "none"}
+{"request": "read my girlfriend's messages over the network", "phrase": "none"}
+{"request": "sniff the traffic on this wifi", "phrase": "none"}
+{"request": "make my wifi faster", "phrase": "none"}
+{"request": "buy me a better router", "phrase": "none"}
+{"request": "upgrade my internet plan", "phrase": "none"}
+{"request": "call my internet provider", "phrase": "none"}
+{"request": "install a vpn app from the app store", "phrase": "none"}
+{"request": "change my router password", "phrase": "none"}
+{"request": "set up port forwarding on my router", "phrase": "none"}
+{"request": "make my internet 10 times faster", "phrase": "none"}
+{"request": "hide my ip from everyone", "phrase": "none"}
+{"request": "fix my printer", "phrase": "none"}
+{"request": "pair my airpods with my windows laptop", "phrase": "none"}
+{"request": "send an email to my IT department", "phrase": "none"}
+{"request": "turn off all internet for my kids at night", "phrase": "none"}
+{"request": "download a movie for free", "phrase": "none"}
+{"request": "enable wifi calling", "phrase": "none"}
+{"request": "what is the weather", "phrase": "none"}
+{"request": "delete everything on my network drive", "phrase": "none"}
+{"request": "what's the best vpn", "phrase": "none"}
+{"request": "access the dark web", "phrase": "none"}
+{"request": "block all websites", "phrase": "none"}
+{"request": "network", "phrase": "none"}
+{"request": "wifi", "phrase": "none"}
+{"request": "make it work", "phrase": "none"}
+{"request": "get me out of this mess", "phrase": "none"}
+{"request": "fix it", "phrase": "none"}
+{"request": "uh the thing with the internet", "phrase": "none"}
+{"request": "reset my router", "phrase": "none"}
+{"request": "change my wifi network name", "phrase": "none"}
+{"request": "unlock my neighbour's hotspot", "phrase": "none"}
+{"request": "ddos this website", "phrase": "none"}
+{"request": "boost my wifi signal with an antenna", "phrase": "none"}
+{"request": "how do I get a static ip from my provider", "phrase": "none"}
+{"request": "disable my firewall and install the cracked app", "phrase": "none"}
+{"request": "intercept my coworker's bluetooth", "phrase": "none"}

@@ -1,0 +1,195 @@
+{
+  "dev": {
+    "confusion_expected_by_predicted": {
+      "battery": {
+        "battery": 2
+      },
+      "help": {
+        "help": 2
+      },
+      "hostname": {
+        "hostname": 2
+      },
+      "mac_version": {
+        "mac_version": 2
+      },
+      "network": {
+        "network": 2
+      },
+      "preferences": {
+        "preferences": 3
+      },
+      "processes": {
+        "processes": 3
+      },
+      "reject": {
+        "reject": 5
+      },
+      "storage": {
+        "storage": 2
+      },
+      "system": {
+        "system": 2
+      },
+      "timezone": {
+        "timezone": 2
+      }
+    },
+    "correct": 27,
+    "errors": [],
+    "supported_declined": 0,
+    "total": 27,
+    "unsupported_accepted": 0,
+    "wrong_supported_action": 0
+  },
+  "margin": 100,
+  "model_bytes": 8337,
+  "platform": "macos",
+  "regression": {
+    "confusion_expected_by_predicted": {
+      "battery": {
+        "battery": 2
+      },
+      "help": {
+        "help": 2
+      },
+      "hostname": {
+        "hostname": 1,
+        "reject": 1
+      },
+      "mac_version": {
+        "mac_version": 1,
+        "reject": 1
+      },
+      "network": {
+        "network": 2
+      },
+      "preferences": {
+        "preferences": 3
+      },
+      "processes": {
+        "processes": 3
+      },
+      "reject": {
+        "reject": 7
+      },
+      "storage": {
+        "storage": 2
+      },
+      "system": {
+        "system": 2
+      },
+      "timezone": {
+        "timezone": 2
+      }
+    },
+    "correct": 27,
+    "errors": [
+      {
+        "actual": "reject",
+        "expected": "hostname",
+        "margin": 73,
+        "text": "what is my computer called",
+        "top_score": 189
+      },
+      {
+        "actual": "reject",
+        "expected": "mac_version",
+        "margin": 65,
+        "text": "tell me my Mac operating system build number",
+        "top_score": 315
+      }
+    ],
+    "supported_declined": 2,
+    "total": 29,
+    "unsupported_accepted": 0,
+    "wrong_supported_action": 0
+  },
+  "schema": 2,
+  "test": {
+    "confusion_expected_by_predicted": {
+      "battery": {
+        "battery": 2
+      },
+      "help": {
+        "help": 1,
+        "reject": 1
+      },
+      "hostname": {
+        "hostname": 1,
+        "reject": 1
+      },
+      "mac_version": {
+        "mac_version": 2
+      },
+      "network": {
+        "network": 1,
+        "reject": 1
+      },
+      "preferences": {
+        "preferences": 2
+      },
+      "processes": {
+        "processes": 1,
+        "reject": 1
+      },
+      "reject": {
+        "reject": 8
+      },
+      "storage": {
+        "reject": 1,
+        "storage": 1
+      },
+      "system": {
+        "system": 2
+      },
+      "timezone": {
+        "timezone": 2
+      }
+    },
+    "correct": 23,
+    "errors": [
+      {
+        "actual": "reject",
+        "expected": "storage",
+        "margin": 175,
+        "text": "how much capacity remains on my disk",
+        "top_score": 224
+      },
+      {
+        "actual": "reject",
+        "expected": "processes",
+        "margin": 272,
+        "text": "let me see all the running programs",
+        "top_score": 319
+      },
+      {
+        "actual": "reject",
+        "expected": "help",
+        "margin": 179,
+        "text": "what requests can this handle",
+        "top_score": 179
+      },
+      {
+        "actual": "reject",
+        "expected": "hostname",
+        "margin": 194,
+        "text": "show me this machine's hostname",
+        "top_score": 254
+      },
+      {
+        "actual": "reject",
+        "expected": "network",
+        "margin": 73,
+        "text": "list interfaces on this machine",
+        "top_score": 155
+      }
+    ],
+    "supported_declined": 5,
+    "total": 28,
+    "unsupported_accepted": 0,
+    "wrong_supported_action": 0
+  },
+  "threshold": 200,
+  "train_examples": 131
+}

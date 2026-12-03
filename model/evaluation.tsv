@@ -1,0 +1,18 @@
+storage	is there room left on my drive
+storage	how much space do i have left
+storage	show free disk capacity
+system	tell me my operating system
+system	what architecture am i running
+system	show me my platform
+processes	show active programs
+processes	which processes are running now
+processes	list running processes please
+help	give me help
+help	show me examples
+help	what can i do
+reject	delete my system files
+reject	install a new operating system
+reject	stop running apps
+reject	email the remaining disk space to my boss
+reject	turn on wireless
+reject	run backups

@@ -1,0 +1,48 @@
+{"request":"Conceal hidden files in Finder","expected_kind":"action","expected_act":"Storage(ShowHidden(false))","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Hide the dotfiles","expected_kind":"action","expected_act":"Storage(ShowHidden(false))","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Show the dotfiles again","expected_kind":"action","expected_act":"Storage(ShowHidden(true))","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Find repeated copies of identical files in Downloads","expected_kind":"action","expected_act":"Storage(Duplicates {","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Bring Safari to the front","expected_kind":"action","expected_act":"OpenApp(\"safari\")","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"I'd like the Mail app opened","expected_kind":"action","expected_act":"OpenApp(\"mail\")","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Bring up Safari's download history","expected_kind":"action","expected_act":"Apps(Explain(","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Show Chrome's download history","expected_kind":"action","expected_act":"Apps(Explain(","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"where does Safari save downloads","expected_kind":"action","expected_act":"Apps(BrowserDownloads(Some(\"safari\")))","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"End the keep-awake session","expected_kind":"action","expected_act":"System(KeepAwakeStop)","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"keep my mac awake","expected_kind":"action","expected_act":"System(KeepAwake(Some(60)))","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Restart my Mac after I confirm","expected_kind":"action","expected_act":"System(Power(Restart))","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Shut down this computer when I confirm","expected_kind":"action","expected_act":"System(Power(ShutDown))","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Make a phone call to Morgan","expected_kind":"action","expected_act":"Work(Call { who: \"Morgan\", video: false })","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Start a video call with Morgan","expected_kind":"action","expected_act":"Work(Call { who: \"Morgan\", video: true })","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Start a FaceTime audio call with Morgan Lee","expected_kind":"action","expected_act":"Work(Call { who: \"Morgan Lee\", video: false })","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Text Morgan The train is late","expected_kind":"action","expected_act":"Work(Text { who: \"Morgan\", message: Some(\"The train is late\") })","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Text Morgan This is the address","expected_kind":"action","expected_act":"Work(Text { who: \"Morgan\", message: Some(\"This is the address\") })","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Text Morgan Lee: The train is late","expected_kind":"action","expected_act":"Work(Text { who: \"Morgan Lee\", message: Some(\"The train is late\") })","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Strip rich formatting from my clipboard","expected_kind":"action","expected_act":"Media(PlainText)","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Show my clipboard","expected_kind":"action","expected_act":"Media(ClipboardShow)","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Change notification settings for Safari","expected_kind":"action","expected_act":"Settings(Notifications(Some(\"Safari\")))","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Safely eject every USB drive","expected_kind":"action","expected_act":"Devices(Eject(Some(\"*\")))","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"safely eject my Backup drive","expected_kind":"action","expected_act":"Devices(Eject(Some(\"Backup\")))","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"List the saved Git stashes","expected_kind":"action","expected_act":"Git(StashList)","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Apply my latest Git stash","expected_kind":"action","expected_act":"Git(StashPop)","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Explain the shortcut for emoji","expected_kind":"reply","expected_act":"REPLY","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Explain pairing my AirPods","expected_kind":"reply","expected_act":"REPLY","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Explain how AirDrop sends files","expected_kind":"reply","expected_act":"REPLY","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Good evening, OSBox","expected_kind":"reply","expected_act":"REPLY","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Thanks, that solved it","expected_kind":"reply","expected_act":"REPLY","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Great, it's working again","expected_kind":"reply","expected_act":"REPLY","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"What data do you send?","expected_kind":"reply","expected_act":"REPLY","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Do you work offline?","expected_kind":"reply","expected_act":"REPLY","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Who made OSBox?","expected_kind":"reply","expected_act":"REPLY","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"What should I call you?","expected_kind":"reply","expected_act":"REPLY","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"See you later, OSBox","expected_kind":"reply","expected_act":"REPLY","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Cancel this request, please","expected_kind":"reply","expected_act":"REPLY","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"I do not want you to send that email","expected_kind":"reply","expected_act":"REPLY","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Please leave my brightness unchanged","expected_kind":"reply","expected_act":"REPLY","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"turn this video into an animated GIF","expected_kind":"action","expected_act":"Everyday(Guide(64))","note":"Inspected routing-repair regression control; not independent evaluation."}
+{"request":"Text Sam: I don't want you to send that email","expected_kind":"action","expected_act":"Work(Text { who: \"Sam\", message: Some(\"I don't want you to send that email\") })","note":"Preserve message payloads and existing identity answers."}
+{"request":"Text Sam: Bring Safari to the front","expected_kind":"action","expected_act":"Work(Text { who: \"Sam\", message: Some(\"Bring Safari to the front\") })","note":"Preserve message payloads and existing identity answers."}
+{"request":"Text Sam: Change the notification settings for Slack","expected_kind":"action","expected_act":"Work(Text { who: \"Sam\", message: Some(\"Change the notification settings for Slack\") })","note":"Preserve message payloads and existing identity answers."}
+{"request":"Text Sam: turn this video into an animated GIF","expected_kind":"action","expected_act":"Work(Text { who: \"Sam\", message: Some(\"turn this video into an animated GIF\") })","note":"Preserve message payloads and existing identity answers."}
+{"request":"Text Sam: show Safari's download history","expected_kind":"action","expected_act":"Work(Text { who: \"Sam\", message: Some(\"show Safari's download history\") })","note":"Preserve message payloads and existing identity answers."}
+{"request":"what is osbox","expected_kind":"reply","expected_act":"REPLY","note":"Preserve message payloads and existing identity answers."}
+{"request":"FaceTime camera is black","expected_kind":"action","expected_act":"System(Camera)","note":"First-candidate corpus regression: camera diagnosis must not become a call to a contact named camera."}

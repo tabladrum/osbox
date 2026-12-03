@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-12-03T18:09:06.565000+00:00",
+  "requests": 200,
+  "suite_sha256": "1a557e80acb4b25cac3492f61313ee8daea4ed45b33295fa604995e8b1ade469",
+  "exact_overlaps": [
+    "Set Brother as my default printer"
+  ],
+  "near_overlaps": [
+    {
+      "request": "Close Keynote when you can",
+      "near": "can you close Keynote",
+      "jaccard": 0.8
+    },
+    {
+      "request": "Disable natural scrolling on my trackpad",
+      "near": "please disable natural scrolling on my trackpad",
+      "jaccard": 0.8571428571428571
+    },
+    {
+      "request": "Stop correcting my spelling automatically",
+      "near": "stop correcting my spelling",
+      "jaccard": 0.8
+    },
+    {
+      "request": "Remove the pending sleep timer",
+      "near": "remove the sleep timer",
+      "jaccard": 0.8
+    },
+    {
+      "request": "Investigate why my external drive is read only",
+      "near": "why is my external drive read-only",
+      "jaccard": 0.875
+    },
+    {
+      "request": "Set Brother as my default printer",
+      "near": "set Brother as my default printer",
+      "jaccard": 1.0
+    }
+  ],
+  "note": "Authored before routing. Near overlaps are flagged, not silently excluded. Primary first-use result must exclude exact and >=0.8 token Jaccard overlaps. All 200 remain diagnostic controls. Expectations are action prefixes or guide topic regex; not execution success.",
+  "inspection": "Inspected after baseline and holdout-final measurements. Subsequent scope repairs use exposed examples; holdout-after-inspection is a development score, not independent accuracy."
+}

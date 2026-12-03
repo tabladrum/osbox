@@ -1,0 +1,144 @@
+{"family": "Everyday(WhereAmI)", "request": "print the directory this session is using", "slots": {}}
+{"family": "Everyday(WhereAmI)", "request": "show the absolute location of my working folder", "slots": {}}
+{"family": "Everyday(WhereAmI)", "request": "which directory did I launch this terminal in", "slots": {}}
+{"family": "Everyday(WhereAmI)", "request": "where am I working on disk", "slots": {}}
+{"family": "Everyday(WhereAmI)", "request": "show me the current working directory", "slots": {}}
+{"family": "Everyday(WhereAmI)", "request": "what is the path to my present directory", "slots": {}}
+{"family": "Everyday(WhereAmI)", "request": "identify the active folder in terminal", "slots": {}}
+{"family": "Everyday(WhereAmI)", "request": "which directory will commands use here", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "give me another window for browsing folders", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "launch a separate Finder window", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "I want an extra Finder window open", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "create a blank Finder window for me", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "bring up a fresh file browsing window", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "I need another Finder window alongside this one", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "start another Finder window", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "make a second Finder window appear", "slots": {}}
+{"family": "System(RunningApps)", "request": "list the applications currently running", "slots": {}}
+{"family": "System(RunningApps)", "request": "which programs are active on this machine", "slots": {}}
+{"family": "System(RunningApps)", "request": "show every app that is open right now", "slots": {}}
+{"family": "System(RunningApps)", "request": "what applications have I left running", "slots": {}}
+{"family": "System(RunningApps)", "request": "show my currently open programs", "slots": {}}
+{"family": "System(RunningApps)", "request": "which apps are still running in the background", "slots": {}}
+{"family": "System(RunningApps)", "request": "get the list of running applications", "slots": {}}
+{"family": "System(RunningApps)", "request": "what software is running at present", "slots": {}}
+{"family": "System(Slow)", "request": "the computer takes ages to respond", "slots": {}}
+{"family": "System(Slow)", "request": "my Mac has become incredibly sluggish", "slots": {}}
+{"family": "System(Slow)", "request": "everything on this laptop lags", "slots": {}}
+{"family": "System(Slow)", "request": "why is my computer so unresponsive lately", "slots": {}}
+{"family": "System(Slow)", "request": "check what is using all the RAM", "slots": {}}
+{"family": "System(Slow)", "request": "show what is consuming the processor", "slots": {}}
+{"family": "System(Slow)", "request": "this Mac pauses after every click", "slots": {}}
+{"family": "System(Slow)", "request": "figure out what is slowing the computer down", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "the battery percentage drops very quickly", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "why does a charge last so little time", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "which processes drain my battery", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "my laptop runs out of charge too quickly", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "what is consuming all the battery power", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "find the reason my battery drains overnight", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "why am I charging this laptop so often", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "help investigate the short battery life", "slots": {}}
+{"family": "Network(NetApps)", "request": "show which apps use the most network traffic", "slots": {}}
+{"family": "Network(NetApps)", "request": "which program is downloading so much data", "slots": {}}
+{"family": "Network(NetApps)", "request": "who is consuming my network bandwidth", "slots": {}}
+{"family": "Network(NetApps)", "request": "identify the app sending lots of data", "slots": {}}
+{"family": "Network(NetApps)", "request": "what processes are using the internet connection", "slots": {}}
+{"family": "Network(NetApps)", "request": "show network usage by application", "slots": {}}
+{"family": "Network(NetApps)", "request": "which programs are transferring data right now", "slots": {}}
+{"family": "Network(NetApps)", "request": "find the app saturating my internet connection", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "measure my connection download speed", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "run an internet bandwidth test", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "check my upload and download rates", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "how many Mbps can my connection manage", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "test the actual throughput of my internet", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "measure the speed of this connection", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "check whether I get the speed my ISP promised", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "run a download speed check", "slots": {}}
+{"family": "Network(CaptivePage)", "request": "bring up the guest wifi sign in portal", "slots": {}}
+{"family": "Network(CaptivePage)", "request": "the cafe wifi needs a login page", "slots": {}}
+{"family": "Network(CaptivePage)", "request": "show the airport network acceptance page", "slots": {}}
+{"family": "Network(CaptivePage)", "request": "I joined guest wifi but need its sign in screen", "slots": {}}
+{"family": "Network(CaptivePage)", "request": "open the public wifi terms and conditions page", "slots": {}}
+{"family": "Network(CaptivePage)", "request": "help bring up the captive portal", "slots": {}}
+{"family": "Network(CaptivePage)", "request": "this hotspot needs me to agree to its rules", "slots": {}}
+{"family": "Network(CaptivePage)", "request": "get the wireless network login screen to appear", "slots": {}}
+{"family": "Work(Week)", "request": "show my agenda for the coming week", "slots": {}}
+{"family": "Work(Week)", "request": "list the events on my calendar for seven days", "slots": {}}
+{"family": "Work(Week)", "request": "what appointments are planned this week", "slots": {}}
+{"family": "Work(Week)", "request": "show a weekly overview of my meetings", "slots": {}}
+{"family": "Work(Week)", "request": "list this week's calendar commitments", "slots": {}}
+{"family": "Work(Week)", "request": "let me see the week ahead on my calendar", "slots": {}}
+{"family": "Work(Week)", "request": "what meetings have I scheduled for this week", "slots": {}}
+{"family": "Work(Week)", "request": "show seven days of appointments", "slots": {}}
+{"family": "Work(NextMeeting)", "request": "which meeting starts next", "slots": {}}
+{"family": "Work(NextMeeting)", "request": "when is my next calendar appointment", "slots": {}}
+{"family": "Work(NextMeeting)", "request": "show the first upcoming event on my calendar", "slots": {}}
+{"family": "Work(NextMeeting)", "request": "what appointment comes after now", "slots": {}}
+{"family": "Work(NextMeeting)", "request": "what meeting is coming up soonest", "slots": {}}
+{"family": "Work(NextMeeting)", "request": "which scheduled event should I prepare for next", "slots": {}}
+{"family": "Work(NextMeeting)", "request": "show details of my next appointment", "slots": {}}
+{"family": "Work(NextMeeting)", "request": "when does my next meeting begin", "slots": {}}
+{"family": "Work(Workday)", "request": "give me today's work briefing", "slots": {}}
+{"family": "Work(Workday)", "request": "show my daily overview of meetings reminders and mail", "slots": {}}
+{"family": "Work(Workday)", "request": "help me prepare for the working day", "slots": {}}
+{"family": "Work(Workday)", "request": "brief me on today's appointments and tasks", "slots": {}}
+{"family": "Work(Workday)", "request": "show my morning work summary", "slots": {}}
+{"family": "Work(Workday)", "request": "what is waiting for me at work today", "slots": {}}
+{"family": "Work(Workday)", "request": "give me the daily rundown before work", "slots": {}}
+{"family": "Work(Workday)", "request": "show today's meetings tasks and unread mail", "slots": {}}
+{"family": "Git(StashPop)", "request": "restore the changes saved in my git stash", "slots": {}}
+{"family": "Git(StashPop)", "request": "apply my most recent stash and remove it", "slots": {}}
+{"family": "Git(StashPop)", "request": "get my stashed changes back into the working tree", "slots": {}}
+{"family": "Git(StashPop)", "request": "pop the latest saved git stash", "slots": {}}
+{"family": "Git(StashPop)", "request": "bring the last stash into my current work", "slots": {}}
+{"family": "Git(StashPop)", "request": "recover the edits I put in the git stash", "slots": {}}
+{"family": "Git(StashPop)", "request": "restore my stashed edits now", "slots": {}}
+{"family": "Git(StashPop)", "request": "put my saved stash back and drop it", "slots": {}}
+{"family": "Git(Identity)", "request": "show the author name and email git is configured with", "slots": {}}
+{"family": "Git(Identity)", "request": "which identity will git put on my commits", "slots": {}}
+{"family": "Git(Identity)", "request": "check my git author configuration", "slots": {}}
+{"family": "Git(Identity)", "request": "tell me the email git uses for commits", "slots": {}}
+{"family": "Git(Identity)", "request": "what user name is set for git", "slots": {}}
+{"family": "Git(Identity)", "request": "show my configured git name and email", "slots": {}}
+{"family": "Git(Identity)", "request": "check who git thinks the commit author is", "slots": {}}
+{"family": "Git(Identity)", "request": "what author identity am I using in this repository", "slots": {}}
+{"family": "Journal", "request": "show the history of changes OSBox made", "slots": {}}
+{"family": "Journal", "request": "list OSBox's recent actions on this computer", "slots": {}}
+{"family": "Journal", "request": "what changes did OSBox perform recently", "slots": {}}
+{"family": "Journal", "request": "show your action journal", "slots": {}}
+{"family": "Journal", "request": "review the changes you made earlier", "slots": {}}
+{"family": "Journal", "request": "list the actions you completed for me", "slots": {}}
+{"family": "Journal", "request": "show OSBox's record of changes", "slots": {}}
+{"family": "Journal", "request": "what has OSBox done since I started using it", "slots": {}}
+{"family": "Project(Run)", "request": "start the development server for this project", "slots": {}}
+{"family": "Project(Run)", "request": "launch this project's app locally", "slots": {}}
+{"family": "Project(Run)", "request": "serve this project on my machine", "slots": {}}
+{"family": "Project(Run)", "request": "boot up the app in this folder", "slots": {}}
+{"family": "Project(Run)", "request": "get this web project's development server started", "slots": {}}
+{"family": "Project(Run)", "request": "start running the current project", "slots": {}}
+{"family": "Project(Run)", "request": "launch a local preview server for my app", "slots": {}}
+{"family": "Project(Run)", "request": "run the application from this directory", "slots": {}}
+{"family": "Project(Install)", "request": "install the packages needed by this project", "slots": {}}
+{"family": "Project(Install)", "request": "set up this repository's dependencies", "slots": {}}
+{"family": "Project(Install)", "request": "fetch the libraries required for this app", "slots": {}}
+{"family": "Project(Install)", "request": "install this project's missing dependencies", "slots": {}}
+{"family": "Project(Install)", "request": "prepare the dependencies for this cloned repository", "slots": {}}
+{"family": "Project(Install)", "request": "get the packages this code depends on", "slots": {}}
+{"family": "Project(Install)", "request": "set up the required libraries in this project", "slots": {}}
+{"family": "Project(Install)", "request": "install the dependencies listed by the project", "slots": {}}
+{"family": "System(DisplayOff)", "request": "switch the display off while the Mac stays awake", "slots": {}}
+{"family": "System(DisplayOff)", "request": "make just the monitor go to sleep", "slots": {}}
+{"family": "System(DisplayOff)", "request": "blank the display without sleeping the computer", "slots": {}}
+{"family": "System(DisplayOff)", "request": "put my screen to sleep for now", "slots": {}}
+{"family": "System(DisplayOff)", "request": "turn off the display and leave the computer running", "slots": {}}
+{"family": "System(DisplayOff)", "request": "let the monitor sleep but keep my work running", "slots": {}}
+{"family": "System(DisplayOff)", "request": "sleep the display only", "slots": {}}
+{"family": "System(DisplayOff)", "request": "make the screen go black without shutting down", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "enable the battery saving mode", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "put this Mac into low power mode", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "switch on energy saving mode for the battery", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "activate low power to make my charge last", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "use low power mode for the rest of my charge", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "turn on the low power setting", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "set the computer to low power mode", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "help conserve the battery by enabling low power", "slots": {}}

@@ -1,0 +1,7 @@
+{
+  "anyOf": [
+    {"type":"object","properties":{"action":{"const":"exec"},"argv":{"type":"array","minItems":1,"maxItems":256,"items":{"anyOf":[{"type":"string"},{"type":"object","properties":{"home":{"type":"string"}},"required":["home"],"additionalProperties":false}]}},"summary":{"type":"string","minLength":1}},"required":["action","argv","summary"],"additionalProperties":false},
+    {"type":"object","properties":{"action":{"const":"run"},"script":{"type":"string","minLength":1},"summary":{"type":"string","minLength":1}},"required":["action","script","summary"],"additionalProperties":false},
+    {"type":"object","properties":{"action":{"enum":["answer","clarify"]},"script":{"const":""},"summary":{"type":"string","minLength":1}},"required":["action","script","summary"],"additionalProperties":false}
+  ]
+}

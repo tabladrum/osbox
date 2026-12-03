@@ -1,0 +1,308 @@
+# OSBox's own short command explanations. Format: name<TAB>meaning.
+# "name" is a command, "command sub" a subcommand, or "command -x" a flag.
+ls	List the files in a folder
+ls -l	show details: size, date, owner and permissions
+ls -a	include hidden files (names starting with a dot)
+ls -h	show sizes as KB/MB/GB
+ls -t	sort by time changed, newest first
+ls -R	also list every subfolder
+cd	Change the current folder
+pwd	Show which folder you are in
+mkdir	Create a new folder
+mkdir -p	also create missing parent folders; no error if it exists
+rmdir	Delete an empty folder
+rm	Delete files permanently. Deleted files do NOT go to the Trash
+rm -r	also delete folders and everything inside them
+rm -R	also delete folders and everything inside them
+rm -f	don't ask, and ignore files that don't exist
+rm -i	ask before each deletion
+rm -v	list each file as it is deleted
+cp	Copy files or folders
+cp -r	copy folders and everything inside them
+cp -R	copy folders and everything inside them
+cp -i	ask before replacing an existing file
+mv	Move or rename files or folders (replaces files with the same name)
+mv -i	ask before replacing an existing file
+mv -n	never replace an existing file
+touch	Create an empty file, or update a file's date
+cat	Print a file's contents
+less	Show a file one screen at a time (press q to quit)
+more	Show a file one screen at a time (press q to quit)
+head	Show the first lines of a file
+head -n	how many lines to show
+tail	Show the last lines of a file
+tail -f	keep watching the file and show new lines as they are added (Ctrl-C to stop)
+tail -n	how many lines to show
+echo	Print text
+printf	Print formatted text
+open	Open a file, folder, app or web address the way double-clicking would
+open -a	open with a specific app
+open -R	show the item in Finder
+find	Search for files by name, type, size or date
+find -name	match this file name pattern
+find -iname	match this file name pattern, ignoring upper/lower case
+find -type	only files (f) or folders (d)
+find -size	match by size
+find -mtime	match by days since last change
+find -delete	DELETE every file found
+find -exec	run another command on every file found
+grep	Search for text inside files
+grep -r	search inside every file in the folder and subfolders
+grep -R	search inside every file in the folder and subfolders
+grep -i	ignore upper/lower case
+grep -n	show line numbers
+grep -v	show lines that do NOT match
+grep -l	show only the names of matching files
+grep -E	use extended patterns
+mdfind	Search with Spotlight
+which	Show where a program is installed
+whereis	Show where a program is installed
+type	Say what a command name refers to
+whoami	Show your user name
+date	Show the date and time
+cal	Show a calendar
+clear	Clear the Terminal screen
+history	Show commands you typed before
+man	Show the manual page for a command (press q to quit)
+sudo	Run the rest of this line as administrator (asks for your password). It can change anything on the Mac
+su	Switch to another user
+chmod	Change who can read, write or run a file
+chmod +x	allow the file to be run as a program
+chmod -R	also change everything inside folders
+chown	Change who owns a file
+chown -R	also change everything inside folders
+ln	Create a link (shortcut) to a file
+ln -s	create a symbolic link
+du	Show how much space files and folders use
+du -h	show sizes as KB/MB/GB
+du -s	show one total per item
+df	Show free space on disks
+df -h	show sizes as KB/MB/GB
+top	Show running programs live (press q to quit)
+ps	List running programs
+ps aux	list every running program, from all users
+kill	Stop a running program by its number (PID)
+kill -9	force-stop immediately, without letting it save anything
+killall	Stop every running program with this name
+pkill	Stop programs whose name matches
+lsof	List open files and network connections
+lsof -i	show network connections; -i :3000 shows what uses port 3000
+ping	Check whether another computer answers over the network (Ctrl-C to stop)
+ping -c	how many times to try
+curl	Download from or send a request to a web address
+curl -o	save to this file
+curl -O	save with the file's own name
+curl -L	follow redirects
+curl -s	silent: no progress bar
+curl -S	show errors even when silent
+curl -f	fail quietly on server errors
+curl -I	show only the response headers
+curl -X	use this HTTP method (GET, POST, PUT, DELETE)
+curl -H	add a request header
+curl -d	send this data
+wget	Download from a web address
+ssh	Log in to another computer over the network
+ssh-keygen	Create a key pair for SSH logins (for GitHub, servers)
+ssh-add	Add an SSH key to the agent so you don't retype its passphrase
+scp	Copy files to or from another computer over SSH
+rsync	Copy or sync files efficiently, locally or over the network
+rsync -a	keep dates and permissions, include subfolders
+rsync --delete	DELETE files at the destination that aren't in the source
+zip	Create a .zip archive
+unzip	Extract a .zip archive
+tar	Create or extract .tar archives
+tar -x	extract
+tar -c	create
+tar -z	gzip compression
+tar -f	the archive file name
+tar -v	list files as they are processed
+gzip	Compress a file
+gunzip	Decompress a .gz file
+export	Set an environment variable for this Terminal session and programs it starts
+source	Run a file's commands in the current shell (often ~/.zshrc after editing it)
+alias	Create a short name for a command
+env	Show environment variables, or run a program with changed ones
+echo $PATH	Show the folders where the shell looks for programs
+nano	Simple text editor in Terminal (Ctrl-O saves, Ctrl-X exits)
+vim	Text editor in Terminal (press Esc, then type :q! and Enter to quit without saving)
+vi	Text editor in Terminal (press Esc, then type :q! and Enter to quit without saving)
+code	Open files in Visual Studio Code
+sh	Run shell commands (here: whatever it is given)
+bash	Run shell commands with bash (here: whatever it is given)
+zsh	Run shell commands with zsh (here: whatever it is given)
+xattr	Show or change hidden file attributes
+xattr -d	remove an attribute (com.apple.quarantine is the "downloaded from internet" flag)
+xattr -c	remove all attributes
+xattr -cr	remove all attributes from everything in the folder
+defaults	Read or change app and system preferences
+defaults write	change a preference
+defaults read	show a preference
+defaults delete	remove a preference (resets it)
+killall Finder	Restart Finder
+killall Dock	Restart the Dock
+networksetup	Change network settings
+pmset	Change power and sleep settings
+caffeinate	Keep the Mac awake while it runs
+softwareupdate	Check for and install macOS updates
+diskutil	Manage disks and volumes; erase and partition commands wipe data
+diskutil list	list disks
+diskutil eraseDisk	ERASE an entire disk
+diskutil eraseVolume	ERASE a volume
+diskutil partitionDisk	ERASE and repartition a disk
+dd	Copy raw data between disks or files; a wrong target destroys a disk
+xcode-select	Manage Apple's command line developer tools
+xcode-select --install	install Apple's command line developer tools (git, compilers)
+launchctl	Manage background services that start automatically
+crontab	Schedule commands to run automatically
+crontab -e	edit your scheduled commands
+crontab -r	DELETE all your scheduled commands
+csrutil	System Integrity Protection settings (only works in Recovery)
+spctl	Gatekeeper settings (which apps macOS allows to open)
+security	Keychain and certificate tool
+osascript	Run AppleScript or JavaScript automation
+say	Speak text aloud
+pbcopy	Copy text to the clipboard
+pbpaste	Paste text from the clipboard
+sort	Sort lines of text
+uniq	Remove repeated lines
+wc	Count lines, words and characters
+wc -l	count lines
+cut	Pick columns out of text
+sed	Edit text with patterns
+sed -i	edit the file itself in place
+awk	Process text by columns
+xargs	Run a command with the input lines as arguments
+tee	Show output and also save it to a file
+diff	Show the differences between two files
+shasum	Show a file's checksum (to verify downloads)
+md5	Show a file's MD5 checksum
+base64	Encode or decode base64 text
+openssl	Encryption and certificate tool
+chsh	Change your default shell
+exit	Close this shell
+source ~/.zshrc	Reload your shell settings
+brew	Homebrew: install and manage developer tools
+brew install	install a package
+brew uninstall	remove a package
+brew update	update Homebrew's list of packages
+brew upgrade	upgrade installed packages
+brew list	list installed packages
+brew doctor	check Homebrew for problems
+brew services	start or stop background services (databases)
+npm	Node.js package manager
+npm install	install the packages this project needs (into node_modules)
+npm i	install the packages this project needs (into node_modules)
+npm install -g	install a tool for the whole Mac
+npm run	run a script defined in package.json
+npm start	start the project
+npm test	run the project's tests
+npm init	create a new package.json
+npm uninstall	remove a package
+npm update	update packages
+npm audit	check packages for known security problems
+npx	Run a Node.js tool without installing it permanently (downloads it if needed)
+node	Run JavaScript with Node.js
+yarn	Node.js package manager (alternative to npm)
+pnpm	Node.js package manager (alternative to npm)
+bun	JavaScript runtime and package manager
+python	Run Python (on Macs usually called python3)
+python3	Run Python
+python3 -m	run a Python module as a program
+python3 -m venv	create a private Python environment for this project
+python3 -m pip	run pip for this Python
+pip	Python package installer
+pip3	Python package installer
+pip install	install a Python package
+pip install -r	install every package listed in this file
+uv	Fast Python package and project manager
+source venv/bin/activate	Use this project's private Python environment
+source .venv/bin/activate	Use this project's private Python environment
+deactivate	Stop using the private Python environment
+docker	Run apps in containers
+docker ps	list running containers
+docker run	start a container
+docker compose	start or stop a group of containers
+docker compose up	start the project's containers
+docker compose down	stop the project's containers
+docker system prune	DELETE unused containers, images and networks
+swift	Run or build Swift code
+xcodebuild	Build Xcode projects
+cargo	Rust package manager and build tool
+go	Go language tool
+java	Run Java programs
+make	Build a project using its Makefile
+gh	GitHub's own command-line tool
+claude	Claude Code
+git	Git: tracks versions of a project's files
+git init	start tracking this folder with git
+git clone	download a copy of a project
+git status	show what changed since the last commit
+git add	choose changes to include in the next commit
+git add -A	include all changes, new files and deletions
+git add .	include all changes in this folder
+git commit	save the chosen changes as a new version
+git commit -m	use this message for the commit
+git commit -a	include all changed tracked files automatically
+git commit --amend	replace the last commit (changes its ID)
+git log	show the history of commits
+git log --oneline	one line per commit
+git show	show one commit's changes
+git diff	show changes not yet chosen for commit
+git diff --staged	show changes chosen for the next commit
+git diff --stat	summary of changed files
+git blame	show who last changed each line
+git branch	list, create or delete branches
+git branch -d	delete a branch (only if its work was merged)
+git branch -D	DELETE a branch even if its work wasn't merged
+git branch -m	rename a branch
+git switch	change to another branch
+git switch -c	create a new branch and change to it
+git checkout	change branch, or restore files (old command)
+git checkout -b	create a new branch and change to it
+git checkout --	THROW AWAY changes to these files
+git checkout .	THROW AWAY all uncommitted changes in this folder
+git restore	THROW AWAY uncommitted changes to files
+git restore --staged	take files out of the next commit (keeps the changes)
+git merge	combine another branch into this one
+git merge --abort	cancel a merge in progress
+git rebase	replay this branch's commits on top of another
+git rebase -i	rewrite commit history interactively
+git rebase --abort	cancel a rebase in progress
+git rebase --continue	continue after fixing conflicts
+git pull	download and combine the latest changes from the remote
+git pull --rebase	download and replay your commits on top
+git fetch	download changes from the remote without combining them
+git push	upload your commits to the remote (GitHub)
+git push -u	upload and remember this remote branch for next time
+git push --force	OVERWRITE the remote branch; others' commits can be lost
+git push -f	OVERWRITE the remote branch; others' commits can be lost
+git push --force-with-lease	overwrite the remote branch only if nobody else pushed meanwhile
+git remote	list or change remote addresses (GitHub, GitLab)
+git remote -v	show the remote addresses
+git remote add	connect this project to a remote address
+git stash	put uncommitted changes aside
+git stash pop	bring back the last set-aside changes
+git stash list	list set-aside changes
+git stash drop	DELETE a set of set-aside changes
+git reset	move the branch back to an earlier commit
+git reset --soft	undo commits but keep their changes ready to commit
+git reset --hard	THROW AWAY all uncommitted changes and move the branch
+git reset HEAD~1	undo the last commit, keep its changes
+git revert	create a new commit that undoes an earlier one (safe after pushing)
+git cherry-pick	copy one commit onto this branch
+git clean	delete files git isn't tracking
+git clean -f	DELETE untracked files
+git clean -d	also delete untracked folders
+git clean -n	only show what would be deleted
+git tag	mark a version (v1.0)
+git config	change git settings
+git config --global	change the setting for all projects
+git reflog	show where the branch has been (finds "lost" commits)
+git rm	delete a file and stop tracking it
+git rm --cached	stop tracking a file but keep it on disk
+git mv	rename a tracked file
+git bisect	find which commit introduced a bug
+git submodule	manage projects inside this project
+git worktree	work on another branch in a second folder
+git archive	export a version as a zip or tar
+git gc	clean up and compress the repository

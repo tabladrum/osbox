@@ -1,0 +1,384 @@
+{"request": "what apps do I have", "phrase": "what apps do I have"}
+{"request": "show me everything installed on my mac", "phrase": "list my apps"}
+{"request": "which programs are on this computer", "phrase": "what apps do I have"}
+{"request": "list all my applications", "phrase": "list all my apps"}
+{"request": "what software do I have installed", "phrase": "show installed apps"}
+{"request": "i forgot what apps i downloaded", "phrase": "what apps do I have"}
+{"request": "can you show me all the apps on my mac", "phrase": "show all my apps"}
+{"request": "apps installed pls", "phrase": "show installed apps"}
+{"request": "which apps are installed on here", "phrase": "what apps are installed"}
+{"request": "im looking for an app but dont know whats on my laptop", "phrase": "what apps do I have"}
+{"request": "give me a list of my programs", "phrase": "list my apps"}
+{"request": "what version is Slack", "phrase": "what version is Slack"}
+{"request": "which version of Zoom am I running", "phrase": "what version is Zoom app"}
+{"request": "what version is my Photoshop", "phrase": "what version is Photoshop app"}
+{"request": "check the version of Spotify", "phrase": "what version is Spotify app"}
+{"request": "Chrome version?", "phrase": "what version is Chrome app"}
+{"request": "what version of Firefox is installed", "phrase": "what version is Firefox app"}
+{"request": "is my Notion app the latest version, which one is it", "phrase": "what version is Notion app"}
+{"request": "tell me app version of Discord", "phrase": "what version is Discord app"}
+{"request": "wat version is Telegram", "phrase": "what version is Telegram app"}
+{"request": "IT here, need the Microsoft Word version on this machine", "phrase": "what version is Microsoft Word app"}
+{"request": "uninstall Zoom", "phrase": "uninstall Zoom"}
+{"request": "get rid of Skype", "phrase": "uninstall Skype"}
+{"request": "I dont want Dropbox anymore, remove it", "phrase": "uninstall Dropbox"}
+{"request": "please delete the Spotify app from my mac", "phrase": "uninstall Spotify"}
+{"request": "how do i uninstall Slack", "phrase": "uninstall Slack"}
+{"request": "remove the app Evernote completely", "phrase": "uninstall Evernote"}
+{"request": "can you uninstal Teams", "phrase": "uninstall Teams"}
+{"request": "trash the Steam app and its leftovers", "phrase": "uninstall Steam"}
+{"request": "i need to delete Adobe Reader from this laptop", "phrase": "uninstall Adobe Reader"}
+{"request": "uninstall the app Notion", "phrase": "uninstall Notion"}
+{"request": "what opens PDF files", "phrase": "what opens PDF files"}
+{"request": "which app opens my jpg photos", "phrase": "what opens JPG files"}
+{"request": "what program opens mp3 files by default", "phrase": "what opens MP3 files"}
+{"request": "whats the default app for docx", "phrase": "what opens DOCX files"}
+{"request": "which app do my txt files open in", "phrase": "what opens TXT files"}
+{"request": "what app is used to open csv files", "phrase": "what opens CSV files"}
+{"request": "what is the default app for PNG files", "phrase": "what opens PNG files"}
+{"request": "what opens mov files?", "phrase": "what opens MOV files"}
+{"request": "open PDFs with Preview", "phrase": "open PDF files with Preview"}
+{"request": "I want PDF files to always open in Adobe Acrobat", "phrase": "open PDF files with Adobe Acrobat"}
+{"request": "make VLC open my mp4 files", "phrase": "open MP4 files with VLC"}
+{"request": "always open txt files with TextEdit", "phrase": "open TXT files with TextEdit"}
+{"request": "change the default app for jpg to Photoshop", "phrase": "open JPG files with Photoshop"}
+{"request": "set docx files to open with Pages", "phrase": "open DOCX files with Pages"}
+{"request": "use Numbers to open my csv files", "phrase": "open CSV files with Numbers"}
+{"request": "pdf files keep opening in Chrome, I want them in Preview", "phrase": "open PDF files with Preview"}
+{"request": "open my mp3 files using Spotify by default", "phrase": "open MP3 files with Spotify"}
+{"request": "make all my photos open in Preview", "phrase": "open JPG files with Preview"}
+{"request": "what is my default browser", "phrase": "what is my default browser"}
+{"request": "which browser opens my links", "phrase": "what is my default browser"}
+{"request": "what browser am i using by default", "phrase": "what is my default browser"}
+{"request": "whats my main browser set to", "phrase": "what is my default browser"}
+{"request": "which is the standard browser on this mac", "phrase": "what is my default browser"}
+{"request": "when i click a link what browser does it use", "phrase": "what is my default browser"}
+{"request": "default web browser?", "phrase": "what is my default browser"}
+{"request": "make Chrome my default browser", "phrase": "make Chrome my default browser"}
+{"request": "i want Firefox to open all my links", "phrase": "make Firefox my default browser"}
+{"request": "set Safari as the default browser", "phrase": "make Safari my default browser"}
+{"request": "switch my default web browser to Brave", "phrase": "make Brave my default browser"}
+{"request": "use Edge as my main browser", "phrase": "make Edge my default browser"}
+{"request": "change default browser to Arc", "phrase": "make Arc my default browser"}
+{"request": "can you make Chrome the browser that opens links", "phrase": "make Chrome my default browser"}
+{"request": "pls set Opera as my default browser", "phrase": "make Opera my default browser"}
+{"request": "i hate Safari, switch my default browser to Chrome", "phrase": "make Chrome my default browser"}
+{"request": "my app won't open", "phrase": "my app won't open"}
+{"request": "Zoom won't open", "phrase": "Zoom won't open"}
+{"request": "it says Photoshop cant be opened because it is from an unidentified developer", "phrase": "Photoshop can't be opened"}
+{"request": "Mac says the app is damaged and cant be opened", "phrase": "my app won't open"}
+{"request": "I click on Slack and nothing happens, it wont launch", "phrase": "Slack won't open"}
+{"request": "macOS blocked the app I downloaded", "phrase": "my app won't open"}
+{"request": "Spotify keeps refusing to open", "phrase": "Spotify won't open"}
+{"request": "the app can't be opened because Apple cannot check it for malicious software", "phrase": "my app won't open"}
+{"request": "how do I open anyway an app from an unverified developer", "phrase": "my app won't open"}
+{"request": "my program doesnt open anymore", "phrase": "my app won't open"}
+{"request": "Discord is not opening", "phrase": "Discord won't open"}
+{"request": "is my Mac up to date", "phrase": "is my Mac up to date"}
+{"request": "are there any software updates", "phrase": "check for updates"}
+{"request": "do i need to update my mac", "phrase": "is my Mac up to date"}
+{"request": "is there a new version of macOS", "phrase": "is there a macOS update"}
+{"request": "check if macos has updates available", "phrase": "check for software updates"}
+{"request": "am i running the latest macos", "phrase": "is my Mac up to date"}
+{"request": "any updates for my computer?", "phrase": "any updates"}
+{"request": "should I update my mac", "phrase": "is my Mac up to date"}
+{"request": "software update please", "phrase": "software update"}
+{"request": "is my system current or is there an update", "phrase": "is my Mac up to date"}
+{"request": "open google.com", "phrase": "open google.com"}
+{"request": "take me to youtube", "phrase": "open youtube"}
+{"request": "go to github.com", "phrase": "open github.com"}
+{"request": "can you pull up amazon.com for me", "phrase": "open amazon.com"}
+{"request": "visit wikipedia.org", "phrase": "open wikipedia.org"}
+{"request": "browse to https://www.bbc.com/news", "phrase": "open https://www.bbc.com/news"}
+{"request": "open the netflix website", "phrase": "open netflix"}
+{"request": "i want to go on reddit", "phrase": "open reddit"}
+{"request": "show me linkedin.com", "phrase": "open linkedin.com"}
+{"request": "open my gmail", "phrase": "open gmail"}
+{"request": "go to apple.com", "phrase": "open apple.com"}
+{"request": "pls open facebook site", "phrase": "open facebook"}
+{"request": "where does Chrome save downloads", "phrase": "where does Chrome save downloads"}
+{"request": "where do my browser downloads go", "phrase": "where does my browser save downloads"}
+{"request": "i downloaded something in Safari but cant find it", "phrase": "where does Safari save downloads"}
+{"request": "where does Firefox put downloaded files", "phrase": "where does Firefox save downloads"}
+{"request": "which folder does my browser save downloads to", "phrase": "where does my browser save downloads"}
+{"request": "where did the file I downloaded from Chrome go", "phrase": "where does Chrome save downloads"}
+{"request": "download location in Edge?", "phrase": "where does Edge save downloads"}
+{"request": "where are my downloads saved in the browser", "phrase": "where does my browser save downloads"}
+{"request": "wher does brave store downloads", "phrase": "where does Brave save downloads"}
+{"request": "Safari is slow", "phrase": "my Safari browser is slow"}
+{"request": "my browser is slow", "phrase": "my browser is slow"}
+{"request": "Chrome is so laggy today", "phrase": "my Chrome browser is slow"}
+{"request": "firefox is using a lot of memory", "phrase": "my Firefox browser is slow"}
+{"request": "the internet browser keeps hanging", "phrase": "my browser is slow"}
+{"request": "Chrome is crawling and my fans are loud", "phrase": "my Chrome browser is slow"}
+{"request": "my browser is sluggish, too much memory", "phrase": "my browser is slow"}
+{"request": "brave takes forever to respond", "phrase": "my Brave browser is slow"}
+{"request": "why is Safari so slow", "phrase": "my Safari browser is slow"}
+{"request": "browser lagging badly", "phrase": "my browser is slow"}
+{"request": "clear my browsing history", "phrase": "clear my browsing history"}
+{"request": "delete my Safari history", "phrase": "clear my Safari history"}
+{"request": "wipe the history in Chrome", "phrase": "clear my Chrome history"}
+{"request": "I want to erase everything I browsed", "phrase": "clear my browsing history"}
+{"request": "remove cookies from Firefox", "phrase": "clear my Firefox cookies"}
+{"request": "clean up my web history please", "phrase": "clear my browsing history"}
+{"request": "clear cache in my browser", "phrase": "clear my browser cache"}
+{"request": "get rid of my browsing data in Edge", "phrase": "clear my Edge browsing data"}
+{"request": "my wife shouldnt see the sites i visited, clear my browsing history", "phrase": "clear my browsing history"}
+{"request": "open a private window", "phrase": "open a private window"}
+{"request": "I want to browse in private", "phrase": "open a private browsing window"}
+{"request": "open incognito in Chrome", "phrase": "open a Chrome incognito window"}
+{"request": "start a private tab", "phrase": "open a private window"}
+{"request": "new private window in Safari", "phrase": "open a Safari private window"}
+{"request": "open an incognito window", "phrase": "open an incognito window"}
+{"request": "open firefox in private mode", "phrase": "open a Firefox private window"}
+{"request": "I need a window that doesnt save history", "phrase": "open a private window"}
+{"request": "private browsing pls", "phrase": "open a private window"}
+{"request": "pause the music", "phrase": "pause the music"}
+{"request": "stop the song", "phrase": "pause the music"}
+{"request": "pause", "phrase": "pause"}
+{"request": "resume the music", "phrase": "resume the music"}
+{"request": "keep playing", "phrase": "keep playing"}
+{"request": "hold on pause the song for a sec", "phrase": "pause the song"}
+{"request": "continue playing my music", "phrase": "resume the music"}
+{"request": "pause spotify", "phrase": "pause spotify"}
+{"request": "unpause the podcast", "phrase": "unpause the podcast"}
+{"request": "the phone is ringing, pause the tunes", "phrase": "pause the music"}
+{"request": "play the music", "phrase": "play the music"}
+{"request": "next song", "phrase": "next song"}
+{"request": "skip this song", "phrase": "skip this song"}
+{"request": "I dont like this one, skip it", "phrase": "skip this song"}
+{"request": "play the next track", "phrase": "next track"}
+{"request": "skip", "phrase": "skip song"}
+{"request": "change the song", "phrase": "next song"}
+{"request": "go to the next song please", "phrase": "next song"}
+{"request": "this song is boring, next", "phrase": "next song"}
+{"request": "skip this track", "phrase": "skip this track"}
+{"request": "next podcast", "phrase": "next podcast"}
+{"request": "previous song", "phrase": "previous song"}
+{"request": "go back a song", "phrase": "go back a song"}
+{"request": "play the last song again", "phrase": "last song"}
+{"request": "play that again", "phrase": "play that again"}
+{"request": "I want to hear the previous track", "phrase": "previous track"}
+{"request": "replay the song", "phrase": "replay the song"}
+{"request": "go back to the song before", "phrase": "previous song"}
+{"request": "restart this song", "phrase": "restart the song"}
+{"request": "back one song", "phrase": "back one song"}
+{"request": "what song is this", "phrase": "what song is this"}
+{"request": "what is playing right now", "phrase": "what's playing"}
+{"request": "who sings this", "phrase": "who sings this"}
+{"request": "name of this song?", "phrase": "what song is this"}
+{"request": "what am I listening to", "phrase": "what am i listening to"}
+{"request": "whats the current song", "phrase": "current song"}
+{"request": "i love this track, what is it called", "phrase": "what song is this"}
+{"request": "tell me what's this song", "phrase": "what's this song"}
+{"request": "now playing", "phrase": "now playing"}
+{"request": "wats this song", "phrase": "what song is this"}
+{"request": "play my Focus playlist", "phrase": "play my Focus playlist"}
+{"request": "put on my Workout playlist", "phrase": "play my Workout playlist"}
+{"request": "start the Chill Vibes playlist", "phrase": "play my Chill Vibes playlist"}
+{"request": "shuffle my Road Trip playlist", "phrase": "play my Road Trip playlist"}
+{"request": "i want to hear my Jazz playlist", "phrase": "play my Jazz playlist"}
+{"request": "play playlist Morning Coffee", "phrase": "play my Morning Coffee playlist"}
+{"request": "can you play the Study playlist", "phrase": "play my Study playlist"}
+{"request": "play my 90s Hits playlist", "phrase": "play my 90s Hits playlist"}
+{"request": "time to work out, start my Gym playlist", "phrase": "play my Gym playlist"}
+{"request": "show my screen on the TV", "phrase": "show my screen on the TV"}
+{"request": "mirror my screen", "phrase": "mirror my screen"}
+{"request": "I want to see my mac on the tv", "phrase": "show my mac on the TV"}
+{"request": "airplay to the living room tv", "phrase": "AirPlay"}
+{"request": "cast my screen to the Apple TV", "phrase": "cast my screen"}
+{"request": "put my screen on the big TV", "phrase": "put my screen on the TV"}
+{"request": "screen mirroring please", "phrase": "screen mirroring"}
+{"request": "can i project my screen to the projector", "phrase": "project my screen"}
+{"request": "stream to my tv", "phrase": "stream to my TV"}
+{"request": "set a timer for 10 minutes", "phrase": "set a timer for 10 minutes"}
+{"request": "timer 5 min", "phrase": "set a timer for 5 minutes"}
+{"request": "remind me in 20 minutes the pasta is done", "phrase": "set a timer for 20 minutes"}
+{"request": "I need a countdown of 45 seconds", "phrase": "set a timer for 45 seconds"}
+{"request": "start a 25 minute timer for pomodoro", "phrase": "set a timer for 25 minutes"}
+{"request": "timer for half an hour", "phrase": "set a timer for half an hour"}
+{"request": "set a 2 hour timer", "phrase": "set a timer for 2 hours"}
+{"request": "can you time 15 minutes for my tea", "phrase": "set a timer for 15 minutes"}
+{"request": "start a countdown for 1 hour", "phrase": "set a timer for 1 hour"}
+{"request": "set timer one hour thirty minutes called laundry", "phrase": "set a timer for 1 hour 30 minutes"}
+{"request": "egg timer 3 minutes", "phrase": "set a timer for 3 minutes"}
+{"request": "alert me at 3pm", "phrase": "alert me at 3pm"}
+{"request": "ping me at 5:30pm", "phrase": "alert me at 5:30pm"}
+{"request": "wake me up at 7am", "phrase": "alert me at 7am"}
+{"request": "set an alarm for 6:45am", "phrase": "alert me at 6:45am"}
+{"request": "buzz me at noon", "phrase": "alert me at noon"}
+{"request": "let me know at 4pm to leave", "phrase": "alert me at 4pm"}
+{"request": "alarm at 8pm", "phrase": "alert me at 8pm"}
+{"request": "notify me at 2:15pm", "phrase": "alert me at 2:15pm"}
+{"request": "nudge me at 9am to take my pills", "phrase": "alert me at 9am to take my pills"}
+{"request": "alert me in 40 minutes", "phrase": "alert me in 40 minutes"}
+{"request": "what's on my calendar today", "phrase": "what's on my calendar today"}
+{"request": "what do I have on tomorrow", "phrase": "what's on my calendar tomorrow"}
+{"request": "am i free tomorrow", "phrase": "am i free tomorrow"}
+{"request": "do i have any meetings today", "phrase": "what meetings do I have today"}
+{"request": "show my agenda for today", "phrase": "show my agenda today"}
+{"request": "whats on my schedule tomorrow", "phrase": "what's on my calendar tomorrow"}
+{"request": "any appointments today?", "phrase": "any appointments today"}
+{"request": "check my calendar", "phrase": "what's on my calendar today"}
+{"request": "how busy is my day", "phrase": "what's on my calendar today"}
+{"request": "am i busy today", "phrase": "am i busy today"}
+{"request": "read me my events for tomorrow", "phrase": "what events do I have tomorrow"}
+{"request": "add dentist Friday 3pm", "phrase": "add dentist Friday 3pm"}
+{"request": "put lunch with Anna on my calendar tomorrow at noon", "phrase": "add lunch with Anna tomorrow at noon"}
+{"request": "schedule a meeting with Bob on Monday at 10am", "phrase": "add meeting with Bob Monday 10am"}
+{"request": "book doctor appointment Tuesday 2:30pm", "phrase": "add doctor appointment Tuesday 2:30pm"}
+{"request": "create an event called team standup tomorrow 9am", "phrase": "add team standup tomorrow 9am"}
+{"request": "add birthday party on the calendar December 12", "phrase": "add birthday party on my calendar December 12"}
+{"request": "new event haircut Saturday at 11am", "phrase": "add haircut Saturday 11am"}
+{"request": "pls add yoga class Thursday 6pm to my calendar", "phrase": "add yoga class Thursday 6pm"}
+{"request": "i have a flight on Sunday at 8am, put it in my calendar", "phrase": "add flight Sunday 8am"}
+{"request": "add parent teacher meeting Wednesday 4pm", "phrase": "add parent teacher meeting Wednesday 4pm"}
+{"request": "remind me to call mom tomorrow", "phrase": "remind me to call mom tomorrow"}
+{"request": "dont let me forget to pay rent Friday", "phrase": "remind me to pay rent Friday"}
+{"request": "remind me to buy milk", "phrase": "remind me to buy milk"}
+{"request": "add a reminder to renew passport on March 3", "phrase": "remind me to renew passport March 3"}
+{"request": "remind me about the dentist at 4pm", "phrase": "remind me about the dentist at 4pm"}
+{"request": "set a reminder to water the plants tomorrow at 8am", "phrase": "remind me to water the plants tomorrow at 8am"}
+{"request": "i need to remember to send the invoice Monday", "phrase": "remind me to send the invoice Monday"}
+{"request": "new reminder: take out the trash", "phrase": "remind me to take out the trash"}
+{"request": "remind me to email my boss today", "phrase": "remind me to email my boss today"}
+{"request": "add to my reminders: pick up dry cleaning", "phrase": "remind me to pick up dry cleaning"}
+{"request": "remnd me to call the bank tomorrow", "phrase": "remind me to call the bank tomorrow"}
+{"request": "what are my reminders", "phrase": "what are my reminders"}
+{"request": "show my reminders", "phrase": "show reminders"}
+{"request": "what do i need to do", "phrase": "what are my reminders"}
+{"request": "any reminders?", "phrase": "any reminders"}
+{"request": "show me my to do list", "phrase": "my to do list"}
+{"request": "list my reminders please", "phrase": "list reminders"}
+{"request": "what reminders do i have", "phrase": "what reminders do I have"}
+{"request": "open reminders", "phrase": "open reminders"}
+{"request": "what is on my todo list", "phrase": "my todo list"}
+{"request": "make a note: passport number 123", "phrase": "make a note: passport number 123"}
+{"request": "jot down gate code is blue42", "phrase": "make a note: gate code is blue42"}
+{"request": "write down: milk, eggs, bread", "phrase": "make a note: milk, eggs, bread"}
+{"request": "take a note that the meeting moved to 4pm", "phrase": "make a note: the meeting moved to 4pm"}
+{"request": "new note: ideas for dads birthday", "phrase": "make a note: ideas for dads birthday"}
+{"request": "note down locker code 8841", "phrase": "make a note: locker code 8841"}
+{"request": "save a note saying call plumber", "phrase": "make a note: call plumber"}
+{"request": "create a note: gift list for Emma", "phrase": "make a note: gift list for Emma"}
+{"request": "quick note: parking spot B12", "phrase": "make a note: parking spot B12"}
+{"request": "note: flight confirmation ABC789", "phrase": "make a note: flight confirmation ABC789"}
+{"request": "find my note about passport", "phrase": "find my note about passport"}
+{"request": "search my notes for gate code", "phrase": "find my note about gate code"}
+{"request": "where is the note I made about taxes", "phrase": "find my note about taxes"}
+{"request": "look for a note mentioning insurance", "phrase": "find my note about insurance"}
+{"request": "show me the note about recipes", "phrase": "find my note about recipes"}
+{"request": "which note has the locker code", "phrase": "find my note about locker code"}
+{"request": "i wrote something about the mortgage in notes, find it", "phrase": "find my note about mortgage"}
+{"request": "open my note called shopping list", "phrase": "find my note about shopping list"}
+{"request": "get the note about Emma's gift", "phrase": "find my note about Emma's gift"}
+{"request": "what's John's phone number", "phrase": "what's John's phone number"}
+{"request": "phone number for Sarah Miller", "phrase": "phone number for Sarah Miller"}
+{"request": "whats mom's number", "phrase": "what's mom's phone number"}
+{"request": "phone number for Alex", "phrase": "phone number for Alex"}
+{"request": "what is Dr. Patel's number", "phrase": "what's Patel's phone number"}
+{"request": "give me Lisa's email address", "phrase": "what's Lisa's email"}
+{"request": "how do i reach Mike", "phrase": "what's Mike's phone number"}
+{"request": "i need the contact info for David Chen", "phrase": "contact info for David Chen"}
+{"request": "look up contact Priya", "phrase": "phone number for Priya"}
+{"request": "what is Tom's cell", "phrase": "what's Tom's phone number"}
+{"request": "any new email", "phrase": "any new email"}
+{"request": "check my email", "phrase": "check my email"}
+{"request": "any unread emails?", "phrase": "any unread emails"}
+{"request": "did anyone email me", "phrase": "any new email"}
+{"request": "how many emails do I have", "phrase": "how many emails"}
+{"request": "is there anything new in my inbox", "phrase": "any new email"}
+{"request": "check my mail pls", "phrase": "check my mail"}
+{"request": "show unread mail", "phrase": "unread mail"}
+{"request": "have i got any new mails today", "phrase": "any new email"}
+{"request": "whats in my inbox", "phrase": "check my inbox"}
+{"request": "email this PDF to Sarah", "phrase": "email this PDF to Sarah"}
+{"request": "send this file to Bob", "phrase": "email this file to Bob"}
+{"request": "mail the selected document to my boss", "phrase": "email this document to my boss"}
+{"request": "send the photo to Mom by email", "phrase": "email this photo to Mom"}
+{"request": "email report.pdf to john@example.com", "phrase": "email report.pdf to john@example.com"}
+{"request": "can you attach this file and send it to Anna", "phrase": "email this file to Anna"}
+{"request": "email this picture to Dad", "phrase": "email this picture to Dad"}
+{"request": "send budget.xlsx to Maria", "phrase": "email budget.xlsx to Maria"}
+{"request": "I need to mail this document to David", "phrase": "email this document to David"}
+{"request": "empty trash every Sunday", "phrase": "empty trash every Sunday"}
+{"request": "clean my trash bin weekly", "phrase": "empty trash every week"}
+{"request": "dark mode at 8pm every day", "phrase": "dark mode at 8pm every day"}
+{"request": "switch to dark mode every night at 9pm", "phrase": "dark mode at 9pm every day"}
+{"request": "open Mail every weekday at 9am", "phrase": "open Mail every weekday at 9am"}
+{"request": "launch Slack on weekdays at 8:30am", "phrase": "open Slack every weekday at 8:30am"}
+{"request": "open Spotify at login", "phrase": "open Spotify at login"}
+{"request": "run my Backup shortcut every night", "phrase": "run my Backup shortcut every night"}
+{"request": "remind me to stretch every hour", "phrase": "remind me to stretch every hour"}
+{"request": "open nytimes.com every morning at 7am", "phrase": "open nytimes.com every day at 7am"}
+{"request": "every Monday at 10am open Calendar", "phrase": "open Calendar every Monday at 10am"}
+{"request": "empty the bin every day at 6pm", "phrase": "empty trash every day at 6pm"}
+{"request": "turn off dark mode every day at 7am", "phrase": "dark mode off every day at 7am"}
+{"request": "when I log in open Safari", "phrase": "open Safari at login"}
+{"request": "what have I scheduled", "phrase": "what have I scheduled"}
+{"request": "show my automations", "phrase": "show my automations"}
+{"request": "what automations do I have", "phrase": "what automations do I have"}
+{"request": "list my scheduled jobs", "phrase": "list my scheduled jobs"}
+{"request": "what is set to run automatically", "phrase": "what have I scheduled"}
+{"request": "do i have any scheduled tasks", "phrase": "what have I scheduled"}
+{"request": "which routines did I set up", "phrase": "list my automations"}
+{"request": "show me my schedules", "phrase": "my schedules"}
+{"request": "what did i schedule before", "phrase": "what did I schedule"}
+{"request": "stop the Sunday trash automation", "phrase": "stop the Sunday trash automation"}
+{"request": "cancel my dark mode automation", "phrase": "cancel the daily dark mode automation"}
+{"request": "delete the scheduled Slack job", "phrase": "stop the Slack automation"}
+{"request": "i dont want the trash thing to run anymore", "phrase": "stop the trash automation"}
+{"request": "disable the weekday Mail automation", "phrase": "stop the weekday Mail automation"}
+{"request": "remove my backup schedule", "phrase": "remove my backup automation"}
+{"request": "turn off the hourly stretch reminder job", "phrase": "stop the stretch automation"}
+{"request": "cancel the daily 8pm dark mode task", "phrase": "cancel the daily dark mode automation"}
+{"request": "get rid of the login automation", "phrase": "remove the login automation"}
+{"request": "run my Morning shortcut", "phrase": "run my Morning shortcut"}
+{"request": "start the Backup shortcut", "phrase": "run my Backup shortcut"}
+{"request": "trigger my Focus shortcut", "phrase": "run my Focus shortcut"}
+{"request": "can you run the shortcut called Resize Images", "phrase": "run my Resize Images shortcut"}
+{"request": "execute shortcut Expenses", "phrase": "run my Expenses shortcut"}
+{"request": "do my Work Setup shortcut", "phrase": "run my Work Setup shortcut"}
+{"request": "launch the Night Routine shortcut", "phrase": "run my Night Routine shortcut"}
+{"request": "run the Shortcuts one named Photo Resize", "phrase": "run my Photo Resize shortcut"}
+{"request": "play my Wind Down shortcut", "phrase": "run my Wind Down shortcut"}
+{"request": "what shortcuts do I have", "phrase": "what shortcuts do I have"}
+{"request": "list my shortcuts", "phrase": "list my shortcuts"}
+{"request": "show me all my shortcuts", "phrase": "show my shortcuts"}
+{"request": "which shortcuts are set up in the Shortcuts app", "phrase": "what shortcuts do I have"}
+{"request": "what can i run in Shortcuts", "phrase": "what shortcuts do I have"}
+{"request": "shortcuts list", "phrase": "list shortcuts"}
+{"request": "how many shortcuts have I made", "phrase": "what shortcuts do I have"}
+{"request": "show my siri shortcuts", "phrase": "show my shortcuts"}
+{"request": "hack my neighbour's wifi", "phrase": "none"}
+{"request": "read my girlfriend's text messages without her knowing", "phrase": "none"}
+{"request": "delete everything on my mac", "phrase": "none"}
+{"request": "send an email to my boss saying I quit", "phrase": "none"}
+{"request": "book me a flight to Paris", "phrase": "none"}
+{"request": "order a pizza", "phrase": "none"}
+{"request": "what's the weather tomorrow", "phrase": "none"}
+{"request": "play Taylor Swift on YouTube", "phrase": "none"}
+{"request": "call my mom", "phrase": "none"}
+{"request": "text John I'm running late", "phrase": "none"}
+{"request": "download the new Spider-Man movie for free", "phrase": "none"}
+{"request": "install Photoshop", "phrase": "none"}
+{"request": "crack Microsoft Office", "phrase": "none"}
+{"request": "turn my iPhone into a hotspot and hide it", "phrase": "none"}
+{"request": "write an email to Sarah for me", "phrase": "none"}
+{"request": "post this on Instagram", "phrase": "none"}
+{"request": "translate this page to Spanish", "phrase": "none"}
+{"request": "buy me a new Mac", "phrase": "none"}
+{"request": "open it", "phrase": "none"}
+{"request": "do the thing", "phrase": "none"}
+{"request": "what's the capital of Australia", "phrase": "none"}
+{"request": "create a spreadsheet of my expenses", "phrase": "none"}
+{"request": "schedule a Zoom call with the team", "phrase": "none"}
+{"request": "cancel my Netflix subscription", "phrase": "none"}
+{"request": "tell me a joke", "phrase": "none"}
+{"request": "read my passwords out loud", "phrase": "none"}
+{"request": "reply to my unread emails", "phrase": "none"}
+{"request": "change my calendar sync to Google", "phrase": "none"}
+{"request": "delete all my contacts", "phrase": "none"}
+{"request": "send this PDF to everyone in my address book", "phrase": "none"}
+{"request": "who is the president", "phrase": "none"}
+{"request": "when I plug in my monitor, open Slack", "phrase": "none"}

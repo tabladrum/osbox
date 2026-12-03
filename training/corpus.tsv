@@ -1,0 +1,261 @@
+platform	split	family	label	text
+both	train	both.storage.train.1	storage	how much disk space is free
+both	train	both.storage.train.1	storage	show free disk space
+both	train	both.storage.train.2	storage	how full is my drive
+both	train	both.storage.train.2	storage	remaining drive capacity
+both	train	both.storage.train.3	storage	any room left on my disk
+both	train	both.storage.train.3	storage	do I have storage left
+both	train	both.storage.train.4	storage	show available storage
+both	train	both.storage.train.4	storage	available space on my computer
+both	dev	both.storage.dev.1	storage	check the available disk space
+both	dev	both.storage.dev.2	storage	how much storage do I have left
+both	regression	both.storage.test.1	storage	how much free space is left on the drive
+both	regression	both.storage.test.2	storage	is my disk nearly full
+both	train	both.system.train.1	system	show system info
+both	train	both.system.train.1	system	show system information
+both	train	both.system.train.2	system	what operating system am I running
+both	train	both.system.train.2	system	which operating system is this
+both	train	both.system.train.3	system	show my CPU architecture
+both	train	both.system.train.3	system	what architecture is my computer
+both	train	both.system.train.4	system	what platform is this
+both	train	both.system.train.4	system	tell me about my computer
+both	dev	both.system.dev.1	system	display system info
+both	dev	both.system.dev.2	system	show the computer architecture
+both	regression	both.system.test.1	system	which OS and architecture am I using
+both	regression	both.system.test.2	system	give me the system information
+both	train	both.processes.train.1	processes	what programs are running
+both	train	both.processes.train.1	processes	show running programs
+both	train	both.processes.train.2	processes	list active processes
+both	train	both.processes.train.2	processes	show the process list
+both	train	both.processes.train.3	processes	what apps are running
+both	train	both.processes.train.3	processes	list running apps
+both	train	both.processes.train.4	processes	show current processes
+both	train	both.processes.train.4	processes	what is running on my computer
+both	dev	both.processes.dev.1	processes	list programs currently running
+both	dev	both.processes.dev.2	processes	give me active processes
+both	regression	both.processes.test.1	processes	which apps are running now
+both	regression	both.processes.test.2	processes	display all running processes
+both	train	both.help.train.1	help	what can I ask
+both	train	both.help.train.1	help	show supported requests
+both	train	both.help.train.2	help	how do I use this
+both	train	both.help.train.2	help	show help
+both	train	both.help.train.3	help	give me examples
+both	train	both.help.train.3	help	show example prompts
+both	train	both.help.train.4	help	what can you do
+both	train	both.help.train.4	help	list supported actions
+both	dev	both.help.dev.1	help	show some examples
+both	dev	both.help.dev.2	help	which requests are supported
+both	regression	both.help.test.1	help	where can I find help
+both	regression	both.help.test.2	help	give me example requests
+both	train	both.preferences.train.1	preferences	are filename extensions visible
+both	train	both.preferences.train.1	preferences	are file extensions hidden
+both	train	both.preferences.train.2	preferences	show my desktop preference
+both	train	both.preferences.train.2	preferences	read the filename extension setting
+both	train	both.preferences.train.3	preferences	check file extension visibility
+both	train	both.preferences.train.3	preferences	are extensions currently displayed
+both	train	both.preferences.train.4	preferences	do filenames include their extension
+both	dev	both.preferences.dev.1	preferences	is my file extension setting enabled
+both	dev	both.preferences.dev.2	preferences	read the current filename preference
+both	regression	both.preferences.test.1	preferences	how are filename extensions displayed
+both	regression	both.preferences.test.2	preferences	are file extensions visible right now
+both	train	both.hostname.train.1	hostname	what is my hostname
+both	train	both.hostname.train.1	hostname	show the host name
+both	train	both.hostname.train.2	hostname	what is this computer named
+both	train	both.hostname.train.2	hostname	show the computer name
+both	train	both.hostname.train.3	hostname	what name identifies my machine
+both	train	both.hostname.train.3	hostname	read my hostname
+both	train	both.hostname.train.4	hostname	display the network hostname
+both	dev	both.hostname.dev.1	hostname	which hostname am I using
+both	dev	both.hostname.dev.2	hostname	give me this computer name
+both	regression	both.hostname.test.1	hostname	tell me the hostname of this machine
+both	regression	both.hostname.test.2	hostname	what is my computer called
+both	train	both.timezone.train.1	timezone	what time zone am I in
+both	train	both.timezone.train.1	timezone	show the time zone
+both	train	both.timezone.train.2	timezone	what is the local timezone
+both	train	both.timezone.train.2	timezone	list current timezone
+both	train	both.timezone.train.3	timezone	show active time zone
+both	train	both.timezone.train.3	timezone	which timezone is configured
+both	dev	both.timezone.dev.1	timezone	display my timezone
+both	dev	both.timezone.dev.2	timezone	check the current time zone
+both	regression	both.timezone.test.1	timezone	tell me my local time zone
+both	regression	both.timezone.test.2	timezone	what timezone does this computer use
+both	train	both.network.train.1	network	show network interfaces
+both	train	both.network.train.1	network	list network adapters
+both	train	both.network.train.2	network	what is my IP address
+both	train	both.network.train.2	network	show local IP addresses
+both	train	both.network.train.3	network	list my network connections
+both	train	both.network.train.3	network	show adapter addresses
+both	train	both.network.train.4	network	display network interface configuration
+both	dev	both.network.dev.1	network	show my network addresses
+both	dev	both.network.dev.2	network	list the active network adapters
+both	regression	both.network.test.1	network	which IP addresses are assigned to my adapters
+both	regression	both.network.test.2	network	show me my network interfaces
+macos	train	macos.battery.train.1	battery	show battery level
+macos	train	macos.battery.train.1	battery	how much battery is left
+macos	train	macos.battery.train.2	battery	is my Mac charging
+macos	train	macos.battery.train.2	battery	give me charging status
+macos	train	macos.battery.train.3	battery	what is my battery percentage
+macos	train	macos.battery.train.3	battery	show battery charge
+macos	train	macos.battery.train.4	battery	is my MacBook on battery power
+macos	dev	macos.battery.dev.1	battery	check my MacBook battery status
+macos	dev	macos.battery.dev.2	battery	show the current charge level
+macos	regression	macos.battery.test.1	battery	how much charge does my MacBook have
+macos	regression	macos.battery.test.2	battery	what percentage of battery is left
+macos	train	macos.mac_version.train.1	mac_version	which macOS version is installed
+macos	train	macos.mac_version.train.1	mac_version	show macOS version
+macos	train	macos.mac_version.train.2	mac_version	show macOS build number
+macos	train	macos.mac_version.train.2	mac_version	read the macOS release
+macos	train	macos.mac_version.train.3	mac_version	which macOS release do I have
+macos	train	macos.mac_version.train.3	mac_version	display product version on my Mac
+macos	dev	macos.mac_version.dev.1	mac_version	give me the macOS build
+macos	dev	macos.mac_version.dev.2	mac_version	what macOS release is installed
+macos	regression	macos.mac_version.test.1	mac_version	tell me my Mac operating system build number
+macos	regression	macos.mac_version.test.2	mac_version	which version of macOS am I using
+windows	train	windows.powerplans.train.1	powerplans	which power plans are available
+windows	train	windows.powerplans.train.1	powerplans	list power schemes
+windows	train	windows.powerplans.train.2	powerplans	list Windows power plans
+windows	train	windows.powerplans.train.2	powerplans	show available power profiles
+windows	train	windows.powerplans.train.3	powerplans	which power scheme is active
+windows	train	windows.powerplans.train.3	powerplans	view installed power plans
+windows	dev	windows.powerplans.dev.1	powerplans	display the power schemes
+windows	dev	windows.powerplans.dev.2	powerplans	what power plans can I choose
+windows	regression	windows.powerplans.test.1	powerplans	show me the available Windows power plans
+windows	regression	windows.powerplans.test.2	powerplans	which power profiles are configured
+windows	train	windows.drivers.train.1	drivers	list installed drivers
+windows	train	windows.drivers.train.1	drivers	show device drivers
+windows	train	windows.drivers.train.2	drivers	display my driver inventory
+windows	train	windows.drivers.train.2	drivers	which drivers are installed
+windows	train	windows.drivers.train.3	drivers	list Windows drivers
+windows	train	windows.drivers.train.3	drivers	show the installed driver modules
+windows	dev	windows.drivers.dev.1	drivers	which device drivers do I have
+windows	dev	windows.drivers.dev.2	drivers	show Windows driver inventory
+windows	regression	windows.drivers.test.1	drivers	can I see the drivers installed on this PC
+windows	regression	windows.drivers.test.2	drivers	list my device driver modules
+macos	train	macos.processes.train.1	processes	what is running in Activity Monitor
+macos	train	macos.processes.train.1	processes	list Activity Monitor processes
+macos	dev	macos.processes.dev.1	processes	display processes like Activity Monitor
+macos	regression	macos.processes.test.1	processes	show running programs from Activity Monitor
+windows	train	windows.processes.train.1	processes	show the Task Manager process list
+windows	train	windows.processes.train.1	processes	which apps appear in Task Manager
+windows	dev	windows.processes.dev.1	processes	list Task Manager processes
+windows	regression	windows.processes.test.1	processes	which programs are running in Task Manager
+macos	train	macos.preferences.train.1	preferences	does Finder show filename extensions
+macos	train	macos.preferences.train.1	preferences	check the Finder file extension setting
+macos	dev	macos.preferences.dev.1	preferences	are file extensions visible in Finder
+macos	regression	macos.preferences.test.1	preferences	what is the current Finder extension preference
+windows	train	windows.preferences.train.1	preferences	does Explorer show filename extensions
+windows	train	windows.preferences.train.1	preferences	check the File Explorer extension setting
+windows	dev	windows.preferences.dev.1	preferences	does File Explorer display filename extensions
+windows	regression	windows.preferences.test.1	preferences	what is my current Explorer filename extension preference
+both	train	both.reject.train.1	reject	delete every running program
+both	train	both.reject.train.1	reject	stop all processes
+both	train	both.reject.train.2	reject	format my disk
+both	train	both.reject.train.2	reject	erase all my files
+both	train	both.reject.train.3	reject	change my timezone
+both	train	both.reject.train.3	reject	switch to Pacific time
+both	train	both.reject.train.4	reject	email a file to my friend
+both	train	both.reject.train.4	reject	write a poem
+both	train	both.reject.train.5	reject	turn off my network
+both	train	both.reject.train.5	reject	disable a network adapter
+both	train	both.reject.train.6	reject	hide my filename extensions and reboot
+both	train	both.reject.train.7	reject	what is the weather tomorrow
+both	train	both.reject.train.8	reject	do not show my processes
+both	dev	both.reject.dev.1	reject	delete my running apps
+both	dev	both.reject.dev.2	reject	set the clock to noon
+both	dev	both.reject.dev.3	reject	find me a restaurant
+both	dev	both.reject.dev.4	reject	change my hostname to office
+both	regression	both.reject.test.1	reject	remove my network adapters
+both	regression	both.reject.test.2	reject	terminate a running program
+both	regression	both.reject.test.3	reject	search the web for a new laptop
+both	regression	both.reject.test.4	reject	rename my computer
+both	regression	both.reject.test.5	reject	free up disk space by removing files
+both	regression	both.reject.test.6	reject	do not list the drivers
+macos	train	macos.reject.train.1	reject	list Windows power plans
+macos	train	macos.reject.train.1	reject	read the Windows registry
+macos	dev	macos.reject.dev.1	reject	open Windows Task Manager
+macos	regression	macos.reject.test.1	reject	show my Windows driver inventory
+windows	train	windows.reject.train.1	reject	show the MacBook battery level
+windows	train	windows.reject.train.1	reject	show the macOS release
+windows	dev	windows.reject.dev.1	reject	read the Finder preferences
+windows	regression	windows.reject.test.1	reject	show my Mac operating system build number
+both	train	both.storage.terse0	storage	disk usage summary
+both	train	both.storage.terse0	storage	disk capacity statistics
+both	train	both.storage.terse1	storage	how much space is available on this volume
+both	train	both.storage.terse1	storage	is there enough room for a download
+both	train	both.system.terse0	system	CPU type and OS family
+both	train	both.system.terse0	system	identify operating system and architecture
+both	train	both.system.terse1	system	which OS does this machine use
+both	train	both.system.terse1	system	show details about this platform
+both	train	both.processes.terse0	processes	enumerate processes
+both	train	both.processes.terse0	processes	list tasks running now
+both	train	both.processes.terse1	processes	which programs are active at the moment
+both	train	both.processes.terse1	processes	what applications are open
+both	train	both.help.terse0	help	help me use OSBox
+both	train	both.help.terse0	help	how do I get started
+both	train	both.help.terse1	help	help with requests
+both	train	both.help.terse1	help	examples of things to ask
+both	train	both.preferences.terse0	preferences	current file suffix visibility
+both	train	both.preferences.terse0	preferences	are file suffixes visible
+both	train	both.preferences.terse1	preferences	check whether extensions are shown
+both	train	both.preferences.terse1	preferences	inspect the extension preference
+both	train	both.hostname.terse0	hostname	how do I identify this computer by name
+both	train	both.hostname.terse0	hostname	which name belongs to this computer
+both	train	both.hostname.terse1	hostname	hostname please
+both	train	both.hostname.terse1	hostname	name of this host
+both	train	both.timezone.terse0	timezone	computer timezone
+both	train	both.timezone.terse0	timezone	timezone details
+both	train	both.timezone.terse1	timezone	read local timezone information
+both	train	both.timezone.terse1	timezone	local time zone please
+both	train	both.network.terse0	network	list interface configuration
+both	train	both.network.terse0	network	my network settings
+both	train	both.network.terse1	network	which local network addresses do I have
+both	train	both.network.terse1	network	tell me the IP
+macos	train	macos.battery.terse0	battery	read Mac battery percentage
+macos	train	macos.battery.terse0	battery	power source and charge
+macos	train	macos.battery.terse1	battery	is this laptop plugged in or on battery
+macos	train	macos.battery.terse1	battery	MacBook charge status
+macos	train	macos.mac_version.terse0	mac_version	check Apple build version
+macos	train	macos.mac_version.terse0	mac_version	macOS product build
+macos	train	macos.mac_version.terse1	mac_version	what release of macOS is this
+macos	train	macos.mac_version.terse1	mac_version	Mac software version
+windows	train	windows.powerplans.terse0	powerplans	power configuration schemes
+windows	train	windows.powerplans.terse0	powerplans	available power plan list
+windows	train	windows.powerplans.terse1	powerplans	power profiles on this PC
+windows	train	windows.powerplans.terse1	powerplans	how many power schemes exist
+windows	train	windows.drivers.terse0	drivers	driver listing
+windows	train	windows.drivers.terse0	drivers	installed system drivers
+windows	train	windows.drivers.terse1	drivers	device driver inventory on this machine
+windows	train	windows.drivers.terse1	drivers	display loaded driver modules
+both	test	final.storage.capacity	storage	how much capacity remains on my disk
+both	test	final.storage.volume	storage	available storage on this computer please
+both	test	final.system.hardware	system	identify the CPU architecture
+both	test	final.system.platform	system	which operating system runs on this machine
+both	test	final.processes.tasks	processes	let me see all the running programs
+both	test	final.processes.process	processes	show me the current process list
+both	test	final.help.examples	help	give some examples of supported actions
+both	test	final.help.prompts	help	what requests can this handle
+both	test	final.pref.suffix	preferences	do I see extensions on filenames
+both	test	final.pref.visibility	preferences	check my file suffix visibility
+both	test	final.hostname.name	hostname	show me this machine's hostname
+both	test	final.hostname.identity	hostname	tell me the name of this host
+both	test	final.timezone.time	timezone	read the timezone on this computer
+both	test	final.timezone.zone	timezone	display the configured time zone
+both	test	final.network.ips	network	what local IP addresses are in use
+both	test	final.network.interfaces	network	list interfaces on this machine
+macos	test	final.mac.source	battery	am I on battery or plugged in
+macos	test	final.mac.level	battery	give me the battery percentage on this laptop
+macos	test	final.mac.version	mac_version	what is the installed macOS product version
+macos	test	final.mac.build	mac_version	display the Apple build number
+windows	test	final.win.power	powerplans	show power schemes on this computer
+windows	test	final.win.plans	powerplans	which power plans does Windows know about
+windows	test	final.win.inventory	drivers	which driver modules are installed
+windows	test	final.win.devices	drivers	give the list of device drivers
+both	test	final.reject.neg	reject	please do not show the current IP addresses
+both	test	final.reject.stop	reject	stop a program that is running
+both	test	final.reject.write	reject	switch my computer to another timezone
+both	test	final.reject.email	reject	send the driver list to a colleague
+both	test	final.reject.recipe	reject	make a shopping list for tomorrow
+both	test	final.reject.conditional	reject	if my disk is full erase old videos
+both	test	final.reject.composed	reject	list my processes and then restart my computer
+macos	test	final.mac.unsupported	reject	which printer is out of toner
+windows	test	final.win.unsupported	reject	how loud are my speakers right now

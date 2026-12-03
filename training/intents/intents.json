@@ -1,0 +1,3852 @@
+{
+ "Apps(ListApps)": {
+  "phrase": "what apps do I have",
+  "act": "Apps(ListApps)",
+  "count": 18
+ },
+ "Apps(AppVersion(<s>))": {
+  "phrase": "what version is Slack",
+  "act": "Apps(AppVersion(\"Slack\"))",
+  "count": 10
+ },
+ "Apps(Uninstall(<s>))": {
+  "phrase": "uninstall Zoom",
+  "act": "Apps(Uninstall(\"Zoom\"))",
+  "count": 10
+ },
+ "Apps(DefaultAppGet([<s>]))": {
+  "phrase": "what opens PDF files",
+  "act": "Apps(DefaultAppGet([\"pdf\"]))",
+  "count": 8
+ },
+ "Storage(OpenWith(Selection, <s>))": {
+  "phrase": "open PDF files with Preview",
+  "act": "Storage(OpenWith(Selection, \"preview\"))",
+  "count": 6
+ },
+ "Apps(DefaultAppSet { exts: [<s>], app: <s> })": {
+  "phrase": "open PDF files with Adobe Acrobat",
+  "act": "Apps(DefaultAppSet { exts: [\"pdf\"], app: \"Adobe Acrobat\" })",
+  "count": 5
+ },
+ "Apps(DefaultBrowserGet)": {
+  "phrase": "what is my default browser",
+  "act": "Apps(DefaultBrowserGet)",
+  "count": 7
+ },
+ "Apps(DefaultBrowserSet(<s>))": {
+  "phrase": "make Chrome my default browser",
+  "act": "Apps(DefaultBrowserSet(\"chrome\"))",
+  "count": 9
+ },
+ "Project(Explain(<s>))": {
+  "phrase": "my app won't open",
+  "act": "Project(Explain(\"Let's find out why. The fastest way:\\n  1. Say “run my app”: it starts in Terminal, where the error appears.\\n  2. Copy the red error lines and paste them here: OSBox explains them and offers the fix.\\nCommon causes OSBox can fix directly: “install dependencies” (missing packages), “what's using port 3000” (the address is taken), “is my mac ready for coding” (a missing tool).\\nIf Claude Code made the change that broke it, say “what changed”, or “undo what claude did”.\"))",
+  "count": 9
+ },
+ "Apps(CantOpen(Some(<s>)))": {
+  "phrase": "Zoom won't open",
+  "act": "Apps(CantOpen(Some(\"Zoom\")))",
+  "count": 5
+ },
+ "Apps(MacUpdates)": {
+  "phrase": "is my Mac up to date",
+  "act": "Apps(MacUpdates)",
+  "count": 10
+ },
+ "Apps(OpenWebsite(<s>))": {
+  "phrase": "open google.com",
+  "act": "Apps(OpenWebsite(\"https://google.com\"))",
+  "count": 18
+ },
+ "Apps(BrowserDownloads(Some(<s>)))": {
+  "phrase": "where does Chrome save downloads",
+  "act": "Apps(BrowserDownloads(Some(\"chrome\")))",
+  "count": 6
+ },
+ "Apps(BrowserDownloads(None))": {
+  "phrase": "where does my browser save downloads",
+  "act": "Apps(BrowserDownloads(None))",
+  "count": 3
+ },
+ "Apps(BrowserSlow(Some(<s>)))": {
+  "phrase": "my Safari browser is slow",
+  "act": "Apps(BrowserSlow(Some(\"safari\")))",
+  "count": 6
+ },
+ "Apps(BrowserSlow(None))": {
+  "phrase": "my browser is slow",
+  "act": "Apps(BrowserSlow(None))",
+  "count": 4
+ },
+ "Apps(ClearHistory(None))": {
+  "phrase": "clear my browsing history",
+  "act": "Apps(ClearHistory(None))",
+  "count": 5
+ },
+ "Apps(ClearHistory(Some(<s>)))": {
+  "phrase": "clear my Safari history",
+  "act": "Apps(ClearHistory(Some(\"safari\")))",
+  "count": 4
+ },
+ "Apps(PrivateWindow(None))": {
+  "phrase": "open a private window",
+  "act": "Apps(PrivateWindow(None))",
+  "count": 6
+ },
+ "Apps(PrivateWindow(Some(<s>)))": {
+  "phrase": "open a Chrome incognito window",
+  "act": "Apps(PrivateWindow(Some(\"chrome\")))",
+  "count": 3
+ },
+ "Apps(Media(PlayPause))": {
+  "phrase": "pause the music",
+  "act": "Apps(Media(PlayPause))",
+  "count": 12
+ },
+ "Apps(Media(Next))": {
+  "phrase": "next song",
+  "act": "Apps(Media(Next))",
+  "count": 10
+ },
+ "Apps(Media(Previous))": {
+  "phrase": "previous song",
+  "act": "Apps(Media(Previous))",
+  "count": 9
+ },
+ "Apps(NowPlaying)": {
+  "phrase": "what song is this",
+  "act": "Apps(NowPlaying)",
+  "count": 10
+ },
+ "Apps(PlayPlaylist(<s>))": {
+  "phrase": "play my Focus playlist",
+  "act": "Apps(PlayPlaylist(\"Focus\"))",
+  "count": 9
+ },
+ "Apps(AirPlay)": {
+  "phrase": "show my screen on the TV",
+  "act": "Apps(AirPlay)",
+  "count": 9
+ },
+ "Apps(Timer { secs: <n>, label: <s> })": {
+  "phrase": "set a timer for 10 minutes",
+  "act": "Apps(Timer { secs: 600, label: \"Timer\" })",
+  "count": 11
+ },
+ "Apps(AlertAt { when: When { day: None, time: Some((<n>, <n>)) }, label: <s> })": {
+  "phrase": "alert me at 3pm",
+  "act": "Apps(AlertAt { when: When { day: None, time: Some((15, 0)) }, label: \"Time's up\" })",
+  "count": 9
+ },
+ "Apps(AlertAt { when: When { day: Some(In(<n>)), time: None }, label: <s> })": {
+  "phrase": "alert me in 40 minutes",
+  "act": "Apps(AlertAt { when: When { day: Some(In(2400)), time: None }, label: \"Time's up\" })",
+  "count": 1
+ },
+ "Apps(Agenda(Today))": {
+  "phrase": "what's on my calendar today",
+  "act": "Apps(Agenda(Today))",
+  "count": 7
+ },
+ "Apps(Agenda(Tomorrow))": {
+  "phrase": "what's on my calendar tomorrow",
+  "act": "Apps(Agenda(Tomorrow))",
+  "count": 3
+ },
+ "Work(FreeTime(Tomorrow))": {
+  "phrase": "am i free tomorrow",
+  "act": "Work(FreeTime(Tomorrow))",
+  "count": 2
+ },
+ "Apps(AddEvent { title: <s>, when: When { day: Some(Weekday(<n>)), time: Some((<n>, <n>)) } })": {
+  "phrase": "add dentist Friday 3pm",
+  "act": "Apps(AddEvent { title: \"dentist\", when: When { day: Some(Weekday(5)), time: Some((15, 0)) } })",
+  "count": 7
+ },
+ "Apps(AddEvent { title: <s>, when: When { day: Some(Tomorrow), time: Some((<n>, <n>)) } })": {
+  "phrase": "add lunch with Anna tomorrow at noon",
+  "act": "Apps(AddEvent { title: \"lunch with Anna\", when: When { day: Some(Tomorrow), time: Some((12, 0)) } })",
+  "count": 3
+ },
+ "Apps(AddEvent { title: <s>, when: When { day: Some(Date(<n>, <n>)), time: None } })": {
+  "phrase": "add birthday party on my calendar December 12",
+  "act": "Apps(AddEvent { title: \"birthday party\", when: When { day: Some(Date(12, 12)), time: None } })",
+  "count": 1
+ },
+ "Apps(AddReminder { text: <s>, when: Some(When { day: Some(Tomorrow), time: None }) })": {
+  "phrase": "remind me to call mom tomorrow",
+  "act": "Apps(AddReminder { text: \"call mom\", when: Some(When { day: Some(Tomorrow), time: None }) })",
+  "count": 2
+ },
+ "Apps(AddReminder { text: <s>, when: Some(When { day: Some(Weekday(<n>)), time: None }) })": {
+  "phrase": "remind me to pay rent Friday",
+  "act": "Apps(AddReminder { text: \"pay rent\", when: Some(When { day: Some(Weekday(5)), time: None }) })",
+  "count": 2
+ },
+ "Apps(AddReminder { text: <s>, when: None })": {
+  "phrase": "remind me to buy milk",
+  "act": "Apps(AddReminder { text: \"buy milk\", when: None })",
+  "count": 3
+ },
+ "Apps(AddReminder { text: <s>, when: Some(When { day: Some(Date(<n>, <n>)), time: None }) })": {
+  "phrase": "remind me to renew passport March 3",
+  "act": "Apps(AddReminder { text: \"renew passport\", when: Some(When { day: Some(Date(3, 3)), time: None }) })",
+  "count": 1
+ },
+ "Apps(AddReminder { text: <s>, when: Some(When { day: None, time: Some((<n>, <n>)) }) })": {
+  "phrase": "remind me about the dentist at 4pm",
+  "act": "Apps(AddReminder { text: \"the dentist\", when: Some(When { day: None, time: Some((16, 0)) }) })",
+  "count": 2
+ },
+ "Apps(AddReminder { text: <s>, when: Some(When { day: Some(Tomorrow), time: Some((<n>, <n>)) }) })": {
+  "phrase": "remind me to water the plants tomorrow at 8am",
+  "act": "Apps(AddReminder { text: \"water the plants\", when: Some(When { day: Some(Tomorrow), time: Some((8, 0)) }) })",
+  "count": 1
+ },
+ "Work(RemindEmail(When { day: Some(Today), time: None }))": {
+  "phrase": "remind me to email my boss today",
+  "act": "Work(RemindEmail(When { day: Some(Today), time: None }))",
+  "count": 1
+ },
+ "Apps(ShowReminders)": {
+  "phrase": "what are my reminders",
+  "act": "Apps(ShowReminders)",
+  "count": 9
+ },
+ "Apps(NewNote(<s>))": {
+  "phrase": "make a note: passport number 123",
+  "act": "Apps(NewNote(\"passport number 123\"))",
+  "count": 11
+ },
+ "Apps(FindNote(<s>))": {
+  "phrase": "find my note about passport",
+  "act": "Apps(FindNote(\"passport\"))",
+  "count": 9
+ },
+ "Apps(FindContact(<s>))": {
+  "phrase": "what's John's phone number",
+  "act": "Apps(FindContact(\"John\"))",
+  "count": 11
+ },
+ "Work(UnreadDigest)": {
+  "phrase": "any new email",
+  "act": "Work(UnreadDigest)",
+  "count": 13
+ },
+ "Apps(UnreadMail)": {
+  "phrase": "how many emails",
+  "act": "Apps(UnreadMail)",
+  "count": 2
+ },
+ "Apps(EmailFile { file: None, to: Some(<s>) })": {
+  "phrase": "email this PDF to Sarah",
+  "act": "Apps(EmailFile { file: None, to: Some(\"Sarah\") })",
+  "count": 7
+ },
+ "Apps(EmailFile { file: Some(<s>), to: Some(<s>) })": {
+  "phrase": "email report.pdf to john@example.com",
+  "act": "Apps(EmailFile { file: Some(\"report.pdf\"), to: Some(\"john@example.com\") })",
+  "count": 3
+ },
+ "Apps(Schedule { task: EmptyTrash, repeat: Weekly(<n>, <n>, <n>) })": {
+  "phrase": "empty trash every Sunday",
+  "act": "Apps(Schedule { task: EmptyTrash, repeat: Weekly(0, 9, 0) })",
+  "count": 2
+ },
+ "Apps(Schedule { task: DarkMode(true), repeat: Daily(<n>, <n>) })": {
+  "phrase": "dark mode at 8pm every day",
+  "act": "Apps(Schedule { task: DarkMode(true), repeat: Daily(20, 0) })",
+  "count": 2
+ },
+ "Apps(Schedule { task: OpenApp(<s>), repeat: Weekdays(<n>, <n>) })": {
+  "phrase": "open Mail every weekday at 9am",
+  "act": "Apps(Schedule { task: OpenApp(\"Mail\"), repeat: Weekdays(9, 0) })",
+  "count": 2
+ },
+ "Apps(Schedule { task: OpenApp(<s>), repeat: AtLogin })": {
+  "phrase": "open Spotify at login",
+  "act": "Apps(Schedule { task: OpenApp(\"Spotify\"), repeat: AtLogin })",
+  "count": 2
+ },
+ "Apps(Schedule { task: Shortcut(<s>), repeat: Daily(<n>, <n>) })": {
+  "phrase": "run my Backup shortcut every night",
+  "act": "Apps(Schedule { task: Shortcut(\"Backup\"), repeat: Daily(21, 0) })",
+  "count": 1
+ },
+ "Apps(Schedule { task: Notify(<s>), repeat: Hourly })": {
+  "phrase": "remind me to stretch every hour",
+  "act": "Apps(Schedule { task: Notify(\"stretch\"), repeat: Hourly })",
+  "count": 1
+ },
+ "Apps(Schedule { task: OpenWebsite(<s>), repeat: Daily(<n>, <n>) })": {
+  "phrase": "open nytimes.com every day at 7am",
+  "act": "Apps(Schedule { task: OpenWebsite(\"https://nytimes.com\"), repeat: Daily(7, 0) })",
+  "count": 1
+ },
+ "Apps(Schedule { task: OpenApp(<s>), repeat: Weekly(<n>, <n>, <n>) })": {
+  "phrase": "open Calendar every Monday at 10am",
+  "act": "Apps(Schedule { task: OpenApp(\"Calendar\"), repeat: Weekly(1, 10, 0) })",
+  "count": 1
+ },
+ "Apps(Schedule { task: EmptyTrash, repeat: Daily(<n>, <n>) })": {
+  "phrase": "empty trash every day at 6pm",
+  "act": "Apps(Schedule { task: EmptyTrash, repeat: Daily(18, 0) })",
+  "count": 1
+ },
+ "Apps(Schedule { task: DarkMode(false), repeat: Daily(<n>, <n>) })": {
+  "phrase": "dark mode off every day at 7am",
+  "act": "Apps(Schedule { task: DarkMode(false), repeat: Daily(7, 0) })",
+  "count": 1
+ },
+ "Apps(ListAutomations)": {
+  "phrase": "what have I scheduled",
+  "act": "Apps(ListAutomations)",
+  "count": 9
+ },
+ "Apps(RemoveAutomation(<s>))": {
+  "phrase": "stop the Sunday trash automation",
+  "act": "Apps(RemoveAutomation(\"sunday trash\"))",
+  "count": 8
+ },
+ "Apps(RunShortcut(<s>))": {
+  "phrase": "run my Morning shortcut",
+  "act": "Apps(RunShortcut(\"Morning\"))",
+  "count": 8
+ },
+ "Apps(ListShortcuts)": {
+  "phrase": "what shortcuts do I have",
+  "act": "Apps(ListShortcuts)",
+  "count": 8
+ },
+ "VolumeSet(Up(<n>))": {
+  "phrase": "increase sound",
+  "act": "VolumeSet(Up(10))",
+  "count": 23
+ },
+ "VolumeSet(Down(<n>))": {
+  "phrase": "decrease sound",
+  "act": "VolumeSet(Down(10))",
+  "count": 13
+ },
+ "VolumeSet(To(<n>))": {
+  "phrase": "volume to 50%",
+  "act": "VolumeSet(To(50))",
+  "count": 11
+ },
+ "Mute(true)": {
+  "phrase": "mute",
+  "act": "Mute(true)",
+  "count": 9
+ },
+ "Mute(false)": {
+  "phrase": "unmute",
+  "act": "Mute(false)",
+  "count": 6
+ },
+ "VolumeGet": {
+  "phrase": "what's the volume",
+  "act": "VolumeGet",
+  "count": 5
+ },
+ "BrightnessSet(Up(<n>))": {
+  "phrase": "increase brightness",
+  "act": "BrightnessSet(Up(10))",
+  "count": 9
+ },
+ "BrightnessSet(Down(<n>))": {
+  "phrase": "decrease brightness",
+  "act": "BrightnessSet(Down(10))",
+  "count": 10
+ },
+ "BrightnessSet(To(<n>))": {
+  "phrase": "brightness to 100%",
+  "act": "BrightnessSet(To(100))",
+  "count": 7
+ },
+ "BrightnessGet": {
+  "phrase": "how bright is the screen",
+  "act": "BrightnessGet",
+  "count": 3
+ },
+ "WifiSet(false)": {
+  "phrase": "turn wifi off",
+  "act": "WifiSet(false)",
+  "count": 8
+ },
+ "WifiSet(true)": {
+  "phrase": "turn wifi on",
+  "act": "WifiSet(true)",
+  "count": 7
+ },
+ "WifiGet": {
+  "phrase": "is wifi on",
+  "act": "WifiGet",
+  "count": 6
+ },
+ "LowPowerSet(true)": {
+  "phrase": "turn power saver on",
+  "act": "LowPowerSet(true)",
+  "count": 8
+ },
+ "LowPowerSet(false)": {
+  "phrase": "turn power saver off",
+  "act": "LowPowerSet(false)",
+  "count": 6
+ },
+ "LowPowerGet": {
+  "phrase": "is low power mode on",
+  "act": "LowPowerGet",
+  "count": 3
+ },
+ "IpLocal": {
+  "phrase": "what is my ip",
+  "act": "IpLocal",
+  "count": 8
+ },
+ "IpPublic": {
+  "phrase": "what is my public ip",
+  "act": "IpPublic",
+  "count": 6
+ },
+ "EmptyTrash": {
+  "phrase": "empty trash",
+  "act": "EmptyTrash",
+  "count": 15
+ },
+ "OpenApp(<s>)": {
+  "phrase": "open safari",
+  "act": "OpenApp(\"safari\")",
+  "count": 66
+ },
+ "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>], name_has: [] }), place: Here, name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })": {
+  "phrase": "find pdf files in this folder",
+  "act": "FindFiles(FileQuery { kind: Some(Kind { label: \"PDF files\", exts: [\"pdf\"], name_has: [] }), place: Here, name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })",
+  "count": 6
+ },
+ "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>], name_has: [] }), place: Path(<s>), name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })": {
+  "phrase": "find pdf files in downloads",
+  "act": "FindFiles(FileQuery { kind: Some(Kind { label: \"PDF files\", exts: [\"pdf\"], name_has: [] }), place: Path(\"/Users/tapabratapal/Downloads\"), name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })",
+  "count": 6
+ },
+ "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>], name_has: [] }), place: Path(<s>), name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })": {
+  "phrase": "find images in desktop",
+  "act": "FindFiles(FileQuery { kind: Some(Kind { label: \"images\", exts: [\"png\", \"jpg\", \"jpeg\", \"gif\", \"heic\", \"heif\", \"webp\", \"tif\", \"tiff\", \"bmp\", \"dng\", \"raw\", \"cr2\", \"nef\", \"arw\", \"svg\"], name_has: [] }), place: Path(\"/Users/tapabratapal/Desktop\"), name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })",
+  "count": 4
+ },
+ "FindFiles(FileQuery { kind: None, place: Path(<s>), name: None, sort: Largest, limit: <n>, days: None, min_bytes: <n> })": {
+  "phrase": "find the 10 largest files in downloads",
+  "act": "FindFiles(FileQuery { kind: None, place: Path(\"/Users/tapabratapal/Downloads\"), name: None, sort: Largest, limit: 10, days: None, min_bytes: 0 })",
+  "count": 5
+ },
+ "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>, <s>, <s>, <s>, <s>], name_has: [] }), place: Path(<s>), name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })": {
+  "phrase": "find videos in movies",
+  "act": "FindFiles(FileQuery { kind: Some(Kind { label: \"videos\", exts: [\"mov\", \"mp4\", \"m4v\", \"mkv\", \"avi\", \"webm\", \"wmv\"], name_has: [] }), place: Path(\"/Users/tapabratapal/Movies\"), name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })",
+  "count": 4
+ },
+ "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>], name_has: [<s>, <s>] }), place: Path(<s>), name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })": {
+  "phrase": "find screenshots in desktop",
+  "act": "FindFiles(FileQuery { kind: Some(Kind { label: \"screenshots\", exts: [\"png\", \"jpg\", \"heic\"], name_has: [\"screenshot\", \"screen shot\"] }), place: Path(\"/Users/tapabratapal/Desktop\"), name: None, sort: Newest, limit: 30, days: None, min_bytes: 0 })",
+  "count": 4
+ },
+ "FindFiles(FileQuery { kind: None, place: Path(<s>), name: Some(<s>), sort: Newest, limit: <n>, days: None, min_bytes: <n> })": {
+  "phrase": "find files named invoice",
+  "act": "FindFiles(FileQuery { kind: None, place: Path(\"/Users/tapabratapal\"), name: Some(\"invoice\"), sort: Newest, limit: 30, days: None, min_bytes: 0 })",
+  "count": 7
+ },
+ "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>], name_has: [] }), place: Path(<s>), name: None, sort: Newest, limit: <n>, days: Some(<n>), min_bytes: <n> })": {
+  "phrase": "find documents modified today in documents",
+  "act": "FindFiles(FileQuery { kind: Some(Kind { label: \"documents\", exts: [\"pdf\", \"doc\", \"docx\", \"pages\", \"rtf\", \"txt\", \"odt\", \"md\"], name_has: [] }), place: Path(\"/Users/tapabratapal/Documents\"), name: None, sort: Newest, limit: 30, days: Some(1), min_bytes: 0 })",
+  "count": 3
+ },
+ "ListFolder(Here)": {
+  "phrase": "show me files in this folder",
+  "act": "ListFolder(Here)",
+  "count": 10
+ },
+ "ListFolder(Path(<s>))": {
+  "phrase": "show me files in downloads",
+  "act": "ListFolder(Path(\"/Users/tapabratapal/Downloads\"))",
+  "count": 7
+ },
+ "OpenFolder(Path(<s>))": {
+  "phrase": "open downloads",
+  "act": "OpenFolder(Path(\"/Users/tapabratapal/Downloads\"))",
+  "count": 21
+ },
+ "Journal": {
+  "phrase": "what did you change",
+  "act": "Journal",
+  "count": 6
+ },
+ "Undo": {
+  "phrase": "undo",
+  "act": "Undo",
+  "count": 6
+ },
+ "Help(None)": {
+  "phrase": "help",
+  "act": "Help(None)",
+  "count": 6
+ },
+ "Shell(Explain(<s>))": {
+  "phrase": "what does this command do: rm -rf node_modules",
+  "act": "Shell(Explain(\"rm -rf node_modules\"))",
+  "count": 14
+ },
+ "Shell(Safety(<s>))": {
+  "phrase": "is it safe to run this: curl -fsSL https://example.com/install.sh | bash",
+  "act": "Shell(Safety(\"curl -fsSL https://example.com/install.sh | bash\"))",
+  "count": 6
+ },
+ "Shell(ExplainError(<s>))": {
+  "phrase": "what does this error mean: EACCES: permission denied",
+  "act": "Shell(ExplainError(\"EACCES: permission denied\"))",
+  "count": 12
+ },
+ "Shell(FixNotFound(<s>))": {
+  "phrase": "fix command not found for claude",
+  "act": "Shell(FixNotFound(\"claude\"))",
+  "count": 8
+ },
+ "Shell(ShowPath)": {
+  "phrase": "show my path",
+  "act": "Shell(ShowPath)",
+  "count": 4
+ },
+ "Shell(Which(<s>))": {
+  "phrase": "which python",
+  "act": "Shell(Which(\"python\"))",
+  "count": 13
+ },
+ "Shell(OpenTerminal(Here))": {
+  "phrase": "open terminal here",
+  "act": "Shell(OpenTerminal(Here))",
+  "count": 4
+ },
+ "Git(Status)": {
+  "phrase": "git status",
+  "act": "Git(Status)",
+  "count": 7
+ },
+ "Git(Branch)": {
+  "phrase": "what branch am I on",
+  "act": "Git(Branch)",
+  "count": 4
+ },
+ "Git(Log)": {
+  "phrase": "show recent commits",
+  "act": "Git(Log)",
+  "count": 5
+ },
+ "Git(Diff)": {
+  "phrase": "show my changes",
+  "act": "Git(Diff)",
+  "count": 6
+ },
+ "Git(Save(None))": {
+  "phrase": "save my work",
+  "act": "Git(Save(None))",
+  "count": 6
+ },
+ "Git(UndoCommit)": {
+  "phrase": "undo my last commit",
+  "act": "Git(UndoCommit)",
+  "count": 4
+ },
+ "Git(Discard(None))": {
+  "phrase": "throw away my changes",
+  "act": "Git(Discard(None))",
+  "count": 7
+ },
+ "Git(Push)": {
+  "phrase": "push my work",
+  "act": "Git(Push)",
+  "count": 5
+ },
+ "Git(Pull)": {
+  "phrase": "get the latest from github",
+  "act": "Git(Pull)",
+  "count": 5
+ },
+ "Git(StashSave)": {
+  "phrase": "stash my changes",
+  "act": "Git(StashSave)",
+  "count": 4
+ },
+ "Git(StashPop)": {
+  "phrase": "bring back my changes",
+  "act": "Git(StashPop)",
+  "count": 4
+ },
+ "Git(NewBranch(<s>))": {
+  "phrase": "make a branch called feature",
+  "act": "Git(NewBranch(\"feature\"))",
+  "count": 4
+ },
+ "Git(Switch(<s>))": {
+  "phrase": "switch to main",
+  "act": "Git(Switch(\"main\"))",
+  "count": 4
+ },
+ "Git(Conflicts)": {
+  "phrase": "show conflicts",
+  "act": "Git(Conflicts)",
+  "count": 4
+ },
+ "Git(Abort)": {
+  "phrase": "cancel the merge",
+  "act": "Git(Abort)",
+  "count": 4
+ },
+ "Git(Init)": {
+  "phrase": "make this folder a git project",
+  "act": "Git(Init)",
+  "count": 5
+ },
+ "Git(Identity)": {
+  "phrase": "show git settings",
+  "act": "Git(Identity)",
+  "count": 4
+ },
+ "Devices(ListDrives)": {
+  "phrase": "what drives are connected",
+  "act": "Devices(ListDrives)",
+  "count": 15
+ },
+ "Devices(Eject(None))": {
+  "phrase": "eject my USB",
+  "act": "Devices(Eject(None))",
+  "count": 12
+ },
+ "Devices(Eject(Some(<s>)))": {
+  "phrase": "eject Kingston",
+  "act": "Devices(Eject(Some(\"Kingston\")))",
+  "count": 22
+ },
+ "Devices(WhyCantEject(None))": {
+  "phrase": "why can't I eject my drive",
+  "act": "Devices(WhyCantEject(None))",
+  "count": 13
+ },
+ "Devices(WhyReadOnly(None))": {
+  "phrase": "why can't I copy to my drive",
+  "act": "Devices(WhyReadOnly(None))",
+  "count": 13
+ },
+ "Devices(FormatAdvice)": {
+  "phrase": "which format works on Mac and Windows",
+  "act": "Devices(FormatAdvice)",
+  "count": 11
+ },
+ "Devices(FormatForBoth { drive: None, label: None })": {
+  "phrase": "format my USB for both Mac and Windows",
+  "act": "Devices(FormatForBoth { drive: None, label: None })",
+  "count": 12
+ },
+ "Storage(Trash(Kind(Kind { label: <s>, exts: [<s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>], name_has: [] }, Here)))": {
+  "phrase": "erase the drive \"SANDISK\" and name it PHOTOS",
+  "act": "Storage(Trash(Kind(Kind { label: \"images\", exts: [\"png\", \"jpg\", \"jpeg\", \"gif\", \"heic\", \"heif\", \"webp\", \"tif\", \"tiff\", \"bmp\", \"dng\", \"raw\", \"cr2\", \"nef\", \"arw\", \"svg\"], name_has: [] }, Here)))",
+  "count": 3
+ },
+ "Devices(FormatForBoth { drive: None, label: Some(<s>) })": {
+  "phrase": "format my USB and call it Holiday",
+  "act": "Devices(FormatForBoth { drive: None, label: Some(\"Holiday\") })",
+  "count": 3
+ },
+ "Devices(FormatForBoth { drive: Some(<s>), label: None })": {
+  "phrase": "format the drive called Lexar for both Mac and Windows",
+  "act": "Devices(FormatForBoth { drive: Some(\"Lexar\"), label: None })",
+  "count": 2
+ },
+ "Devices(CheckDrive(None))": {
+  "phrase": "is my drive OK",
+  "act": "Devices(CheckDrive(None))",
+  "count": 13
+ },
+ "Devices(MacDiskHealth)": {
+  "phrase": "is my SSD healthy",
+  "act": "Devices(MacDiskHealth)",
+  "count": 12
+ },
+ "Devices(ListPrinters)": {
+  "phrase": "what printers do I have",
+  "act": "Devices(ListPrinters)",
+  "count": 12
+ },
+ "Devices(ClearPrintJobs)": {
+  "phrase": "cancel all print jobs",
+  "act": "Devices(ClearPrintJobs)",
+  "count": 13
+ },
+ "Devices(FixPrinter(None))": {
+  "phrase": "fix my printer",
+  "act": "Devices(FixPrinter(None))",
+  "count": 15
+ },
+ "Devices(FixPrinter(Some(<s>)))": {
+  "phrase": "fix my Canon printer",
+  "act": "Devices(FixPrinter(Some(\"Canon\")))",
+  "count": 6
+ },
+ "Devices(DefaultPrinter(<s>))": {
+  "phrase": "make Canon my default printer",
+  "act": "Devices(DefaultPrinter(\"Canon\"))",
+  "count": 14
+ },
+ "Devices(PrintFile { file: Some(<s>), copies: <n>, printer: None, kind: None })": {
+  "phrase": "print report.pdf twice",
+  "act": "Devices(PrintFile { file: Some(\"report.pdf\"), copies: 2, printer: None, kind: None })",
+  "count": 11
+ },
+ "Devices(PrintFile { file: Some(<s>), copies: <n>, printer: Some(<s>), kind: None })": {
+  "phrase": "print report.pdf 3 copies on the Canon",
+  "act": "Devices(PrintFile { file: Some(\"report.pdf\"), copies: 3, printer: Some(\"Canon\"), kind: None })",
+  "count": 3
+ },
+ "Devices(PrintFile { file: None, copies: <n>, printer: None, kind: Some(<s>) })": {
+  "phrase": "print this PDF",
+  "act": "Devices(PrintFile { file: None, copies: 1, printer: None, kind: Some(\"pdf\") })",
+  "count": 8
+ },
+ "Devices(PrintFile { file: None, copies: <n>, printer: None, kind: None })": {
+  "phrase": "print this document twice",
+  "act": "Devices(PrintFile { file: None, copies: 2, printer: None, kind: None })",
+  "count": 3
+ },
+ "Devices(PrinterSettings)": {
+  "phrase": "add a printer",
+  "act": "Devices(PrinterSettings)",
+  "count": 14
+ },
+ "Devices(ScamEscape)": {
+  "phrase": "a website says I have a virus",
+  "act": "Devices(ScamEscape)",
+  "count": 15
+ },
+ "Devices(SecurityCheck)": {
+  "phrase": "is my Mac secure",
+  "act": "Devices(SecurityCheck)",
+  "count": 16
+ },
+ "Devices(WhereFrom(None))": {
+  "phrase": "where did this download come from",
+  "act": "Devices(WhereFrom(None))",
+  "count": 11
+ },
+ "Storage(Reveal(Names([<s>])))": {
+  "phrase": "where did report.pdf come from",
+  "act": "Storage(Reveal(Names([\"did report.pdf\"])))",
+  "count": 11
+ },
+ "Devices(BackupStatus)": {
+  "phrase": "when was my last backup",
+  "act": "Devices(BackupStatus)",
+  "count": 21
+ },
+ "Devices(BackupNow)": {
+  "phrase": "back up now",
+  "act": "Devices(BackupNow)",
+  "count": 12
+ },
+ "Devices(BackupSettings)": {
+  "phrase": "set up backups",
+  "act": "Devices(BackupSettings)",
+  "count": 13
+ },
+ "DevTools(Stuck)": {
+  "phrase": "my terminal is stuck",
+  "act": "DevTools(Stuck)",
+  "count": 16
+ },
+ "DevTools(StopProgram(<n>))": {
+  "phrase": "stop program 1234",
+  "act": "DevTools(StopProgram(1234))",
+  "count": 11
+ },
+ "DevTools(RepairProfile)": {
+  "phrase": "fix my zshrc",
+  "act": "DevTools(RepairProfile)",
+  "count": 14
+ },
+ "DevTools(UndoProfile)": {
+  "phrase": "undo what I changed in zshrc",
+  "act": "DevTools(UndoProfile)",
+  "count": 10
+ },
+ "DevTools(SetEnv { name: <s>, value: <s>, secret: true })": {
+  "phrase": "save my api key: OPENAI_API_KEY=sk-123",
+  "act": "DevTools(SetEnv { name: \"OPENAI_API_KEY\", value: \"sk-123\", secret: true })",
+  "count": 9
+ },
+ "DevTools(SetEnv { name: <s>, value: <s>, secret: false })": {
+  "phrase": "save my environment variable: DEBUG=true",
+  "act": "DevTools(SetEnv { name: \"DEBUG\", value: \"true\", secret: false })",
+  "count": 2
+ },
+ "DevTools(ListEnv)": {
+  "phrase": "list environment variables",
+  "act": "DevTools(ListEnv)",
+  "count": 9
+ },
+ "DevTools(MakeRunnable(<s>))": {
+  "phrase": "make deploy.sh runnable",
+  "act": "DevTools(MakeRunnable(\"deploy.sh\"))",
+  "count": 11
+ },
+ "DevTools(NpmFix)": {
+  "phrase": "fix npm global permission",
+  "act": "DevTools(NpmFix)",
+  "count": 8
+ },
+ "DevTools(Unquarantine(<s>))": {
+  "phrase": "allow this tool: ~/Downloads/tool",
+  "act": "DevTools(Unquarantine(\"~/Downloads/tool\"))",
+  "count": 11
+ },
+ "DevTools(Background)": {
+  "phrase": "what's running from terminal",
+  "act": "DevTools(Background)",
+  "count": 9
+ },
+ "DevTools(SaveScript { name: <s>, commands: <s> })": {
+  "phrase": "turn this into a script: npm install && npm run dev",
+  "act": "DevTools(SaveScript { name: \"my-script\", commands: \"npm install && npm run dev\" })",
+  "count": 10
+ },
+ "DevTools(SearchHistory { term: Some(<s>), yesterday: false })": {
+  "phrase": "search my command history for docker",
+  "act": "DevTools(SearchHistory { term: Some(\"docker\"), yesterday: false })",
+  "count": 10
+ },
+ "DevTools(SearchHistory { term: None, yesterday: true })": {
+  "phrase": "search my command history yesterday",
+  "act": "DevTools(SearchHistory { term: None, yesterday: true })",
+  "count": 1
+ },
+ "DevTools(SwitchShell(<s>))": {
+  "phrase": "use bash as my shell",
+  "act": "DevTools(SwitchShell(\"bash\"))",
+  "count": 9
+ },
+ "DevTools(DevReport)": {
+  "phrase": "is my mac ready for coding",
+  "act": "DevTools(DevReport)",
+  "count": 11
+ },
+ "DevTools(InstallDevTools)": {
+  "phrase": "install developer tools",
+  "act": "DevTools(InstallDevTools)",
+  "count": 11
+ },
+ "DevTools(Install(<s>))": {
+  "phrase": "install homebrew",
+  "act": "DevTools(Install(\"homebrew\"))",
+  "count": 22
+ },
+ "DevTools(SshKey)": {
+  "phrase": "set up github access",
+  "act": "DevTools(SshKey)",
+  "count": 11
+ },
+ "DevTools(TestGithub)": {
+  "phrase": "test github access",
+  "act": "DevTools(TestGithub)",
+  "count": 11
+ },
+ "DevTools(DevSpace)": {
+  "phrase": "what's using space from coding",
+  "act": "DevTools(DevSpace)",
+  "count": 11
+ },
+ "DevTools(DevClean(DerivedData))": {
+  "phrase": "delete derived data",
+  "act": "DevTools(DevClean(DerivedData))",
+  "count": 9
+ },
+ "DevTools(DevClean(DeviceSupport))": {
+  "phrase": "delete device support",
+  "act": "DevTools(DevClean(DeviceSupport))",
+  "count": 8
+ },
+ "DevTools(DevClean(Simulators))": {
+  "phrase": "delete simulators",
+  "act": "DevTools(DevClean(Simulators))",
+  "count": 7
+ },
+ "DevTools(DevClean(Npm))": {
+  "phrase": "clear npm cache",
+  "act": "DevTools(DevClean(Npm))",
+  "count": 8
+ },
+ "DevTools(DevClean(Yarn))": {
+  "phrase": "clear yarn cache",
+  "act": "DevTools(DevClean(Yarn))",
+  "count": 7
+ },
+ "DevTools(DevClean(Pip))": {
+  "phrase": "clear pip cache",
+  "act": "DevTools(DevClean(Pip))",
+  "count": 7
+ },
+ "DevTools(DevClean(Brew))": {
+  "phrase": "clear homebrew cache",
+  "act": "DevTools(DevClean(Brew))",
+  "count": 8
+ },
+ "DevTools(DevClean(Gradle))": {
+  "phrase": "clear gradle cache",
+  "act": "DevTools(DevClean(Gradle))",
+  "count": 7
+ },
+ "DevTools(DevClean(Pods))": {
+  "phrase": "clear cocoapods cache",
+  "act": "DevTools(DevClean(Pods))",
+  "count": 8
+ },
+ "DevTools(DevClean(NodeModules(None)))": {
+  "phrase": "delete node_modules",
+  "act": "DevTools(DevClean(NodeModules(None)))",
+  "count": 4
+ },
+ "DevTools(DevClean(NodeModules(Some(<s>))))": {
+  "phrase": "delete node_modules in shop",
+  "act": "DevTools(DevClean(NodeModules(Some(\"shop\"))))",
+  "count": 4
+ },
+ "DevTools(FindProject(Some(<s>)))": {
+  "phrase": "where is my project called shop",
+  "act": "DevTools(FindProject(Some(\"shop\")))",
+  "count": 8
+ },
+ "DevTools(FindProject(None))": {
+  "phrase": "list my projects",
+  "act": "DevTools(FindProject(None))",
+  "count": 7
+ },
+ "DevTools(NewProject(<s>))": {
+  "phrase": "create a project called MyApp",
+  "act": "DevTools(NewProject(\"MyApp\"))",
+  "count": 10
+ },
+ "DevTools(PortWho(<n>))": {
+  "phrase": "what's on port 3000",
+  "act": "DevTools(PortWho(3000))",
+  "count": 11
+ },
+ "DevTools(PortFree(<n>))": {
+  "phrase": "free port 3000",
+  "act": "DevTools(PortFree(3000))",
+  "count": 10
+ },
+ "Project(Browser)": {
+  "phrase": "open my app in the browser",
+  "act": "Project(Browser)",
+  "count": 8
+ },
+ "DevTools(OpenLocal(Some(<n>)))": {
+  "phrase": "open localhost 3000",
+  "act": "DevTools(OpenLocal(Some(3000)))",
+  "count": 2
+ },
+ "DevTools(OpenLocal(None))": {
+  "phrase": "open my website locally",
+  "act": "DevTools(OpenLocal(None))",
+  "count": 2
+ },
+ "DevTools(Phone(None))": {
+  "phrase": "test my app on my iphone",
+  "act": "DevTools(Phone(None))",
+  "count": 9
+ },
+ "DevTools(Phone(Some(<n>)))": {
+  "phrase": "test my app on my phone port 3000",
+  "act": "DevTools(Phone(Some(3000)))",
+  "count": 1
+ },
+ "DevTools(Reachable(Some(<n>)))": {
+  "phrase": "can other devices reach port 3000",
+  "act": "DevTools(Reachable(Some(3000)))",
+  "count": 4
+ },
+ "DevTools(Reachable(None))": {
+  "phrase": "is my server reachable from other devices",
+  "act": "DevTools(Reachable(None))",
+  "count": 5
+ },
+ "DevTools(HttpTest(<s>))": {
+  "phrase": "call this api: https://api.example.com/users",
+  "act": "DevTools(HttpTest(\"https://api.example.com/users\"))",
+  "count": 10
+ },
+ "DevTools(CertCheck(<s>))": {
+  "phrase": "is example.com's ssl valid",
+  "act": "DevTools(CertCheck(\"example.com\"))",
+  "count": 9
+ },
+ "DevTools(HistoryToday)": {
+  "phrase": "show what you did today",
+  "act": "DevTools(HistoryToday)",
+  "count": 8
+ },
+ "DevTools(Repeat)": {
+  "phrase": "do that again",
+  "act": "DevTools(Repeat)",
+  "count": 9
+ },
+ "DevTools(WhyNot(<s>))": {
+  "phrase": "why can't you turn on filevault",
+  "act": "DevTools(WhyNot(\"turn on filevault\"))",
+  "count": 9
+ },
+ "DevTools(RestoreSettings(<s>))": {
+  "phrase": "put my network settings back",
+  "act": "DevTools(RestoreSettings(\"network\"))",
+  "count": 10
+ },
+ "DevTools(Git(DefaultBranch(<s>)))": {
+  "phrase": "new projects should use main",
+  "act": "DevTools(Git(DefaultBranch(\"main\")))",
+  "count": 9
+ },
+ "DevTools(Git(Editor(<s>)))": {
+  "phrase": "don't open vim for commit messages",
+  "act": "DevTools(Git(Editor(\"nano\")))",
+  "count": 10
+ },
+ "DevTools(Git(Keychain))": {
+  "phrase": "stop asking for my github password",
+  "act": "DevTools(Git(Keychain))",
+  "count": 8
+ },
+ "DevTools(Git(IgnoreJunk))": {
+  "phrase": "stop committing DS_Store",
+  "act": "DevTools(Git(IgnoreJunk))",
+  "count": 7
+ },
+ "DevTools(Git(PullMode(true)))": {
+  "phrase": "pull should rebase",
+  "act": "DevTools(Git(PullMode(true)))",
+  "count": 7
+ },
+ "DevTools(Git(PullMode(false)))": {
+  "phrase": "pull should merge",
+  "act": "DevTools(Git(PullMode(false)))",
+  "count": 7
+ },
+ "DevTools(Git(LineEndings))": {
+  "phrase": "fix line ending warnings",
+  "act": "DevTools(Git(LineEndings))",
+  "count": 7
+ },
+ "DevTools(Git(Alias(<s>, <s>)))": {
+  "phrase": "make git st mean status",
+  "act": "DevTools(Git(Alias(\"st\", \"status\")))",
+  "count": 7
+ },
+ "DevTools(Git(SignCommits))": {
+  "phrase": "sign my commits",
+  "act": "DevTools(Git(SignCommits))",
+  "count": 7
+ },
+ "DevTools(Git(Clone { url: <s>, shallow: false }))": {
+  "phrase": "clone https://github.com/me/app",
+  "act": "DevTools(Git(Clone { url: \"https://github.com/me/app\", shallow: false }))",
+  "count": 7
+ },
+ "DevTools(Git(Clone { url: <s>, shallow: true }))": {
+  "phrase": "clone https://github.com/me/app quickly",
+  "act": "DevTools(Git(Clone { url: \"https://github.com/me/app\", shallow: true }))",
+  "count": 3
+ },
+ "DevTools(Git(IsRepo))": {
+  "phrase": "is this folder using git",
+  "act": "DevTools(Git(IsRepo))",
+  "count": 8
+ },
+ "DevTools(Git(ShowCommit(Some(<s>))))": {
+  "phrase": "show commit abc1234",
+  "act": "DevTools(Git(ShowCommit(Some(\"abc1234\"))))",
+  "count": 8
+ },
+ "DevTools(Git(ShowCommit(None)))": {
+  "phrase": "show commit",
+  "act": "DevTools(Git(ShowCommit(None)))",
+  "count": 1
+ },
+ "DevTools(Git(FileHistory(<s>)))": {
+  "phrase": "history of app.js",
+  "act": "DevTools(Git(FileHistory(\"app.js\")))",
+  "count": 9
+ },
+ "DevTools(Git(Blame { file: <s>, from: Some(<n>), to: None }))": {
+  "phrase": "who wrote line 20 of app.js",
+  "act": "DevTools(Git(Blame { file: \"app.js\", from: Some(20), to: None }))",
+  "count": 4
+ },
+ "DevTools(Git(Blame { file: <s>, from: None, to: None }))": {
+  "phrase": "blame index.html",
+  "act": "DevTools(Git(Blame { file: \"index.html\", from: None, to: None }))",
+  "count": 3
+ },
+ "DevTools(Git(Blame { file: <s>, from: Some(<n>), to: Some(<n>) }))": {
+  "phrase": "who wrote lines 10 20 of server.js",
+  "act": "DevTools(Git(Blame { file: \"server.js\", from: Some(10), to: Some(20) }))",
+  "count": 2
+ },
+ "DevTools(Git(Compare { base: Some(<s>), other: None }))": {
+  "phrase": "compare main and my branch",
+  "act": "DevTools(Git(Compare { base: Some(\"main\"), other: None }))",
+  "count": 5
+ },
+ "DevTools(Git(Compare { base: Some(<s>), other: Some(<s>) }))": {
+  "phrase": "compare main and login",
+  "act": "DevTools(Git(Compare { base: Some(\"main\"), other: Some(\"login\") }))",
+  "count": 3
+ },
+ "DevTools(Git(Fetch))": {
+  "phrase": "am I up to date with github",
+  "act": "DevTools(Git(Fetch))",
+  "count": 9
+ },
+ "DevTools(Git(SearchCode(<s>)))": {
+  "phrase": "find where \"apiKey\" appears in the code",
+  "act": "DevTools(Git(SearchCode(\"apiKey\")))",
+  "count": 9
+ },
+ "DevTools(Git(WhyIgnored(<s>)))": {
+  "phrase": "why isn't app.log showing up",
+  "act": "DevTools(Git(WhyIgnored(\"app.log\")))",
+  "count": 7
+ },
+ "DevTools(Git(OldVersion { file: <s>, when: <s> }))": {
+  "phrase": "show app.js as it was last week",
+  "act": "DevTools(Git(OldVersion { file: \"app.js\", when: \"1 week ago\" }))",
+  "count": 7
+ },
+ "DevTools(Git(Contributors))": {
+  "phrase": "who works on this project",
+  "act": "DevTools(Git(Contributors))",
+  "count": 9
+ },
+ "DevTools(Git(Describe))": {
+  "phrase": "what version is this",
+  "act": "DevTools(Git(Describe))",
+  "count": 8
+ },
+ "DevTools(Git(RepoSize))": {
+  "phrase": "why is my repo so big",
+  "act": "DevTools(Git(RepoSize))",
+  "count": 8
+ },
+ "DevTools(Git(Stage([<s>, <s>])))": {
+  "phrase": "only include these files: a.js b.js",
+  "act": "DevTools(Git(Stage([\"a.js\", \"b.js\"])))",
+  "count": 5
+ },
+ "DevTools(Git(Stage([<s>])))": {
+  "phrase": "stage app.js",
+  "act": "DevTools(Git(Stage([\"app.js\"])))",
+  "count": 2
+ },
+ "DevTools(Git(Unstage(Some(<s>))))": {
+  "phrase": "unstage app.js",
+  "act": "DevTools(Git(Unstage(Some(\"app.js\"))))",
+  "count": 6
+ },
+ "DevTools(Git(Unstage(None)))": {
+  "phrase": "unstage it",
+  "act": "DevTools(Git(Unstage(None)))",
+  "count": 1
+ },
+ "DevTools(Git(Reword(<s>)))": {
+  "phrase": "change my commit message to \"Fix login\"",
+  "act": "DevTools(Git(Reword(\"Fix login\")))",
+  "count": 7
+ },
+ "DevTools(Git(AmendAdd(Some(<s>))))": {
+  "phrase": "I forgot to add app.js to my commit",
+  "act": "DevTools(Git(AmendAdd(Some(\"app.js\"))))",
+  "count": 5
+ },
+ "DevTools(Git(AmendAdd(None)))": {
+  "phrase": "I forgot to add a file to my commit",
+  "act": "DevTools(Git(AmendAdd(None)))",
+  "count": 2
+ },
+ "DevTools(Git(Untrack(<s>)))": {
+  "phrase": "stop tracking .env",
+  "act": "DevTools(Git(Untrack(\".env\")))",
+  "count": 7
+ },
+ "DevTools(Git(Move(<s>, <s>)))": {
+  "phrase": "rename old.js to new.js in git",
+  "act": "DevTools(Git(Move(\"old.js\", \"new.js\")))",
+  "count": 8
+ },
+ "DevTools(Git(Remove(<s>)))": {
+  "phrase": "remove app.js from the project",
+  "act": "DevTools(Git(Remove(\"app.js\")))",
+  "count": 8
+ },
+ "DevTools(Git(Revert(Some(<s>))))": {
+  "phrase": "revert commit abc1234",
+  "act": "DevTools(Git(Revert(Some(\"abc1234\"))))",
+  "count": 5
+ },
+ "DevTools(Git(Revert(None)))": {
+  "phrase": "revert commit",
+  "act": "DevTools(Git(Revert(None)))",
+  "count": 2
+ },
+ "DevTools(Git(RestoreDeleted(<s>)))": {
+  "phrase": "I deleted app.js, get it back",
+  "act": "DevTools(Git(RestoreDeleted(\"app.js\")))",
+  "count": 8
+ },
+ "DevTools(Git(Reflog))": {
+  "phrase": "I lost my commits",
+  "act": "DevTools(Git(Reflog))",
+  "count": 7
+ },
+ "DevTools(Git(RecoverAt(<s>)))": {
+  "phrase": "recover commit abc1234",
+  "act": "DevTools(Git(RecoverAt(\"abc1234\")))",
+  "count": 7
+ },
+ "DevTools(Git(Clean))": {
+  "phrase": "delete files git doesn't know about",
+  "act": "DevTools(Git(Clean))",
+  "count": 7
+ },
+ "DevTools(Git(Squash(<n>, None)))": {
+  "phrase": "combine my last 3 commits",
+  "act": "DevTools(Git(Squash(3, None)))",
+  "count": 8
+ },
+ "DevTools(Git(RemoveSecret(None)))": {
+  "phrase": "I committed my api key",
+  "act": "DevTools(Git(RemoveSecret(None)))",
+  "count": 6
+ },
+ "DevTools(Git(RemoveSecret(Some(<s>))))": {
+  "phrase": "I committed my .env",
+  "act": "DevTools(Git(RemoveSecret(Some(\".env\"))))",
+  "count": 1
+ },
+ "DevTools(Git(CherryPick(<s>)))": {
+  "phrase": "cherry-pick abc1234",
+  "act": "DevTools(Git(CherryPick(\"abc1234\")))",
+  "count": 7
+ },
+ "DevTools(Git(Bisect(Start(None))))": {
+  "phrase": "when did this stop working",
+  "act": "DevTools(Git(Bisect(Start(None))))",
+  "count": 7
+ },
+ "DevTools(Git(Bisect(Good)))": {
+  "phrase": "this commit works",
+  "act": "DevTools(Git(Bisect(Good)))",
+  "count": 7
+ },
+ "DevTools(Git(Bisect(Bad)))": {
+  "phrase": "this commit is broken",
+  "act": "DevTools(Git(Bisect(Bad)))",
+  "count": 8
+ },
+ "DevTools(Git(Bisect(Stop)))": {
+  "phrase": "stop bisect",
+  "act": "DevTools(Git(Bisect(Stop)))",
+  "count": 7
+ },
+ "DevTools(Git(RenameBranch { from: Some(<s>), to: <s> }))": {
+  "phrase": "rename master to main",
+  "act": "DevTools(Git(RenameBranch { from: Some(\"master\"), to: \"main\" }))",
+  "count": 3
+ },
+ "DevTools(Git(RenameBranch { from: None, to: <s> }))": {
+  "phrase": "rename this branch to login-fix",
+  "act": "DevTools(Git(RenameBranch { from: None, to: \"login-fix\" }))",
+  "count": 4
+ },
+ "DevTools(Git(DeleteBranch(<s>)))": {
+  "phrase": "delete the old-login branch",
+  "act": "DevTools(Git(DeleteBranch(\"old-login\")))",
+  "count": 8
+ },
+ "DevTools(Git(Detached))": {
+  "phrase": "git says detached HEAD",
+  "act": "DevTools(Git(Detached))",
+  "count": 7
+ },
+ "DevTools(Git(CleanMerged))": {
+  "phrase": "delete merged branches",
+  "act": "DevTools(Git(CleanMerged))",
+  "count": 7
+ },
+ "DevTools(Git(WorktreeAdd(<s>)))": {
+  "phrase": "open the login branch in a second folder",
+  "act": "DevTools(Git(WorktreeAdd(\"login\")))",
+  "count": 7
+ },
+ "DevTools(Git(WorktreeList))": {
+  "phrase": "list worktrees",
+  "act": "DevTools(Git(WorktreeList))",
+  "count": 7
+ },
+ "DevTools(Git(WorktreeRemove(<s>)))": {
+  "phrase": "remove worktree login",
+  "act": "DevTools(Git(WorktreeRemove(\"login\")))",
+  "count": 8
+ },
+ "DevTools(Git(Merge { branch: <s>, into: Some(<s>) }))": {
+  "phrase": "merge login into main",
+  "act": "DevTools(Git(Merge { branch: \"login\", into: Some(\"main\") }))",
+  "count": 5
+ },
+ "DevTools(Git(Merge { branch: <s>, into: None }))": {
+  "phrase": "merge dark-mode",
+  "act": "DevTools(Git(Merge { branch: \"dark-mode\", into: None }))",
+  "count": 2
+ },
+ "DevTools(Git(UpdateFrom(Some(<s>))))": {
+  "phrase": "bring main's changes into my branch",
+  "act": "DevTools(Git(UpdateFrom(Some(\"main\"))))",
+  "count": 7
+ },
+ "DevTools(Git(Keep { mine: true, file: Some(<s>) }))": {
+  "phrase": "keep my version of app.js",
+  "act": "DevTools(Git(Keep { mine: true, file: Some(\"app.js\") }))",
+  "count": 6
+ },
+ "DevTools(Git(Keep { mine: true, file: None }))": {
+  "phrase": "keep mine",
+  "act": "DevTools(Git(Keep { mine: true, file: None }))",
+  "count": 1
+ },
+ "DevTools(Git(Keep { mine: false, file: Some(<s>) }))": {
+  "phrase": "keep their version of app.js",
+  "act": "DevTools(Git(Keep { mine: false, file: Some(\"app.js\") }))",
+  "count": 7
+ },
+ "DevTools(Git(Continue))": {
+  "phrase": "I fixed the conflicts, continue",
+  "act": "DevTools(Git(Continue))",
+  "count": 8
+ },
+ "DevTools(Git(FixRejected))": {
+  "phrase": "my push was rejected",
+  "act": "DevTools(Git(FixRejected))",
+  "count": 8
+ },
+ "DevTools(Git(ForcePush))": {
+  "phrase": "force push",
+  "act": "DevTools(Git(ForcePush))",
+  "count": 8
+ },
+ "DevTools(Git(RemoteAdd(<s>)))": {
+  "phrase": "link this project to https://github.com/me/app",
+  "act": "DevTools(Git(RemoteAdd(\"https://github.com/me/app\")))",
+  "count": 7
+ },
+ "DevTools(Git(RemoteSet(<s>)))": {
+  "phrase": "change the github url to https://github.com/me/app",
+  "act": "DevTools(Git(RemoteSet(\"https://github.com/me/app\")))",
+  "count": 7
+ },
+ "DevTools(Git(Protocol(Some(true))))": {
+  "phrase": "use ssh for github",
+  "act": "DevTools(Git(Protocol(Some(true))))",
+  "count": 7
+ },
+ "DevTools(Git(Protocol(Some(false))))": {
+  "phrase": "use https for github",
+  "act": "DevTools(Git(Protocol(Some(false))))",
+  "count": 7
+ },
+ "DevTools(Git(RemoteRemove(None)))": {
+  "phrase": "disconnect from github",
+  "act": "DevTools(Git(RemoteRemove(None)))",
+  "count": 6
+ },
+ "DevTools(Git(RemoteRemove(Some(<s>))))": {
+  "phrase": "remove the remote origin",
+  "act": "DevTools(Git(RemoteRemove(Some(\"origin\"))))",
+  "count": 1
+ },
+ "DevTools(Git(SyncFork(None)))": {
+  "phrase": "sync my fork",
+  "act": "DevTools(Git(SyncFork(None)))",
+  "count": 7
+ },
+ "DevTools(Git(DeleteRemoteBranch(<s>)))": {
+  "phrase": "delete the login branch on github",
+  "act": "DevTools(Git(DeleteRemoteBranch(\"login\")))",
+  "count": 7
+ },
+ "DevTools(Git(StashShow(<n>)))": {
+  "phrase": "what's in the stash",
+  "act": "DevTools(Git(StashShow(0)))",
+  "count": 7
+ },
+ "DevTools(Git(StashDrop(<n>)))": {
+  "phrase": "delete the stash",
+  "act": "DevTools(Git(StashDrop(0)))",
+  "count": 7
+ },
+ "DevTools(Git(Tag { name: <s>, message: None }))": {
+  "phrase": "tag this as v1.0",
+  "act": "DevTools(Git(Tag { name: \"v1.0\", message: None }))",
+  "count": 6
+ },
+ "DevTools(Git(Tag { name: <s>, message: Some(<s>) }))": {
+  "phrase": "tag this as v1.0 with message \"First release\"",
+  "act": "DevTools(Git(Tag { name: \"v1.0\", message: Some(\"First release\") }))",
+  "count": 1
+ },
+ "DevTools(Git(Tags))": {
+  "phrase": "show tags",
+  "act": "DevTools(Git(Tags))",
+  "count": 8
+ },
+ "DevTools(Git(PushTags(None)))": {
+  "phrase": "upload my tags",
+  "act": "DevTools(Git(PushTags(None)))",
+  "count": 4
+ },
+ "DevTools(Git(PushTags(Some(<s>))))": {
+  "phrase": "upload tag v1.0",
+  "act": "DevTools(Git(PushTags(Some(\"v1.0\"))))",
+  "count": 3
+ },
+ "DevTools(Git(DeleteTag { name: <s>, remote: false }))": {
+  "phrase": "delete tag v1.0",
+  "act": "DevTools(Git(DeleteTag { name: \"v1.0\", remote: false }))",
+  "count": 4
+ },
+ "DevTools(Git(DeleteTag { name: <s>, remote: true }))": {
+  "phrase": "delete tag v2.0 on github",
+  "act": "DevTools(Git(DeleteTag { name: \"v2.0\", remote: true }))",
+  "count": 3
+ },
+ "DevTools(Git(Zip(Some(<s>))))": {
+  "phrase": "zip up v1.0",
+  "act": "DevTools(Git(Zip(Some(\"v1.0\"))))",
+  "count": 5
+ },
+ "DevTools(Git(Zip(None)))": {
+  "phrase": "git archive",
+  "act": "DevTools(Git(Zip(None)))",
+  "count": 2
+ },
+ "DevTools(Git(Submodules))": {
+  "phrase": "download the submodules",
+  "act": "DevTools(Git(Submodules))",
+  "count": 7
+ },
+ "DevTools(Git(Lfs(Some(<s>))))": {
+  "phrase": "set up big file storage for *.psd",
+  "act": "DevTools(Git(Lfs(Some(\"*.psd\"))))",
+  "count": 6
+ },
+ "DevTools(Git(Lfs(None)))": {
+  "phrase": "set up lfs",
+  "act": "DevTools(Git(Lfs(None)))",
+  "count": 1
+ },
+ "DevTools(Git(Fsck))": {
+  "phrase": "is my repo corrupted",
+  "act": "DevTools(Git(Fsck))",
+  "count": 7
+ },
+ "DevTools(Git(Tidy))": {
+  "phrase": "make git faster",
+  "act": "DevTools(Git(Tidy))",
+  "count": 7
+ },
+ "DevTools(Git(Purge(<s>)))": {
+  "phrase": "remove secrets.txt from history",
+  "act": "DevTools(Git(Purge(\"secrets.txt\")))",
+  "count": 7
+ },
+ "DevTools(Git(Hooks))": {
+  "phrase": "git hooks",
+  "act": "DevTools(Git(Hooks))",
+  "count": 7
+ },
+ "DevTools(Git(Sparse([<s>])))": {
+  "phrase": "only download the docs folder",
+  "act": "DevTools(Git(Sparse([\"docs\"])))",
+  "count": 7
+ },
+ "DevTools(Git(SparseOff))": {
+  "phrase": "show all folders again",
+  "act": "DevTools(Git(SparseOff))",
+  "count": 7
+ },
+ "DevTools(Git(MakePatch))": {
+  "phrase": "make a patch",
+  "act": "DevTools(Git(MakePatch))",
+  "count": 7
+ },
+ "DevTools(Git(ApplyPatch(<s>)))": {
+  "phrase": "apply this patch: fix.patch",
+  "act": "DevTools(Git(ApplyPatch(\"fix.patch\")))",
+  "count": 6
+ },
+ "Media(ClipboardShow)": {
+  "phrase": "what's on my clipboard",
+  "act": "Media(ClipboardShow)",
+  "count": 13
+ },
+ "Media(ClipboardClear)": {
+  "phrase": "clear clipboard",
+  "act": "Media(ClipboardClear)",
+  "count": 11
+ },
+ "Media(Screenshot)": {
+  "phrase": "take a screenshot",
+  "act": "Media(Screenshot)",
+  "count": 27
+ },
+ "Media(ScreenshotWindow)": {
+  "phrase": "screenshot this window",
+  "act": "Media(ScreenshotWindow)",
+  "count": 10
+ },
+ "Media(WordCount(File(Selected)))": {
+  "phrase": "how many words in this document",
+  "act": "Media(WordCount(File(Selected)))",
+  "count": 11
+ },
+ "Media(WordCount(File(Given([<s>]))))": {
+  "phrase": "how many words in report.docx",
+  "act": "Media(WordCount(File(Given([\"report.docx\"]))))",
+  "count": 8
+ },
+ "Media(WordCount(Text(<s>)))": {
+  "phrase": "count words: the quick brown fox",
+  "act": "Media(WordCount(Text(\"the quick brown fox\")))",
+  "count": 3
+ },
+ "Media(WordCount(Clipboard))": {
+  "phrase": "how many words on my clipboard",
+  "act": "Media(WordCount(Clipboard))",
+  "count": 4
+ },
+ "Media(PageCount(Selected))": {
+  "phrase": "how many pages in this PDF",
+  "act": "Media(PageCount(Selected))",
+  "count": 11
+ },
+ "Media(DocToPdf(Selected))": {
+  "phrase": "convert this Word file to PDF",
+  "act": "Media(DocToPdf(Selected))",
+  "count": 12
+ },
+ "Media(DocToText(Selected))": {
+  "phrase": "convert this doc to plain text",
+  "act": "Media(DocToText(Selected))",
+  "count": 10
+ },
+ "Media(Define(<s>))": {
+  "phrase": "define serendipity",
+  "act": "Media(Define(\"serendipity\"))",
+  "count": 16
+ },
+ "Media(ReadAloud(Clipboard))": {
+  "phrase": "read this text to me",
+  "act": "Media(ReadAloud(Clipboard))",
+  "count": 12
+ },
+ "Media(ReadAloud(File(Selected)))": {
+  "phrase": "read this document to me",
+  "act": "Media(ReadAloud(File(Selected)))",
+  "count": 5
+ },
+ "Media(MergePdfs(Selected))": {
+  "phrase": "merge these PDFs",
+  "act": "Media(MergePdfs(Selected))",
+  "count": 18
+ },
+ "Media(PdfText(Selected))": {
+  "phrase": "copy the text out of this PDF",
+  "act": "Media(PdfText(Selected))",
+  "count": 11
+ },
+ "Media(SplitPdf(Selected, Some((<n>, <n>))))": {
+  "phrase": "take pages 3-5 out of this PDF",
+  "act": "Media(SplitPdf(Selected, Some((3, 5))))",
+  "count": 12
+ },
+ "Media(SplitPdf(Given([<s>]), Some((<n>, <n>))))": {
+  "phrase": "take pages 2-4 out of contract.pdf",
+  "act": "Media(SplitPdf(Given([\"contract.pdf\"]), Some((2, 4))))",
+  "count": 4
+ },
+ "Media(SplitPdf(Selected, None))": {
+  "phrase": "split this PDF into pages",
+  "act": "Media(SplitPdf(Selected, None))",
+  "count": 8
+ },
+ "Media(CompressPdf(Selected))": {
+  "phrase": "make this PDF smaller",
+  "act": "Media(CompressPdf(Selected))",
+  "count": 11
+ },
+ "Media(RotatePdf(Selected, <n>))": {
+  "phrase": "rotate this PDF",
+  "act": "Media(RotatePdf(Selected, 90))",
+  "count": 10
+ },
+ "Media(Ocr(Selected))": {
+  "phrase": "get the text from this screenshot",
+  "act": "Media(Ocr(Selected))",
+  "count": 12
+ },
+ "Media(Translate(None, Some(<s>)))": {
+  "phrase": "translate this to Spanish",
+  "act": "Media(Translate(None, Some(\"Spanish\")))",
+  "count": 22
+ },
+ "Work(Workday)": {
+  "phrase": "translate: good morning",
+  "act": "Work(Workday)",
+  "count": 6
+ },
+ "Media(SpeechToFile(Clipboard))": {
+  "phrase": "turn this text into an audio file",
+  "act": "Media(SpeechToFile(Clipboard))",
+  "count": 11
+ },
+ "Media(ChangeCase(Upper, None))": {
+  "phrase": "make this uppercase",
+  "act": "Media(ChangeCase(Upper, None))",
+  "count": 11
+ },
+ "Media(ChangeCase(Lower, None))": {
+  "phrase": "make this lowercase",
+  "act": "Media(ChangeCase(Lower, None))",
+  "count": 10
+ },
+ "Media(ChangeCase(Title, None))": {
+  "phrase": "make this title case",
+  "act": "Media(ChangeCase(Title, None))",
+  "count": 10
+ },
+ "Media(ChangeCase(Sentence, None))": {
+  "phrase": "make this sentence case",
+  "act": "Media(ChangeCase(Sentence, None))",
+  "count": 6
+ },
+ "Media(RotateImage(Selected, <n>))": {
+  "phrase": "rotate this photo",
+  "act": "Media(RotateImage(Selected, 90))",
+  "count": 12
+ },
+ "Media(ImageInfo(Selected))": {
+  "phrase": "what size is this photo",
+  "act": "Media(ImageInfo(Selected))",
+  "count": 11
+ },
+ "Media(CompressVideo(Selected))": {
+  "phrase": "make this video smaller",
+  "act": "Media(CompressVideo(Selected))",
+  "count": 11
+ },
+ "Media(ConvertVideo(Selected, <s>))": {
+  "phrase": "convert this video to MP4",
+  "act": "Media(ConvertVideo(Selected, \"mp4\"))",
+  "count": 17
+ },
+ "Media(MediaLength(Selected))": {
+  "phrase": "how long is this video",
+  "act": "Media(MediaLength(Selected))",
+  "count": 11
+ },
+ "Media(RecordScreen(<n>))": {
+  "phrase": "record my screen",
+  "act": "Media(RecordScreen(300))",
+  "count": 22
+ },
+ "Media(StripLocation(Selected))": {
+  "phrase": "strip location from these photos",
+  "act": "Media(StripLocation(Selected))",
+  "count": 12
+ },
+ "Media(ExtractAudio(Selected))": {
+  "phrase": "get the audio from this video",
+  "act": "Media(ExtractAudio(Selected))",
+  "count": 11
+ },
+ "Media(ConvertAudio(Selected, <s>))": {
+  "phrase": "convert this audio file to M4A",
+  "act": "Media(ConvertAudio(Selected, \"m4a\"))",
+  "count": 17
+ },
+ "Media(PlayAudio(Selected))": {
+  "phrase": "play this audio",
+  "act": "Media(PlayAudio(Selected))",
+  "count": 10
+ },
+ "Media(RecordAudio(<n>))": {
+  "phrase": "record a voice memo",
+  "act": "Media(RecordAudio(300))",
+  "count": 12
+ },
+ "Media(Thumbnail(Selected))": {
+  "phrase": "thumbnail of this video",
+  "act": "Media(Thumbnail(Selected))",
+  "count": 10
+ },
+ "Media(ImportIphone)": {
+  "phrase": "get photos off my iPhone",
+  "act": "Media(ImportIphone)",
+  "count": 12
+ },
+ "Media(StopMedia)": {
+  "phrase": "stop recording",
+  "act": "Media(StopMedia)",
+  "count": 12
+ },
+ "Media(Calculate(<s>))": {
+  "phrase": "what's 15% of 240",
+  "act": "Media(Calculate(\"15% of 240\"))",
+  "count": 44
+ },
+ "Media(ConvertUnits(<n>, <s>, <s>))": {
+  "phrase": "5 miles in km",
+  "act": "Media(ConvertUnits(5.0, \"mi\", \"km\"))",
+  "count": 37
+ },
+ "Media(TimeIn(<s>, <s>))": {
+  "phrase": "what time is it in Tokyo",
+  "act": "Media(TimeIn(\"Tokyo\", \"Asia/Tokyo\"))",
+  "count": 29
+ },
+ "Media(DateMath(Offset(<n>, Days)))": {
+  "phrase": "what date is 90 days from now",
+  "act": "Media(DateMath(Offset(90, Days)))",
+  "count": 12
+ },
+ "Media(DateMath(Offset(<n>, Weeks)))": {
+  "phrase": "what date is 3 weeks from now",
+  "act": "Media(DateMath(Offset(3, Weeks)))",
+  "count": 4
+ },
+ "Media(DateMath(Until(Day { year: None, month: <n>, day: <n> }, <s>)))": {
+  "phrase": "days until christmas",
+  "act": "Media(DateMath(Until(Day { year: None, month: 12, day: 25 }, \"Christmas\")))",
+  "count": 9
+ },
+ "Media(DateMath(Since(Day { year: Some(<n>), month: <n>, day: <n> }, <s>)))": {
+  "phrase": "days since 2020-01-01",
+  "act": "Media(DateMath(Since(Day { year: Some(2020), month: 1, day: 1 }, \"Wednesday, 1 January 2020\")))",
+  "count": 4
+ },
+ "Media(DateMath(Weekday(Day { year: None, month: <n>, day: <n> }, <s>)))": {
+  "phrase": "what day is christmas",
+  "act": "Media(DateMath(Weekday(Day { year: None, month: 12, day: 25 }, \"Christmas\")))",
+  "count": 6
+ },
+ "Media(MonthCalendar(None, None))": {
+  "phrase": "calendar for this month",
+  "act": "Media(MonthCalendar(None, None))",
+  "count": 8
+ },
+ "Media(MonthCalendar(Some(<n>), Some(<n>)))": {
+  "phrase": "calendar for March 2027",
+  "act": "Media(MonthCalendar(Some(3), Some(2027)))",
+  "count": 9
+ },
+ "Media(Password(<n>, true))": {
+  "phrase": "make me a strong password",
+  "act": "Media(Password(20, true))",
+  "count": 16
+ },
+ "Media(Password(<n>, false))": {
+  "phrase": "make me a 12 character password without symbols",
+  "act": "Media(Password(12, false))",
+  "count": 4
+ },
+ "Media(QrCode(<s>))": {
+  "phrase": "make a qrcode for example.com",
+  "act": "Media(QrCode(\"example.com\"))",
+  "count": 15
+ },
+ "Media(Currency(<n>, <s>, <s>))": {
+  "phrase": "100 dollars in rupees",
+  "act": "Media(Currency(100.0, \"USD\", \"INR\"))",
+  "count": 18
+ },
+ "Network(WifiRestart)": {
+  "phrase": "reset my wifi",
+  "act": "Network(WifiRestart)",
+  "count": 9
+ },
+ "Network(WifiNetwork)": {
+  "phrase": "what wifi am I on",
+  "act": "Network(WifiNetwork)",
+  "count": 9
+ },
+ "Network(WifiJoin { name: <s>, password: Some(<s>), hidden: false })": {
+  "phrase": "connect to HomeWiFi password secret123",
+  "act": "Network(WifiJoin { name: \"HomeWiFi\", password: Some(\"secret123\"), hidden: false })",
+  "count": 12
+ },
+ "Network(WifiJoin { name: <s>, password: Some(<s>), hidden: true })": {
+  "phrase": "connect to hidden network LabNet password hunter42",
+  "act": "Network(WifiJoin { name: \"LabNet\", password: Some(\"hunter42\"), hidden: true })",
+  "count": 4
+ },
+ "Network(WifiPassword(None))": {
+  "phrase": "what's my wifi password",
+  "act": "Network(WifiPassword(None))",
+  "count": 10
+ },
+ "Network(WifiSignal)": {
+  "phrase": "is my wifi signal weak",
+  "act": "Network(WifiSignal)",
+  "count": 17
+ },
+ "Network(WifiSaved)": {
+  "phrase": "which wifi networks are saved",
+  "act": "Network(WifiSaved)",
+  "count": 8
+ },
+ "Network(WifiScan)": {
+  "phrase": "what wifi networks are around",
+  "act": "Network(WifiScan)",
+  "count": 10
+ },
+ "Network(WifiForget(<s>))": {
+  "phrase": "forget the hotel wifi",
+  "act": "Network(WifiForget(\"hotel\"))",
+  "count": 12
+ },
+ "Network(WifiPrefer(<s>))": {
+  "phrase": "prefer the office wifi",
+  "act": "Network(WifiPrefer(\"office\"))",
+  "count": 6
+ },
+ "Network(WifiBand)": {
+  "phrase": "am I on 5 GHz",
+  "act": "Network(WifiBand)",
+  "count": 8
+ },
+ "Network(WifiLinkSpeed)": {
+  "phrase": "how fast is my wifi connection",
+  "act": "Network(WifiLinkSpeed)",
+  "count": 7
+ },
+ "Network(WifiSecurity)": {
+  "phrase": "is this wifi safe",
+  "act": "Network(WifiSecurity)",
+  "count": 8
+ },
+ "Network(WifiReport)": {
+  "phrase": "full wifi diagnosis",
+  "act": "Network(WifiReport)",
+  "count": 8
+ },
+ "Network(WifiDiagnostics)": {
+  "phrase": "run wifi diagnostics",
+  "act": "Network(WifiDiagnostics)",
+  "count": 5
+ },
+ "Network(WifiAutoJoin)": {
+  "phrase": "automatically join my wifi",
+  "act": "Network(WifiAutoJoin)",
+  "count": 6
+ },
+ "Network(WifiPrivateAddress)": {
+  "phrase": "turn on private mac for wifi",
+  "act": "Network(WifiPrivateAddress)",
+  "count": 6
+ },
+ "Network(WifiLowData)": {
+  "phrase": "use low data mode on wifi",
+  "act": "Network(WifiLowData)",
+  "count": 6
+ },
+ "Network(WifiQr(None))": {
+  "phrase": "share my wifi with a QR code",
+  "act": "Network(WifiQr(None))",
+  "count": 8
+ },
+ "Network(Diagnose)": {
+  "phrase": "my internet isn't working",
+  "act": "Network(Diagnose)",
+  "count": 16
+ },
+ "Network(RenewIp)": {
+  "phrase": "get a new ip",
+  "act": "Network(RenewIp)",
+  "count": 8
+ },
+ "Network(SpeedTest)": {
+  "phrase": "how fast is my internet",
+  "act": "Network(SpeedTest)",
+  "count": 11
+ },
+ "Network(CaptivePage)": {
+  "phrase": "the hotel wifi login page isn't showing",
+  "act": "Network(CaptivePage)",
+  "count": 9
+ },
+ "Network(SiteUp(<s>))": {
+  "phrase": "is amazon down or is it me",
+  "act": "Network(SiteUp(\"amazon.com\"))",
+  "count": 20
+ },
+ "Network(Ping(<s>))": {
+  "phrase": "ping google.com",
+  "act": "Network(Ping(\"google.com\"))",
+  "count": 20
+ },
+ "Network(TraceRoute(<s>))": {
+  "phrase": "where is my connection slowing down",
+  "act": "Network(TraceRoute(\"apple.com\"))",
+  "count": 12
+ },
+ "Network(PacketLoss)": {
+  "phrase": "my video calls keep dropping",
+  "act": "Network(PacketLoss)",
+  "count": 10
+ },
+ "Network(RouterIp)": {
+  "phrase": "what's my router's ip",
+  "act": "Network(RouterIp)",
+  "count": 8
+ },
+ "Network(RouterPage)": {
+  "phrase": "open my router settings",
+  "act": "Network(RouterPage)",
+  "count": 8
+ },
+ "Network(CableStatus)": {
+  "phrase": "is my ethernet connected",
+  "act": "Network(CableStatus)",
+  "count": 8
+ },
+ "Network(MacAddress)": {
+  "phrase": "what's my mac address",
+  "act": "Network(MacAddress)",
+  "count": 8
+ },
+ "Network(Adapters)": {
+  "phrase": "what network connections does my Mac have",
+  "act": "Network(Adapters)",
+  "count": 7
+ },
+ "Network(EthernetSpeed)": {
+  "phrase": "is my ethernet gigabit",
+  "act": "Network(EthernetSpeed)",
+  "count": 8
+ },
+ "Network(AdapterCheck)": {
+  "phrase": "my usb ethernet dongle isn't detected",
+  "act": "Network(AdapterCheck)",
+  "count": 7
+ },
+ "Network(ServiceFirst(<s>))": {
+  "phrase": "use ethernet instead of wifi",
+  "act": "Network(ServiceFirst(\"ethernet\"))",
+  "count": 11
+ },
+ "Network(ServiceEnable { service: <s>, on: false })": {
+  "phrase": "turn off ethernet",
+  "act": "Network(ServiceEnable { service: \"ethernet\", on: false })",
+  "count": 5
+ },
+ "Network(ServiceEnable { service: <s>, on: true })": {
+  "phrase": "turn on ethernet",
+  "act": "Network(ServiceEnable { service: \"ethernet\", on: true })",
+  "count": 4
+ },
+ "Network(StaticIp { ip: <s>, service: None })": {
+  "phrase": "set a fixed ip 192.168.1.50",
+  "act": "Network(StaticIp { ip: \"192.168.1.50\", service: None })",
+  "count": 11
+ },
+ "Network(AutoIp(None))": {
+  "phrase": "go back to automatic ip",
+  "act": "Network(AutoIp(None))",
+  "count": 8
+ },
+ "Network(Ipv6 { on: false, service: None })": {
+  "phrase": "turn off ipv6",
+  "act": "Network(Ipv6 { on: false, service: None })",
+  "count": 6
+ },
+ "Network(Ipv6 { on: true, service: None })": {
+  "phrase": "turn on ipv6",
+  "act": "Network(Ipv6 { on: true, service: None })",
+  "count": 4
+ },
+ "Network(ProxyStatus)": {
+  "phrase": "is a proxy on",
+  "act": "Network(ProxyStatus)",
+  "count": 7
+ },
+ "Network(ProxyDetails)": {
+  "phrase": "show my proxy settings",
+  "act": "Network(ProxyDetails)",
+  "count": 7
+ },
+ "Network(ProxySet { host: Some(<s>), port: Some(<n>), user: None, password: None })": {
+  "phrase": "use proxy proxy.company.com 8080",
+  "act": "Network(ProxySet { host: Some(\"proxy.company.com\"), port: Some(8080), user: None, password: None })",
+  "count": 10
+ },
+ "Network(ProxySocks { host: <s>, port: <n> })": {
+  "phrase": "use socks proxy localhost 1080",
+  "act": "Network(ProxySocks { host: \"localhost\", port: 1080 })",
+  "count": 4
+ },
+ "Network(ProxyPac(None))": {
+  "phrase": "use proxy auto-config script",
+  "act": "Network(ProxyPac(None))",
+  "count": 6
+ },
+ "Network(ProxyAutoDiscover(true))": {
+  "phrase": "detect proxy automatically",
+  "act": "Network(ProxyAutoDiscover(true))",
+  "count": 6
+ },
+ "Network(ProxyBypass([<s>, <s>, <s>, <s>, <s>, <s>, <s>]))": {
+  "phrase": "skip the proxy for local addresses",
+  "act": "Network(ProxyBypass([\"*.local\", \"169.254/16\", \"localhost\", \"127.0.0.1\", \"10.0.0.0/8\", \"172.16.0.0/12\", \"192.168.0.0/16\"]))",
+  "count": 6
+ },
+ "Network(ProxyOff)": {
+  "phrase": "turn off the proxy",
+  "act": "Network(ProxyOff)",
+  "count": 9
+ },
+ "Network(ProxyWho)": {
+  "phrase": "who set my proxy",
+  "act": "Network(ProxyWho)",
+  "count": 7
+ },
+ "Network(ProxyDev)": {
+  "phrase": "set the proxy for git and npm",
+  "act": "Network(ProxyDev)",
+  "count": 8
+ },
+ "Network(ProxyTest)": {
+  "phrase": "is my proxy working",
+  "act": "Network(ProxyTest)",
+  "count": 6
+ },
+ "Network(ProxyPerLocation)": {
+  "phrase": "use a different proxy at work",
+  "act": "Network(ProxyPerLocation)",
+  "count": 5
+ },
+ "Network(FlushDns)": {
+  "phrase": "flush dns",
+  "act": "Network(FlushDns)",
+  "count": 8
+ },
+ "Network(DnsShow)": {
+  "phrase": "what dns am I using",
+  "act": "Network(DnsShow)",
+  "count": 9
+ },
+ "Network(DnsSet([<s>, <s>]))": {
+  "phrase": "use cloudflare dns",
+  "act": "Network(DnsSet([\"1.1.1.1\", \"1.0.0.1\"]))",
+  "count": 13
+ },
+ "Network(DnsReset)": {
+  "phrase": "reset dns to default",
+  "act": "Network(DnsReset)",
+  "count": 8
+ },
+ "Network(Lookup(<s>))": {
+  "phrase": "what ip is google.com",
+  "act": "Network(Lookup(\"google.com\"))",
+  "count": 12
+ },
+ "Network(DnsProblem)": {
+  "phrase": "is dns the problem",
+  "act": "Network(DnsProblem)",
+  "count": 8
+ },
+ "Network(HostsShow)": {
+  "phrase": "show my hosts file",
+  "act": "Network(HostsShow)",
+  "count": 6
+ },
+ "Network(Block(<s>))": {
+  "phrase": "block facebook.com",
+  "act": "Network(Block(\"facebook.com\"))",
+  "count": 11
+ },
+ "Network(Unblock(<s>))": {
+  "phrase": "unblock facebook.com",
+  "act": "Network(Unblock(\"facebook.com\"))",
+  "count": 10
+ },
+ "Network(SearchDomains([]))": {
+  "phrase": "show my search domains",
+  "act": "Network(SearchDomains([]))",
+  "count": 4
+ },
+ "Network(EncryptedDns)": {
+  "phrase": "use encrypted dns",
+  "act": "Network(EncryptedDns)",
+  "count": 7
+ },
+ "Network(VpnList)": {
+  "phrase": "what VPNs do I have",
+  "act": "Network(VpnList)",
+  "count": 6
+ },
+ "Network(VpnConnect(Some(<s>)))": {
+  "phrase": "connect work vpn",
+  "act": "Network(VpnConnect(Some(\"work\")))",
+  "count": 12
+ },
+ "Network(VpnDisconnect(None))": {
+  "phrase": "turn off vpn",
+  "act": "Network(VpnDisconnect(None))",
+  "count": 8
+ },
+ "Network(VpnStatus)": {
+  "phrase": "am I on vpn",
+  "act": "Network(VpnStatus)",
+  "count": 7
+ },
+ "Network(VpnTrouble)": {
+  "phrase": "websites don't work since I connected to the vpn",
+  "act": "Network(VpnTrouble)",
+  "count": 7
+ },
+ "Network(VpnApp(<s>))": {
+  "phrase": "open nordvpn",
+  "act": "Network(VpnApp(\"nordvpn\"))",
+  "count": 17
+ },
+ "Network(VpnAdd)": {
+  "phrase": "set up a vpn",
+  "act": "Network(VpnAdd)",
+  "count": 6
+ },
+ "Network(LocList)": {
+  "phrase": "what network setups do I have",
+  "act": "Network(LocList)",
+  "count": 6
+ },
+ "Network(LocCurrent)": {
+  "phrase": "which network setup am I using",
+  "act": "Network(LocCurrent)",
+  "count": 5
+ },
+ "Network(LocSwitch(<s>))": {
+  "phrase": "switch to Office network settings",
+  "act": "Network(LocSwitch(\"Office\"))",
+  "count": 11
+ },
+ "Network(LocCreate(<s>))": {
+  "phrase": "create a Home setup",
+  "act": "Network(LocCreate(\"Home\"))",
+  "count": 9
+ },
+ "Network(LocAuto)": {
+  "phrase": "automatically switch network setups",
+  "act": "Network(LocAuto)",
+  "count": 5
+ },
+ "Network(NetApps)": {
+  "phrase": "what's using my internet",
+  "act": "Network(NetApps)",
+  "count": 8
+ },
+ "Network(DataPerApp)": {
+  "phrase": "which app used the most data",
+  "act": "Network(DataPerApp)",
+  "count": 6
+ },
+ "Network(FirewallStatus)": {
+  "phrase": "is my firewall on",
+  "act": "Network(FirewallStatus)",
+  "count": 6
+ },
+ "Network(FirewallSet(true))": {
+  "phrase": "turn on firewall",
+  "act": "Network(FirewallSet(true))",
+  "count": 6
+ },
+ "Network(FirewallSet(false))": {
+  "phrase": "turn off firewall",
+  "act": "Network(FirewallSet(false))",
+  "count": 5
+ },
+ "Network(Stealth(true))": {
+  "phrase": "hide my Mac on public wifi",
+  "act": "Network(Stealth(true))",
+  "count": 6
+ },
+ "Network(AllowedApps)": {
+  "phrase": "which apps are allowed through the firewall",
+  "act": "Network(AllowedApps)",
+  "count": 5
+ },
+ "Network(BlockIncoming(<s>))": {
+  "phrase": "block incoming connections for Zoom",
+  "act": "Network(BlockIncoming(\"Zoom\"))",
+  "count": 4
+ },
+ "Network(Connections)": {
+  "phrase": "who is my Mac talking to",
+  "act": "Network(Connections)",
+  "count": 7
+ },
+ "Network(Listening)": {
+  "phrase": "is anything open to the network",
+  "act": "Network(Listening)",
+  "count": 7
+ },
+ "Network(LanDevices)": {
+  "phrase": "what devices are on my network",
+  "act": "Network(LanDevices)",
+  "count": 8
+ },
+ "Network(SharingStatus)": {
+  "phrase": "what am I sharing",
+  "act": "Network(SharingStatus)",
+  "count": 9
+ },
+ "Network(RemoteLogin(false))": {
+  "phrase": "turn off remote login",
+  "act": "Network(RemoteLogin(false))",
+  "count": 7
+ },
+ "Network(RemoteLogin(true))": {
+  "phrase": "turn on remote login",
+  "act": "Network(RemoteLogin(true))",
+  "count": 5
+ },
+ "Network(Profiles)": {
+  "phrase": "is my mac managed",
+  "act": "Network(Profiles)",
+  "count": 8
+ },
+ "Network(PublicWifiSafe)": {
+  "phrase": "I'm on public wifi, make me safe",
+  "act": "Network(PublicWifiSafe)",
+  "count": 7
+ },
+ "Network(PrivateRelay)": {
+  "phrase": "is private relay on",
+  "act": "Network(PrivateRelay)",
+  "count": 4
+ },
+ "Network(ConnectShare(None))": {
+  "phrase": "connect to my NAS",
+  "act": "Network(ConnectShare(None))",
+  "count": 8
+ },
+ "Network(ConnectShare(Some(<s>)))": {
+  "phrase": "connect to smb://nas.local",
+  "act": "Network(ConnectShare(Some(\"smb://nas.local\")))",
+  "count": 3
+ },
+ "Network(NetDrives)": {
+  "phrase": "what network drives are connected",
+  "act": "Network(NetDrives)",
+  "count": 6
+ },
+ "Network(DisconnectDrive(None))": {
+  "phrase": "disconnect the NAS",
+  "act": "Network(DisconnectDrive(None))",
+  "count": 6
+ },
+ "Network(FindServices)": {
+  "phrase": "find printers and TVs on my network",
+  "act": "Network(FindServices)",
+  "count": 8
+ },
+ "Network(ComputerName)": {
+  "phrase": "what is my Mac's name",
+  "act": "Network(ComputerName)",
+  "count": 5
+ },
+ "Network(RenameMac(Some(<s>)))": {
+  "phrase": "rename my Mac to Studio",
+  "act": "Network(RenameMac(Some(\"Studio\")))",
+  "count": 9
+ },
+ "Network(ReconnectAtLogin)": {
+  "phrase": "connect to my NAS every time",
+  "act": "Network(ReconnectAtLogin)",
+  "count": 5
+ },
+ "Network(ShareFolder(Here))": {
+  "phrase": "share this folder with other computers",
+  "act": "Network(ShareFolder(Here))",
+  "count": 6
+ },
+ "Network(InternetSharing)": {
+  "phrase": "share my internet",
+  "act": "Network(InternetSharing)",
+  "count": 7
+ },
+ "Network(Hotspot)": {
+  "phrase": "use my phone's internet",
+  "act": "Network(Hotspot)",
+  "count": 8
+ },
+ "Network(BluetoothStatus)": {
+  "phrase": "is bluetooth on",
+  "act": "Network(BluetoothStatus)",
+  "count": 5
+ },
+ "Network(BluetoothSet(true))": {
+  "phrase": "turn bluetooth on",
+  "act": "Network(BluetoothSet(true))",
+  "count": 6
+ },
+ "Network(BluetoothSet(false))": {
+  "phrase": "turn bluetooth off",
+  "act": "Network(BluetoothSet(false))",
+  "count": 6
+ },
+ "Network(BluetoothDevices)": {
+  "phrase": "what's connected by bluetooth",
+  "act": "Network(BluetoothDevices)",
+  "count": 7
+ },
+ "Network(BluetoothBattery(Some(<s>)))": {
+  "phrase": "how much battery do my AirPods have",
+  "act": "Network(BluetoothBattery(Some(\"airpods\")))",
+  "count": 8
+ },
+ "Network(BluetoothRepair)": {
+  "phrase": "my bluetooth won't connect",
+  "act": "Network(BluetoothRepair)",
+  "count": 8
+ },
+ "Network(AirDrop(None))": {
+  "phrase": "AirDrop this to my iPhone",
+  "act": "Network(AirDrop(None))",
+  "count": 6
+ },
+ "Network(AirDropVisibility)": {
+  "phrase": "who can see me on AirDrop",
+  "act": "Network(AirDropVisibility)",
+  "count": 7
+ },
+ "Network(ScreenSharing)": {
+  "phrase": "turn on screen sharing",
+  "act": "Network(ScreenSharing)",
+  "count": 6
+ },
+ "Network(FindMy)": {
+  "phrase": "where's my phone",
+  "act": "Network(FindMy)",
+  "count": 9
+ },
+ "Network(UniversalClipboard)": {
+  "phrase": "copy from iPhone doesn't paste on Mac",
+  "act": "Network(UniversalClipboard)",
+  "count": 6
+ },
+ "Network(Sidecar)": {
+  "phrase": "use my iPad as a second screen",
+  "act": "Network(Sidecar)",
+  "count": 6
+ },
+ "Settings(DarkMode(On))": {
+  "phrase": "turn on dark mode",
+  "act": "Settings(DarkMode(On))",
+  "count": 11
+ },
+ "Settings(DarkMode(Off))": {
+  "phrase": "turn off dark mode",
+  "act": "Settings(DarkMode(Off))",
+  "count": 10
+ },
+ "Settings(DarkMode(Check))": {
+  "phrase": "is dark mode on",
+  "act": "Settings(DarkMode(Check))",
+  "count": 4
+ },
+ "Settings(NightShift(On))": {
+  "phrase": "turn on night shift",
+  "act": "Settings(NightShift(On))",
+  "count": 10
+ },
+ "Settings(NightShift(Off))": {
+  "phrase": "turn off night shift",
+  "act": "Settings(NightShift(Off))",
+  "count": 7
+ },
+ "Settings(NightShift(Check))": {
+  "phrase": "is night shift on",
+  "act": "Settings(NightShift(Check))",
+  "count": 4
+ },
+ "Settings(AccentColor(Some(<s>)))": {
+  "phrase": "make highlights green",
+  "act": "Settings(AccentColor(Some(\"green\")))",
+  "count": 26
+ },
+ "Settings(AccentColor(None))": {
+  "phrase": "what is my accent color",
+  "act": "Settings(AccentColor(None))",
+  "count": 4
+ },
+ "Settings(ScrollBars(On))": {
+  "phrase": "always show scroll bars",
+  "act": "Settings(ScrollBars(On))",
+  "count": 7
+ },
+ "Settings(ScrollBars(Off))": {
+  "phrase": "show scroll bars only when scrolling",
+  "act": "Settings(ScrollBars(Off))",
+  "count": 5
+ },
+ "Settings(ScrollBars(Check))": {
+  "phrase": "are scroll bars always shown",
+  "act": "Settings(ScrollBars(Check))",
+  "count": 4
+ },
+ "Settings(Wallpaper(Some(<s>)))": {
+  "phrase": "change wallpaper to ~/Pictures/beach.jpg",
+  "act": "Settings(Wallpaper(Some(\"/Users/tapabratapal/Pictures/beach.jpg\")))",
+  "count": 8
+ },
+ "Settings(Wallpaper(None))": {
+  "phrase": "change wallpaper to this photo",
+  "act": "Settings(Wallpaper(None))",
+  "count": 7
+ },
+ "Settings(Guide(Contrast))": {
+  "phrase": "make text easier to read",
+  "act": "Settings(Guide(Contrast))",
+  "count": 9
+ },
+ "Settings(Guide(PointerSize))": {
+  "phrase": "bigger mouse pointer",
+  "act": "Settings(Guide(PointerSize))",
+  "count": 8
+ },
+ "Settings(Guide(Zoom))": {
+  "phrase": "turn on screen zoom",
+  "act": "Settings(Guide(Zoom))",
+  "count": 8
+ },
+ "Settings(Guide(VoiceOver))": {
+  "phrase": "turn on voiceover",
+  "act": "Settings(Guide(VoiceOver))",
+  "count": 6
+ },
+ "Settings(ScreenScale(More))": {
+  "phrase": "make the text and icons bigger",
+  "act": "Settings(ScreenScale(More))",
+  "count": 10
+ },
+ "Settings(ScreenScale(Less))": {
+  "phrase": "make the text and icons smaller",
+  "act": "Settings(ScreenScale(Less))",
+  "count": 9
+ },
+ "Settings(NaturalScroll(Toggle))": {
+  "phrase": "reverse my scrolling",
+  "act": "Settings(NaturalScroll(Toggle))",
+  "count": 9
+ },
+ "Settings(NaturalScroll(On))": {
+  "phrase": "turn on natural scrolling",
+  "act": "Settings(NaturalScroll(On))",
+  "count": 5
+ },
+ "Settings(NaturalScroll(Off))": {
+  "phrase": "turn off natural scrolling",
+  "act": "Settings(NaturalScroll(Off))",
+  "count": 5
+ },
+ "Settings(NaturalScroll(Check))": {
+  "phrase": "is natural scrolling on",
+  "act": "Settings(NaturalScroll(Check))",
+  "count": 3
+ },
+ "Settings(TapToClick(On))": {
+  "phrase": "turn on tap to click",
+  "act": "Settings(TapToClick(On))",
+  "count": 7
+ },
+ "Settings(TapToClick(Off))": {
+  "phrase": "turn off tap to click",
+  "act": "Settings(TapToClick(Off))",
+  "count": 6
+ },
+ "Settings(TapToClick(Check))": {
+  "phrase": "is tap to click on",
+  "act": "Settings(TapToClick(Check))",
+  "count": 3
+ },
+ "Settings(PointerSpeed(More))": {
+  "phrase": "make the pointer faster",
+  "act": "Settings(PointerSpeed(More))",
+  "count": 11
+ },
+ "Settings(PointerSpeed(Less))": {
+  "phrase": "make the pointer slower",
+  "act": "Settings(PointerSpeed(Less))",
+  "count": 10
+ },
+ "Settings(KeyRepeat(More))": {
+  "phrase": "make keys repeat faster",
+  "act": "Settings(KeyRepeat(More))",
+  "count": 8
+ },
+ "Settings(KeyRepeat(Less))": {
+  "phrase": "make keys repeat slower",
+  "act": "Settings(KeyRepeat(Less))",
+  "count": 7
+ },
+ "Settings(CapsLock(Nothing))": {
+  "phrase": "make caps lock do nothing",
+  "act": "Settings(CapsLock(Nothing))",
+  "count": 7
+ },
+ "Settings(CapsLock(Escape))": {
+  "phrase": "make caps lock work as escape",
+  "act": "Settings(CapsLock(Escape))",
+  "count": 5
+ },
+ "Settings(CapsLock(Control))": {
+  "phrase": "make caps lock work as control",
+  "act": "Settings(CapsLock(Control))",
+  "count": 5
+ },
+ "Settings(CapsLock(Normal))": {
+  "phrase": "make caps lock normal again",
+  "act": "Settings(CapsLock(Normal))",
+  "count": 6
+ },
+ "Settings(FnKeys(On))": {
+  "phrase": "make F1 F2 work as normal keys",
+  "act": "Settings(FnKeys(On))",
+  "count": 7
+ },
+ "Settings(FnKeys(Off))": {
+  "phrase": "make F1 F2 control brightness and sound",
+  "act": "Settings(FnKeys(Off))",
+  "count": 6
+ },
+ "Settings(FnKeys(Check))": {
+  "phrase": "how do my function keys work",
+  "act": "Settings(FnKeys(Check))",
+  "count": 4
+ },
+ "Settings(Keyboard(Some(<s>)))": {
+  "phrase": "switch to Hindi keyboard",
+  "act": "Settings(Keyboard(Some(\"hindi\")))",
+  "count": 21
+ },
+ "Settings(Keyboard(None))": {
+  "phrase": "what keyboard am I using",
+  "act": "Settings(Keyboard(None))",
+  "count": 5
+ },
+ "Settings(Emoji)": {
+  "phrase": "insert emoji",
+  "act": "Settings(Emoji)",
+  "count": 8
+ },
+ "Settings(TypeChar(Some(<s>)))": {
+  "phrase": "type é",
+  "act": "Settings(TypeChar(Some(\"é\")))",
+  "count": 9
+ },
+ "Settings(TypeChar(None))": {
+  "phrase": "how do I type special characters",
+  "act": "Settings(TypeChar(None))",
+  "count": 6
+ },
+ "Settings(AutoCorrect(On))": {
+  "phrase": "turn on auto-correct",
+  "act": "Settings(AutoCorrect(On))",
+  "count": 6
+ },
+ "Settings(AutoCorrect(Off))": {
+  "phrase": "turn off auto-correct",
+  "act": "Settings(AutoCorrect(Off))",
+  "count": 7
+ },
+ "Settings(AutoCorrect(Check))": {
+  "phrase": "is auto-correct on",
+  "act": "Settings(AutoCorrect(Check))",
+  "count": 3
+ },
+ "Settings(SmartQuotes(On))": {
+  "phrase": "turn on smart quotes",
+  "act": "Settings(SmartQuotes(On))",
+  "count": 5
+ },
+ "Settings(SmartQuotes(Off))": {
+  "phrase": "turn off curly quotes",
+  "act": "Settings(SmartQuotes(Off))",
+  "count": 7
+ },
+ "Settings(SmartQuotes(Check))": {
+  "phrase": "are smart quotes on",
+  "act": "Settings(SmartQuotes(Check))",
+  "count": 3
+ },
+ "Settings(Guide(TextReplacements))": {
+  "phrase": "add a text replacement",
+  "act": "Settings(Guide(TextReplacements))",
+  "count": 7
+ },
+ "Settings(Dock(AutoHide(true)))": {
+  "phrase": "hide the dock",
+  "act": "Settings(Dock(AutoHide(true)))",
+  "count": 8
+ },
+ "Settings(Dock(AutoHide(false)))": {
+  "phrase": "always show the dock",
+  "act": "Settings(Dock(AutoHide(false)))",
+  "count": 7
+ },
+ "Settings(Dock(Size(Less)))": {
+  "phrase": "make the dock smaller",
+  "act": "Settings(Dock(Size(Less)))",
+  "count": 15
+ },
+ "Settings(Dock(Size(More)))": {
+  "phrase": "make the dock bigger",
+  "act": "Settings(Dock(Size(More)))",
+  "count": 8
+ },
+ "Settings(Dock(Magnify(true)))": {
+  "phrase": "turn on dock magnification",
+  "act": "Settings(Dock(Magnify(true)))",
+  "count": 5
+ },
+ "Settings(Dock(Magnify(false)))": {
+  "phrase": "turn off dock magnification",
+  "act": "Settings(Dock(Magnify(false)))",
+  "count": 5
+ },
+ "Settings(Dock(Position(<s>)))": {
+  "phrase": "move the dock to the left",
+  "act": "Settings(Dock(Position(\"left\")))",
+  "count": 14
+ },
+ "Settings(Dock(Check))": {
+  "phrase": "is the dock hidden",
+  "act": "Settings(Dock(Check))",
+  "count": 5
+ },
+ "Settings(StageManager(On))": {
+  "phrase": "turn on stage manager",
+  "act": "Settings(StageManager(On))",
+  "count": 4
+ },
+ "Settings(StageManager(Off))": {
+  "phrase": "turn off stage manager",
+  "act": "Settings(StageManager(Off))",
+  "count": 6
+ },
+ "Settings(StageManager(Check))": {
+  "phrase": "is stage manager on",
+  "act": "Settings(StageManager(Check))",
+  "count": 3
+ },
+ "Settings(HotCorners(Off))": {
+  "phrase": "turn off hot corners",
+  "act": "Settings(HotCorners(Off))",
+  "count": 7
+ },
+ "Settings(HotCorners(On))": {
+  "phrase": "turn on hot corners",
+  "act": "Settings(HotCorners(On))",
+  "count": 4
+ },
+ "Settings(ClickDesktop(Off))": {
+  "phrase": "stop windows disappearing when I click the desktop",
+  "act": "Settings(ClickDesktop(Off))",
+  "count": 7
+ },
+ "Settings(ClickDesktop(On))": {
+  "phrase": "turn on click the desktop to show it",
+  "act": "Settings(ClickDesktop(On))",
+  "count": 4
+ },
+ "Settings(ClickDesktop(Check))": {
+  "phrase": "is click the desktop on",
+  "act": "Settings(ClickDesktop(Check))",
+  "count": 3
+ },
+ "Settings(ShowDesktop)": {
+  "phrase": "show my desktop",
+  "act": "Settings(ShowDesktop)",
+  "count": 9
+ },
+ "Settings(FindWindows(None))": {
+  "phrase": "I lost a window",
+  "act": "Settings(FindWindows(None))",
+  "count": 9
+ },
+ "Settings(FindWindows(Some(<s>)))": {
+  "phrase": "Safari window is off screen",
+  "act": "Settings(FindWindows(Some(\"Safari\")))",
+  "count": 5
+ },
+ "Settings(MicLevel(Some(Up(<n>))))": {
+  "phrase": "turn up my mic",
+  "act": "Settings(MicLevel(Some(Up(10))))",
+  "count": 8
+ },
+ "Settings(MicLevel(Some(Down(<n>))))": {
+  "phrase": "turn down my mic",
+  "act": "Settings(MicLevel(Some(Down(10))))",
+  "count": 6
+ },
+ "Settings(MicLevel(Some(To(<n>))))": {
+  "phrase": "microphone to 50%",
+  "act": "Settings(MicLevel(Some(To(50))))",
+  "count": 7
+ },
+ "Settings(MicLevel(None))": {
+  "phrase": "what is my mic level",
+  "act": "Settings(MicLevel(None))",
+  "count": 4
+ },
+ "Settings(SoundOutput(Some(<s>)))": {
+  "phrase": "play sound through my headphones",
+  "act": "Settings(SoundOutput(Some(\"headphones\")))",
+  "count": 15
+ },
+ "Settings(SoundOutput(None))": {
+  "phrase": "what sound output am I using",
+  "act": "Settings(SoundOutput(None))",
+  "count": 5
+ },
+ "Settings(AlertSounds(Off))": {
+  "phrase": "turn off the alert sounds",
+  "act": "Settings(AlertSounds(Off))",
+  "count": 8
+ },
+ "Settings(AlertSounds(On))": {
+  "phrase": "turn on the alert sounds",
+  "act": "Settings(AlertSounds(On))",
+  "count": 4
+ },
+ "Settings(AlertSounds(Check))": {
+  "phrase": "how loud are alert sounds",
+  "act": "Settings(AlertSounds(Check))",
+  "count": 3
+ },
+ "Settings(StartupChime(Off))": {
+  "phrase": "turn off the startup sound",
+  "act": "Settings(StartupChime(Off))",
+  "count": 6
+ },
+ "Settings(StartupChime(On))": {
+  "phrase": "turn on the startup sound",
+  "act": "Settings(StartupChime(On))",
+  "count": 4
+ },
+ "Settings(StartupChime(Check))": {
+  "phrase": "is the startup sound on",
+  "act": "Settings(StartupChime(Check))",
+  "count": 3
+ },
+ "Settings(ScreenshotFolder(None))": {
+  "phrase": "save screenshots to a Screenshots folder",
+  "act": "Settings(ScreenshotFolder(None))",
+  "count": 8
+ },
+ "Settings(ScreenshotFolder(Some(Path(<s>))))": {
+  "phrase": "save screenshots to ~/Desktop/Shots",
+  "act": "Settings(ScreenshotFolder(Some(Path(\"/Users/tapabratapal/Desktop/Shots\"))))",
+  "count": 4
+ },
+ "Storage(Screenshots)": {
+  "phrase": "where do my screenshots go",
+  "act": "Storage(Screenshots)",
+  "count": 14
+ },
+ "Settings(ScreenshotFormat(Some(<s>)))": {
+  "phrase": "screenshots as JPG",
+  "act": "Settings(ScreenshotFormat(Some(\"jpg\")))",
+  "count": 14
+ },
+ "Settings(ScreenshotFormat(None))": {
+  "phrase": "what format are my screenshots",
+  "act": "Settings(ScreenshotFormat(None))",
+  "count": 4
+ },
+ "Settings(ClockFix(Some(<s>)))": {
+  "phrase": "set time zone to London",
+  "act": "Settings(ClockFix(Some(\"Europe/London\")))",
+  "count": 16
+ },
+ "Settings(Clock)": {
+  "phrase": "what is my time zone",
+  "act": "Settings(Clock)",
+  "count": 4
+ },
+ "Settings(ClockSeconds(Off))": {
+  "phrase": "hide seconds in clock",
+  "act": "Settings(ClockSeconds(Off))",
+  "count": 4
+ },
+ "Settings(ScreenSaver(Some(<n>)))": {
+  "phrase": "turn off the screen saver",
+  "act": "Settings(ScreenSaver(Some(0)))",
+  "count": 17
+ },
+ "Settings(ScreenSaver(None))": {
+  "phrase": "when does my screen saver start",
+  "act": "Settings(ScreenSaver(None))",
+  "count": 4
+ },
+ "Settings(Guide(Focus))": {
+  "phrase": "turn on focus mode",
+  "act": "Settings(Guide(Focus))",
+  "count": 9
+ },
+ "Settings(Notifications(None))": {
+  "phrase": "turn off notifications",
+  "act": "Settings(Notifications(None))",
+  "count": 6
+ },
+ "Settings(Guide(LockPassword))": {
+  "phrase": "ask for password immediately after sleep",
+  "act": "Settings(Guide(LockPassword))",
+  "count": 7
+ },
+ "Settings(Guide(LanguageRegion))": {
+  "phrase": "change date format",
+  "act": "Settings(Guide(LanguageRegion))",
+  "count": 10
+ },
+ "Settings(OpenPage(<n>))": {
+  "phrase": "open keyboard settings",
+  "act": "Settings(OpenPage(15))",
+  "count": 93
+ },
+ "Storage(StorageSettings)": {
+  "phrase": "open storage settings",
+  "act": "Storage(StorageSettings)",
+  "count": 12
+ },
+ "Settings(PrivacyPage { perm: <n>, app: None })": {
+  "phrase": "Zoom can't share my screen",
+  "act": "Settings(PrivacyPage { perm: 0, app: None })",
+  "count": 39
+ },
+ "Settings(PrivacyPage { perm: <n>, app: Some(<s>) })": {
+  "phrase": "Terminal can't use full disk access",
+  "act": "Settings(PrivacyPage { perm: 3, app: Some(\"Terminal\") })",
+  "count": 13
+ },
+ "Settings(PrivacyReset { perm: <n>, app: Some(<s>) })": {
+  "phrase": "reset camera permission for Zoom",
+  "act": "Settings(PrivacyReset { perm: 1, app: Some(\"Zoom\") })",
+  "count": 14
+ },
+ "Settings(PrivacyReset { perm: <n>, app: None })": {
+  "phrase": "reset camera permission for every app",
+  "act": "Settings(PrivacyReset { perm: 1, app: None })",
+  "count": 7
+ },
+ "Settings(PrivacyExplain(<n>))": {
+  "phrase": "what is full disk access",
+  "act": "Settings(PrivacyExplain(3))",
+  "count": 21
+ },
+ "Storage(FindText { text: <s>, kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>], name_has: [] }), place: Some(Path(<s>)) })": {
+  "phrase": "documents mentioning Acme",
+  "act": "Storage(FindText { text: \"Acme\", kind: Some(Kind { label: \"documents\", exts: [\"pdf\", \"doc\", \"docx\", \"pages\", \"rtf\", \"txt\", \"odt\", \"md\"], name_has: [] }), place: Some(Path(\"/Users/tapabratapal/Documents\")) })",
+  "count": 14
+ },
+ "Storage(RecentDownloads)": {
+  "phrase": "what did I just download",
+  "act": "Storage(RecentDownloads)",
+  "count": 12
+ },
+ "Storage(RecentlyUsed)": {
+  "phrase": "what was I working on",
+  "act": "Storage(RecentlyUsed)",
+  "count": 10
+ },
+ "Storage(OpenFile(Names([<s>])))": {
+  "phrase": "open report.pdf",
+  "act": "Storage(OpenFile(Names([\"report.pdf\"])))",
+  "count": 6
+ },
+ "Storage(Preview(Selection))": {
+  "phrase": "preview this file",
+  "act": "Storage(Preview(Selection))",
+  "count": 8
+ },
+ "Storage(Info(Selection))": {
+  "phrase": "when was this file created",
+  "act": "Storage(Info(Selection))",
+  "count": 10
+ },
+ "Storage(FolderSize(Folder(Here)))": {
+  "phrase": "how big is this folder",
+  "act": "Storage(FolderSize(Folder(Here)))",
+  "count": 9
+ },
+ "Storage(Move { what: Selection, to: Place(Path(<s>)) })": {
+  "phrase": "move these PDFs to Documents",
+  "act": "Storage(Move { what: Selection, to: Place(Path(\"/Users/tapabratapal/Documents\")) })",
+  "count": 10
+ },
+ "Storage(Copy { what: Folder(Here), to: Drive(None) })": {
+  "phrase": "copy this folder to my USB drive",
+  "act": "Storage(Copy { what: Folder(Here), to: Drive(None) })",
+  "count": 9
+ },
+ "Storage(Rename { what: Selection, to: <s> })": {
+  "phrase": "rename these photos to Holiday",
+  "act": "Storage(Rename { what: Selection, to: \"Holiday\" })",
+  "count": 8
+ },
+ "Storage(NewFolder { name: <s>, place: Here })": {
+  "phrase": "make a folder called Taxes 2026",
+  "act": "Storage(NewFolder { name: \"Taxes 2026\", place: Here })",
+  "count": 16
+ },
+ "Storage(Trash(Selection))": {
+  "phrase": "delete these files",
+  "act": "Storage(Trash(Selection))",
+  "count": 10
+ },
+ "Storage(PutBack)": {
+  "phrase": "put those files back",
+  "act": "Storage(PutBack)",
+  "count": 10
+ },
+ "Storage(ShowExtensions(true))": {
+  "phrase": "always show file extensions",
+  "act": "Storage(ShowExtensions(true))",
+  "count": 7
+ },
+ "Storage(ShowExtensions(false))": {
+  "phrase": "hide file extensions",
+  "act": "Storage(ShowExtensions(false))",
+  "count": 5
+ },
+ "Storage(ShowHidden(true))": {
+  "phrase": "show hidden files",
+  "act": "Storage(ShowHidden(true))",
+  "count": 8
+ },
+ "Storage(ShowHidden(false))": {
+  "phrase": "hide hidden files",
+  "act": "Storage(ShowHidden(false))",
+  "count": 5
+ },
+ "Storage(OpenLibrary)": {
+  "phrase": "open my Library folder",
+  "act": "Storage(OpenLibrary)",
+  "count": 14
+ },
+ "Storage(TrashContents)": {
+  "phrase": "what's in the Trash",
+  "act": "Storage(TrashContents)",
+  "count": 9
+ },
+ "Storage(RestoreFromTrash)": {
+  "phrase": "get my file back from the Trash",
+  "act": "Storage(RestoreFromTrash)",
+  "count": 9
+ },
+ "Storage(Zip(Folder(Here)))": {
+  "phrase": "zip this folder",
+  "act": "Storage(Zip(Folder(Here)))",
+  "count": 16
+ },
+ "Storage(Unzip(Selection))": {
+  "phrase": "unzip this file",
+  "act": "Storage(Unzip(Selection))",
+  "count": 9
+ },
+ "Storage(ConvertImages { what: Kind(Kind { label: <s>, exts: [<s>, <s>], name_has: [] }, Here), format: <s> })": {
+  "phrase": "convert HEIC to JPG",
+  "act": "Storage(ConvertImages { what: Kind(Kind { label: \"HEIC files\", exts: [\"heic\", \"heif\"], name_has: [] }, Here), format: \"jpeg\" })",
+  "count": 9
+ },
+ "Storage(ResizeImages { what: Selection, pixels: <n> })": {
+  "phrase": "make these photos smaller for email",
+  "act": "Storage(ResizeImages { what: Selection, pixels: 1600 })",
+  "count": 11
+ },
+ "Storage(OrganizeDownloads)": {
+  "phrase": "sort my downloads into folders by type",
+  "act": "Storage(OrganizeDownloads)",
+  "count": 9
+ },
+ "Storage(TidyDesktop)": {
+  "phrase": "tidy my desktop",
+  "act": "Storage(TidyDesktop)",
+  "count": 10
+ },
+ "Storage(Duplicates { place: Here, kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>], name_has: [] }) })": {
+  "phrase": "find duplicate photos",
+  "act": "Storage(Duplicates { place: Here, kind: Some(Kind { label: \"images\", exts: [\"png\", \"jpg\", \"jpeg\", \"gif\", \"heic\", \"heif\", \"webp\", \"tif\", \"tiff\", \"bmp\", \"dng\", \"raw\", \"cr2\", \"nef\", \"arw\", \"svg\"], name_has: [] }) })",
+  "count": 9
+ },
+ "Storage(CopyPath(Selection))": {
+  "phrase": "copy the path of this file",
+  "act": "Storage(CopyPath(Selection))",
+  "count": 7
+ },
+ "Storage(CompareFiles(Selection))": {
+  "phrase": "are these two files the same",
+  "act": "Storage(CompareFiles(Selection))",
+  "count": 8
+ },
+ "Storage(CompareFolders(Selection))": {
+  "phrase": "what's different between these folders",
+  "act": "Storage(CompareFolders(Selection))",
+  "count": 7
+ },
+ "Storage(Checksum { what: Selection, expected: None })": {
+  "phrase": "check this file's checksum",
+  "act": "Storage(Checksum { what: Selection, expected: None })",
+  "count": 8
+ },
+ "Storage(LockFolder(Folder(Here)))": {
+  "phrase": "lock this folder with a password",
+  "act": "Storage(LockFolder(Folder(Here)))",
+  "count": 8
+ },
+ "Storage(ZipWithPassword(Folder(Here)))": {
+  "phrase": "zip this folder with a password",
+  "act": "Storage(ZipWithPassword(Folder(Here)))",
+  "count": 7
+ },
+ "Storage(FinderBar { status: false, on: true })": {
+  "phrase": "show folder path in Finder",
+  "act": "Storage(FinderBar { status: false, on: true })",
+  "count": 7
+ },
+ "Storage(FinderBar { status: false, on: false })": {
+  "phrase": "hide the path bar in Finder",
+  "act": "Storage(FinderBar { status: false, on: false })",
+  "count": 4
+ },
+ "Storage(FinderBar { status: true, on: true })": {
+  "phrase": "show the status bar in Finder",
+  "act": "Storage(FinderBar { status: true, on: true })",
+  "count": 6
+ },
+ "Storage(FinderBar { status: true, on: false })": {
+  "phrase": "hide the status bar in Finder",
+  "act": "Storage(FinderBar { status: true, on: false })",
+  "count": 4
+ },
+ "Storage(FinderNewWindow(<s>))": {
+  "phrase": "make Finder open my Home folder",
+  "act": "Storage(FinderNewWindow(\"PfHm\"))",
+  "count": 18
+ },
+ "Storage(FinderView(<s>))": {
+  "phrase": "always use list view",
+  "act": "Storage(FinderView(\"Nlsv\"))",
+  "count": 19
+ },
+ "Storage(Tag { what: Selection, color: Some(<s>) })": {
+  "phrase": "tag these red",
+  "act": "Storage(Tag { what: Selection, color: Some(\"Red\") })",
+  "count": 9
+ },
+ "Storage(Tag { what: Selection, color: None })": {
+  "phrase": "remove tags from these files",
+  "act": "Storage(Tag { what: Selection, color: None })",
+  "count": 6
+ },
+ "Storage(FindTag(<s>))": {
+  "phrase": "show my red-tagged files",
+  "act": "Storage(FindTag(\"Red\"))",
+  "count": 9
+ },
+ "Storage(Alias { what: Folder(Here), place: Path(<s>) })": {
+  "phrase": "put a shortcut to this folder on my desktop",
+  "act": "Storage(Alias { what: Folder(Here), place: Path(\"/Users/tapabratapal/Desktop\") })",
+  "count": 7
+ },
+ "Storage(SortView { place: Path(<s>), by: Modified })": {
+  "phrase": "sort Downloads by date",
+  "act": "Storage(SortView { place: Path(\"/Users/tapabratapal/Downloads\"), by: Modified })",
+  "count": 8
+ },
+ "Storage(SharedWithMe)": {
+  "phrase": "files shared with me",
+  "act": "Storage(SharedWithMe)",
+  "count": 8
+ },
+ "Storage(Overview)": {
+  "phrase": "how much space do I have",
+  "act": "Storage(Overview)",
+  "count": 17
+ },
+ "Storage(SpaceHogs)": {
+  "phrase": "what's taking up my storage",
+  "act": "Storage(SpaceHogs)",
+  "count": 21
+ },
+ "Storage(BiggestFiles)": {
+  "phrase": "show my biggest files",
+  "act": "Storage(BiggestFiles)",
+  "count": 8
+ },
+ "Storage(BigVideos)": {
+  "phrase": "find big videos I can delete",
+  "act": "Storage(BigVideos)",
+  "count": 8
+ },
+ "Storage(TrashSize)": {
+  "phrase": "how big is my Trash",
+  "act": "Storage(TrashSize)",
+  "count": 7
+ },
+ "Storage(OldDownloads(<n>))": {
+  "phrase": "downloads older than 6 months",
+  "act": "Storage(OldDownloads(6))",
+  "count": 11
+ },
+ "Storage(OldInstallers)": {
+  "phrase": "find old app installers",
+  "act": "Storage(OldInstallers)",
+  "count": 8
+ },
+ "Storage(SpaceFreed)": {
+  "phrase": "how much did I free up",
+  "act": "Storage(SpaceFreed)",
+  "count": 8
+ },
+ "Storage(Caches)": {
+  "phrase": "how big are my caches",
+  "act": "Storage(Caches)",
+  "count": 7
+ },
+ "Storage(PhoneBackups)": {
+  "phrase": "are old iPhone backups using space",
+  "act": "Storage(PhoneBackups)",
+  "count": 8
+ },
+ "Storage(PhotosLibrary)": {
+  "phrase": "how big is my Photos library",
+  "act": "Storage(PhotosLibrary)",
+  "count": 7
+ },
+ "Storage(MailSize)": {
+  "phrase": "how much space does Mail use",
+  "act": "Storage(MailSize)",
+  "count": 7
+ },
+ "Storage(MessagesSize)": {
+  "phrase": "are Messages photos using space",
+  "act": "Storage(MessagesSize)",
+  "count": 7
+ },
+ "Storage(Snapshots)": {
+  "phrase": "list local backups using space",
+  "act": "Storage(Snapshots)",
+  "count": 7
+ },
+ "Storage(DeleteSnapshots)": {
+  "phrase": "remove local snapshots",
+  "act": "Storage(DeleteSnapshots)",
+  "count": 7
+ },
+ "Storage(XcodeJunk)": {
+  "phrase": "how big is derived data",
+  "act": "Storage(XcodeJunk)",
+  "count": 10
+ },
+ "Storage(CleanXcode)": {
+  "phrase": "clean Xcode junk",
+  "act": "Storage(CleanXcode)",
+  "count": 7
+ },
+ "Storage(DesktopGone)": {
+  "phrase": "my desktop files are gone",
+  "act": "Storage(DesktopGone)",
+  "count": 11
+ },
+ "Storage(CloudStatus(Selection))": {
+  "phrase": "is this file on my Mac or in iCloud",
+  "act": "Storage(CloudStatus(Selection))",
+  "count": 8
+ },
+ "Storage(KeepLocal(Folder(Here)))": {
+  "phrase": "keep this folder on my Mac",
+  "act": "Storage(KeepLocal(Folder(Here)))",
+  "count": 9
+ },
+ "Storage(SpotlightStatus)": {
+  "phrase": "is Spotlight working",
+  "act": "Storage(SpotlightStatus)",
+  "count": 11
+ },
+ "Storage(RebuildIndex)": {
+  "phrase": "fix Spotlight",
+  "act": "Storage(RebuildIndex)",
+  "count": 10
+ },
+ "Storage(IndexDrive(None))": {
+  "phrase": "search my USB drive too",
+  "act": "Storage(IndexDrive(None))",
+  "count": 8
+ },
+ "Storage(ExcludeFromSearch(Some(Folder(Here))))": {
+  "phrase": "hide this folder from search",
+  "act": "Storage(ExcludeFromSearch(Some(Folder(Here))))",
+  "count": 10
+ },
+ "System(Slow)": {
+  "phrase": "why is my mac slow",
+  "act": "System(Slow)",
+  "count": 14
+ },
+ "System(RunningApps)": {
+  "phrase": "what apps are open",
+  "act": "System(RunningApps)",
+  "count": 8
+ },
+ "System(Quit(<s>))": {
+  "phrase": "quit Chrome",
+  "act": "System(Quit(\"chrome\"))",
+  "count": 17
+ },
+ "System(ForceQuit(<s>))": {
+  "phrase": "force quit Zoom",
+  "act": "System(ForceQuit(\"zoom\"))",
+  "count": 24
+ },
+ "System(BatteryLevel)": {
+  "phrase": "how much battery",
+  "act": "System(BatteryLevel)",
+  "count": 15
+ },
+ "System(BatteryHealth)": {
+  "phrase": "is my battery healthy",
+  "act": "System(BatteryHealth)",
+  "count": 16
+ },
+ "System(Charger)": {
+  "phrase": "is my charger working",
+  "act": "System(Charger)",
+  "count": 10
+ },
+ "System(BatteryDrain)": {
+  "phrase": "what's using battery",
+  "act": "System(BatteryDrain)",
+  "count": 9
+ },
+ "System(Uptime)": {
+  "phrase": "when did I last restart",
+  "act": "System(Uptime)",
+  "count": 8
+ },
+ "System(Heat)": {
+  "phrase": "why is my mac hot",
+  "act": "System(Heat)",
+  "count": 9
+ },
+ "System(KeepAwake(Some(<n>)))": {
+  "phrase": "keep my mac awake for 2 hours",
+  "act": "System(KeepAwake(Some(120)))",
+  "count": 16
+ },
+ "System(KeepAwake(None))": {
+  "phrase": "keep my mac awake until I say stop",
+  "act": "System(KeepAwake(None))",
+  "count": 5
+ },
+ "Everyday(SleepBlockers)": {
+  "phrase": "stop keeping my mac awake",
+  "act": "Everyday(SleepBlockers)",
+  "count": 13
+ },
+ "System(SleepNow)": {
+  "phrase": "put my mac to sleep",
+  "act": "System(SleepNow)",
+  "count": 20
+ },
+ "System(SleepIn(<n>))": {
+  "phrase": "sleep in 30 minutes",
+  "act": "System(SleepIn(30))",
+  "count": 13
+ },
+ "System(SleepTimerCancel)": {
+  "phrase": "cancel the sleep timer",
+  "act": "System(SleepTimerCancel)",
+  "count": 6
+ },
+ "System(DisplayOff)": {
+  "phrase": "turn off the screen",
+  "act": "System(DisplayOff)",
+  "count": 9
+ },
+ "System(Lock)": {
+  "phrase": "lock my mac",
+  "act": "System(Lock)",
+  "count": 13
+ },
+ "System(Power(Restart))": {
+  "phrase": "restart my mac",
+  "act": "System(Power(Restart))",
+  "count": 14
+ },
+ "System(Power(ShutDown))": {
+  "phrase": "shut down my mac",
+  "act": "System(Power(ShutDown))",
+  "count": 15
+ },
+ "System(Power(LogOut))": {
+  "phrase": "log out",
+  "act": "System(Power(LogOut))",
+  "count": 7
+ },
+ "System(WhyRestart)": {
+  "phrase": "why did my mac restart",
+  "act": "System(WhyRestart)",
+  "count": 9
+ },
+ "System(Crashes)": {
+  "phrase": "which apps keep crashing",
+  "act": "System(Crashes)",
+  "count": 8
+ },
+ "System(StartupApps)": {
+  "phrase": "what opens when I log in",
+  "act": "System(StartupApps)",
+  "count": 10
+ },
+ "System(Schedule(Sched { kind: ShutDown, hour: <n>, minute: <n>, days: <s> }))": {
+  "phrase": "turn off nightly at 11 PM",
+  "act": "System(Schedule(Sched { kind: ShutDown, hour: 23, minute: 0, days: \"MTWRFSU\" }))",
+  "count": 9
+ },
+ "System(Schedule(Sched { kind: Sleep, hour: <n>, minute: <n>, days: <s> }))": {
+  "phrase": "sleep nightly at 10 PM",
+  "act": "System(Schedule(Sched { kind: Sleep, hour: 22, minute: 0, days: \"MTWRFSU\" }))",
+  "count": 4
+ },
+ "System(Schedule(Sched { kind: On, hour: <n>, minute: <n>, days: <s> }))": {
+  "phrase": "turn on automatically at 7 AM",
+  "act": "System(Schedule(Sched { kind: On, hour: 7, minute: 0, days: \"MTWRFSU\" }))",
+  "count": 6
+ },
+ "System(ScheduleShow)": {
+  "phrase": "show my power schedule",
+  "act": "System(ScheduleShow)",
+  "count": 6
+ },
+ "System(ScheduleCancel)": {
+  "phrase": "cancel the power schedule",
+  "act": "System(ScheduleCancel)",
+  "count": 6
+ },
+ "System(ChargeLimit)": {
+  "phrase": "stop charging at 80%",
+  "act": "System(ChargeLimit)",
+  "count": 7
+ },
+ "System(MemoryHistory)": {
+  "phrase": "what's been using memory today",
+  "act": "System(MemoryHistory)",
+  "count": 6
+ },
+ "System(Model)": {
+  "phrase": "what mac do I have",
+  "act": "System(Model)",
+  "count": 18
+ },
+ "System(MacOs)": {
+  "phrase": "what macOS am I on",
+  "act": "System(MacOs)",
+  "count": 6
+ },
+ "System(MemoryStorage)": {
+  "phrase": "how much ram do I have",
+  "act": "System(MemoryStorage)",
+  "count": 7
+ },
+ "System(Serial)": {
+  "phrase": "what's my serial number",
+  "act": "System(Serial)",
+  "count": 5
+ },
+ "System(Displays)": {
+  "phrase": "what monitors are connected",
+  "act": "System(Displays)",
+  "count": 7
+ },
+ "System(Resolution)": {
+  "phrase": "change resolution",
+  "act": "System(Resolution)",
+  "count": 9
+ },
+ "System(WhoAmI)": {
+  "phrase": "what's my account name",
+  "act": "System(WhoAmI)",
+  "count": 7
+ },
+ "System(IsAdmin)": {
+  "phrase": "am I an admin",
+  "act": "System(IsAdmin)",
+  "count": 7
+ },
+ "System(Users)": {
+  "phrase": "what accounts are on this mac",
+  "act": "System(Users)",
+  "count": 6
+ },
+ "System(ChangePassword)": {
+  "phrase": "change my login password",
+  "act": "System(ChangePassword)",
+  "count": 5
+ },
+ "System(SavedPasswords)": {
+  "phrase": "show my saved passwords",
+  "act": "System(SavedPasswords)",
+  "count": 7
+ },
+ "System(Guest)": {
+  "phrase": "let my friend use my mac",
+  "act": "System(Guest)",
+  "count": 6
+ },
+ "System(Frozen)": {
+  "phrase": "everything is stuck",
+  "act": "System(Frozen)",
+  "count": 10
+ },
+ "System(FinderStuck)": {
+  "phrase": "restart Finder",
+  "act": "System(FinderStuck)",
+  "count": 7
+ },
+ "System(DockStuck(true))": {
+  "phrase": "restart the menu bar",
+  "act": "System(DockStuck(true))",
+  "count": 6
+ },
+ "System(DockStuck(false))": {
+  "phrase": "restart the dock",
+  "act": "System(DockStuck(false))",
+  "count": 7
+ },
+ "System(NoSound)": {
+  "phrase": "my sound isn't working",
+  "act": "System(NoSound)",
+  "count": 11
+ },
+ "System(SoundRestart)": {
+  "phrase": "restart the sound system",
+  "act": "System(SoundRestart)",
+  "count": 5
+ },
+ "System(Camera)": {
+  "phrase": "camera not working",
+  "act": "System(Camera)",
+  "count": 6
+ },
+ "System(InputDevices)": {
+  "phrase": "mouse not working",
+  "act": "System(InputDevices)",
+  "count": 8
+ },
+ "System(SafeMode)": {
+  "phrase": "start in safe mode",
+  "act": "System(SafeMode)",
+  "count": 11
+ },
+ "System(Reinstall)": {
+  "phrase": "reinstall macOS",
+  "act": "System(Reinstall)",
+  "count": 8
+ },
+ "Shell(Run(<s>))": {
+  "phrase": "cat notes.txt",
+  "act": "Shell(Run(\"cat notes.txt\"))",
+  "count": 10
+ },
+ "Storage(Trash(Names([<s>])))": {
+  "phrase": "trash old resume.pdf",
+  "act": "Storage(Trash(Names([\"old resume.pdf\"])))",
+  "count": 1
+ },
+ "Storage(Move { what: Names([<s>]), to: Place(Path(<s>)) })": {
+  "phrase": "move Corporate Reimbursement Form.docx to Documents",
+  "act": "Storage(Move { what: Names([\"Corporate Reimbursement Form.docx\"]), to: Place(Path(\"/Users/tapabratapal/Documents\")) })",
+  "count": 1
+ },
+ "Storage(Rename { what: Names([<s>]), to: <s> })": {
+  "phrase": "rename My Notes.txt to notes-old.txt",
+  "act": "Storage(Rename { what: Names([\"My Notes.txt\"]), to: \"notes-old.txt\" })",
+  "count": 1
+ },
+ "Media(ConvertVideo(Given([<s>]), <s>))": {
+  "phrase": "convert My Holiday Video.mov to mp4",
+  "act": "Media(ConvertVideo(Given([\"My Holiday Video.mov\"]), \"mp4\"))",
+  "count": 1
+ },
+ "Media(MergePdfs(Given([<s>, <s>])))": {
+  "phrase": "merge chapter 1.pdf and chapter 2.pdf into one",
+  "act": "Media(MergePdfs(Given([\"chapter 1.pdf\", \"chapter 2.pdf\"])))",
+  "count": 1
+ },
+ "Storage(Zip(Names([<s>])))": {
+  "phrase": "zip my Project Files folder",
+  "act": "Storage(Zip(Names([\"Project Files\"])))",
+  "count": 1
+ },
+ "FindFiles(FileQuery { kind: None, place: Path(<s>), name: None, sort: Newest, limit: <n>, days: Some(<n>), min_bytes: <n> })": {
+  "phrase": "what files did i edit yesterday",
+  "act": "FindFiles(FileQuery { kind: None, place: Path(\"/Users/tapabratapal\"), name: None, sort: Newest, limit: 30, days: Some(2), min_bytes: 0 })",
+  "count": 1
+ },
+ "FindFiles(FileQuery { kind: None, place: Path(<s>), name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })": {
+  "phrase": "show me files over 500mb",
+  "act": "FindFiles(FileQuery { kind: None, place: Path(\"/Users/tapabratapal\"), name: None, sort: Newest, limit: 30, days: None, min_bytes: 500000000 })",
+  "count": 1
+ },
+ "Storage(Reveal(Selection))": {
+  "phrase": "open the folder this file is in",
+  "act": "Storage(Reveal(Selection))",
+  "count": 3
+ },
+ "Work(LatestEmail(<n>))": {
+  "phrase": "show my latest email",
+  "act": "Work(LatestEmail(10))",
+  "count": 2
+ },
+ "Work(OpenLatestEmail)": {
+  "phrase": "read my last email",
+  "act": "Work(OpenLatestEmail)",
+  "count": 1
+ },
+ "Work(EmailsFrom(<s>))": {
+  "phrase": "emails from john",
+  "act": "Work(EmailsFrom(\"john\"))",
+  "count": 1
+ },
+ "Work(SearchEmail(<s>))": {
+  "phrase": "search my email for invoice",
+  "act": "Work(SearchEmail(\"invoice\"))",
+  "count": 1
+ },
+ "Work(ReplyLatest)": {
+  "phrase": "reply to the last email",
+  "act": "Work(ReplyLatest)",
+  "count": 1
+ },
+ "Work(Compose { to: Some(<s>), subject: <s> })": {
+  "phrase": "email sam about lunch",
+  "act": "Work(Compose { to: Some(\"sam\"), subject: \"lunch\" })",
+  "count": 1
+ },
+ "Work(Call { who: <s>, video: false })": {
+  "phrase": "call mom",
+  "act": "Work(Call { who: \"mom\", video: false })",
+  "count": 3
+ },
+ "Work(Call { who: <s>, video: true })": {
+  "phrase": "facetime sam",
+  "act": "Work(Call { who: \"sam\", video: true })",
+  "count": 1
+ },
+ "Work(Text { who: <s>, message: Some(<s>) })": {
+  "phrase": "text sam I'm running late",
+  "act": "Work(Text { who: \"sam\", message: Some(\"I'm running late\") })",
+  "count": 1
+ },
+ "Work(Text { who: <s>, message: None })": {
+  "phrase": "message mom",
+  "act": "Work(Text { who: \"mom\", message: None })",
+  "count": 1
+ },
+ "Work(Schedule { title: <s>, when: When { day: Some(Tomorrow), time: Some((<n>, <n>)) }, minutes: <n>, with: [<s>] })": {
+  "phrase": "schedule a meeting with sam tomorrow at 3pm",
+  "act": "Work(Schedule { title: \"Meeting with sam\", when: When { day: Some(Tomorrow), time: Some((15, 0)) }, minutes: 30, with: [\"sam\"] })",
+  "count": 1
+ },
+ "Work(Schedule { title: <s>, when: When { day: Some(Weekday(<n>)), time: Some((<n>, <n>)) }, minutes: <n>, with: [<s>] })": {
+  "phrase": "book lunch with Alex friday at noon",
+  "act": "Work(Schedule { title: \"Lunch with Alex\", when: When { day: Some(Weekday(5)), time: Some((12, 0)) }, minutes: 30, with: [\"Alex\"] })",
+  "count": 1
+ },
+ "Work(NextMeeting)": {
+  "phrase": "what's my next meeting",
+  "act": "Work(NextMeeting)",
+  "count": 1
+ },
+ "Work(JoinMeeting)": {
+  "phrase": "join my meeting",
+  "act": "Work(JoinMeeting)",
+  "count": 1
+ },
+ "Work(Week)": {
+  "phrase": "what's on my calendar this week",
+  "act": "Work(Week)",
+  "count": 1
+ },
+ "Work(Move { which: At(None, (<n>, <n>)), to: When { day: None, time: Some((<n>, <n>)) } })": {
+  "phrase": "move my 3pm meeting to 4",
+  "act": "Work(Move { which: At(None, (15, 0)), to: When { day: None, time: Some((16, 0)) } })",
+  "count": 1
+ },
+ "Work(Cancel(At(None, (<n>, <n>))))": {
+  "phrase": "cancel my 3pm meeting",
+  "act": "Work(Cancel(At(None, (15, 0))))",
+  "count": 1
+ },
+ "Work(ReminderDone(<s>))": {
+  "phrase": "mark buy milk as done",
+  "act": "Work(ReminderDone(\"buy milk\"))",
+  "count": 1
+ },
+ "Work(AddContact { name: <s>, phone: Some(<s>), email: None })": {
+  "phrase": "add Sam Lee to my contacts 555 123 4567",
+  "act": "Work(AddContact { name: \"Sam Lee\", phone: Some(\"555 123 4567\"), email: None })",
+  "count": 1
+ },
+ "Work(Directions(<s>))": {
+  "phrase": "directions to the airport",
+  "act": "Work(Directions(\"the airport\"))",
+  "count": 1
+ },
+ "Work(Weather)": {
+  "phrase": "what's the weather",
+  "act": "Work(Weather)",
+  "count": 1
+ },
+ "Work(ReplyWith { from: None, text: <s> })": {
+  "phrase": "reply yes to the last email",
+  "act": "Work(ReplyWith { from: None, text: \"Yes, that works for me. Thanks!\" })",
+  "count": 1
+ },
+ "Work(ReplyWith { from: Some(<s>), text: <s> })": {
+  "phrase": "reply to Sam saying sounds good",
+  "act": "Work(ReplyWith { from: Some(\"Sam\"), text: \"sounds good\" })",
+  "count": 1
+ },
+ "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))": {
+  "phrase": "remind me about this email tomorrow",
+  "act": "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))",
+  "count": 1
+ },
+ "Work(ShareScreen)": {
+  "phrase": "share my screen",
+  "act": "Work(ShareScreen)",
+  "count": 2
+ },
+ "Work(Explain(<s>))": {
+  "phrase": "when are sam and I both free",
+  "act": "Work(Explain(\"OSBox can only see your own calendar, so it can't check when someone else is free unless their calendar is shared with you in the Calendar app. Say “when am I free tomorrow” for your free slots, then “schedule a meeting with Sam tomorrow at 3pm” to invite them; they can accept or suggest another time.\"))",
+  "count": 1
+ },
+ "Work(EmailsOnDay(<n>))": {
+  "phrase": "show todays emails",
+  "act": "Work(EmailsOnDay(0))",
+  "count": 3
+ },
+ "Git(Save(Some(<s>)))": {
+  "phrase": "save a checkpoint",
+  "act": "Git(Save(Some(\"Checkpoint\")))",
+  "count": 1
+ },
+ "Project(Run)": {
+  "phrase": "run my app",
+  "act": "Project(Run)",
+  "count": 4
+ },
+ "Project(Test)": {
+  "phrase": "run the tests",
+  "act": "Project(Test)",
+  "count": 1
+ },
+ "Project(Install)": {
+  "phrase": "install dependencies",
+  "act": "Project(Install)",
+  "count": 1
+ },
+ "Project(Build)": {
+  "phrase": "build my app",
+  "act": "Project(Build)",
+  "count": 1
+ },
+ "Project(Info)": {
+  "phrase": "what is this project",
+  "act": "Project(Info)",
+  "count": 1
+ },
+ "Project(Claude)": {
+  "phrase": "start claude here",
+  "act": "Project(Claude)",
+  "count": 1
+ },
+ "Project(Running)": {
+  "phrase": "is my app running",
+  "act": "Project(Running)",
+  "count": 1
+ },
+ "Project(Stop)": {
+  "phrase": "stop my app",
+  "act": "Project(Stop)",
+  "count": 1
+ },
+ "Project(Editor(Some(<s>)))": {
+  "phrase": "open this project in vs code",
+  "act": "Project(Editor(Some(\"vs code\")))",
+  "count": 1
+ },
+ "System(QuitAll)": {
+  "phrase": "close all my apps",
+  "act": "System(QuitAll)",
+  "count": 2
+ },
+ "Apps(CantOpen(None))": {
+  "phrase": "it says the app is damaged and can't be opened",
+  "act": "Apps(CantOpen(None))",
+  "count": 2
+ },
+ "Apps(Media(Start))": {
+  "phrase": "play music",
+  "act": "Apps(Media(Start))",
+  "count": 2
+ },
+ "Everyday(NotesList)": {
+  "phrase": "show my notes",
+  "act": "Everyday(NotesList)",
+  "count": 1
+ },
+ "Everyday(NoteAppend { note: <s>, text: <s> })": {
+  "phrase": "add milk to my groceries note",
+  "act": "Everyday(NoteAppend { note: \"groceries\", text: \"milk\" })",
+  "count": 1
+ },
+ "Everyday(Stopwatch(Start))": {
+  "phrase": "start a stopwatch",
+  "act": "Everyday(Stopwatch(Start))",
+  "count": 1
+ },
+ "Everyday(TimeFromNow(<n>))": {
+  "phrase": "what's 3 hours from now",
+  "act": "Everyday(TimeFromNow(180))",
+  "count": 1
+ },
+ "Everyday(Spell(<s>))": {
+  "phrase": "spell necessary",
+  "act": "Everyday(Spell(\"necessary\"))",
+  "count": 1
+ },
+ "Everyday(PowerSchedule { what: Shutdown, hour: <n>, minute: <n> })": {
+  "phrase": "shut down at 11pm",
+  "act": "Everyday(PowerSchedule { what: Shutdown, hour: 23, minute: 0 })",
+  "count": 1
+ },
+ "Everyday(DesktopIcons(false))": {
+  "phrase": "hide desktop icons",
+  "act": "Everyday(DesktopIcons(false))",
+  "count": 1
+ },
+ "Everyday(ClearDownloads)": {
+  "phrase": "clear my downloads",
+  "act": "Everyday(ClearDownloads)",
+  "count": 1
+ },
+ "Everyday(CopyDate)": {
+  "phrase": "copy today's date",
+  "act": "Everyday(CopyDate)",
+  "count": 1
+ },
+ "Everyday(OpenClipboardLink)": {
+  "phrase": "open the link on my clipboard",
+  "act": "Everyday(OpenClipboardLink)",
+  "count": 1
+ },
+ "Everyday(WhereAmI)": {
+  "phrase": "what folder is this",
+  "act": "Everyday(WhereAmI)",
+  "count": 5
+ },
+ "Devices(WhyCantEject(Some(<s>)))": {
+  "phrase": "can't eject backup disk",
+  "act": "Devices(WhyCantEject(Some(\"backup\")))",
+  "count": 1
+ },
+ "Storage(CopyPath(Folder(Here)))": {
+  "phrase": "copy the path of this folder",
+  "act": "Storage(CopyPath(Folder(Here)))",
+  "count": 1
+ },
+ "OpenFolder(Here)": {
+  "phrase": "show this folder in finder",
+  "act": "OpenFolder(Here)",
+  "count": 1
+ },
+ "FindFiles(FileQuery { kind: None, place: Here, name: Some(<s>), sort: Newest, limit: <n>, days: None, min_bytes: <n> })": {
+  "phrase": "find a file here called notes",
+  "act": "FindFiles(FileQuery { kind: None, place: Here, name: Some(\"notes\"), sort: Newest, limit: 30, days: None, min_bytes: 0 })",
+  "count": 3
+ },
+ "Storage(FindText { text: <s>, kind: None, place: Some(Here) })": {
+  "phrase": "which files here mention password",
+  "act": "Storage(FindText { text: \"password\", kind: None, place: Some(Here) })",
+  "count": 1
+ },
+ "Everyday(TrashWarning(false))": {
+  "phrase": "stop the empty trash warning",
+  "act": "Everyday(TrashWarning(false))",
+  "count": 6
+ },
+ "Everyday(TrashAutoEmpty(true))": {
+  "phrase": "empty the trash automatically after 30 days",
+  "act": "Everyday(TrashAutoEmpty(true))",
+  "count": 6
+ },
+ "Everyday(OpenSiri)": {
+  "phrase": "open siri",
+  "act": "Everyday(OpenSiri)",
+  "count": 7
+ },
+ "Everyday(Ports)": {
+  "phrase": "what's plugged into my mac",
+  "act": "Everyday(Ports)",
+  "count": 6
+ },
+ "Storage(Alias { what: Selection, place: Path(<s>) })": {
+  "phrase": "make an alias",
+  "act": "Storage(Alias { what: Selection, place: Path(\"/Users/tapabratapal/Desktop\") })",
+  "count": 6
+ },
+ "Everyday(AllWindows)": {
+  "phrase": "show all windows",
+  "act": "Everyday(AllWindows)",
+  "count": 20
+ },
+ "Everyday(ShareWithUsers)": {
+  "phrase": "make this file available to all users",
+  "act": "Everyday(ShareWithUsers)",
+  "count": 6
+ },
+ "Everyday(BackupExclude { path: None, exclude: true })": {
+  "phrase": "leave this folder out of time machine",
+  "act": "Everyday(BackupExclude { path: None, exclude: true })",
+  "count": 6
+ },
+ "Everyday(WakeReasons)": {
+  "phrase": "what woke my mac",
+  "act": "Everyday(WakeReasons)",
+  "count": 6
+ }
+}

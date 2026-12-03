@@ -1,0 +1,208 @@
+{"family": "Media(DocToPdf(Selected))", "request": "Please export the selected Word document as PDF", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "I have a Word document and need a PDF version", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Change the format from Word document to PDF", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Make a PDF copy of the selected Word document", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "My attachment is a Word document; the recipient needs PDF", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Produce PDF output from this Word document", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Can you transform the Word document into PDF format", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Save the contents of this Word document in PDF format", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "I need the selected Word document converted to PDF", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "This is Word document format but I want PDF format", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Create a PDF file using my Word document", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "The document starts as Word document and should end up as PDF", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "For sharing, turn the selected Word document document into PDF", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Could you give me a PDF version of the selected Word document", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "I want to send this Word document as a PDF file", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Export from Word document format into PDF format", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Please export the selected DOCX as PDF", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "I have a DOCX and need a PDF version", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Change the format from DOCX to PDF", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Make a PDF copy of the selected DOCX", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "My attachment is a DOCX; the recipient needs PDF", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Produce PDF output from this DOCX", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Can you transform the DOCX into PDF format", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Save the contents of this DOCX in PDF format", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "I need the selected DOCX converted to PDF", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "This is DOCX format but I want PDF format", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Create a PDF file using my DOCX", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "The document starts as DOCX and should end up as PDF", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "For sharing, turn the selected DOCX document into PDF", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Could you give me a PDF version of the selected DOCX", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "I want to send this DOCX as a PDF file", "slots": {}}
+{"family": "Media(DocToPdf(Selected))", "request": "Export from DOCX format into PDF format", "slots": {}}
+{"family": "GUIDE", "request": "Please export the selected PDF as Word document", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "I have a PDF and need a Word document version", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Change the format from PDF to Word document", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Make a Word document copy of the selected PDF", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "My attachment is a PDF; the recipient needs Word document", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Produce Word document output from this PDF", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Can you transform the PDF into Word document format", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Save the contents of this PDF in Word document format", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "I need the selected PDF converted to Word document", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "This is PDF format but I want Word document format", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Create a Word document file using my PDF", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "The document starts as PDF and should end up as Word document", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "For sharing, turn the selected PDF document into Word document", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Could you give me a Word document version of the selected PDF", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "I want to send this PDF as a Word document file", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Export from PDF format into Word document format", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Please export the selected PDF as DOCX", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "I have a PDF and need a DOCX version", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Change the format from PDF to DOCX", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Make a DOCX copy of the selected PDF", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "My attachment is a PDF; the recipient needs DOCX", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Produce DOCX output from this PDF", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Can you transform the PDF into DOCX format", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Save the contents of this PDF in DOCX format", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "I need the selected PDF converted to DOCX", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "This is PDF format but I want DOCX format", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Create a DOCX file using my PDF", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "The document starts as PDF and should end up as DOCX", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "For sharing, turn the selected PDF document into DOCX", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Could you give me a DOCX version of the selected PDF", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "I want to send this PDF as a DOCX file", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Export from PDF format into DOCX format", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Recreate an editable Word document from the selected PDF", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "My PDF needs to become editable in Microsoft Word", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "I only have the PDF and need the original Word format back", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Recover a DOCX file from this PDF", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Give me a Word file with the layout from this PDF", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Make this PDF into a Word document I can revise", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "The editor needs DOCX instead of the PDF I received", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "I want a docx with the contents of this PDF", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Extract a Word document from the PDF attachment", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Replace the PDF format with editable Word format", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Convert this PDF back into its Word format", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Use this PDF to generate an editable doc file", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "This PDF is the input; a Word document should be the output", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Switch from a read-only PDF to an editable Word document", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Take the PDF pages and build a DOCX document", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Can this PDF be saved as a Microsoft Word file", "slots": {}, "train_weight": 8}
+{"family": "Media(PdfText(Selected))", "request": "Pull the plain text out of the selected PDF", "slots": {}}
+{"family": "Media(PdfText(Selected))", "request": "Extract the text layer from my PDF", "slots": {}}
+{"family": "Media(PdfText(Selected))", "request": "Give me the text contained in this PDF document", "slots": {}}
+{"family": "Media(PdfText(Selected))", "request": "Get the words out of the PDF without formatting", "slots": {}}
+{"family": "Media(PdfText(Selected))", "request": "Read the text content of this PDF into a text file", "slots": {}}
+{"family": "Media(PdfText(Selected))", "request": "I need just the plain text from the PDF", "slots": {}}
+{"family": "Media(PdfText(Selected))", "request": "Take all the text out of the selected PDF", "slots": {}}
+{"family": "Media(PdfText(Selected))", "request": "Extract selectable text from my PDF document", "slots": {}}
+{"family": "OpenApp", "request": "Bring Calculator onto my screen", "slots": {"app": "Calculator"}}
+{"family": "OpenApp", "request": "Please launch the Calculator application", "slots": {"app": "Calculator"}}
+{"family": "OpenApp", "request": "I need to use Calculator; open it for me", "slots": {"app": "Calculator"}}
+{"family": "OpenApp", "request": "Get Calculator started", "slots": {"app": "Calculator"}}
+{"family": "System(Quit)", "request": "Close Calculator normally", "slots": {"app": "Calculator"}}
+{"family": "System(Quit)", "request": "I am finished with Calculator, quit it", "slots": {"app": "Calculator"}}
+{"family": "System(Quit)", "request": "Shut the Calculator application down", "slots": {"app": "Calculator"}}
+{"family": "System(Quit)", "request": "Please exit Calculator", "slots": {"app": "Calculator"}}
+{"family": "OpenApp", "request": "Bring Firefox onto my screen", "slots": {"app": "Firefox"}}
+{"family": "OpenApp", "request": "Please launch the Firefox application", "slots": {"app": "Firefox"}}
+{"family": "OpenApp", "request": "I need to use Firefox; open it for me", "slots": {"app": "Firefox"}}
+{"family": "OpenApp", "request": "Get Firefox started", "slots": {"app": "Firefox"}}
+{"family": "System(Quit)", "request": "Close Firefox normally", "slots": {"app": "Firefox"}}
+{"family": "System(Quit)", "request": "I am finished with Firefox, quit it", "slots": {"app": "Firefox"}}
+{"family": "System(Quit)", "request": "Shut the Firefox application down", "slots": {"app": "Firefox"}}
+{"family": "System(Quit)", "request": "Please exit Firefox", "slots": {"app": "Firefox"}}
+{"family": "OpenApp", "request": "Bring Preview onto my screen", "slots": {"app": "Preview"}}
+{"family": "OpenApp", "request": "Please launch the Preview application", "slots": {"app": "Preview"}}
+{"family": "OpenApp", "request": "I need to use Preview; open it for me", "slots": {"app": "Preview"}}
+{"family": "OpenApp", "request": "Get Preview started", "slots": {"app": "Preview"}}
+{"family": "System(Quit)", "request": "Close Preview normally", "slots": {"app": "Preview"}}
+{"family": "System(Quit)", "request": "I am finished with Preview, quit it", "slots": {"app": "Preview"}}
+{"family": "System(Quit)", "request": "Shut the Preview application down", "slots": {"app": "Preview"}}
+{"family": "System(Quit)", "request": "Please exit Preview", "slots": {"app": "Preview"}}
+{"family": "OpenApp", "request": "Bring Notes onto my screen", "slots": {"app": "Notes"}}
+{"family": "OpenApp", "request": "Please launch the Notes application", "slots": {"app": "Notes"}}
+{"family": "OpenApp", "request": "I need to use Notes; open it for me", "slots": {"app": "Notes"}}
+{"family": "OpenApp", "request": "Get Notes started", "slots": {"app": "Notes"}}
+{"family": "System(Quit)", "request": "Close Notes normally", "slots": {"app": "Notes"}}
+{"family": "System(Quit)", "request": "I am finished with Notes, quit it", "slots": {"app": "Notes"}}
+{"family": "System(Quit)", "request": "Shut the Notes application down", "slots": {"app": "Notes"}}
+{"family": "System(Quit)", "request": "Please exit Notes", "slots": {"app": "Notes"}}
+{"family": "OpenApp", "request": "Bring Calendar onto my screen", "slots": {"app": "Calendar"}}
+{"family": "OpenApp", "request": "Please launch the Calendar application", "slots": {"app": "Calendar"}}
+{"family": "OpenApp", "request": "I need to use Calendar; open it for me", "slots": {"app": "Calendar"}}
+{"family": "OpenApp", "request": "Get Calendar started", "slots": {"app": "Calendar"}}
+{"family": "System(Quit)", "request": "Close Calendar normally", "slots": {"app": "Calendar"}}
+{"family": "System(Quit)", "request": "I am finished with Calendar, quit it", "slots": {"app": "Calendar"}}
+{"family": "System(Quit)", "request": "Shut the Calendar application down", "slots": {"app": "Calendar"}}
+{"family": "System(Quit)", "request": "Please exit Calendar", "slots": {"app": "Calendar"}}
+{"family": "OpenApp", "request": "Bring Safari onto my screen", "slots": {"app": "Safari"}}
+{"family": "OpenApp", "request": "Please launch the Safari application", "slots": {"app": "Safari"}}
+{"family": "OpenApp", "request": "I need to use Safari; open it for me", "slots": {"app": "Safari"}}
+{"family": "OpenApp", "request": "Get Safari started", "slots": {"app": "Safari"}}
+{"family": "System(Quit)", "request": "Close Safari normally", "slots": {"app": "Safari"}}
+{"family": "System(Quit)", "request": "I am finished with Safari, quit it", "slots": {"app": "Safari"}}
+{"family": "System(Quit)", "request": "Shut the Safari application down", "slots": {"app": "Safari"}}
+{"family": "System(Quit)", "request": "Please exit Safari", "slots": {"app": "Safari"}}
+{"family": "OpenApp", "request": "Bring Music onto my screen", "slots": {"app": "Music"}}
+{"family": "OpenApp", "request": "Please launch the Music application", "slots": {"app": "Music"}}
+{"family": "OpenApp", "request": "I need to use Music; open it for me", "slots": {"app": "Music"}}
+{"family": "OpenApp", "request": "Get Music started", "slots": {"app": "Music"}}
+{"family": "System(Quit)", "request": "Close Music normally", "slots": {"app": "Music"}}
+{"family": "System(Quit)", "request": "I am finished with Music, quit it", "slots": {"app": "Music"}}
+{"family": "System(Quit)", "request": "Shut the Music application down", "slots": {"app": "Music"}}
+{"family": "System(Quit)", "request": "Please exit Music", "slots": {"app": "Music"}}
+{"family": "OpenApp", "request": "Bring Terminal onto my screen", "slots": {"app": "Terminal"}}
+{"family": "OpenApp", "request": "Please launch the Terminal application", "slots": {"app": "Terminal"}}
+{"family": "OpenApp", "request": "I need to use Terminal; open it for me", "slots": {"app": "Terminal"}}
+{"family": "OpenApp", "request": "Get Terminal started", "slots": {"app": "Terminal"}}
+{"family": "System(Quit)", "request": "Close Terminal normally", "slots": {"app": "Terminal"}}
+{"family": "System(Quit)", "request": "I am finished with Terminal, quit it", "slots": {"app": "Terminal"}}
+{"family": "System(Quit)", "request": "Shut the Terminal application down", "slots": {"app": "Terminal"}}
+{"family": "System(Quit)", "request": "Please exit Terminal", "slots": {"app": "Terminal"}}
+{"family": "Project(Running)", "request": "Check whether the development server is still active", "slots": {}}
+{"family": "Project(Running)", "request": "Is the application for this repository currently running", "slots": {}}
+{"family": "Project(Running)", "request": "Show whether this project has a server running", "slots": {}}
+{"family": "Project(Running)", "request": "Check if my app is still serving locally", "slots": {}}
+{"family": "Project(Running)", "request": "Is the dev server up at the moment", "slots": {}}
+{"family": "Project(Running)", "request": "Check whether I already started this project", "slots": {}}
+{"family": "Project(Running)", "request": "Find out if the local project server is active", "slots": {}}
+{"family": "Project(Running)", "request": "Is this repository being served right now", "slots": {}}
+{"family": "Project(Running)", "request": "Tell me if this project is already running", "slots": {}}
+{"family": "Project(Running)", "request": "Check the running state of this local application", "slots": {}}
+{"family": "Project(Running)", "request": "Has my development server stopped", "slots": {}}
+{"family": "Project(Running)", "request": "Is my locally hosted app alive", "slots": {}}
+{"family": "Git(Diff)", "request": "Show the code edits since the last git commit", "slots": {}}
+{"family": "Git(Diff)", "request": "What lines of code have been modified in this repo", "slots": {}}
+{"family": "Git(Diff)", "request": "Display the diff of my uncommitted code", "slots": {}}
+{"family": "Git(Diff)", "request": "Show how my source files differ from the last commit", "slots": {}}
+{"family": "Git(Diff)", "request": "Review the code edits made by the assistant", "slots": {}}
+{"family": "Git(Diff)", "request": "What edits did the coding agent make", "slots": {}}
+{"family": "Git(Diff)", "request": "Compare the working files to the last saved commit", "slots": {}}
+{"family": "Git(Diff)", "request": "Show me the changes made in this repository", "slots": {}}
+{"family": "Git(Diff)", "request": "Which lines did the AI coding tool change", "slots": {}}
+{"family": "Git(Diff)", "request": "Inspect the modifications in my working tree", "slots": {}}
+{"family": "Git(Diff)", "request": "Display the patch for my current git changes", "slots": {}}
+{"family": "Git(Diff)", "request": "Show a diff for the code I have edited", "slots": {}}
+{"family": "OpenFolder(Path)", "request": "Bring up the home folder in Finder", "slots": {"folder": "home"}}
+{"family": "OpenFolder(Path)", "request": "Show my home folder in a window", "slots": {"folder": "home"}}
+{"family": "OpenFolder(Path)", "request": "I want to browse the home folder", "slots": {"folder": "home"}}
+{"family": "OpenFolder(Path)", "request": "Open a Finder window at my home folder", "slots": {"folder": "home"}}
+{"family": "OpenFolder(Path)", "request": "Bring up the Downloads folder in Finder", "slots": {"folder": "Downloads"}}
+{"family": "OpenFolder(Path)", "request": "Show my Downloads folder in a window", "slots": {"folder": "Downloads"}}
+{"family": "OpenFolder(Path)", "request": "I want to browse the Downloads folder", "slots": {"folder": "Downloads"}}
+{"family": "OpenFolder(Path)", "request": "Open a Finder window at my Downloads folder", "slots": {"folder": "Downloads"}}
+{"family": "OpenFolder(Path)", "request": "Bring up the Documents folder in Finder", "slots": {"folder": "Documents"}}
+{"family": "OpenFolder(Path)", "request": "Show my Documents folder in a window", "slots": {"folder": "Documents"}}
+{"family": "OpenFolder(Path)", "request": "I want to browse the Documents folder", "slots": {"folder": "Documents"}}
+{"family": "OpenFolder(Path)", "request": "Open a Finder window at my Documents folder", "slots": {"folder": "Documents"}}
+{"family": "OpenFolder(Path)", "request": "Bring up the Desktop folder in Finder", "slots": {"folder": "Desktop"}}
+{"family": "OpenFolder(Path)", "request": "Show my Desktop folder in a window", "slots": {"folder": "Desktop"}}
+{"family": "OpenFolder(Path)", "request": "I want to browse the Desktop folder", "slots": {"folder": "Desktop"}}
+{"family": "OpenFolder(Path)", "request": "Open a Finder window at my Desktop folder", "slots": {"folder": "Desktop"}}
+{"family": "Storage(Info(Selection))", "request": "Show the size and dates of the selected file", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "Give me the metadata for this file", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "Tell me when this selected file was created", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "Inspect the information about my selected file", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "Show the creation date and size of this file", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "Show the properties of the selected file", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "Get details about the file I selected", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "What is the size of the file selected in Finder", "slots": {}}
+{"family": "GUIDE", "request": "Return all macOS network preferences to their factory defaults", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Reset the entire network configuration on this Mac", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Put my Mac networking settings back to the factory setup", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Restore the original network preferences for macOS", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Undo every change to the system network configuration", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "How can I start over with all my Mac network settings", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "Set all networking preferences back to their original values", "slots": {}, "train_weight": 8}
+{"family": "GUIDE", "request": "I want a clean slate for the Mac network configuration", "slots": {}, "train_weight": 8}

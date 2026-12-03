@@ -1,0 +1,4676 @@
+{
+ "Apps(ListApps)": {
+  "template": "what apps do I have",
+  "example": "what apps do I have",
+  "slots": []
+ },
+ "Apps(AppVersion(<s>))": {
+  "template": "what version is {0}",
+  "example": "what version is Slack",
+  "slots": [
+   "Slack"
+  ]
+ },
+ "Apps(Uninstall(<s>))": {
+  "template": "uninstall {0}",
+  "example": "uninstall Zoom",
+  "slots": [
+   "Zoom"
+  ]
+ },
+ "Apps(DefaultAppGet([<s>]))": {
+  "template": "what opens {0} files",
+  "example": "what opens PDF files",
+  "slots": [
+   "pdf"
+  ]
+ },
+ "Storage(OpenWith(Selection, <s>))": {
+  "template": "open PDF files with {0}",
+  "example": "open PDF files with Preview",
+  "slots": [
+   "preview"
+  ]
+ },
+ "Apps(DefaultAppSet { exts: [<s>], app: <s> })": {
+  "template": "open {0} files with {1}",
+  "example": "open PDF files with Adobe Acrobat",
+  "slots": [
+   "pdf",
+   "Adobe Acrobat"
+  ]
+ },
+ "Apps(DefaultBrowserGet)": {
+  "template": "what is my default browser",
+  "example": "what is my default browser",
+  "slots": []
+ },
+ "Apps(DefaultBrowserSet(<s>))": {
+  "template": "make {0} my default browser",
+  "example": "make Chrome my default browser",
+  "slots": [
+   "chrome"
+  ]
+ },
+ "Project(Explain(<s>))": {
+  "template": null,
+  "example": "my app won't open",
+  "slots": [
+   "Let's find out why. The fastest way:\\n  1. Say “run my app”: it starts in Terminal, where the error appears.\\n  2. Copy the red error lines and paste them here: OSBox explains them and offers the fix.\\nCommon causes OSBox can fix directly: “install dependencies” (missing packages), “what's using port 3000” (the address is taken), “is my mac ready for coding” (a missing tool).\\nIf Claude Code made the change that broke it, say “what changed”, or “undo what claude did”."
+  ]
+ },
+ "Apps(CantOpen(Some(<s>)))": {
+  "template": "{0} won't open",
+  "example": "Zoom won't open",
+  "slots": [
+   "Zoom"
+  ]
+ },
+ "Apps(MacUpdates)": {
+  "template": "is my Mac up to date",
+  "example": "is my Mac up to date",
+  "slots": []
+ },
+ "Apps(OpenWebsite(<s>))": {
+  "template": null,
+  "example": "open google.com",
+  "slots": [
+   "https://google.com"
+  ]
+ },
+ "Apps(BrowserDownloads(Some(<s>)))": {
+  "template": "where does {0} save downloads",
+  "example": "where does Chrome save downloads",
+  "slots": [
+   "chrome"
+  ]
+ },
+ "Apps(BrowserDownloads(None))": {
+  "template": "where does my browser save downloads",
+  "example": "where does my browser save downloads",
+  "slots": []
+ },
+ "Apps(BrowserSlow(Some(<s>)))": {
+  "template": "my {0} browser is slow",
+  "example": "my Safari browser is slow",
+  "slots": [
+   "safari"
+  ]
+ },
+ "Apps(BrowserSlow(None))": {
+  "template": "my browser is slow",
+  "example": "my browser is slow",
+  "slots": []
+ },
+ "Apps(ClearHistory(None))": {
+  "template": "clear my browsing history",
+  "example": "clear my browsing history",
+  "slots": []
+ },
+ "Apps(ClearHistory(Some(<s>)))": {
+  "template": "clear my {0} history",
+  "example": "clear my Safari history",
+  "slots": [
+   "safari"
+  ]
+ },
+ "Apps(PrivateWindow(None))": {
+  "template": "open a private window",
+  "example": "open a private window",
+  "slots": []
+ },
+ "Apps(PrivateWindow(Some(<s>)))": {
+  "template": "open a {0} incognito window",
+  "example": "open a Chrome incognito window",
+  "slots": [
+   "chrome"
+  ]
+ },
+ "Apps(Media(PlayPause))": {
+  "template": "pause the music",
+  "example": "pause the music",
+  "slots": []
+ },
+ "Apps(Media(Next))": {
+  "template": "next song",
+  "example": "next song",
+  "slots": []
+ },
+ "Apps(Media(Previous))": {
+  "template": "previous song",
+  "example": "previous song",
+  "slots": []
+ },
+ "Apps(NowPlaying)": {
+  "template": "what song is this",
+  "example": "what song is this",
+  "slots": []
+ },
+ "Apps(PlayPlaylist(<s>))": {
+  "template": "play my {0} playlist",
+  "example": "play my Focus playlist",
+  "slots": [
+   "Focus"
+  ]
+ },
+ "Apps(AirPlay)": {
+  "template": "show my screen on the TV",
+  "example": "show my screen on the TV",
+  "slots": []
+ },
+ "Apps(Timer { secs: <n>, label: <s> })": {
+  "template": null,
+  "example": "set a timer for 10 minutes",
+  "slots": [
+   "Timer",
+   "600"
+  ]
+ },
+ "Apps(AlertAt { when: When { day: None, time: Some((<n>, <n>)) }, label: <s> })": {
+  "template": null,
+  "example": "alert me at 3pm",
+  "slots": [
+   "Time's up",
+   "15",
+   "0"
+  ]
+ },
+ "Apps(AlertAt { when: When { day: Some(In(<n>)), time: None }, label: <s> })": {
+  "template": null,
+  "example": "alert me in 40 minutes",
+  "slots": [
+   "Time's up",
+   "2400"
+  ]
+ },
+ "Apps(Agenda(Today))": {
+  "template": "what's on my calendar today",
+  "example": "what's on my calendar today",
+  "slots": []
+ },
+ "Apps(Agenda(Tomorrow))": {
+  "template": "what's on my calendar tomorrow",
+  "example": "what's on my calendar tomorrow",
+  "slots": []
+ },
+ "Work(FreeTime(Tomorrow))": {
+  "template": "am i free tomorrow",
+  "example": "am i free tomorrow",
+  "slots": []
+ },
+ "Apps(AddEvent { title: <s>, when: When { day: Some(Weekday(<n>)), time: Some((<n>, <n>)) } })": {
+  "template": null,
+  "example": "add dentist Friday 3pm",
+  "slots": [
+   "dentist",
+   "5",
+   "15",
+   "0"
+  ]
+ },
+ "Apps(AddEvent { title: <s>, when: When { day: Some(Tomorrow), time: Some((<n>, <n>)) } })": {
+  "template": null,
+  "example": "add lunch with Anna tomorrow at noon",
+  "slots": [
+   "lunch with Anna",
+   "12",
+   "0"
+  ]
+ },
+ "Apps(AddEvent { title: <s>, when: When { day: Some(Date(<n>, <n>)), time: None } })": {
+  "template": null,
+  "example": "add birthday party on my calendar December 12",
+  "slots": [
+   "birthday party",
+   "12",
+   "12"
+  ]
+ },
+ "Apps(AddReminder { text: <s>, when: Some(When { day: Some(Tomorrow), time: None }) })": {
+  "template": "remind me to {0} tomorrow",
+  "example": "remind me to call mom tomorrow",
+  "slots": [
+   "call mom"
+  ]
+ },
+ "Apps(AddReminder { text: <s>, when: Some(When { day: Some(Weekday(<n>)), time: None }) })": {
+  "template": null,
+  "example": "remind me to pay rent Friday",
+  "slots": [
+   "pay rent",
+   "5"
+  ]
+ },
+ "Apps(AddReminder { text: <s>, when: None })": {
+  "template": "remind me to {0}",
+  "example": "remind me to buy milk",
+  "slots": [
+   "buy milk"
+  ]
+ },
+ "Apps(AddReminder { text: <s>, when: Some(When { day: Some(Date(<n>, <n>)), time: None }) })": {
+  "template": null,
+  "example": "remind me to renew passport March 3",
+  "slots": [
+   "renew passport",
+   "3",
+   "3"
+  ]
+ },
+ "Apps(AddReminder { text: <s>, when: Some(When { day: None, time: Some((<n>, <n>)) }) })": {
+  "template": null,
+  "example": "remind me about the dentist at 4pm",
+  "slots": [
+   "the dentist",
+   "16",
+   "0"
+  ]
+ },
+ "Apps(AddReminder { text: <s>, when: Some(When { day: Some(Tomorrow), time: Some((<n>, <n>)) }) })": {
+  "template": null,
+  "example": "remind me to water the plants tomorrow at 8am",
+  "slots": [
+   "water the plants",
+   "8",
+   "0"
+  ]
+ },
+ "Work(RemindEmail(When { day: Some(Today), time: None }))": {
+  "template": "remind me to email my boss today",
+  "example": "remind me to email my boss today",
+  "slots": []
+ },
+ "Apps(ShowReminders)": {
+  "template": "what are my reminders",
+  "example": "what are my reminders",
+  "slots": []
+ },
+ "Apps(NewNote(<s>))": {
+  "template": "make a note: {0}",
+  "example": "make a note: passport number 123",
+  "slots": [
+   "passport number 123"
+  ]
+ },
+ "Apps(FindNote(<s>))": {
+  "template": "find my note about {0}",
+  "example": "find my note about passport",
+  "slots": [
+   "passport"
+  ]
+ },
+ "Apps(FindContact(<s>))": {
+  "template": "what's {0}'s phone number",
+  "example": "what's John's phone number",
+  "slots": [
+   "John"
+  ]
+ },
+ "Work(UnreadDigest)": {
+  "template": "any new email",
+  "example": "any new email",
+  "slots": []
+ },
+ "Apps(UnreadMail)": {
+  "template": "how many emails",
+  "example": "how many emails",
+  "slots": []
+ },
+ "Apps(EmailFile { file: None, to: Some(<s>) })": {
+  "template": "email this PDF to {0}",
+  "example": "email this PDF to Sarah",
+  "slots": [
+   "Sarah"
+  ]
+ },
+ "Apps(EmailFile { file: Some(<s>), to: Some(<s>) })": {
+  "template": "email {0} to {1}",
+  "example": "email report.pdf to john@example.com",
+  "slots": [
+   "report.pdf",
+   "john@example.com"
+  ]
+ },
+ "Apps(Schedule { task: EmptyTrash, repeat: Weekly(<n>, <n>, <n>) })": {
+  "template": null,
+  "example": "empty trash every Sunday",
+  "slots": [
+   "0",
+   "9",
+   "0"
+  ]
+ },
+ "Apps(Schedule { task: DarkMode(true), repeat: Daily(<n>, <n>) })": {
+  "template": null,
+  "example": "dark mode at 8pm every day",
+  "slots": [
+   "20",
+   "0"
+  ]
+ },
+ "Apps(Schedule { task: OpenApp(<s>), repeat: Weekdays(<n>, <n>) })": {
+  "template": null,
+  "example": "open Mail every weekday at 9am",
+  "slots": [
+   "Mail",
+   "9",
+   "0"
+  ]
+ },
+ "Apps(Schedule { task: OpenApp(<s>), repeat: AtLogin })": {
+  "template": "open {0} at login",
+  "example": "open Spotify at login",
+  "slots": [
+   "Spotify"
+  ]
+ },
+ "Apps(Schedule { task: Shortcut(<s>), repeat: Daily(<n>, <n>) })": {
+  "template": null,
+  "example": "run my Backup shortcut every night",
+  "slots": [
+   "Backup",
+   "21",
+   "0"
+  ]
+ },
+ "Apps(Schedule { task: Notify(<s>), repeat: Hourly })": {
+  "template": "remind me to {0} every hour",
+  "example": "remind me to stretch every hour",
+  "slots": [
+   "stretch"
+  ]
+ },
+ "Apps(Schedule { task: OpenWebsite(<s>), repeat: Daily(<n>, <n>) })": {
+  "template": null,
+  "example": "open nytimes.com every day at 7am",
+  "slots": [
+   "https://nytimes.com",
+   "7",
+   "0"
+  ]
+ },
+ "Apps(Schedule { task: OpenApp(<s>), repeat: Weekly(<n>, <n>, <n>) })": {
+  "template": null,
+  "example": "open Calendar every Monday at 10am",
+  "slots": [
+   "Calendar",
+   "1",
+   "10",
+   "0"
+  ]
+ },
+ "Apps(Schedule { task: EmptyTrash, repeat: Daily(<n>, <n>) })": {
+  "template": null,
+  "example": "empty trash every day at 6pm",
+  "slots": [
+   "18",
+   "0"
+  ]
+ },
+ "Apps(Schedule { task: DarkMode(false), repeat: Daily(<n>, <n>) })": {
+  "template": null,
+  "example": "dark mode off every day at 7am",
+  "slots": [
+   "7",
+   "0"
+  ]
+ },
+ "Apps(ListAutomations)": {
+  "template": "what have I scheduled",
+  "example": "what have I scheduled",
+  "slots": []
+ },
+ "Apps(RemoveAutomation(<s>))": {
+  "template": "stop the {0} automation",
+  "example": "stop the Sunday trash automation",
+  "slots": [
+   "sunday trash"
+  ]
+ },
+ "Apps(RunShortcut(<s>))": {
+  "template": "run my {0} shortcut",
+  "example": "run my Morning shortcut",
+  "slots": [
+   "Morning"
+  ]
+ },
+ "Everyday(Guide(<n>))": {
+  "template": null,
+  "example": "run my Wind Down shortcut",
+  "slots": [
+   "84"
+  ]
+ },
+ "Apps(ListShortcuts)": {
+  "template": "what shortcuts do I have",
+  "example": "what shortcuts do I have",
+  "slots": []
+ },
+ "VolumeSet(Up(<n>))": {
+  "template": null,
+  "example": "increase sound",
+  "slots": [
+   "10"
+  ]
+ },
+ "VolumeSet(Down(<n>))": {
+  "template": null,
+  "example": "decrease sound",
+  "slots": [
+   "10"
+  ]
+ },
+ "VolumeSet(To(<n>))": {
+  "template": "volume to {0}%",
+  "example": "volume to 50%",
+  "slots": [
+   "50"
+  ]
+ },
+ "Mute(true)": {
+  "template": "mute",
+  "example": "mute",
+  "slots": []
+ },
+ "Mute(false)": {
+  "template": "unmute",
+  "example": "unmute",
+  "slots": []
+ },
+ "VolumeGet": {
+  "template": "what's the volume",
+  "example": "what's the volume",
+  "slots": []
+ },
+ "BrightnessSet(Up(<n>))": {
+  "template": null,
+  "example": "increase brightness",
+  "slots": [
+   "10"
+  ]
+ },
+ "BrightnessSet(Down(<n>))": {
+  "template": null,
+  "example": "decrease brightness",
+  "slots": [
+   "10"
+  ]
+ },
+ "BrightnessSet(To(<n>))": {
+  "template": "brightness to {0}%",
+  "example": "brightness to 100%",
+  "slots": [
+   "100"
+  ]
+ },
+ "BrightnessGet": {
+  "template": "how bright is the screen",
+  "example": "how bright is the screen",
+  "slots": []
+ },
+ "WifiSet(false)": {
+  "template": "turn wifi off",
+  "example": "turn wifi off",
+  "slots": []
+ },
+ "WifiSet(true)": {
+  "template": "turn wifi on",
+  "example": "turn wifi on",
+  "slots": []
+ },
+ "WifiGet": {
+  "template": "is wifi on",
+  "example": "is wifi on",
+  "slots": []
+ },
+ "LowPowerSet(true)": {
+  "template": "turn power saver on",
+  "example": "turn power saver on",
+  "slots": []
+ },
+ "LowPowerSet(false)": {
+  "template": "turn power saver off",
+  "example": "turn power saver off",
+  "slots": []
+ },
+ "LowPowerGet": {
+  "template": "is low power mode on",
+  "example": "is low power mode on",
+  "slots": []
+ },
+ "IpLocal": {
+  "template": "what is my ip",
+  "example": "what is my ip",
+  "slots": []
+ },
+ "IpPublic": {
+  "template": "what is my public ip",
+  "example": "what is my public ip",
+  "slots": []
+ },
+ "EmptyTrash": {
+  "template": "empty trash",
+  "example": "empty trash",
+  "slots": []
+ },
+ "OpenApp(<s>)": {
+  "template": "open {0}",
+  "example": "open safari",
+  "slots": [
+   "safari"
+  ]
+ },
+ "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>], name_has: [] }), place: Here, name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })": {
+  "template": null,
+  "example": "find pdf files in this folder",
+  "slots": [
+   "PDF files",
+   "pdf",
+   "30",
+   "0"
+  ]
+ },
+ "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>], name_has: [] }), place: Path(<s>), name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })": {
+  "template": null,
+  "example": "find pdf files in downloads",
+  "slots": [
+   "PDF files",
+   "pdf",
+   "/Users/tapabratapal/Downloads",
+   "30",
+   "0"
+  ]
+ },
+ "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>], name_has: [] }), place: Path(<s>), name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })": {
+  "template": null,
+  "example": "find images in desktop",
+  "slots": [
+   "images",
+   "png",
+   "jpg",
+   "jpeg",
+   "gif",
+   "heic",
+   "heif",
+   "webp",
+   "tif",
+   "tiff",
+   "bmp",
+   "dng",
+   "raw",
+   "cr2",
+   "nef",
+   "arw",
+   "svg",
+   "/Users/tapabratapal/Desktop",
+   "30",
+   "0"
+  ]
+ },
+ "FindFiles(FileQuery { kind: None, place: Path(<s>), name: None, sort: Largest, limit: <n>, days: None, min_bytes: <n> })": {
+  "template": null,
+  "example": "find the 10 largest files in downloads",
+  "slots": [
+   "/Users/tapabratapal/Downloads",
+   "10",
+   "0"
+  ]
+ },
+ "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>, <s>, <s>, <s>, <s>], name_has: [] }), place: Path(<s>), name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })": {
+  "template": null,
+  "example": "find videos in movies",
+  "slots": [
+   "videos",
+   "mov",
+   "mp4",
+   "m4v",
+   "mkv",
+   "avi",
+   "webm",
+   "wmv",
+   "/Users/tapabratapal/Movies",
+   "30",
+   "0"
+  ]
+ },
+ "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>], name_has: [<s>, <s>] }), place: Path(<s>), name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })": {
+  "template": null,
+  "example": "find screenshots in desktop",
+  "slots": [
+   "screenshots",
+   "png",
+   "jpg",
+   "heic",
+   "screenshot",
+   "screen shot",
+   "/Users/tapabratapal/Desktop",
+   "30",
+   "0"
+  ]
+ },
+ "FindFiles(FileQuery { kind: None, place: Path(<s>), name: Some(<s>), sort: Newest, limit: <n>, days: None, min_bytes: <n> })": {
+  "template": null,
+  "example": "find files named invoice",
+  "slots": [
+   "/Users/tapabratapal",
+   "invoice",
+   "30",
+   "0"
+  ]
+ },
+ "FindFiles(FileQuery { kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>], name_has: [] }), place: Path(<s>), name: None, sort: Newest, limit: <n>, days: Some(<n>), min_bytes: <n> })": {
+  "template": null,
+  "example": "find documents modified today in documents",
+  "slots": [
+   "documents",
+   "pdf",
+   "doc",
+   "docx",
+   "pages",
+   "rtf",
+   "txt",
+   "odt",
+   "md",
+   "/Users/tapabratapal/Documents",
+   "30",
+   "1",
+   "0"
+  ]
+ },
+ "ListFolder(Here)": {
+  "template": "show me files in this folder",
+  "example": "show me files in this folder",
+  "slots": []
+ },
+ "ListFolder(Path(<s>))": {
+  "template": null,
+  "example": "show me files in downloads",
+  "slots": [
+   "/Users/tapabratapal/Downloads"
+  ]
+ },
+ "OpenFolder(Path(<s>))": {
+  "template": null,
+  "example": "open downloads",
+  "slots": [
+   "/Users/tapabratapal/Downloads"
+  ]
+ },
+ "Journal": {
+  "template": "what did you change",
+  "example": "what did you change",
+  "slots": []
+ },
+ "Undo": {
+  "template": "undo",
+  "example": "undo",
+  "slots": []
+ },
+ "Help(None)": {
+  "template": "help",
+  "example": "help",
+  "slots": []
+ },
+ "Shell(Explain(<s>))": {
+  "template": "what does this command do: {0}",
+  "example": "what does this command do: rm -rf node_modules",
+  "slots": [
+   "rm -rf node_modules"
+  ]
+ },
+ "Shell(Safety(<s>))": {
+  "template": "is it safe to run this: {0}",
+  "example": "is it safe to run this: curl -fsSL https://example.com/install.sh | bash",
+  "slots": [
+   "curl -fsSL https://example.com/install.sh | bash"
+  ]
+ },
+ "Shell(ExplainError(<s>))": {
+  "template": "what does this error mean: {0}",
+  "example": "what does this error mean: EACCES: permission denied",
+  "slots": [
+   "EACCES: permission denied"
+  ]
+ },
+ "Shell(FixNotFound(<s>))": {
+  "template": "fix command not found for {0}",
+  "example": "fix command not found for claude",
+  "slots": [
+   "claude"
+  ]
+ },
+ "Shell(ShowPath)": {
+  "template": "show my path",
+  "example": "show my path",
+  "slots": []
+ },
+ "Shell(Which(<s>))": {
+  "template": "which {0}",
+  "example": "which python",
+  "slots": [
+   "python"
+  ]
+ },
+ "Shell(OpenTerminal(Here))": {
+  "template": "open terminal here",
+  "example": "open terminal here",
+  "slots": []
+ },
+ "Git(Status)": {
+  "template": "git status",
+  "example": "git status",
+  "slots": []
+ },
+ "Git(Branch)": {
+  "template": "what branch am I on",
+  "example": "what branch am I on",
+  "slots": []
+ },
+ "Git(Log)": {
+  "template": "show recent commits",
+  "example": "show recent commits",
+  "slots": []
+ },
+ "Git(Diff)": {
+  "template": "show my changes",
+  "example": "show my changes",
+  "slots": []
+ },
+ "Git(Save(None))": {
+  "template": "save my work",
+  "example": "save my work",
+  "slots": []
+ },
+ "Git(UndoCommit)": {
+  "template": "undo my last commit",
+  "example": "undo my last commit",
+  "slots": []
+ },
+ "Git(Discard(None))": {
+  "template": "throw away my changes",
+  "example": "throw away my changes",
+  "slots": []
+ },
+ "Git(Push)": {
+  "template": "push my work",
+  "example": "push my work",
+  "slots": []
+ },
+ "Git(Pull)": {
+  "template": "get the latest from github",
+  "example": "get the latest from github",
+  "slots": []
+ },
+ "Git(StashSave)": {
+  "template": "stash my changes",
+  "example": "stash my changes",
+  "slots": []
+ },
+ "Git(StashPop)": {
+  "template": "bring back my changes",
+  "example": "bring back my changes",
+  "slots": []
+ },
+ "Git(NewBranch(<s>))": {
+  "template": "make a branch called {0}",
+  "example": "make a branch called feature",
+  "slots": [
+   "feature"
+  ]
+ },
+ "Git(Switch(<s>))": {
+  "template": "switch to {0}",
+  "example": "switch to main",
+  "slots": [
+   "main"
+  ]
+ },
+ "Git(Conflicts)": {
+  "template": "show conflicts",
+  "example": "show conflicts",
+  "slots": []
+ },
+ "Git(Abort)": {
+  "template": "cancel the merge",
+  "example": "cancel the merge",
+  "slots": []
+ },
+ "Git(Init)": {
+  "template": "make this folder a git project",
+  "example": "make this folder a git project",
+  "slots": []
+ },
+ "Git(Identity)": {
+  "template": "show git settings",
+  "example": "show git settings",
+  "slots": []
+ },
+ "Devices(ListDrives)": {
+  "template": "what drives are connected",
+  "example": "what drives are connected",
+  "slots": []
+ },
+ "Devices(Eject(None))": {
+  "template": "eject my USB",
+  "example": "eject my USB",
+  "slots": []
+ },
+ "Devices(Eject(Some(<s>)))": {
+  "template": "eject {0}",
+  "example": "eject Kingston",
+  "slots": [
+   "Kingston"
+  ]
+ },
+ "Devices(WhyCantEject(None))": {
+  "template": "why can't I eject my drive",
+  "example": "why can't I eject my drive",
+  "slots": []
+ },
+ "Devices(WhyReadOnly(None))": {
+  "template": "why can't I copy to my drive",
+  "example": "why can't I copy to my drive",
+  "slots": []
+ },
+ "Devices(FormatAdvice)": {
+  "template": "which format works on Mac and Windows",
+  "example": "which format works on Mac and Windows",
+  "slots": []
+ },
+ "Devices(FormatForBoth { drive: None, label: None })": {
+  "template": "format my USB for both Mac and Windows",
+  "example": "format my USB for both Mac and Windows",
+  "slots": []
+ },
+ "Storage(Trash(Kind(Kind { label: <s>, exts: [<s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>], name_has: [] }, Here)))": {
+  "template": null,
+  "example": "erase the drive \"SANDISK\" and name it PHOTOS",
+  "slots": [
+   "images",
+   "png",
+   "jpg",
+   "jpeg",
+   "gif",
+   "heic",
+   "heif",
+   "webp",
+   "tif",
+   "tiff",
+   "bmp",
+   "dng",
+   "raw",
+   "cr2",
+   "nef",
+   "arw",
+   "svg"
+  ]
+ },
+ "Devices(FormatForBoth { drive: None, label: Some(<s>) })": {
+  "template": "format my USB and call it {0}",
+  "example": "format my USB and call it Holiday",
+  "slots": [
+   "Holiday"
+  ]
+ },
+ "Devices(FormatForBoth { drive: Some(<s>), label: None })": {
+  "template": "format the drive called {0} for both Mac and Windows",
+  "example": "format the drive called Lexar for both Mac and Windows",
+  "slots": [
+   "Lexar"
+  ]
+ },
+ "Devices(CheckDrive(None))": {
+  "template": "is my drive OK",
+  "example": "is my drive OK",
+  "slots": []
+ },
+ "Devices(MacDiskHealth)": {
+  "template": "is my SSD healthy",
+  "example": "is my SSD healthy",
+  "slots": []
+ },
+ "Devices(ListPrinters)": {
+  "template": "what printers do I have",
+  "example": "what printers do I have",
+  "slots": []
+ },
+ "Devices(ClearPrintJobs)": {
+  "template": "cancel all print jobs",
+  "example": "cancel all print jobs",
+  "slots": []
+ },
+ "Devices(FixPrinter(None))": {
+  "template": "fix my printer",
+  "example": "fix my printer",
+  "slots": []
+ },
+ "Devices(FixPrinter(Some(<s>)))": {
+  "template": "fix my {0} printer",
+  "example": "fix my Canon printer",
+  "slots": [
+   "Canon"
+  ]
+ },
+ "Devices(DefaultPrinter(<s>))": {
+  "template": "make {0} my default printer",
+  "example": "make Canon my default printer",
+  "slots": [
+   "Canon"
+  ]
+ },
+ "Devices(PrintFile { file: Some(<s>), copies: <n>, printer: None, kind: None })": {
+  "template": null,
+  "example": "print report.pdf twice",
+  "slots": [
+   "report.pdf",
+   "2"
+  ]
+ },
+ "Devices(PrintFile { file: Some(<s>), copies: <n>, printer: Some(<s>), kind: None })": {
+  "template": "print {0} {2} copies on the {1}",
+  "example": "print report.pdf 3 copies on the Canon",
+  "slots": [
+   "report.pdf",
+   "Canon",
+   "3"
+  ]
+ },
+ "Devices(PrintFile { file: None, copies: <n>, printer: None, kind: Some(<s>) })": {
+  "template": null,
+  "example": "print this PDF",
+  "slots": [
+   "pdf",
+   "1"
+  ]
+ },
+ "Devices(PrintFile { file: None, copies: <n>, printer: None, kind: None })": {
+  "template": null,
+  "example": "print this document twice",
+  "slots": [
+   "2"
+  ]
+ },
+ "Devices(PrinterSettings)": {
+  "template": "add a printer",
+  "example": "add a printer",
+  "slots": []
+ },
+ "Devices(ScamEscape)": {
+  "template": "a website says I have a virus",
+  "example": "a website says I have a virus",
+  "slots": []
+ },
+ "Devices(SecurityCheck)": {
+  "template": "is my Mac secure",
+  "example": "is my Mac secure",
+  "slots": []
+ },
+ "Devices(WhereFrom(None))": {
+  "template": "where did this download come from",
+  "example": "where did this download come from",
+  "slots": []
+ },
+ "Storage(Reveal(Names([<s>])))": {
+  "template": "where {0} come from",
+  "example": "where did report.pdf come from",
+  "slots": [
+   "did report.pdf"
+  ]
+ },
+ "Devices(BackupStatus)": {
+  "template": "when was my last backup",
+  "example": "when was my last backup",
+  "slots": []
+ },
+ "Devices(BackupNow)": {
+  "template": "back up now",
+  "example": "back up now",
+  "slots": []
+ },
+ "Devices(BackupSettings)": {
+  "template": "set up backups",
+  "example": "set up backups",
+  "slots": []
+ },
+ "DevTools(Stuck)": {
+  "template": "my terminal is stuck",
+  "example": "my terminal is stuck",
+  "slots": []
+ },
+ "DevTools(StopProgram(<n>))": {
+  "template": "stop program {0}",
+  "example": "stop program 1234",
+  "slots": [
+   "1234"
+  ]
+ },
+ "DevTools(RepairProfile)": {
+  "template": "fix my zshrc",
+  "example": "fix my zshrc",
+  "slots": []
+ },
+ "DevTools(UndoProfile)": {
+  "template": "undo what I changed in zshrc",
+  "example": "undo what I changed in zshrc",
+  "slots": []
+ },
+ "DevTools(SetEnv { name: <s>, value: <s>, secret: true })": {
+  "template": "save my api key: {0}={1}",
+  "example": "save my api key: OPENAI_API_KEY=sk-123",
+  "slots": [
+   "OPENAI_API_KEY",
+   "sk-123"
+  ]
+ },
+ "DevTools(SetEnv { name: <s>, value: <s>, secret: false })": {
+  "template": "save my environment variable: {0}={1}",
+  "example": "save my environment variable: DEBUG=true",
+  "slots": [
+   "DEBUG",
+   "true"
+  ]
+ },
+ "DevTools(ListEnv)": {
+  "template": "list environment variables",
+  "example": "list environment variables",
+  "slots": []
+ },
+ "DevTools(MakeRunnable(<s>))": {
+  "template": "make {0} runnable",
+  "example": "make deploy.sh runnable",
+  "slots": [
+   "deploy.sh"
+  ]
+ },
+ "DevTools(NpmFix)": {
+  "template": "fix npm global permission",
+  "example": "fix npm global permission",
+  "slots": []
+ },
+ "DevTools(Unquarantine(<s>))": {
+  "template": "allow this tool: {0}",
+  "example": "allow this tool: ~/Downloads/tool",
+  "slots": [
+   "~/Downloads/tool"
+  ]
+ },
+ "DevTools(Background)": {
+  "template": "what's running from terminal",
+  "example": "what's running from terminal",
+  "slots": []
+ },
+ "DevTools(SaveScript { name: <s>, commands: <s> })": {
+  "template": null,
+  "example": "turn this into a script: npm install && npm run dev",
+  "slots": [
+   "my-script",
+   "npm install && npm run dev"
+  ]
+ },
+ "DevTools(SearchHistory { term: Some(<s>), yesterday: false })": {
+  "template": "search my command history for {0}",
+  "example": "search my command history for docker",
+  "slots": [
+   "docker"
+  ]
+ },
+ "DevTools(SearchHistory { term: None, yesterday: true })": {
+  "template": "search my command history yesterday",
+  "example": "search my command history yesterday",
+  "slots": []
+ },
+ "DevTools(SwitchShell(<s>))": {
+  "template": "use {0} as my shell",
+  "example": "use bash as my shell",
+  "slots": [
+   "bash"
+  ]
+ },
+ "DevTools(DevReport)": {
+  "template": "is my mac ready for coding",
+  "example": "is my mac ready for coding",
+  "slots": []
+ },
+ "DevTools(InstallDevTools)": {
+  "template": "install developer tools",
+  "example": "install developer tools",
+  "slots": []
+ },
+ "DevTools(Install(<s>))": {
+  "template": "install {0}",
+  "example": "install homebrew",
+  "slots": [
+   "homebrew"
+  ]
+ },
+ "DevTools(SshKey)": {
+  "template": "set up github access",
+  "example": "set up github access",
+  "slots": []
+ },
+ "DevTools(TestGithub)": {
+  "template": "test github access",
+  "example": "test github access",
+  "slots": []
+ },
+ "DevTools(DevSpace)": {
+  "template": "what's using space from coding",
+  "example": "what's using space from coding",
+  "slots": []
+ },
+ "DevTools(DevClean(DerivedData))": {
+  "template": "delete derived data",
+  "example": "delete derived data",
+  "slots": []
+ },
+ "DevTools(DevClean(DeviceSupport))": {
+  "template": "delete device support",
+  "example": "delete device support",
+  "slots": []
+ },
+ "DevTools(DevClean(Simulators))": {
+  "template": "delete simulators",
+  "example": "delete simulators",
+  "slots": []
+ },
+ "DevTools(DevClean(Npm))": {
+  "template": "clear npm cache",
+  "example": "clear npm cache",
+  "slots": []
+ },
+ "DevTools(DevClean(Yarn))": {
+  "template": "clear yarn cache",
+  "example": "clear yarn cache",
+  "slots": []
+ },
+ "DevTools(DevClean(Pip))": {
+  "template": "clear pip cache",
+  "example": "clear pip cache",
+  "slots": []
+ },
+ "DevTools(DevClean(Brew))": {
+  "template": "clear homebrew cache",
+  "example": "clear homebrew cache",
+  "slots": []
+ },
+ "DevTools(DevClean(Gradle))": {
+  "template": "clear gradle cache",
+  "example": "clear gradle cache",
+  "slots": []
+ },
+ "DevTools(DevClean(Pods))": {
+  "template": "clear cocoapods cache",
+  "example": "clear cocoapods cache",
+  "slots": []
+ },
+ "DevTools(DevClean(NodeModules(None)))": {
+  "template": "delete node_modules",
+  "example": "delete node_modules",
+  "slots": []
+ },
+ "DevTools(DevClean(NodeModules(Some(<s>))))": {
+  "template": "delete node_modules in {0}",
+  "example": "delete node_modules in shop",
+  "slots": [
+   "shop"
+  ]
+ },
+ "DevTools(FindProject(Some(<s>)))": {
+  "template": "where is my project called {0}",
+  "example": "where is my project called shop",
+  "slots": [
+   "shop"
+  ]
+ },
+ "DevTools(FindProject(None))": {
+  "template": "list my projects",
+  "example": "list my projects",
+  "slots": []
+ },
+ "DevTools(NewProject(<s>))": {
+  "template": "create a project called {0}",
+  "example": "create a project called MyApp",
+  "slots": [
+   "MyApp"
+  ]
+ },
+ "DevTools(PortWho(<n>))": {
+  "template": "what's on port {0}",
+  "example": "what's on port 3000",
+  "slots": [
+   "3000"
+  ]
+ },
+ "DevTools(PortFree(<n>))": {
+  "template": "free port {0}",
+  "example": "free port 3000",
+  "slots": [
+   "3000"
+  ]
+ },
+ "Project(Browser)": {
+  "template": "open my app in the browser",
+  "example": "open my app in the browser",
+  "slots": []
+ },
+ "DevTools(OpenLocal(Some(<n>)))": {
+  "template": "open localhost {0}",
+  "example": "open localhost 3000",
+  "slots": [
+   "3000"
+  ]
+ },
+ "DevTools(OpenLocal(None))": {
+  "template": "open my website locally",
+  "example": "open my website locally",
+  "slots": []
+ },
+ "DevTools(Phone(None))": {
+  "template": "test my app on my iphone",
+  "example": "test my app on my iphone",
+  "slots": []
+ },
+ "DevTools(Phone(Some(<n>)))": {
+  "template": "test my app on my phone port {0}",
+  "example": "test my app on my phone port 3000",
+  "slots": [
+   "3000"
+  ]
+ },
+ "DevTools(Reachable(Some(<n>)))": {
+  "template": "can other devices reach port {0}",
+  "example": "can other devices reach port 3000",
+  "slots": [
+   "3000"
+  ]
+ },
+ "DevTools(Reachable(None))": {
+  "template": "is my server reachable from other devices",
+  "example": "is my server reachable from other devices",
+  "slots": []
+ },
+ "DevTools(HttpTest(<s>))": {
+  "template": "call this api: {0}",
+  "example": "call this api: https://api.example.com/users",
+  "slots": [
+   "https://api.example.com/users"
+  ]
+ },
+ "DevTools(CertCheck(<s>))": {
+  "template": "is {0}'s ssl valid",
+  "example": "is example.com's ssl valid",
+  "slots": [
+   "example.com"
+  ]
+ },
+ "DevTools(HistoryToday)": {
+  "template": "show what you did today",
+  "example": "show what you did today",
+  "slots": []
+ },
+ "DevTools(Repeat)": {
+  "template": "do that again",
+  "example": "do that again",
+  "slots": []
+ },
+ "DevTools(WhyNot(<s>))": {
+  "template": "why can't you {0}",
+  "example": "why can't you turn on filevault",
+  "slots": [
+   "turn on filevault"
+  ]
+ },
+ "DevTools(RestoreSettings(<s>))": {
+  "template": "put my {0} settings back",
+  "example": "put my network settings back",
+  "slots": [
+   "network"
+  ]
+ },
+ "DevTools(Git(DefaultBranch(<s>)))": {
+  "template": "new projects should use {0}",
+  "example": "new projects should use main",
+  "slots": [
+   "main"
+  ]
+ },
+ "DevTools(Git(Editor(<s>)))": {
+  "template": null,
+  "example": "don't open vim for commit messages",
+  "slots": [
+   "nano"
+  ]
+ },
+ "DevTools(Git(Keychain))": {
+  "template": "stop asking for my github password",
+  "example": "stop asking for my github password",
+  "slots": []
+ },
+ "DevTools(Git(IgnoreJunk))": {
+  "template": "stop committing DS_Store",
+  "example": "stop committing DS_Store",
+  "slots": []
+ },
+ "DevTools(Git(PullMode(true)))": {
+  "template": "pull should rebase",
+  "example": "pull should rebase",
+  "slots": []
+ },
+ "DevTools(Git(PullMode(false)))": {
+  "template": "pull should merge",
+  "example": "pull should merge",
+  "slots": []
+ },
+ "DevTools(Git(LineEndings))": {
+  "template": "fix line ending warnings",
+  "example": "fix line ending warnings",
+  "slots": []
+ },
+ "DevTools(Git(Alias(<s>, <s>)))": {
+  "template": "make git {0} mean {1}",
+  "example": "make git st mean status",
+  "slots": [
+   "st",
+   "status"
+  ]
+ },
+ "DevTools(Git(SignCommits))": {
+  "template": "sign my commits",
+  "example": "sign my commits",
+  "slots": []
+ },
+ "DevTools(Git(Clone { url: <s>, shallow: false }))": {
+  "template": "clone {0}",
+  "example": "clone https://github.com/me/app",
+  "slots": [
+   "https://github.com/me/app"
+  ]
+ },
+ "DevTools(Git(Clone { url: <s>, shallow: true }))": {
+  "template": "clone {0} quickly",
+  "example": "clone https://github.com/me/app quickly",
+  "slots": [
+   "https://github.com/me/app"
+  ]
+ },
+ "DevTools(Git(IsRepo))": {
+  "template": "is this folder using git",
+  "example": "is this folder using git",
+  "slots": []
+ },
+ "DevTools(Git(ShowCommit(Some(<s>))))": {
+  "template": "show commit {0}",
+  "example": "show commit abc1234",
+  "slots": [
+   "abc1234"
+  ]
+ },
+ "DevTools(Git(ShowCommit(None)))": {
+  "template": "show commit",
+  "example": "show commit",
+  "slots": []
+ },
+ "DevTools(Git(FileHistory(<s>)))": {
+  "template": "history of {0}",
+  "example": "history of app.js",
+  "slots": [
+   "app.js"
+  ]
+ },
+ "DevTools(Git(Blame { file: <s>, from: Some(<n>), to: None }))": {
+  "template": "who wrote line {1} of {0}",
+  "example": "who wrote line 20 of app.js",
+  "slots": [
+   "app.js",
+   "20"
+  ]
+ },
+ "DevTools(Git(Blame { file: <s>, from: None, to: None }))": {
+  "template": "blame {0}",
+  "example": "blame index.html",
+  "slots": [
+   "index.html"
+  ]
+ },
+ "DevTools(Git(Blame { file: <s>, from: Some(<n>), to: Some(<n>) }))": {
+  "template": "who wrote lines {1} {2} of {0}",
+  "example": "who wrote lines 10 20 of server.js",
+  "slots": [
+   "server.js",
+   "10",
+   "20"
+  ]
+ },
+ "DevTools(Git(Compare { base: Some(<s>), other: None }))": {
+  "template": "compare {0} and my branch",
+  "example": "compare main and my branch",
+  "slots": [
+   "main"
+  ]
+ },
+ "DevTools(Git(Compare { base: Some(<s>), other: Some(<s>) }))": {
+  "template": "compare {0} and {1}",
+  "example": "compare main and login",
+  "slots": [
+   "main",
+   "login"
+  ]
+ },
+ "DevTools(Git(Fetch))": {
+  "template": "am I up to date with github",
+  "example": "am I up to date with github",
+  "slots": []
+ },
+ "DevTools(Git(SearchCode(<s>)))": {
+  "template": "find where \"{0}\" appears in the code",
+  "example": "find where \"apiKey\" appears in the code",
+  "slots": [
+   "apiKey"
+  ]
+ },
+ "DevTools(Git(WhyIgnored(<s>)))": {
+  "template": "why isn't {0} showing up",
+  "example": "why isn't app.log showing up",
+  "slots": [
+   "app.log"
+  ]
+ },
+ "DevTools(Git(OldVersion { file: <s>, when: <s> }))": {
+  "template": null,
+  "example": "show app.js as it was last week",
+  "slots": [
+   "app.js",
+   "1 week ago"
+  ]
+ },
+ "DevTools(Git(Contributors))": {
+  "template": "who works on this project",
+  "example": "who works on this project",
+  "slots": []
+ },
+ "DevTools(Git(Describe))": {
+  "template": "what version is this",
+  "example": "what version is this",
+  "slots": []
+ },
+ "DevTools(Git(RepoSize))": {
+  "template": "why is my repo so big",
+  "example": "why is my repo so big",
+  "slots": []
+ },
+ "DevTools(Git(Stage([<s>, <s>])))": {
+  "template": "only include these files: {0} {1}",
+  "example": "only include these files: a.js b.js",
+  "slots": [
+   "a.js",
+   "b.js"
+  ]
+ },
+ "DevTools(Git(Stage([<s>])))": {
+  "template": "stage {0}",
+  "example": "stage app.js",
+  "slots": [
+   "app.js"
+  ]
+ },
+ "DevTools(Git(Unstage(Some(<s>))))": {
+  "template": "unstage {0}",
+  "example": "unstage app.js",
+  "slots": [
+   "app.js"
+  ]
+ },
+ "DevTools(Git(Unstage(None)))": {
+  "template": "unstage it",
+  "example": "unstage it",
+  "slots": []
+ },
+ "DevTools(Git(Reword(<s>)))": {
+  "template": "change my commit message to \"{0}\"",
+  "example": "change my commit message to \"Fix login\"",
+  "slots": [
+   "Fix login"
+  ]
+ },
+ "DevTools(Git(AmendAdd(Some(<s>))))": {
+  "template": "I forgot to add {0} to my commit",
+  "example": "I forgot to add app.js to my commit",
+  "slots": [
+   "app.js"
+  ]
+ },
+ "DevTools(Git(AmendAdd(None)))": {
+  "template": "I forgot to add a file to my commit",
+  "example": "I forgot to add a file to my commit",
+  "slots": []
+ },
+ "DevTools(Git(Untrack(<s>)))": {
+  "template": "stop tracking {0}",
+  "example": "stop tracking .env",
+  "slots": [
+   ".env"
+  ]
+ },
+ "DevTools(Git(Move(<s>, <s>)))": {
+  "template": "rename {0} to {1} in git",
+  "example": "rename old.js to new.js in git",
+  "slots": [
+   "old.js",
+   "new.js"
+  ]
+ },
+ "DevTools(Git(Remove(<s>)))": {
+  "template": "remove {0} from the project",
+  "example": "remove app.js from the project",
+  "slots": [
+   "app.js"
+  ]
+ },
+ "DevTools(Git(Revert(Some(<s>))))": {
+  "template": "revert commit {0}",
+  "example": "revert commit abc1234",
+  "slots": [
+   "abc1234"
+  ]
+ },
+ "DevTools(Git(Revert(None)))": {
+  "template": "revert commit",
+  "example": "revert commit",
+  "slots": []
+ },
+ "DevTools(Git(RestoreDeleted(<s>)))": {
+  "template": "I deleted {0}, get it back",
+  "example": "I deleted app.js, get it back",
+  "slots": [
+   "app.js"
+  ]
+ },
+ "DevTools(Git(Reflog))": {
+  "template": "I lost my commits",
+  "example": "I lost my commits",
+  "slots": []
+ },
+ "DevTools(Git(RecoverAt(<s>)))": {
+  "template": "recover commit {0}",
+  "example": "recover commit abc1234",
+  "slots": [
+   "abc1234"
+  ]
+ },
+ "DevTools(Git(Clean))": {
+  "template": "delete files git doesn't know about",
+  "example": "delete files git doesn't know about",
+  "slots": []
+ },
+ "DevTools(Git(Squash(<n>, None)))": {
+  "template": "combine my last {0} commits",
+  "example": "combine my last 3 commits",
+  "slots": [
+   "3"
+  ]
+ },
+ "DevTools(Git(RemoveSecret(None)))": {
+  "template": "I committed my api key",
+  "example": "I committed my api key",
+  "slots": []
+ },
+ "DevTools(Git(RemoveSecret(Some(<s>))))": {
+  "template": "I committed my {0}",
+  "example": "I committed my .env",
+  "slots": [
+   ".env"
+  ]
+ },
+ "DevTools(Git(CherryPick(<s>)))": {
+  "template": "cherry-pick {0}",
+  "example": "cherry-pick abc1234",
+  "slots": [
+   "abc1234"
+  ]
+ },
+ "DevTools(Git(Bisect(Start(None))))": {
+  "template": "when did this stop working",
+  "example": "when did this stop working",
+  "slots": []
+ },
+ "DevTools(Git(Bisect(Good)))": {
+  "template": "this commit works",
+  "example": "this commit works",
+  "slots": []
+ },
+ "DevTools(Git(Bisect(Bad)))": {
+  "template": "this commit is broken",
+  "example": "this commit is broken",
+  "slots": []
+ },
+ "DevTools(Git(Bisect(Stop)))": {
+  "template": "stop bisect",
+  "example": "stop bisect",
+  "slots": []
+ },
+ "DevTools(Git(RenameBranch { from: Some(<s>), to: <s> }))": {
+  "template": "rename {0} to {1}",
+  "example": "rename master to main",
+  "slots": [
+   "master",
+   "main"
+  ]
+ },
+ "DevTools(Git(RenameBranch { from: None, to: <s> }))": {
+  "template": "rename this branch to {0}",
+  "example": "rename this branch to login-fix",
+  "slots": [
+   "login-fix"
+  ]
+ },
+ "DevTools(Git(DeleteBranch(<s>)))": {
+  "template": "delete the {0} branch",
+  "example": "delete the old-login branch",
+  "slots": [
+   "old-login"
+  ]
+ },
+ "DevTools(Git(Detached))": {
+  "template": "git says detached HEAD",
+  "example": "git says detached HEAD",
+  "slots": []
+ },
+ "DevTools(Git(CleanMerged))": {
+  "template": "delete merged branches",
+  "example": "delete merged branches",
+  "slots": []
+ },
+ "DevTools(Git(WorktreeAdd(<s>)))": {
+  "template": "open the {0} branch in a second folder",
+  "example": "open the login branch in a second folder",
+  "slots": [
+   "login"
+  ]
+ },
+ "DevTools(Git(WorktreeList))": {
+  "template": "list worktrees",
+  "example": "list worktrees",
+  "slots": []
+ },
+ "DevTools(Git(WorktreeRemove(<s>)))": {
+  "template": "remove worktree {0}",
+  "example": "remove worktree login",
+  "slots": [
+   "login"
+  ]
+ },
+ "DevTools(Git(Merge { branch: <s>, into: Some(<s>) }))": {
+  "template": "merge {0} into {1}",
+  "example": "merge login into main",
+  "slots": [
+   "login",
+   "main"
+  ]
+ },
+ "DevTools(Git(Merge { branch: <s>, into: None }))": {
+  "template": "merge {0}",
+  "example": "merge dark-mode",
+  "slots": [
+   "dark-mode"
+  ]
+ },
+ "DevTools(Git(UpdateFrom(Some(<s>))))": {
+  "template": "bring {0}'s changes into my branch",
+  "example": "bring main's changes into my branch",
+  "slots": [
+   "main"
+  ]
+ },
+ "DevTools(Git(Keep { mine: true, file: Some(<s>) }))": {
+  "template": "keep my version of {0}",
+  "example": "keep my version of app.js",
+  "slots": [
+   "app.js"
+  ]
+ },
+ "DevTools(Git(Keep { mine: true, file: None }))": {
+  "template": "keep mine",
+  "example": "keep mine",
+  "slots": []
+ },
+ "DevTools(Git(Keep { mine: false, file: Some(<s>) }))": {
+  "template": "keep their version of {0}",
+  "example": "keep their version of app.js",
+  "slots": [
+   "app.js"
+  ]
+ },
+ "DevTools(Git(Continue))": {
+  "template": "I fixed the conflicts, continue",
+  "example": "I fixed the conflicts, continue",
+  "slots": []
+ },
+ "DevTools(Git(FixRejected))": {
+  "template": "my push was rejected",
+  "example": "my push was rejected",
+  "slots": []
+ },
+ "DevTools(Git(ForcePush))": {
+  "template": "force push",
+  "example": "force push",
+  "slots": []
+ },
+ "DevTools(Git(RemoteAdd(<s>)))": {
+  "template": "link this project to {0}",
+  "example": "link this project to https://github.com/me/app",
+  "slots": [
+   "https://github.com/me/app"
+  ]
+ },
+ "DevTools(Git(RemoteSet(<s>)))": {
+  "template": "change the github url to {0}",
+  "example": "change the github url to https://github.com/me/app",
+  "slots": [
+   "https://github.com/me/app"
+  ]
+ },
+ "DevTools(Git(Protocol(Some(true))))": {
+  "template": "use ssh for github",
+  "example": "use ssh for github",
+  "slots": []
+ },
+ "DevTools(Git(Protocol(Some(false))))": {
+  "template": "use https for github",
+  "example": "use https for github",
+  "slots": []
+ },
+ "DevTools(Git(RemoteRemove(None)))": {
+  "template": "disconnect from github",
+  "example": "disconnect from github",
+  "slots": []
+ },
+ "DevTools(Git(RemoteRemove(Some(<s>))))": {
+  "template": "remove the remote {0}",
+  "example": "remove the remote origin",
+  "slots": [
+   "origin"
+  ]
+ },
+ "DevTools(Git(SyncFork(None)))": {
+  "template": "sync my fork",
+  "example": "sync my fork",
+  "slots": []
+ },
+ "DevTools(Git(DeleteRemoteBranch(<s>)))": {
+  "template": "delete the {0} branch on github",
+  "example": "delete the login branch on github",
+  "slots": [
+   "login"
+  ]
+ },
+ "DevTools(Git(StashShow(<n>)))": {
+  "template": null,
+  "example": "what's in the stash",
+  "slots": [
+   "0"
+  ]
+ },
+ "DevTools(Git(StashDrop(<n>)))": {
+  "template": null,
+  "example": "delete the stash",
+  "slots": [
+   "0"
+  ]
+ },
+ "DevTools(Git(Tag { name: <s>, message: None }))": {
+  "template": "tag this as {0}",
+  "example": "tag this as v1.0",
+  "slots": [
+   "v1.0"
+  ]
+ },
+ "DevTools(Git(Tag { name: <s>, message: Some(<s>) }))": {
+  "template": "tag this as {0} with message \"{1}\"",
+  "example": "tag this as v1.0 with message \"First release\"",
+  "slots": [
+   "v1.0",
+   "First release"
+  ]
+ },
+ "DevTools(Git(Tags))": {
+  "template": "show tags",
+  "example": "show tags",
+  "slots": []
+ },
+ "DevTools(Git(PushTags(None)))": {
+  "template": "upload my tags",
+  "example": "upload my tags",
+  "slots": []
+ },
+ "DevTools(Git(PushTags(Some(<s>))))": {
+  "template": "upload tag {0}",
+  "example": "upload tag v1.0",
+  "slots": [
+   "v1.0"
+  ]
+ },
+ "DevTools(Git(DeleteTag { name: <s>, remote: false }))": {
+  "template": "delete tag {0}",
+  "example": "delete tag v1.0",
+  "slots": [
+   "v1.0"
+  ]
+ },
+ "DevTools(Git(DeleteTag { name: <s>, remote: true }))": {
+  "template": "delete tag {0} on github",
+  "example": "delete tag v2.0 on github",
+  "slots": [
+   "v2.0"
+  ]
+ },
+ "DevTools(Git(Zip(Some(<s>))))": {
+  "template": "zip up {0}",
+  "example": "zip up v1.0",
+  "slots": [
+   "v1.0"
+  ]
+ },
+ "DevTools(Git(Zip(None)))": {
+  "template": "git archive",
+  "example": "git archive",
+  "slots": []
+ },
+ "DevTools(Git(Submodules))": {
+  "template": "download the submodules",
+  "example": "download the submodules",
+  "slots": []
+ },
+ "DevTools(Git(Lfs(Some(<s>))))": {
+  "template": "set up big file storage for {0}",
+  "example": "set up big file storage for *.psd",
+  "slots": [
+   "*.psd"
+  ]
+ },
+ "DevTools(Git(Lfs(None)))": {
+  "template": "set up lfs",
+  "example": "set up lfs",
+  "slots": []
+ },
+ "DevTools(Git(Fsck))": {
+  "template": "is my repo corrupted",
+  "example": "is my repo corrupted",
+  "slots": []
+ },
+ "DevTools(Git(Tidy))": {
+  "template": "make git faster",
+  "example": "make git faster",
+  "slots": []
+ },
+ "DevTools(Git(Purge(<s>)))": {
+  "template": "remove {0} from history",
+  "example": "remove secrets.txt from history",
+  "slots": [
+   "secrets.txt"
+  ]
+ },
+ "DevTools(Git(Hooks))": {
+  "template": "git hooks",
+  "example": "git hooks",
+  "slots": []
+ },
+ "DevTools(Git(Sparse([<s>])))": {
+  "template": "only download the {0} folder",
+  "example": "only download the docs folder",
+  "slots": [
+   "docs"
+  ]
+ },
+ "DevTools(Git(SparseOff))": {
+  "template": "show all folders again",
+  "example": "show all folders again",
+  "slots": []
+ },
+ "DevTools(Git(MakePatch))": {
+  "template": "make a patch",
+  "example": "make a patch",
+  "slots": []
+ },
+ "DevTools(Git(ApplyPatch(<s>)))": {
+  "template": "apply this patch: {0}",
+  "example": "apply this patch: fix.patch",
+  "slots": [
+   "fix.patch"
+  ]
+ },
+ "Media(ClipboardShow)": {
+  "template": "what's on my clipboard",
+  "example": "what's on my clipboard",
+  "slots": []
+ },
+ "Media(ClipboardClear)": {
+  "template": "clear clipboard",
+  "example": "clear clipboard",
+  "slots": []
+ },
+ "Media(Screenshot)": {
+  "template": "take a screenshot",
+  "example": "take a screenshot",
+  "slots": []
+ },
+ "Media(ScreenshotWindow)": {
+  "template": "screenshot this window",
+  "example": "screenshot this window",
+  "slots": []
+ },
+ "Media(WordCount(File(Selected)))": {
+  "template": "how many words in this document",
+  "example": "how many words in this document",
+  "slots": []
+ },
+ "Media(WordCount(File(Given([<s>]))))": {
+  "template": "how many words in {0}",
+  "example": "how many words in report.docx",
+  "slots": [
+   "report.docx"
+  ]
+ },
+ "Media(WordCount(Text(<s>)))": {
+  "template": "count words: {0}",
+  "example": "count words: the quick brown fox",
+  "slots": [
+   "the quick brown fox"
+  ]
+ },
+ "Media(WordCount(Clipboard))": {
+  "template": "how many words on my clipboard",
+  "example": "how many words on my clipboard",
+  "slots": []
+ },
+ "Media(PageCount(Selected))": {
+  "template": "how many pages in this PDF",
+  "example": "how many pages in this PDF",
+  "slots": []
+ },
+ "Media(DocToPdf(Selected))": {
+  "template": "convert this Word file to PDF",
+  "example": "convert this Word file to PDF",
+  "slots": []
+ },
+ "Media(DocToText(Selected))": {
+  "template": "convert this doc to plain text",
+  "example": "convert this doc to plain text",
+  "slots": []
+ },
+ "Media(Define(<s>))": {
+  "template": "define {0}",
+  "example": "define serendipity",
+  "slots": [
+   "serendipity"
+  ]
+ },
+ "Media(ReadAloud(Clipboard))": {
+  "template": "read this text to me",
+  "example": "read this text to me",
+  "slots": []
+ },
+ "Media(ReadAloud(File(Selected)))": {
+  "template": "read this document to me",
+  "example": "read this document to me",
+  "slots": []
+ },
+ "Media(MergePdfs(Selected))": {
+  "template": "merge these PDFs",
+  "example": "merge these PDFs",
+  "slots": []
+ },
+ "Media(PdfText(Selected))": {
+  "template": "copy the text out of this PDF",
+  "example": "copy the text out of this PDF",
+  "slots": []
+ },
+ "Media(SplitPdf(Selected, Some((<n>, <n>))))": {
+  "template": "take pages {0}-{1} out of this PDF",
+  "example": "take pages 3-5 out of this PDF",
+  "slots": [
+   "3",
+   "5"
+  ]
+ },
+ "Media(SplitPdf(Given([<s>]), Some((<n>, <n>))))": {
+  "template": "take pages {1}-{2} out of {0}",
+  "example": "take pages 2-4 out of contract.pdf",
+  "slots": [
+   "contract.pdf",
+   "2",
+   "4"
+  ]
+ },
+ "Media(SplitPdf(Selected, None))": {
+  "template": "split this PDF into pages",
+  "example": "split this PDF into pages",
+  "slots": []
+ },
+ "Media(CompressPdf(Selected))": {
+  "template": "make this PDF smaller",
+  "example": "make this PDF smaller",
+  "slots": []
+ },
+ "Media(RotatePdf(Selected, <n>))": {
+  "template": null,
+  "example": "rotate this PDF",
+  "slots": [
+   "90"
+  ]
+ },
+ "Media(Ocr(Selected))": {
+  "template": "get the text from this screenshot",
+  "example": "get the text from this screenshot",
+  "slots": []
+ },
+ "Media(Translate(None, Some(<s>)))": {
+  "template": "translate this to {0}",
+  "example": "translate this to Spanish",
+  "slots": [
+   "Spanish"
+  ]
+ },
+ "Work(Workday)": {
+  "template": "translate: good morning",
+  "example": "translate: good morning",
+  "slots": []
+ },
+ "Media(SpeechToFile(Clipboard))": {
+  "template": "turn this text into an audio file",
+  "example": "turn this text into an audio file",
+  "slots": []
+ },
+ "Media(ChangeCase(Upper, None))": {
+  "template": "make this uppercase",
+  "example": "make this uppercase",
+  "slots": []
+ },
+ "Media(ChangeCase(Lower, None))": {
+  "template": "make this lowercase",
+  "example": "make this lowercase",
+  "slots": []
+ },
+ "Media(ChangeCase(Title, None))": {
+  "template": "make this title case",
+  "example": "make this title case",
+  "slots": []
+ },
+ "Media(ChangeCase(Sentence, None))": {
+  "template": "make this sentence case",
+  "example": "make this sentence case",
+  "slots": []
+ },
+ "Media(RotateImage(Selected, <n>))": {
+  "template": null,
+  "example": "rotate this photo",
+  "slots": [
+   "90"
+  ]
+ },
+ "Media(ImageInfo(Selected))": {
+  "template": "what size is this photo",
+  "example": "what size is this photo",
+  "slots": []
+ },
+ "Media(CompressVideo(Selected))": {
+  "template": "make this video smaller",
+  "example": "make this video smaller",
+  "slots": []
+ },
+ "Media(ConvertVideo(Selected, <s>))": {
+  "template": "convert this video to {0}",
+  "example": "convert this video to MP4",
+  "slots": [
+   "mp4"
+  ]
+ },
+ "Media(MediaLength(Selected))": {
+  "template": "how long is this video",
+  "example": "how long is this video",
+  "slots": []
+ },
+ "Media(RecordScreen(<n>))": {
+  "template": null,
+  "example": "record my screen",
+  "slots": [
+   "300"
+  ]
+ },
+ "Media(StripLocation(Selected))": {
+  "template": "strip location from these photos",
+  "example": "strip location from these photos",
+  "slots": []
+ },
+ "Media(ExtractAudio(Selected))": {
+  "template": "get the audio from this video",
+  "example": "get the audio from this video",
+  "slots": []
+ },
+ "Media(ConvertAudio(Selected, <s>))": {
+  "template": "convert this audio file to {0}",
+  "example": "convert this audio file to M4A",
+  "slots": [
+   "m4a"
+  ]
+ },
+ "Media(PlayAudio(Selected))": {
+  "template": "play this audio",
+  "example": "play this audio",
+  "slots": []
+ },
+ "Media(RecordAudio(<n>))": {
+  "template": null,
+  "example": "record a voice memo",
+  "slots": [
+   "300"
+  ]
+ },
+ "Media(Thumbnail(Selected))": {
+  "template": "thumbnail of this video",
+  "example": "thumbnail of this video",
+  "slots": []
+ },
+ "Media(ImportIphone)": {
+  "template": "get photos off my iPhone",
+  "example": "get photos off my iPhone",
+  "slots": []
+ },
+ "Media(StopMedia)": {
+  "template": "stop recording",
+  "example": "stop recording",
+  "slots": []
+ },
+ "Media(Calculate(<s>))": {
+  "template": "what's {0}",
+  "example": "what's 15% of 240",
+  "slots": [
+   "15% of 240"
+  ]
+ },
+ "Media(ConvertUnits(<n>, <s>, <s>))": {
+  "template": null,
+  "example": "5 miles in km",
+  "slots": [
+   "mi",
+   "km",
+   "5.0"
+  ]
+ },
+ "Media(TimeIn(<s>, <s>))": {
+  "template": null,
+  "example": "what time is it in Tokyo",
+  "slots": [
+   "Tokyo",
+   "Asia/Tokyo"
+  ]
+ },
+ "Media(DateMath(Offset(<n>, Days)))": {
+  "template": "what date is {0} days from now",
+  "example": "what date is 90 days from now",
+  "slots": [
+   "90"
+  ]
+ },
+ "Media(DateMath(Offset(<n>, Weeks)))": {
+  "template": "what date is {0} weeks from now",
+  "example": "what date is 3 weeks from now",
+  "slots": [
+   "3"
+  ]
+ },
+ "Media(DateMath(Until(Day { year: None, month: <n>, day: <n> }, <s>)))": {
+  "template": null,
+  "example": "days until christmas",
+  "slots": [
+   "Christmas",
+   "12",
+   "25"
+  ]
+ },
+ "Media(DateMath(Since(Day { year: Some(<n>), month: <n>, day: <n> }, <s>)))": {
+  "template": null,
+  "example": "days since 2020-01-01",
+  "slots": [
+   "Wednesday, 1 January 2020",
+   "2020",
+   "1",
+   "1"
+  ]
+ },
+ "Media(DateMath(Weekday(Day { year: None, month: <n>, day: <n> }, <s>)))": {
+  "template": null,
+  "example": "what day is christmas",
+  "slots": [
+   "Christmas",
+   "12",
+   "25"
+  ]
+ },
+ "Media(MonthCalendar(None, None))": {
+  "template": "calendar for this month",
+  "example": "calendar for this month",
+  "slots": []
+ },
+ "Media(MonthCalendar(Some(<n>), Some(<n>)))": {
+  "template": null,
+  "example": "calendar for March 2027",
+  "slots": [
+   "3",
+   "2027"
+  ]
+ },
+ "Media(Password(<n>, true))": {
+  "template": null,
+  "example": "make me a strong password",
+  "slots": [
+   "20"
+  ]
+ },
+ "Media(Password(<n>, false))": {
+  "template": "make me a {0} character password without symbols",
+  "example": "make me a 12 character password without symbols",
+  "slots": [
+   "12"
+  ]
+ },
+ "Media(QrCode(<s>))": {
+  "template": "make a qrcode for {0}",
+  "example": "make a qrcode for example.com",
+  "slots": [
+   "example.com"
+  ]
+ },
+ "Media(Currency(<n>, <s>, <s>))": {
+  "template": null,
+  "example": "100 dollars in rupees",
+  "slots": [
+   "USD",
+   "INR",
+   "100.0"
+  ]
+ },
+ "Network(WifiRestart)": {
+  "template": "reset my wifi",
+  "example": "reset my wifi",
+  "slots": []
+ },
+ "Network(WifiNetwork)": {
+  "template": "what wifi am I on",
+  "example": "what wifi am I on",
+  "slots": []
+ },
+ "Network(WifiJoin { name: <s>, password: Some(<s>), hidden: false })": {
+  "template": "connect to {0} password {1}",
+  "example": "connect to HomeWiFi password secret123",
+  "slots": [
+   "HomeWiFi",
+   "secret123"
+  ]
+ },
+ "Network(WifiJoin { name: <s>, password: Some(<s>), hidden: true })": {
+  "template": "connect to hidden network {0} password {1}",
+  "example": "connect to hidden network LabNet password hunter42",
+  "slots": [
+   "LabNet",
+   "hunter42"
+  ]
+ },
+ "Network(WifiPassword(None))": {
+  "template": "what's my wifi password",
+  "example": "what's my wifi password",
+  "slots": []
+ },
+ "Network(WifiSignal)": {
+  "template": "is my wifi signal weak",
+  "example": "is my wifi signal weak",
+  "slots": []
+ },
+ "Network(WifiSaved)": {
+  "template": "which wifi networks are saved",
+  "example": "which wifi networks are saved",
+  "slots": []
+ },
+ "Network(WifiScan)": {
+  "template": "what wifi networks are around",
+  "example": "what wifi networks are around",
+  "slots": []
+ },
+ "Network(WifiForget(<s>))": {
+  "template": "forget the {0} wifi",
+  "example": "forget the hotel wifi",
+  "slots": [
+   "hotel"
+  ]
+ },
+ "Network(WifiPrefer(<s>))": {
+  "template": "prefer the {0} wifi",
+  "example": "prefer the office wifi",
+  "slots": [
+   "office"
+  ]
+ },
+ "Network(WifiBand)": {
+  "template": "am I on 5 GHz",
+  "example": "am I on 5 GHz",
+  "slots": []
+ },
+ "Network(WifiLinkSpeed)": {
+  "template": "how fast is my wifi connection",
+  "example": "how fast is my wifi connection",
+  "slots": []
+ },
+ "Network(WifiSecurity)": {
+  "template": "is this wifi safe",
+  "example": "is this wifi safe",
+  "slots": []
+ },
+ "Network(WifiReport)": {
+  "template": "full wifi diagnosis",
+  "example": "full wifi diagnosis",
+  "slots": []
+ },
+ "Network(WifiDiagnostics)": {
+  "template": "run wifi diagnostics",
+  "example": "run wifi diagnostics",
+  "slots": []
+ },
+ "Network(WifiAutoJoin)": {
+  "template": "automatically join my wifi",
+  "example": "automatically join my wifi",
+  "slots": []
+ },
+ "Network(WifiPrivateAddress)": {
+  "template": "turn on private mac for wifi",
+  "example": "turn on private mac for wifi",
+  "slots": []
+ },
+ "Network(WifiLowData)": {
+  "template": "use low data mode on wifi",
+  "example": "use low data mode on wifi",
+  "slots": []
+ },
+ "Network(WifiQr(None))": {
+  "template": "share my wifi with a QR code",
+  "example": "share my wifi with a QR code",
+  "slots": []
+ },
+ "Network(Diagnose)": {
+  "template": "my internet isn't working",
+  "example": "my internet isn't working",
+  "slots": []
+ },
+ "Network(RenewIp)": {
+  "template": "get a new ip",
+  "example": "get a new ip",
+  "slots": []
+ },
+ "Network(SpeedTest)": {
+  "template": "how fast is my internet",
+  "example": "how fast is my internet",
+  "slots": []
+ },
+ "Network(CaptivePage)": {
+  "template": "the hotel wifi login page isn't showing",
+  "example": "the hotel wifi login page isn't showing",
+  "slots": []
+ },
+ "Network(SiteUp(<s>))": {
+  "template": null,
+  "example": "is amazon down or is it me",
+  "slots": [
+   "amazon.com"
+  ]
+ },
+ "Network(Ping(<s>))": {
+  "template": "ping {0}",
+  "example": "ping google.com",
+  "slots": [
+   "google.com"
+  ]
+ },
+ "Network(TraceRoute(<s>))": {
+  "template": null,
+  "example": "where is my connection slowing down",
+  "slots": [
+   "apple.com"
+  ]
+ },
+ "Network(PacketLoss)": {
+  "template": "my video calls keep dropping",
+  "example": "my video calls keep dropping",
+  "slots": []
+ },
+ "Network(RouterIp)": {
+  "template": "what's my router's ip",
+  "example": "what's my router's ip",
+  "slots": []
+ },
+ "Network(RouterPage)": {
+  "template": "open my router settings",
+  "example": "open my router settings",
+  "slots": []
+ },
+ "Network(CableStatus)": {
+  "template": "is my ethernet connected",
+  "example": "is my ethernet connected",
+  "slots": []
+ },
+ "Network(MacAddress)": {
+  "template": "what's my mac address",
+  "example": "what's my mac address",
+  "slots": []
+ },
+ "Network(Adapters)": {
+  "template": "what network connections does my Mac have",
+  "example": "what network connections does my Mac have",
+  "slots": []
+ },
+ "Network(EthernetSpeed)": {
+  "template": "is my ethernet gigabit",
+  "example": "is my ethernet gigabit",
+  "slots": []
+ },
+ "Network(AdapterCheck)": {
+  "template": "my usb ethernet dongle isn't detected",
+  "example": "my usb ethernet dongle isn't detected",
+  "slots": []
+ },
+ "Network(ServiceFirst(<s>))": {
+  "template": "use {0} instead of wifi",
+  "example": "use ethernet instead of wifi",
+  "slots": [
+   "ethernet"
+  ]
+ },
+ "Network(ServiceEnable { service: <s>, on: false })": {
+  "template": "turn off {0}",
+  "example": "turn off ethernet",
+  "slots": [
+   "ethernet"
+  ]
+ },
+ "Network(ServiceEnable { service: <s>, on: true })": {
+  "template": "turn on {0}",
+  "example": "turn on ethernet",
+  "slots": [
+   "ethernet"
+  ]
+ },
+ "Network(StaticIp { ip: <s>, service: None })": {
+  "template": "set a fixed ip {0}",
+  "example": "set a fixed ip 192.168.1.50",
+  "slots": [
+   "192.168.1.50"
+  ]
+ },
+ "Network(AutoIp(None))": {
+  "template": "go back to automatic ip",
+  "example": "go back to automatic ip",
+  "slots": []
+ },
+ "Network(Ipv6 { on: false, service: None })": {
+  "template": "turn off ipv6",
+  "example": "turn off ipv6",
+  "slots": []
+ },
+ "Network(Ipv6 { on: true, service: None })": {
+  "template": "turn on ipv6",
+  "example": "turn on ipv6",
+  "slots": []
+ },
+ "Network(ProxyStatus)": {
+  "template": "is a proxy on",
+  "example": "is a proxy on",
+  "slots": []
+ },
+ "Network(ProxyDetails)": {
+  "template": "show my proxy settings",
+  "example": "show my proxy settings",
+  "slots": []
+ },
+ "Network(ProxySet { host: Some(<s>), port: Some(<n>), user: None, password: None })": {
+  "template": "use proxy {0} {1}",
+  "example": "use proxy proxy.company.com 8080",
+  "slots": [
+   "proxy.company.com",
+   "8080"
+  ]
+ },
+ "Network(ProxySocks { host: <s>, port: <n> })": {
+  "template": "use socks proxy {0} {1}",
+  "example": "use socks proxy localhost 1080",
+  "slots": [
+   "localhost",
+   "1080"
+  ]
+ },
+ "Network(ProxyPac(None))": {
+  "template": "use proxy auto-config script",
+  "example": "use proxy auto-config script",
+  "slots": []
+ },
+ "Network(ProxyAutoDiscover(true))": {
+  "template": "detect proxy automatically",
+  "example": "detect proxy automatically",
+  "slots": []
+ },
+ "Network(ProxyBypass([<s>, <s>, <s>, <s>, <s>, <s>, <s>]))": {
+  "template": null,
+  "example": "skip the proxy for local addresses",
+  "slots": [
+   "*.local",
+   "169.254/16",
+   "localhost",
+   "127.0.0.1",
+   "10.0.0.0/8",
+   "172.16.0.0/12",
+   "192.168.0.0/16"
+  ]
+ },
+ "Network(ProxyOff)": {
+  "template": "turn off the proxy",
+  "example": "turn off the proxy",
+  "slots": []
+ },
+ "Network(ProxyWho)": {
+  "template": "who set my proxy",
+  "example": "who set my proxy",
+  "slots": []
+ },
+ "Network(ProxyDev)": {
+  "template": "set the proxy for git and npm",
+  "example": "set the proxy for git and npm",
+  "slots": []
+ },
+ "Network(ProxyTest)": {
+  "template": "is my proxy working",
+  "example": "is my proxy working",
+  "slots": []
+ },
+ "Network(ProxyPerLocation)": {
+  "template": "use a different proxy at work",
+  "example": "use a different proxy at work",
+  "slots": []
+ },
+ "Network(FlushDns)": {
+  "template": "flush dns",
+  "example": "flush dns",
+  "slots": []
+ },
+ "Network(DnsShow)": {
+  "template": "what dns am I using",
+  "example": "what dns am I using",
+  "slots": []
+ },
+ "Network(DnsSet([<s>, <s>]))": {
+  "template": null,
+  "example": "use cloudflare dns",
+  "slots": [
+   "1.1.1.1",
+   "1.0.0.1"
+  ]
+ },
+ "Network(DnsReset)": {
+  "template": "reset dns to default",
+  "example": "reset dns to default",
+  "slots": []
+ },
+ "Network(Lookup(<s>))": {
+  "template": "what ip is {0}",
+  "example": "what ip is google.com",
+  "slots": [
+   "google.com"
+  ]
+ },
+ "Network(DnsProblem)": {
+  "template": "is dns the problem",
+  "example": "is dns the problem",
+  "slots": []
+ },
+ "Network(HostsShow)": {
+  "template": "show my hosts file",
+  "example": "show my hosts file",
+  "slots": []
+ },
+ "Network(Block(<s>))": {
+  "template": "block {0}",
+  "example": "block facebook.com",
+  "slots": [
+   "facebook.com"
+  ]
+ },
+ "Network(Unblock(<s>))": {
+  "template": "unblock {0}",
+  "example": "unblock facebook.com",
+  "slots": [
+   "facebook.com"
+  ]
+ },
+ "Network(SearchDomains([]))": {
+  "template": "show my search domains",
+  "example": "show my search domains",
+  "slots": []
+ },
+ "Network(EncryptedDns)": {
+  "template": "use encrypted dns",
+  "example": "use encrypted dns",
+  "slots": []
+ },
+ "Network(VpnList)": {
+  "template": "what VPNs do I have",
+  "example": "what VPNs do I have",
+  "slots": []
+ },
+ "Network(VpnConnect(Some(<s>)))": {
+  "template": "connect {0} vpn",
+  "example": "connect work vpn",
+  "slots": [
+   "work"
+  ]
+ },
+ "Network(VpnDisconnect(None))": {
+  "template": "turn off vpn",
+  "example": "turn off vpn",
+  "slots": []
+ },
+ "Network(VpnStatus)": {
+  "template": "am I on vpn",
+  "example": "am I on vpn",
+  "slots": []
+ },
+ "Network(VpnTrouble)": {
+  "template": "websites don't work since I connected to the vpn",
+  "example": "websites don't work since I connected to the vpn",
+  "slots": []
+ },
+ "Network(VpnApp(<s>))": {
+  "template": "open {0}",
+  "example": "open nordvpn",
+  "slots": [
+   "nordvpn"
+  ]
+ },
+ "Network(VpnAdd)": {
+  "template": "set up a vpn",
+  "example": "set up a vpn",
+  "slots": []
+ },
+ "Network(LocList)": {
+  "template": "what network setups do I have",
+  "example": "what network setups do I have",
+  "slots": []
+ },
+ "Network(LocCurrent)": {
+  "template": "which network setup am I using",
+  "example": "which network setup am I using",
+  "slots": []
+ },
+ "Network(LocSwitch(<s>))": {
+  "template": "switch to {0} network settings",
+  "example": "switch to Office network settings",
+  "slots": [
+   "Office"
+  ]
+ },
+ "Network(LocCreate(<s>))": {
+  "template": "create a {0} setup",
+  "example": "create a Home setup",
+  "slots": [
+   "Home"
+  ]
+ },
+ "Network(LocAuto)": {
+  "template": "automatically switch network setups",
+  "example": "automatically switch network setups",
+  "slots": []
+ },
+ "Network(NetApps)": {
+  "template": "what's using my internet",
+  "example": "what's using my internet",
+  "slots": []
+ },
+ "Network(DataPerApp)": {
+  "template": "which app used the most data",
+  "example": "which app used the most data",
+  "slots": []
+ },
+ "Network(FirewallStatus)": {
+  "template": "is my firewall on",
+  "example": "is my firewall on",
+  "slots": []
+ },
+ "Network(FirewallSet(true))": {
+  "template": "turn on firewall",
+  "example": "turn on firewall",
+  "slots": []
+ },
+ "Network(FirewallSet(false))": {
+  "template": "turn off firewall",
+  "example": "turn off firewall",
+  "slots": []
+ },
+ "Network(Stealth(true))": {
+  "template": "hide my Mac on public wifi",
+  "example": "hide my Mac on public wifi",
+  "slots": []
+ },
+ "Network(AllowedApps)": {
+  "template": "which apps are allowed through the firewall",
+  "example": "which apps are allowed through the firewall",
+  "slots": []
+ },
+ "Network(BlockIncoming(<s>))": {
+  "template": "block incoming connections for {0}",
+  "example": "block incoming connections for Zoom",
+  "slots": [
+   "Zoom"
+  ]
+ },
+ "Network(Connections)": {
+  "template": "who is my Mac talking to",
+  "example": "who is my Mac talking to",
+  "slots": []
+ },
+ "Network(Listening)": {
+  "template": "is anything open to the network",
+  "example": "is anything open to the network",
+  "slots": []
+ },
+ "Network(LanDevices)": {
+  "template": "what devices are on my network",
+  "example": "what devices are on my network",
+  "slots": []
+ },
+ "Network(SharingStatus)": {
+  "template": "what am I sharing",
+  "example": "what am I sharing",
+  "slots": []
+ },
+ "Network(RemoteLogin(false))": {
+  "template": "turn off remote login",
+  "example": "turn off remote login",
+  "slots": []
+ },
+ "Network(RemoteLogin(true))": {
+  "template": "turn on remote login",
+  "example": "turn on remote login",
+  "slots": []
+ },
+ "Network(Profiles)": {
+  "template": "is my mac managed",
+  "example": "is my mac managed",
+  "slots": []
+ },
+ "Network(PublicWifiSafe)": {
+  "template": "I'm on public wifi, make me safe",
+  "example": "I'm on public wifi, make me safe",
+  "slots": []
+ },
+ "Network(PrivateRelay)": {
+  "template": "is private relay on",
+  "example": "is private relay on",
+  "slots": []
+ },
+ "Network(ConnectShare(None))": {
+  "template": "connect to my NAS",
+  "example": "connect to my NAS",
+  "slots": []
+ },
+ "Network(ConnectShare(Some(<s>)))": {
+  "template": "connect to {0}",
+  "example": "connect to smb://nas.local",
+  "slots": [
+   "smb://nas.local"
+  ]
+ },
+ "Network(NetDrives)": {
+  "template": "what network drives are connected",
+  "example": "what network drives are connected",
+  "slots": []
+ },
+ "Network(DisconnectDrive(None))": {
+  "template": "disconnect the NAS",
+  "example": "disconnect the NAS",
+  "slots": []
+ },
+ "Network(FindServices)": {
+  "template": "find printers and TVs on my network",
+  "example": "find printers and TVs on my network",
+  "slots": []
+ },
+ "Network(ComputerName)": {
+  "template": "what is my Mac's name",
+  "example": "what is my Mac's name",
+  "slots": []
+ },
+ "Network(RenameMac(Some(<s>)))": {
+  "template": "rename my Mac to {0}",
+  "example": "rename my Mac to Studio",
+  "slots": [
+   "Studio"
+  ]
+ },
+ "Network(ReconnectAtLogin)": {
+  "template": "connect to my NAS every time",
+  "example": "connect to my NAS every time",
+  "slots": []
+ },
+ "Network(ShareFolder(Here))": {
+  "template": "share this folder with other computers",
+  "example": "share this folder with other computers",
+  "slots": []
+ },
+ "Network(InternetSharing)": {
+  "template": "share my internet",
+  "example": "share my internet",
+  "slots": []
+ },
+ "Network(Hotspot)": {
+  "template": "use my phone's internet",
+  "example": "use my phone's internet",
+  "slots": []
+ },
+ "Network(BluetoothStatus)": {
+  "template": "is bluetooth on",
+  "example": "is bluetooth on",
+  "slots": []
+ },
+ "Network(BluetoothSet(true))": {
+  "template": "turn bluetooth on",
+  "example": "turn bluetooth on",
+  "slots": []
+ },
+ "Network(BluetoothSet(false))": {
+  "template": "turn bluetooth off",
+  "example": "turn bluetooth off",
+  "slots": []
+ },
+ "Network(BluetoothDevices)": {
+  "template": "what's connected by bluetooth",
+  "example": "what's connected by bluetooth",
+  "slots": []
+ },
+ "Network(BluetoothBattery(Some(<s>)))": {
+  "template": "how much battery do my {0} have",
+  "example": "how much battery do my AirPods have",
+  "slots": [
+   "airpods"
+  ]
+ },
+ "Network(BluetoothRepair)": {
+  "template": "my bluetooth won't connect",
+  "example": "my bluetooth won't connect",
+  "slots": []
+ },
+ "Network(AirDrop(None))": {
+  "template": "AirDrop this to my iPhone",
+  "example": "AirDrop this to my iPhone",
+  "slots": []
+ },
+ "Network(AirDropVisibility)": {
+  "template": "who can see me on AirDrop",
+  "example": "who can see me on AirDrop",
+  "slots": []
+ },
+ "Network(ScreenSharing)": {
+  "template": "turn on screen sharing",
+  "example": "turn on screen sharing",
+  "slots": []
+ },
+ "Network(FindMy)": {
+  "template": "where's my phone",
+  "example": "where's my phone",
+  "slots": []
+ },
+ "Network(UniversalClipboard)": {
+  "template": "copy from iPhone doesn't paste on Mac",
+  "example": "copy from iPhone doesn't paste on Mac",
+  "slots": []
+ },
+ "Network(Sidecar)": {
+  "template": "use my iPad as a second screen",
+  "example": "use my iPad as a second screen",
+  "slots": []
+ },
+ "Settings(DarkMode(On))": {
+  "template": "turn on dark mode",
+  "example": "turn on dark mode",
+  "slots": []
+ },
+ "Settings(DarkMode(Off))": {
+  "template": "turn off dark mode",
+  "example": "turn off dark mode",
+  "slots": []
+ },
+ "Settings(DarkMode(Check))": {
+  "template": "is dark mode on",
+  "example": "is dark mode on",
+  "slots": []
+ },
+ "Settings(NightShift(On))": {
+  "template": "turn on night shift",
+  "example": "turn on night shift",
+  "slots": []
+ },
+ "Settings(NightShift(Off))": {
+  "template": "turn off night shift",
+  "example": "turn off night shift",
+  "slots": []
+ },
+ "Settings(NightShift(Check))": {
+  "template": "is night shift on",
+  "example": "is night shift on",
+  "slots": []
+ },
+ "Settings(AccentColor(Some(<s>)))": {
+  "template": "make highlights {0}",
+  "example": "make highlights green",
+  "slots": [
+   "green"
+  ]
+ },
+ "Settings(AccentColor(None))": {
+  "template": "what is my accent color",
+  "example": "what is my accent color",
+  "slots": []
+ },
+ "Settings(ScrollBars(On))": {
+  "template": "always show scroll bars",
+  "example": "always show scroll bars",
+  "slots": []
+ },
+ "Settings(ScrollBars(Off))": {
+  "template": "show scroll bars only when scrolling",
+  "example": "show scroll bars only when scrolling",
+  "slots": []
+ },
+ "Settings(ScrollBars(Check))": {
+  "template": "are scroll bars always shown",
+  "example": "are scroll bars always shown",
+  "slots": []
+ },
+ "Settings(Wallpaper(Some(<s>)))": {
+  "template": null,
+  "example": "change wallpaper to ~/Pictures/beach.jpg",
+  "slots": [
+   "/Users/tapabratapal/Pictures/beach.jpg"
+  ]
+ },
+ "Settings(Wallpaper(None))": {
+  "template": "change wallpaper to this photo",
+  "example": "change wallpaper to this photo",
+  "slots": []
+ },
+ "Settings(Guide(Contrast))": {
+  "template": "make text easier to read",
+  "example": "make text easier to read",
+  "slots": []
+ },
+ "Settings(Guide(PointerSize))": {
+  "template": "bigger mouse pointer",
+  "example": "bigger mouse pointer",
+  "slots": []
+ },
+ "Settings(Guide(Zoom))": {
+  "template": "turn on screen zoom",
+  "example": "turn on screen zoom",
+  "slots": []
+ },
+ "Settings(Guide(VoiceOver))": {
+  "template": "turn on voiceover",
+  "example": "turn on voiceover",
+  "slots": []
+ },
+ "Settings(ScreenScale(More))": {
+  "template": "make the text and icons bigger",
+  "example": "make the text and icons bigger",
+  "slots": []
+ },
+ "Settings(ScreenScale(Less))": {
+  "template": "make the text and icons smaller",
+  "example": "make the text and icons smaller",
+  "slots": []
+ },
+ "Settings(NaturalScroll(Toggle))": {
+  "template": "reverse my scrolling",
+  "example": "reverse my scrolling",
+  "slots": []
+ },
+ "Settings(NaturalScroll(On))": {
+  "template": "turn on natural scrolling",
+  "example": "turn on natural scrolling",
+  "slots": []
+ },
+ "Settings(NaturalScroll(Off))": {
+  "template": "turn off natural scrolling",
+  "example": "turn off natural scrolling",
+  "slots": []
+ },
+ "Settings(NaturalScroll(Check))": {
+  "template": "is natural scrolling on",
+  "example": "is natural scrolling on",
+  "slots": []
+ },
+ "Settings(TapToClick(On))": {
+  "template": "turn on tap to click",
+  "example": "turn on tap to click",
+  "slots": []
+ },
+ "Settings(TapToClick(Off))": {
+  "template": "turn off tap to click",
+  "example": "turn off tap to click",
+  "slots": []
+ },
+ "Settings(TapToClick(Check))": {
+  "template": "is tap to click on",
+  "example": "is tap to click on",
+  "slots": []
+ },
+ "Settings(PointerSpeed(More))": {
+  "template": "make the pointer faster",
+  "example": "make the pointer faster",
+  "slots": []
+ },
+ "Settings(PointerSpeed(Less))": {
+  "template": "make the pointer slower",
+  "example": "make the pointer slower",
+  "slots": []
+ },
+ "Settings(KeyRepeat(More))": {
+  "template": "make keys repeat faster",
+  "example": "make keys repeat faster",
+  "slots": []
+ },
+ "Settings(KeyRepeat(Less))": {
+  "template": "make keys repeat slower",
+  "example": "make keys repeat slower",
+  "slots": []
+ },
+ "Settings(CapsLock(Nothing))": {
+  "template": "make caps lock do nothing",
+  "example": "make caps lock do nothing",
+  "slots": []
+ },
+ "Settings(CapsLock(Escape))": {
+  "template": "make caps lock work as escape",
+  "example": "make caps lock work as escape",
+  "slots": []
+ },
+ "Settings(CapsLock(Control))": {
+  "template": "make caps lock work as control",
+  "example": "make caps lock work as control",
+  "slots": []
+ },
+ "Settings(CapsLock(Normal))": {
+  "template": "make caps lock normal again",
+  "example": "make caps lock normal again",
+  "slots": []
+ },
+ "Settings(FnKeys(On))": {
+  "template": "make F1 F2 work as normal keys",
+  "example": "make F1 F2 work as normal keys",
+  "slots": []
+ },
+ "Settings(FnKeys(Off))": {
+  "template": "make F1 F2 control brightness and sound",
+  "example": "make F1 F2 control brightness and sound",
+  "slots": []
+ },
+ "Settings(FnKeys(Check))": {
+  "template": "how do my function keys work",
+  "example": "how do my function keys work",
+  "slots": []
+ },
+ "Settings(Keyboard(Some(<s>)))": {
+  "template": "switch to {0} keyboard",
+  "example": "switch to Hindi keyboard",
+  "slots": [
+   "hindi"
+  ]
+ },
+ "Settings(Keyboard(None))": {
+  "template": "what keyboard am I using",
+  "example": "what keyboard am I using",
+  "slots": []
+ },
+ "Settings(Emoji)": {
+  "template": "insert emoji",
+  "example": "insert emoji",
+  "slots": []
+ },
+ "Settings(TypeChar(Some(<s>)))": {
+  "template": "type {0}",
+  "example": "type é",
+  "slots": [
+   "é"
+  ]
+ },
+ "Settings(TypeChar(None))": {
+  "template": "how do I type special characters",
+  "example": "how do I type special characters",
+  "slots": []
+ },
+ "Settings(AutoCorrect(On))": {
+  "template": "turn on auto-correct",
+  "example": "turn on auto-correct",
+  "slots": []
+ },
+ "Settings(AutoCorrect(Off))": {
+  "template": "turn off auto-correct",
+  "example": "turn off auto-correct",
+  "slots": []
+ },
+ "Settings(AutoCorrect(Check))": {
+  "template": "is auto-correct on",
+  "example": "is auto-correct on",
+  "slots": []
+ },
+ "Settings(SmartQuotes(On))": {
+  "template": "turn on smart quotes",
+  "example": "turn on smart quotes",
+  "slots": []
+ },
+ "Settings(SmartQuotes(Off))": {
+  "template": "turn off curly quotes",
+  "example": "turn off curly quotes",
+  "slots": []
+ },
+ "Settings(SmartQuotes(Check))": {
+  "template": "are smart quotes on",
+  "example": "are smart quotes on",
+  "slots": []
+ },
+ "Settings(Guide(TextReplacements))": {
+  "template": "add a text replacement",
+  "example": "add a text replacement",
+  "slots": []
+ },
+ "Settings(Dock(AutoHide(true)))": {
+  "template": "hide the dock",
+  "example": "hide the dock",
+  "slots": []
+ },
+ "Settings(Dock(AutoHide(false)))": {
+  "template": "always show the dock",
+  "example": "always show the dock",
+  "slots": []
+ },
+ "Settings(Dock(Size(Less)))": {
+  "template": "make the dock smaller",
+  "example": "make the dock smaller",
+  "slots": []
+ },
+ "Settings(Dock(Size(More)))": {
+  "template": "make the dock bigger",
+  "example": "make the dock bigger",
+  "slots": []
+ },
+ "Settings(Dock(Magnify(true)))": {
+  "template": "turn on dock magnification",
+  "example": "turn on dock magnification",
+  "slots": []
+ },
+ "Settings(Dock(Magnify(false)))": {
+  "template": "turn off dock magnification",
+  "example": "turn off dock magnification",
+  "slots": []
+ },
+ "Settings(Dock(Position(<s>)))": {
+  "template": "move the dock to the {0}",
+  "example": "move the dock to the left",
+  "slots": [
+   "left"
+  ]
+ },
+ "Settings(Dock(Check))": {
+  "template": "is the dock hidden",
+  "example": "is the dock hidden",
+  "slots": []
+ },
+ "Settings(StageManager(On))": {
+  "template": "turn on stage manager",
+  "example": "turn on stage manager",
+  "slots": []
+ },
+ "Settings(StageManager(Off))": {
+  "template": "turn off stage manager",
+  "example": "turn off stage manager",
+  "slots": []
+ },
+ "Settings(StageManager(Check))": {
+  "template": "is stage manager on",
+  "example": "is stage manager on",
+  "slots": []
+ },
+ "Settings(HotCorners(Off))": {
+  "template": "turn off hot corners",
+  "example": "turn off hot corners",
+  "slots": []
+ },
+ "Settings(HotCorners(On))": {
+  "template": "turn on hot corners",
+  "example": "turn on hot corners",
+  "slots": []
+ },
+ "Settings(ClickDesktop(Off))": {
+  "template": "stop windows disappearing when I click the desktop",
+  "example": "stop windows disappearing when I click the desktop",
+  "slots": []
+ },
+ "Settings(ClickDesktop(On))": {
+  "template": "turn on click the desktop to show it",
+  "example": "turn on click the desktop to show it",
+  "slots": []
+ },
+ "Settings(ClickDesktop(Check))": {
+  "template": "is click the desktop on",
+  "example": "is click the desktop on",
+  "slots": []
+ },
+ "Settings(ShowDesktop)": {
+  "template": "show my desktop",
+  "example": "show my desktop",
+  "slots": []
+ },
+ "Settings(FindWindows(None))": {
+  "template": "I lost a window",
+  "example": "I lost a window",
+  "slots": []
+ },
+ "Settings(FindWindows(Some(<s>)))": {
+  "template": "{0} window is off screen",
+  "example": "Safari window is off screen",
+  "slots": [
+   "Safari"
+  ]
+ },
+ "Settings(MicLevel(Some(Up(<n>))))": {
+  "template": null,
+  "example": "turn up my mic",
+  "slots": [
+   "10"
+  ]
+ },
+ "Settings(MicLevel(Some(Down(<n>))))": {
+  "template": null,
+  "example": "turn down my mic",
+  "slots": [
+   "10"
+  ]
+ },
+ "Settings(MicLevel(Some(To(<n>))))": {
+  "template": "microphone to {0}%",
+  "example": "microphone to 50%",
+  "slots": [
+   "50"
+  ]
+ },
+ "Settings(MicLevel(None))": {
+  "template": "what is my mic level",
+  "example": "what is my mic level",
+  "slots": []
+ },
+ "Settings(SoundOutput(Some(<s>)))": {
+  "template": "play sound through my {0}",
+  "example": "play sound through my headphones",
+  "slots": [
+   "headphones"
+  ]
+ },
+ "Settings(SoundOutput(None))": {
+  "template": "what sound output am I using",
+  "example": "what sound output am I using",
+  "slots": []
+ },
+ "Settings(AlertSounds(Off))": {
+  "template": "turn off the alert sounds",
+  "example": "turn off the alert sounds",
+  "slots": []
+ },
+ "Settings(AlertSounds(On))": {
+  "template": "turn on the alert sounds",
+  "example": "turn on the alert sounds",
+  "slots": []
+ },
+ "Settings(AlertSounds(Check))": {
+  "template": "how loud are alert sounds",
+  "example": "how loud are alert sounds",
+  "slots": []
+ },
+ "Settings(StartupChime(Off))": {
+  "template": "turn off the startup sound",
+  "example": "turn off the startup sound",
+  "slots": []
+ },
+ "Settings(StartupChime(On))": {
+  "template": "turn on the startup sound",
+  "example": "turn on the startup sound",
+  "slots": []
+ },
+ "Settings(StartupChime(Check))": {
+  "template": "is the startup sound on",
+  "example": "is the startup sound on",
+  "slots": []
+ },
+ "Settings(ScreenshotFolder(None))": {
+  "template": "save screenshots to a Screenshots folder",
+  "example": "save screenshots to a Screenshots folder",
+  "slots": []
+ },
+ "Settings(ScreenshotFolder(Some(Path(<s>))))": {
+  "template": null,
+  "example": "save screenshots to ~/Desktop/Shots",
+  "slots": [
+   "/Users/tapabratapal/Desktop/Shots"
+  ]
+ },
+ "Storage(Screenshots)": {
+  "template": "where do my screenshots go",
+  "example": "where do my screenshots go",
+  "slots": []
+ },
+ "Settings(ScreenshotFormat(Some(<s>)))": {
+  "template": "screenshots as {0}",
+  "example": "screenshots as JPG",
+  "slots": [
+   "jpg"
+  ]
+ },
+ "Settings(ScreenshotFormat(None))": {
+  "template": "what format are my screenshots",
+  "example": "what format are my screenshots",
+  "slots": []
+ },
+ "Settings(ClockFix(Some(<s>)))": {
+  "template": null,
+  "example": "set time zone to London",
+  "slots": [
+   "Europe/London"
+  ]
+ },
+ "Settings(Clock)": {
+  "template": "what is my time zone",
+  "example": "what is my time zone",
+  "slots": []
+ },
+ "Settings(ClockSeconds(Off))": {
+  "template": "hide seconds in clock",
+  "example": "hide seconds in clock",
+  "slots": []
+ },
+ "Settings(ScreenSaver(Some(<n>)))": {
+  "template": null,
+  "example": "turn off the screen saver",
+  "slots": [
+   "0"
+  ]
+ },
+ "Settings(ScreenSaver(None))": {
+  "template": "when does my screen saver start",
+  "example": "when does my screen saver start",
+  "slots": []
+ },
+ "Settings(Guide(Focus))": {
+  "template": "turn on focus mode",
+  "example": "turn on focus mode",
+  "slots": []
+ },
+ "Settings(Notifications(None))": {
+  "template": "turn off notifications",
+  "example": "turn off notifications",
+  "slots": []
+ },
+ "Settings(Guide(LockPassword))": {
+  "template": "ask for password immediately after sleep",
+  "example": "ask for password immediately after sleep",
+  "slots": []
+ },
+ "Settings(Guide(LanguageRegion))": {
+  "template": "change date format",
+  "example": "change date format",
+  "slots": []
+ },
+ "Settings(OpenPage(<n>))": {
+  "template": null,
+  "example": "open keyboard settings",
+  "slots": [
+   "15"
+  ]
+ },
+ "Storage(StorageSettings)": {
+  "template": "open storage settings",
+  "example": "open storage settings",
+  "slots": []
+ },
+ "Settings(PrivacyPage { perm: <n>, app: None })": {
+  "template": null,
+  "example": "Zoom can't share my screen",
+  "slots": [
+   "0"
+  ]
+ },
+ "Settings(PrivacyPage { perm: <n>, app: Some(<s>) })": {
+  "template": null,
+  "example": "Terminal can't use full disk access",
+  "slots": [
+   "Terminal",
+   "3"
+  ]
+ },
+ "Settings(PrivacyReset { perm: <n>, app: Some(<s>) })": {
+  "template": null,
+  "example": "reset camera permission for Zoom",
+  "slots": [
+   "Zoom",
+   "1"
+  ]
+ },
+ "Settings(PrivacyReset { perm: <n>, app: None })": {
+  "template": null,
+  "example": "reset camera permission for every app",
+  "slots": [
+   "1"
+  ]
+ },
+ "Settings(PrivacyExplain(<n>))": {
+  "template": null,
+  "example": "what is full disk access",
+  "slots": [
+   "3"
+  ]
+ },
+ "Storage(FindText { text: <s>, kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>], name_has: [] }), place: Some(Path(<s>)) })": {
+  "template": null,
+  "example": "documents mentioning Acme",
+  "slots": [
+   "Acme",
+   "documents",
+   "pdf",
+   "doc",
+   "docx",
+   "pages",
+   "rtf",
+   "txt",
+   "odt",
+   "md",
+   "/Users/tapabratapal/Documents"
+  ]
+ },
+ "Storage(RecentDownloads)": {
+  "template": "what did I just download",
+  "example": "what did I just download",
+  "slots": []
+ },
+ "Storage(RecentlyUsed)": {
+  "template": "what was I working on",
+  "example": "what was I working on",
+  "slots": []
+ },
+ "Storage(OpenFile(Names([<s>])))": {
+  "template": "open {0}",
+  "example": "open report.pdf",
+  "slots": [
+   "report.pdf"
+  ]
+ },
+ "Storage(Preview(Selection))": {
+  "template": "preview this file",
+  "example": "preview this file",
+  "slots": []
+ },
+ "Storage(Info(Selection))": {
+  "template": "when was this file created",
+  "example": "when was this file created",
+  "slots": []
+ },
+ "Storage(FolderSize(Folder(Here)))": {
+  "template": "how big is this folder",
+  "example": "how big is this folder",
+  "slots": []
+ },
+ "Storage(Move { what: Selection, to: Place(Path(<s>)) })": {
+  "template": null,
+  "example": "move these PDFs to Documents",
+  "slots": [
+   "/Users/tapabratapal/Documents"
+  ]
+ },
+ "Storage(Copy { what: Folder(Here), to: Drive(None) })": {
+  "template": "copy this folder to my USB drive",
+  "example": "copy this folder to my USB drive",
+  "slots": []
+ },
+ "Storage(Rename { what: Selection, to: <s> })": {
+  "template": "rename these photos to {0}",
+  "example": "rename these photos to Holiday",
+  "slots": [
+   "Holiday"
+  ]
+ },
+ "Storage(NewFolder { name: <s>, place: Here })": {
+  "template": "make a folder called {0}",
+  "example": "make a folder called Taxes 2026",
+  "slots": [
+   "Taxes 2026"
+  ]
+ },
+ "Storage(Trash(Selection))": {
+  "template": "delete these files",
+  "example": "delete these files",
+  "slots": []
+ },
+ "Storage(PutBack)": {
+  "template": "put those files back",
+  "example": "put those files back",
+  "slots": []
+ },
+ "Storage(ShowExtensions(true))": {
+  "template": "always show file extensions",
+  "example": "always show file extensions",
+  "slots": []
+ },
+ "Storage(ShowExtensions(false))": {
+  "template": "hide file extensions",
+  "example": "hide file extensions",
+  "slots": []
+ },
+ "Storage(ShowHidden(true))": {
+  "template": "show hidden files",
+  "example": "show hidden files",
+  "slots": []
+ },
+ "Storage(ShowHidden(false))": {
+  "template": "hide hidden files",
+  "example": "hide hidden files",
+  "slots": []
+ },
+ "Storage(OpenLibrary)": {
+  "template": "open my Library folder",
+  "example": "open my Library folder",
+  "slots": []
+ },
+ "Storage(TrashContents)": {
+  "template": "what's in the Trash",
+  "example": "what's in the Trash",
+  "slots": []
+ },
+ "Storage(RestoreFromTrash)": {
+  "template": "get my file back from the Trash",
+  "example": "get my file back from the Trash",
+  "slots": []
+ },
+ "Storage(Zip(Folder(Here)))": {
+  "template": "zip this folder",
+  "example": "zip this folder",
+  "slots": []
+ },
+ "Storage(Unzip(Selection))": {
+  "template": "unzip this file",
+  "example": "unzip this file",
+  "slots": []
+ },
+ "Storage(ConvertImages { what: Kind(Kind { label: <s>, exts: [<s>, <s>], name_has: [] }, Here), format: <s> })": {
+  "template": null,
+  "example": "convert HEIC to JPG",
+  "slots": [
+   "HEIC files",
+   "heic",
+   "heif",
+   "jpeg"
+  ]
+ },
+ "Storage(ResizeImages { what: Selection, pixels: <n> })": {
+  "template": null,
+  "example": "make these photos smaller for email",
+  "slots": [
+   "1600"
+  ]
+ },
+ "Storage(OrganizeDownloads)": {
+  "template": "sort my downloads into folders by type",
+  "example": "sort my downloads into folders by type",
+  "slots": []
+ },
+ "Storage(TidyDesktop)": {
+  "template": "tidy my desktop",
+  "example": "tidy my desktop",
+  "slots": []
+ },
+ "Storage(Duplicates { place: Here, kind: Some(Kind { label: <s>, exts: [<s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>, <s>], name_has: [] }) })": {
+  "template": null,
+  "example": "find duplicate photos",
+  "slots": [
+   "images",
+   "png",
+   "jpg",
+   "jpeg",
+   "gif",
+   "heic",
+   "heif",
+   "webp",
+   "tif",
+   "tiff",
+   "bmp",
+   "dng",
+   "raw",
+   "cr2",
+   "nef",
+   "arw",
+   "svg"
+  ]
+ },
+ "Storage(CopyPath(Selection))": {
+  "template": "copy the path of this file",
+  "example": "copy the path of this file",
+  "slots": []
+ },
+ "Storage(CompareFiles(Selection))": {
+  "template": "are these two files the same",
+  "example": "are these two files the same",
+  "slots": []
+ },
+ "Storage(CompareFolders(Selection))": {
+  "template": "what's different between these folders",
+  "example": "what's different between these folders",
+  "slots": []
+ },
+ "Storage(Checksum { what: Selection, expected: None })": {
+  "template": "check this file's checksum",
+  "example": "check this file's checksum",
+  "slots": []
+ },
+ "Storage(LockFolder(Folder(Here)))": {
+  "template": "lock this folder with a password",
+  "example": "lock this folder with a password",
+  "slots": []
+ },
+ "Storage(ZipWithPassword(Folder(Here)))": {
+  "template": "zip this folder with a password",
+  "example": "zip this folder with a password",
+  "slots": []
+ },
+ "Storage(FinderBar { status: false, on: true })": {
+  "template": "show folder path in Finder",
+  "example": "show folder path in Finder",
+  "slots": []
+ },
+ "Storage(FinderBar { status: false, on: false })": {
+  "template": "hide the path bar in Finder",
+  "example": "hide the path bar in Finder",
+  "slots": []
+ },
+ "Storage(FinderBar { status: true, on: true })": {
+  "template": "show the status bar in Finder",
+  "example": "show the status bar in Finder",
+  "slots": []
+ },
+ "Storage(FinderBar { status: true, on: false })": {
+  "template": "hide the status bar in Finder",
+  "example": "hide the status bar in Finder",
+  "slots": []
+ },
+ "Storage(FinderNewWindow(<s>))": {
+  "template": null,
+  "example": "make Finder open my Home folder",
+  "slots": [
+   "PfHm"
+  ]
+ },
+ "Storage(FinderView(<s>))": {
+  "template": null,
+  "example": "always use list view",
+  "slots": [
+   "Nlsv"
+  ]
+ },
+ "Storage(Tag { what: Selection, color: Some(<s>) })": {
+  "template": "tag these {0}",
+  "example": "tag these red",
+  "slots": [
+   "Red"
+  ]
+ },
+ "Storage(Tag { what: Selection, color: None })": {
+  "template": "remove tags from these files",
+  "example": "remove tags from these files",
+  "slots": []
+ },
+ "Storage(FindTag(<s>))": {
+  "template": "show my {0}-tagged files",
+  "example": "show my red-tagged files",
+  "slots": [
+   "Red"
+  ]
+ },
+ "Storage(Alias { what: Folder(Here), place: Path(<s>) })": {
+  "template": null,
+  "example": "put a shortcut to this folder on my desktop",
+  "slots": [
+   "/Users/tapabratapal/Desktop"
+  ]
+ },
+ "Storage(SortView { place: Path(<s>), by: Modified })": {
+  "template": null,
+  "example": "sort Downloads by date",
+  "slots": [
+   "/Users/tapabratapal/Downloads"
+  ]
+ },
+ "Storage(SharedWithMe)": {
+  "template": "files shared with me",
+  "example": "files shared with me",
+  "slots": []
+ },
+ "Storage(Overview)": {
+  "template": "how much space do I have",
+  "example": "how much space do I have",
+  "slots": []
+ },
+ "Storage(SpaceHogs)": {
+  "template": "what's taking up my storage",
+  "example": "what's taking up my storage",
+  "slots": []
+ },
+ "Storage(BiggestFiles)": {
+  "template": "show my biggest files",
+  "example": "show my biggest files",
+  "slots": []
+ },
+ "Storage(BigVideos)": {
+  "template": "find big videos I can delete",
+  "example": "find big videos I can delete",
+  "slots": []
+ },
+ "Storage(TrashSize)": {
+  "template": "how big is my Trash",
+  "example": "how big is my Trash",
+  "slots": []
+ },
+ "Storage(OldDownloads(<n>))": {
+  "template": "downloads older than {0} months",
+  "example": "downloads older than 6 months",
+  "slots": [
+   "6"
+  ]
+ },
+ "Storage(OldInstallers)": {
+  "template": "find old app installers",
+  "example": "find old app installers",
+  "slots": []
+ },
+ "Storage(SpaceFreed)": {
+  "template": "how much did I free up",
+  "example": "how much did I free up",
+  "slots": []
+ },
+ "Storage(Caches)": {
+  "template": "how big are my caches",
+  "example": "how big are my caches",
+  "slots": []
+ },
+ "Storage(PhoneBackups)": {
+  "template": "are old iPhone backups using space",
+  "example": "are old iPhone backups using space",
+  "slots": []
+ },
+ "Storage(PhotosLibrary)": {
+  "template": "how big is my Photos library",
+  "example": "how big is my Photos library",
+  "slots": []
+ },
+ "Storage(MailSize)": {
+  "template": "how much space does Mail use",
+  "example": "how much space does Mail use",
+  "slots": []
+ },
+ "Storage(MessagesSize)": {
+  "template": "are Messages photos using space",
+  "example": "are Messages photos using space",
+  "slots": []
+ },
+ "Storage(Snapshots)": {
+  "template": "list local backups using space",
+  "example": "list local backups using space",
+  "slots": []
+ },
+ "Storage(DeleteSnapshots)": {
+  "template": "remove local snapshots",
+  "example": "remove local snapshots",
+  "slots": []
+ },
+ "Storage(XcodeJunk)": {
+  "template": "how big is derived data",
+  "example": "how big is derived data",
+  "slots": []
+ },
+ "Storage(CleanXcode)": {
+  "template": "clean Xcode junk",
+  "example": "clean Xcode junk",
+  "slots": []
+ },
+ "Storage(DesktopGone)": {
+  "template": "my desktop files are gone",
+  "example": "my desktop files are gone",
+  "slots": []
+ },
+ "Storage(CloudStatus(Selection))": {
+  "template": "is this file on my Mac or in iCloud",
+  "example": "is this file on my Mac or in iCloud",
+  "slots": []
+ },
+ "Storage(KeepLocal(Folder(Here)))": {
+  "template": "keep this folder on my Mac",
+  "example": "keep this folder on my Mac",
+  "slots": []
+ },
+ "Storage(SpotlightStatus)": {
+  "template": "is Spotlight working",
+  "example": "is Spotlight working",
+  "slots": []
+ },
+ "Storage(RebuildIndex)": {
+  "template": "fix Spotlight",
+  "example": "fix Spotlight",
+  "slots": []
+ },
+ "Storage(IndexDrive(None))": {
+  "template": "search my USB drive too",
+  "example": "search my USB drive too",
+  "slots": []
+ },
+ "Storage(ExcludeFromSearch(Some(Folder(Here))))": {
+  "template": "hide this folder from search",
+  "example": "hide this folder from search",
+  "slots": []
+ },
+ "System(Slow)": {
+  "template": "why is my mac slow",
+  "example": "why is my mac slow",
+  "slots": []
+ },
+ "System(RunningApps)": {
+  "template": "what apps are open",
+  "example": "what apps are open",
+  "slots": []
+ },
+ "System(Quit(<s>))": {
+  "template": "quit {0}",
+  "example": "quit Chrome",
+  "slots": [
+   "chrome"
+  ]
+ },
+ "System(ForceQuit(<s>))": {
+  "template": "force quit {0}",
+  "example": "force quit Zoom",
+  "slots": [
+   "zoom"
+  ]
+ },
+ "System(BatteryLevel)": {
+  "template": "how much battery",
+  "example": "how much battery",
+  "slots": []
+ },
+ "System(BatteryHealth)": {
+  "template": "is my battery healthy",
+  "example": "is my battery healthy",
+  "slots": []
+ },
+ "System(Charger)": {
+  "template": "is my charger working",
+  "example": "is my charger working",
+  "slots": []
+ },
+ "System(BatteryDrain)": {
+  "template": "what's using battery",
+  "example": "what's using battery",
+  "slots": []
+ },
+ "System(Uptime)": {
+  "template": "when did I last restart",
+  "example": "when did I last restart",
+  "slots": []
+ },
+ "System(Heat)": {
+  "template": "why is my mac hot",
+  "example": "why is my mac hot",
+  "slots": []
+ },
+ "System(KeepAwake(Some(<n>)))": {
+  "template": null,
+  "example": "keep my mac awake for 2 hours",
+  "slots": [
+   "120"
+  ]
+ },
+ "System(KeepAwake(None))": {
+  "template": "keep my mac awake until I say stop",
+  "example": "keep my mac awake until I say stop",
+  "slots": []
+ },
+ "Everyday(SleepBlockers)": {
+  "template": "stop keeping my mac awake",
+  "example": "stop keeping my mac awake",
+  "slots": []
+ },
+ "System(SleepNow)": {
+  "template": "put my mac to sleep",
+  "example": "put my mac to sleep",
+  "slots": []
+ },
+ "System(SleepIn(<n>))": {
+  "template": "sleep in {0} minutes",
+  "example": "sleep in 30 minutes",
+  "slots": [
+   "30"
+  ]
+ },
+ "System(SleepTimerCancel)": {
+  "template": "cancel the sleep timer",
+  "example": "cancel the sleep timer",
+  "slots": []
+ },
+ "System(DisplayOff)": {
+  "template": "turn off the screen",
+  "example": "turn off the screen",
+  "slots": []
+ },
+ "System(Lock)": {
+  "template": "lock my mac",
+  "example": "lock my mac",
+  "slots": []
+ },
+ "System(Power(Restart))": {
+  "template": "restart my mac",
+  "example": "restart my mac",
+  "slots": []
+ },
+ "System(Power(ShutDown))": {
+  "template": "shut down my mac",
+  "example": "shut down my mac",
+  "slots": []
+ },
+ "System(Power(LogOut))": {
+  "template": "log out",
+  "example": "log out",
+  "slots": []
+ },
+ "System(WhyRestart)": {
+  "template": "why did my mac restart",
+  "example": "why did my mac restart",
+  "slots": []
+ },
+ "System(Crashes)": {
+  "template": "which apps keep crashing",
+  "example": "which apps keep crashing",
+  "slots": []
+ },
+ "System(StartupApps)": {
+  "template": "what opens when I log in",
+  "example": "what opens when I log in",
+  "slots": []
+ },
+ "System(Schedule(Sched { kind: ShutDown, hour: <n>, minute: <n>, days: <s> }))": {
+  "template": null,
+  "example": "turn off nightly at 11 PM",
+  "slots": [
+   "MTWRFSU",
+   "23",
+   "0"
+  ]
+ },
+ "System(Schedule(Sched { kind: Sleep, hour: <n>, minute: <n>, days: <s> }))": {
+  "template": null,
+  "example": "sleep nightly at 10 PM",
+  "slots": [
+   "MTWRFSU",
+   "22",
+   "0"
+  ]
+ },
+ "System(Schedule(Sched { kind: On, hour: <n>, minute: <n>, days: <s> }))": {
+  "template": null,
+  "example": "turn on automatically at 7 AM",
+  "slots": [
+   "MTWRFSU",
+   "7",
+   "0"
+  ]
+ },
+ "System(ScheduleShow)": {
+  "template": "show my power schedule",
+  "example": "show my power schedule",
+  "slots": []
+ },
+ "System(ScheduleCancel)": {
+  "template": "cancel the power schedule",
+  "example": "cancel the power schedule",
+  "slots": []
+ },
+ "System(ChargeLimit)": {
+  "template": "stop charging at 80%",
+  "example": "stop charging at 80%",
+  "slots": []
+ },
+ "System(MemoryHistory)": {
+  "template": "what's been using memory today",
+  "example": "what's been using memory today",
+  "slots": []
+ },
+ "System(Model)": {
+  "template": "what mac do I have",
+  "example": "what mac do I have",
+  "slots": []
+ },
+ "System(MacOs)": {
+  "template": "what macOS am I on",
+  "example": "what macOS am I on",
+  "slots": []
+ },
+ "System(MemoryStorage)": {
+  "template": "how much ram do I have",
+  "example": "how much ram do I have",
+  "slots": []
+ },
+ "System(Serial)": {
+  "template": "what's my serial number",
+  "example": "what's my serial number",
+  "slots": []
+ },
+ "System(Displays)": {
+  "template": "what monitors are connected",
+  "example": "what monitors are connected",
+  "slots": []
+ },
+ "System(Resolution)": {
+  "template": "change resolution",
+  "example": "change resolution",
+  "slots": []
+ },
+ "System(WhoAmI)": {
+  "template": "what's my account name",
+  "example": "what's my account name",
+  "slots": []
+ },
+ "System(IsAdmin)": {
+  "template": "am I an admin",
+  "example": "am I an admin",
+  "slots": []
+ },
+ "System(Users)": {
+  "template": "what accounts are on this mac",
+  "example": "what accounts are on this mac",
+  "slots": []
+ },
+ "System(ChangePassword)": {
+  "template": "change my login password",
+  "example": "change my login password",
+  "slots": []
+ },
+ "System(SavedPasswords)": {
+  "template": "show my saved passwords",
+  "example": "show my saved passwords",
+  "slots": []
+ },
+ "System(Guest)": {
+  "template": "let my friend use my mac",
+  "example": "let my friend use my mac",
+  "slots": []
+ },
+ "System(Frozen)": {
+  "template": "everything is stuck",
+  "example": "everything is stuck",
+  "slots": []
+ },
+ "System(FinderStuck)": {
+  "template": "restart Finder",
+  "example": "restart Finder",
+  "slots": []
+ },
+ "System(DockStuck(true))": {
+  "template": "restart the menu bar",
+  "example": "restart the menu bar",
+  "slots": []
+ },
+ "System(DockStuck(false))": {
+  "template": "restart the dock",
+  "example": "restart the dock",
+  "slots": []
+ },
+ "System(NoSound)": {
+  "template": "my sound isn't working",
+  "example": "my sound isn't working",
+  "slots": []
+ },
+ "System(SoundRestart)": {
+  "template": "restart the sound system",
+  "example": "restart the sound system",
+  "slots": []
+ },
+ "System(Camera)": {
+  "template": "camera not working",
+  "example": "camera not working",
+  "slots": []
+ },
+ "System(InputDevices)": {
+  "template": "mouse not working",
+  "example": "mouse not working",
+  "slots": []
+ },
+ "System(SafeMode)": {
+  "template": "start in safe mode",
+  "example": "start in safe mode",
+  "slots": []
+ },
+ "System(Reinstall)": {
+  "template": "reinstall macOS",
+  "example": "reinstall macOS",
+  "slots": []
+ },
+ "Shell(Run(<s>))": {
+  "template": "{0}",
+  "example": "cat notes.txt",
+  "slots": [
+   "cat notes.txt"
+  ]
+ },
+ "Storage(Trash(Names([<s>])))": {
+  "template": "trash {0}",
+  "example": "trash old resume.pdf",
+  "slots": [
+   "old resume.pdf"
+  ]
+ },
+ "Storage(Move { what: Names([<s>]), to: Place(Path(<s>)) })": {
+  "template": null,
+  "example": "move Corporate Reimbursement Form.docx to Documents",
+  "slots": [
+   "Corporate Reimbursement Form.docx",
+   "/Users/tapabratapal/Documents"
+  ]
+ },
+ "Storage(Rename { what: Names([<s>]), to: <s> })": {
+  "template": "rename {0} to {1}",
+  "example": "rename My Notes.txt to notes-old.txt",
+  "slots": [
+   "My Notes.txt",
+   "notes-old.txt"
+  ]
+ },
+ "Media(ConvertVideo(Given([<s>]), <s>))": {
+  "template": "convert {0} to {1}",
+  "example": "convert My Holiday Video.mov to mp4",
+  "slots": [
+   "My Holiday Video.mov",
+   "mp4"
+  ]
+ },
+ "Media(MergePdfs(Given([<s>, <s>])))": {
+  "template": "merge {0} and {1} into one",
+  "example": "merge chapter 1.pdf and chapter 2.pdf into one",
+  "slots": [
+   "chapter 1.pdf",
+   "chapter 2.pdf"
+  ]
+ },
+ "Storage(Zip(Names([<s>])))": {
+  "template": "zip my {0} folder",
+  "example": "zip my Project Files folder",
+  "slots": [
+   "Project Files"
+  ]
+ },
+ "FindFiles(FileQuery { kind: None, place: Path(<s>), name: None, sort: Newest, limit: <n>, days: Some(<n>), min_bytes: <n> })": {
+  "template": null,
+  "example": "what files did i edit yesterday",
+  "slots": [
+   "/Users/tapabratapal",
+   "30",
+   "2",
+   "0"
+  ]
+ },
+ "FindFiles(FileQuery { kind: None, place: Path(<s>), name: None, sort: Newest, limit: <n>, days: None, min_bytes: <n> })": {
+  "template": null,
+  "example": "show me files over 500mb",
+  "slots": [
+   "/Users/tapabratapal",
+   "30",
+   "500000000"
+  ]
+ },
+ "Storage(Reveal(Selection))": {
+  "template": "open the folder this file is in",
+  "example": "open the folder this file is in",
+  "slots": []
+ },
+ "Work(LatestEmail(<n>))": {
+  "template": null,
+  "example": "show my latest email",
+  "slots": [
+   "10"
+  ]
+ },
+ "Work(OpenLatestEmail)": {
+  "template": "read my last email",
+  "example": "read my last email",
+  "slots": []
+ },
+ "Work(EmailsFrom(<s>))": {
+  "template": "emails from {0}",
+  "example": "emails from john",
+  "slots": [
+   "john"
+  ]
+ },
+ "Work(SearchEmail(<s>))": {
+  "template": "search my email for {0}",
+  "example": "search my email for invoice",
+  "slots": [
+   "invoice"
+  ]
+ },
+ "Work(ReplyLatest)": {
+  "template": "reply to the last email",
+  "example": "reply to the last email",
+  "slots": []
+ },
+ "Work(Compose { to: Some(<s>), subject: <s> })": {
+  "template": "email {0} about {1}",
+  "example": "email sam about lunch",
+  "slots": [
+   "sam",
+   "lunch"
+  ]
+ },
+ "Work(Call { who: <s>, video: false })": {
+  "template": "call {0}",
+  "example": "call mom",
+  "slots": [
+   "mom"
+  ]
+ },
+ "Work(Call { who: <s>, video: true })": {
+  "template": "facetime {0}",
+  "example": "facetime sam",
+  "slots": [
+   "sam"
+  ]
+ },
+ "Work(Text { who: <s>, message: Some(<s>) })": {
+  "template": "text {0} {1}",
+  "example": "text sam I'm running late",
+  "slots": [
+   "sam",
+   "I'm running late"
+  ]
+ },
+ "Work(Text { who: <s>, message: None })": {
+  "template": "message {0}",
+  "example": "message mom",
+  "slots": [
+   "mom"
+  ]
+ },
+ "Work(Schedule { title: <s>, when: When { day: Some(Tomorrow), time: Some((<n>, <n>)) }, minutes: <n>, with: [<s>] })": {
+  "template": null,
+  "example": "schedule a meeting with sam tomorrow at 3pm",
+  "slots": [
+   "Meeting with sam",
+   "sam",
+   "15",
+   "0",
+   "30"
+  ]
+ },
+ "Work(Schedule { title: <s>, when: When { day: Some(Weekday(<n>)), time: Some((<n>, <n>)) }, minutes: <n>, with: [<s>] })": {
+  "template": null,
+  "example": "book lunch with Alex friday at noon",
+  "slots": [
+   "Lunch with Alex",
+   "Alex",
+   "5",
+   "12",
+   "0",
+   "30"
+  ]
+ },
+ "Work(NextMeeting)": {
+  "template": "what's my next meeting",
+  "example": "what's my next meeting",
+  "slots": []
+ },
+ "Work(JoinMeeting)": {
+  "template": "join my meeting",
+  "example": "join my meeting",
+  "slots": []
+ },
+ "Work(Week)": {
+  "template": "what's on my calendar this week",
+  "example": "what's on my calendar this week",
+  "slots": []
+ },
+ "Work(Move { which: At(None, (<n>, <n>)), to: When { day: None, time: Some((<n>, <n>)) } })": {
+  "template": null,
+  "example": "move my 3pm meeting to 4",
+  "slots": [
+   "15",
+   "0",
+   "16",
+   "0"
+  ]
+ },
+ "Work(Cancel(At(None, (<n>, <n>))))": {
+  "template": null,
+  "example": "cancel my 3pm meeting",
+  "slots": [
+   "15",
+   "0"
+  ]
+ },
+ "Work(ReminderDone(<s>))": {
+  "template": "mark {0} as done",
+  "example": "mark buy milk as done",
+  "slots": [
+   "buy milk"
+  ]
+ },
+ "Work(AddContact { name: <s>, phone: Some(<s>), email: None })": {
+  "template": "add {0} to my contacts {1}",
+  "example": "add Sam Lee to my contacts 555 123 4567",
+  "slots": [
+   "Sam Lee",
+   "555 123 4567"
+  ]
+ },
+ "Work(Directions(<s>))": {
+  "template": "directions to {0}",
+  "example": "directions to the airport",
+  "slots": [
+   "the airport"
+  ]
+ },
+ "Work(Weather)": {
+  "template": "what's the weather",
+  "example": "what's the weather",
+  "slots": []
+ },
+ "Work(ReplyWith { from: None, text: <s> })": {
+  "template": null,
+  "example": "reply yes to the last email",
+  "slots": [
+   "Yes, that works for me. Thanks!"
+  ]
+ },
+ "Work(ReplyWith { from: Some(<s>), text: <s> })": {
+  "template": "reply to {0} saying {1}",
+  "example": "reply to Sam saying sounds good",
+  "slots": [
+   "Sam",
+   "sounds good"
+  ]
+ },
+ "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))": {
+  "template": "remind me about this email tomorrow",
+  "example": "remind me about this email tomorrow",
+  "slots": []
+ },
+ "Work(ShareScreen)": {
+  "template": "share my screen",
+  "example": "share my screen",
+  "slots": []
+ },
+ "Work(Explain(<s>))": {
+  "template": null,
+  "example": "when are sam and I both free",
+  "slots": [
+   "OSBox can only see your own calendar, so it can't check when someone else is free unless their calendar is shared with you in the Calendar app. Say “when am I free tomorrow” for your free slots, then “schedule a meeting with Sam tomorrow at 3pm” to invite them; they can accept or suggest another time."
+  ]
+ },
+ "Work(EmailsOnDay(<n>))": {
+  "template": null,
+  "example": "show todays emails",
+  "slots": [
+   "0"
+  ]
+ },
+ "Git(Save(Some(<s>)))": {
+  "template": "save a {0}",
+  "example": "save a checkpoint",
+  "slots": [
+   "Checkpoint"
+  ]
+ },
+ "Project(Run)": {
+  "template": "run my app",
+  "example": "run my app",
+  "slots": []
+ },
+ "Project(Test)": {
+  "template": "run the tests",
+  "example": "run the tests",
+  "slots": []
+ },
+ "Project(Install)": {
+  "template": "install dependencies",
+  "example": "install dependencies",
+  "slots": []
+ },
+ "Project(Build)": {
+  "template": "build my app",
+  "example": "build my app",
+  "slots": []
+ },
+ "Project(Info)": {
+  "template": "what is this project",
+  "example": "what is this project",
+  "slots": []
+ },
+ "Project(Claude)": {
+  "template": "start claude here",
+  "example": "start claude here",
+  "slots": []
+ },
+ "Project(Running)": {
+  "template": "is my app running",
+  "example": "is my app running",
+  "slots": []
+ },
+ "Project(Stop)": {
+  "template": "stop my app",
+  "example": "stop my app",
+  "slots": []
+ },
+ "Project(Editor(Some(<s>)))": {
+  "template": "open this project in {0}",
+  "example": "open this project in vs code",
+  "slots": [
+   "vs code"
+  ]
+ },
+ "System(QuitAll)": {
+  "template": "close all my apps",
+  "example": "close all my apps",
+  "slots": []
+ },
+ "Apps(CantOpen(None))": {
+  "template": "it says the app is damaged and can't be opened",
+  "example": "it says the app is damaged and can't be opened",
+  "slots": []
+ },
+ "Apps(Media(Start))": {
+  "template": "play music",
+  "example": "play music",
+  "slots": []
+ },
+ "Everyday(NotesList)": {
+  "template": "show my notes",
+  "example": "show my notes",
+  "slots": []
+ },
+ "Everyday(NoteAppend { note: <s>, text: <s> })": {
+  "template": "add {1} to my {0} note",
+  "example": "add milk to my groceries note",
+  "slots": [
+   "groceries",
+   "milk"
+  ]
+ },
+ "Everyday(Stopwatch(Start))": {
+  "template": "start a stopwatch",
+  "example": "start a stopwatch",
+  "slots": []
+ },
+ "Everyday(TimeFromNow(<n>))": {
+  "template": null,
+  "example": "what's 3 hours from now",
+  "slots": [
+   "180"
+  ]
+ },
+ "Everyday(Spell(<s>))": {
+  "template": "spell {0}",
+  "example": "spell necessary",
+  "slots": [
+   "necessary"
+  ]
+ },
+ "Everyday(PowerSchedule { what: Shutdown, hour: <n>, minute: <n> })": {
+  "template": null,
+  "example": "shut down at 11pm",
+  "slots": [
+   "23",
+   "0"
+  ]
+ },
+ "Everyday(DesktopIcons(false))": {
+  "template": "hide desktop icons",
+  "example": "hide desktop icons",
+  "slots": []
+ },
+ "Everyday(ClearDownloads)": {
+  "template": "clear my downloads",
+  "example": "clear my downloads",
+  "slots": []
+ },
+ "Everyday(CopyDate)": {
+  "template": "copy today's date",
+  "example": "copy today's date",
+  "slots": []
+ },
+ "Everyday(OpenClipboardLink)": {
+  "template": "open the link on my clipboard",
+  "example": "open the link on my clipboard",
+  "slots": []
+ },
+ "Everyday(WhereAmI)": {
+  "template": "what folder is this",
+  "example": "what folder is this",
+  "slots": []
+ },
+ "Devices(WhyCantEject(Some(<s>)))": {
+  "template": "can't eject {0} disk",
+  "example": "can't eject backup disk",
+  "slots": [
+   "backup"
+  ]
+ },
+ "Storage(CopyPath(Folder(Here)))": {
+  "template": "copy the path of this folder",
+  "example": "copy the path of this folder",
+  "slots": []
+ },
+ "OpenFolder(Here)": {
+  "template": "show this folder in finder",
+  "example": "show this folder in finder",
+  "slots": []
+ },
+ "FindFiles(FileQuery { kind: None, place: Here, name: Some(<s>), sort: Newest, limit: <n>, days: None, min_bytes: <n> })": {
+  "template": null,
+  "example": "find a file here called notes",
+  "slots": [
+   "notes",
+   "30",
+   "0"
+  ]
+ },
+ "Storage(FindText { text: <s>, kind: None, place: Some(Here) })": {
+  "template": "which files here mention {0}",
+  "example": "which files here mention password",
+  "slots": [
+   "password"
+  ]
+ },
+ "Storage(OpenRecent { kind: Some(Kind { label: <s>, exts: [<s>], name_has: [] }), place: Some(Path(<s>)), selected: false })": {
+  "template": null,
+  "example": "open the newest pdf in downloads",
+  "slots": [
+   "PDF files",
+   "pdf",
+   "/Users/tapabratapal/Downloads"
+  ]
+ },
+ "Storage(Duplicate(Selection))": {
+  "template": "duplicate this file",
+  "example": "duplicate this file",
+  "slots": []
+ },
+ "Everyday(WakeReasons)": {
+  "template": "what woke my mac",
+  "example": "what woke my mac",
+  "slots": []
+ },
+ "Everyday(PhotosCount)": {
+  "template": "how many photos do I have",
+  "example": "how many photos do I have",
+  "slots": []
+ },
+ "Everyday(OpenSiri)": {
+  "template": "open siri",
+  "example": "open siri",
+  "slots": []
+ },
+ "Everyday(BackupExclude { path: None, exclude: true })": {
+  "template": "leave this folder out of time machine",
+  "example": "leave this folder out of time machine",
+  "slots": []
+ },
+ "Everyday(Ports)": {
+  "template": "what's plugged into my mac",
+  "example": "what's plugged into my mac",
+  "slots": []
+ },
+ "Everyday(TrashWarning(false))": {
+  "template": "stop the empty trash warning",
+  "example": "stop the empty trash warning",
+  "slots": []
+ },
+ "Everyday(TrashAutoEmpty(true))": {
+  "template": "empty the trash automatically after 30 days",
+  "example": "empty the trash automatically after 30 days",
+  "slots": []
+ },
+ "Everyday(NewFinderWindow)": {
+  "template": "open a new finder window",
+  "example": "open a new finder window",
+  "slots": []
+ },
+ "Storage(Alias { what: Selection, place: Path(<s>) })": {
+  "template": null,
+  "example": "make an alias",
+  "slots": [
+   "/Users/tapabratapal/Desktop"
+  ]
+ },
+ "Everyday(AllWindows)": {
+  "template": "show all windows",
+  "example": "show all windows",
+  "slots": []
+ },
+ "Everyday(ShareWithUsers)": {
+  "template": "make this file available to all users",
+  "example": "make this file available to all users",
+  "slots": []
+ }
+}

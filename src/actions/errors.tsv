@@ -1,0 +1,82 @@
+# OSBox's own explanations of common Terminal errors.
+# Format: lowercase text to look for<TAB>what it means<TAB>what to do. First match wins.
+please run /login	Claude Code isn't signed in to your account (or the sign-in expired).	In the Terminal window where Claude is running, type /login and press Return, then finish signing in in the browser.
+invalid api key	Claude Code isn't signed in to your account (or the key it was given is wrong).	In the Terminal window where Claude is running, type /login and press Return, then finish signing in in the browser.
+credit balance is too low	The account Claude Code is using has run out of paid credit.	Add credit at console.anthropic.com › Billing, or type /login in Claude and sign in with your Claude subscription instead.
+usage limit reached	You've used up your Claude plan's allowance for now. Nothing is broken.	The message says when it resets; wait until then. Your project is safe: say “save a checkpoint” meanwhile.
+rate_limit_error	Claude got too many requests in a short time. Nothing is broken.	Wait a minute and send your message to Claude again.
+rate limit exceeded	The service rejected this request because a rate or usage limit was reached. This is not a missing command or a broken file on your Mac.	Follow the service's retry-after or reset time, reduce concurrent requests, and check the account's usage limits if it continues. Repeated immediate retries can prolong the problem.
+overloaded_error	Anthropic's servers are busy right now. It isn't your Mac or your project.	Wait a minute or two and ask Claude again.
+author identity unknown	Git doesn't know your name and email yet; it needs them to label each save.	Say “set my git name to Your Name” and “set my git email to you@example.com”, then save again.
+npm warn deprecated	Just a notice: a package your project uses has a newer version. It is not an error and nothing failed.	Nothing to do. If the install ended without a line starting “npm error”, it worked.
+can't resolve '	Your app uses a package that isn't installed in this project yet.	Say “install dependencies”. If it's still missing, ask Claude Code: “add the missing package” and paste this error.
+cors policy	The browser blocked your page from talking to a different address (another site or another port). It's a safety rule, fixed in the server's code.	Paste this error into Claude Code and ask it to fix the CORS setting.
+refused to connect	Nothing is answering at that address: your app probably isn't running.	Say “is my app running”, then “run my app”. Then reload the page.
+process is not defined	Code written for the server side (Node.js) is running in the browser, where “process” doesn't exist.	Paste this error into Claude Code and ask it to fix it; it usually takes it one change.
+unexpected token '<'	Your app asked for data but got a web page back, usually because the address is wrong or the server part isn't running.	Say “is my app running”. If it is, paste this error into Claude Code.
+cannot read properties of undefined	The code tried to use something that didn't exist yet (a bug in the code, not in your Mac).	Paste the whole error into Claude Code: the lines under it say which file and line.
+ssl certificate problem	The download couldn't check the website's security certificate, usually because a company network or VPN inspects traffic, or the Mac's certificates are out of date.	Try on another network (or with the VPN off). If it happens everywhere, say “is my Mac up to date” and install updates; for Python, run the “Install Certificates.command” in the Python folder in Applications.
+your branch is behind	Not an error: GitHub has newer saves (commits) than this Mac, and yours can simply catch up.	Say “get the latest changes” (git pull). Nothing you saved is lost.
+your branch is ahead	Not an error: this Mac has saves (commits) that aren't on GitHub yet.	Say “push my work” to upload them.
+permission denied (publickey)	GitHub (or the server) didn't accept your SSH key, or you don't have one set up.	Say “set up github access” to make a key, add it to your GitHub account under Settings › SSH keys, then say “can I push to github”.
+host key verification failed	This Mac doesn't recognise the server's identity yet, or the server's identity changed.	Run ssh once yourself (for GitHub: ssh -T git@github.com) and answer yes if the fingerprint matches the one published by the service. If it says the key CHANGED, stop and check with whoever runs the server.
+warning: unprotected private key file	Your SSH key file can be read by other users, so SSH refuses to use it.	Make it private: chmod 600 on the key file (for example ~/.ssh/id_ed25519).
+command not found	The shell couldn't find a program with that name. Either it isn't installed, or it is installed in a folder that isn't on your PATH.	Say “fix command not found for NAME” and OSBox will look for it.
+xcrun: error: invalid active developer path	Apple's command line developer tools are missing, often after a macOS update.	Say “install developer tools” (or run xcode-select --install) and follow Apple's dialog.
+no developer tools were found	Apple's command line developer tools are missing or are not selected.	Say “install developer tools” to review the installation step, or run xcode-select --install in Terminal and follow Apple's dialog. If Xcode is already installed, check its selected developer directory.
+externally-managed-environment	Homebrew's Python won't let pip install packages for the whole Mac.	Make a private environment in your project: python3 -m venv .venv, then source .venv/bin/activate, then pip install again.
+no module named	Python can't find that package in the Python you are using.	Say “install dependencies” in your project. If it's still missing, ask Claude Code to add the package named in the error to requirements.txt. Say “which python” to see which Python runs.
+modulenotfounderror	Python can't find that package in the Python you are using.	Say “install dependencies” in your project. If it's still missing, ask Claude Code to add the package named in the error to requirements.txt.
+cannot find module	Node.js can't find a package this project needs.	Say “install dependencies” (that runs npm install in your project). If the name starts with ./ check the file path is spelled right.
+eresolve	npm found packages that need different versions of the same dependency.	Try npm install --legacy-peer-deps, or update the package that complains.
+eacces	Permission denied: the program tried to write to a folder you don't own. With npm this usually means installing with -g into a system folder.	Don't use sudo. Say “fix npm global permission” so global installs go into your own folder.
+eperm	macOS or a file lock blocked the operation.	Close programs using the file. If it's in Desktop, Documents or Downloads, Terminal may need permission under System Settings › Privacy & Security › Files and Folders.
+operation not permitted	macOS privacy protection blocked access, even for sudo.	Give Terminal access in System Settings › Privacy & Security › Full Disk Access (or Files and Folders), then open a new Terminal window.
+permission denied	You don't have permission for that file or folder, or the script isn't marked as runnable.	For your own script, say “make this script runnable”. For system folders, don't force it with sudo unless you know why it's needed.
+eaddrinuse	Another program is already using that network port, often an old copy of your server.	Say “what's on port 3000” (use your port number), then “stop whatever is on port 3000”.
+address already in use	Another program is already using that network port, often an old copy of your server.	Say “what's on port NUMBER”, then “stop whatever is on port NUMBER”.
+already in use	Another program is already using that port or file.	Say “what's on port NUMBER” to find it.
+enoent	A file or folder the program needs doesn't exist at that path.	Check you're in the right folder (pwd) and the name is spelled right. For npm, run it in the folder that has package.json.
+no such file or directory	A file or folder doesn't exist at that path.	Check you're in the right folder (pwd) and the name is spelled right, including upper/lower case and spaces (put names with spaces in quotes).
+not a git repository	This folder isn't tracked by git.	Go to your project folder first, or say “make this folder a git project”.
+please tell me who you are	Git needs your name and email before it can save a commit.	Say “set my git name to Your Name” and “set my git email to you@example.com”.
+src refspec	The branch you tried to push doesn't exist yet, usually because nothing has been committed.	Commit first (“save my work”), and check the branch name (“what branch am I on”).
+failed to push some refs	The remote has commits you don't have, so git refused to overwrite them.	Say “get the latest from github” first, then push again.
+non-fast-forward	The remote has commits you don't have.	Say “get the latest from github”, fix any conflicts, then push again.
+remote contains work that you do not have locally	The remote repository has commits that your local branch does not contain, so Git rejected the push to avoid overwriting them.	Fetch and review the remote changes, then integrate them with a merge or rebase and resolve any conflicts before pushing again. Do not force-push simply to bypass this warning.
+updates were rejected	The remote has commits you don't have.	Say “get the latest from github”, then push again.
+divergent branches	Both you and the remote have new commits, and git needs to know how to combine them.	Run git pull --no-rebase to merge them (or git pull --rebase to replay yours on top).
+conflict	The same lines were changed in two places, and git needs you to choose.	Say “show conflicts”. Edit each file to keep what you want (remove the <<<<<<< ======= >>>>>>> markers), then say “I fixed the conflicts, continue”. Or say “cancel the merge”.
+would be overwritten	You have uncommitted changes that this operation would destroy, so git stopped.	Save them (“save my work”) or put them aside (“stash my changes”), then try again.
+detached head	You're looking at an old commit, not a branch. New commits here are easy to lose.	Say “go to main” to get back, or “make a branch called NAME” to keep working here.
+refusing to merge unrelated histories	The two projects don't share any history (often a new GitHub repo with a README).	If that's expected, run git pull origin main --allow-unrelated-histories once.
+pathspec	Git couldn't find a file or branch with that name.	Check the spelling; say “show branches” or “git status” to see the real names.
+remote origin already exists	This project is already connected to a remote.	Say “show remote” to see it, or “change the github url to …”.
+repository not found	The address is wrong, the repository is private, or you're signed in as a different account.	Check the URL, and that your account has access.
+could not read username	Git needs a login for this HTTPS address and can't ask for it here.	Use SSH instead (“use ssh for github”), or sign in once with GitHub's tool or a personal access token.
+authentication failed	The username or password/token was rejected. GitHub no longer accepts account passwords here.	Use a personal access token or SSH (“set up github access”).
+no tracking information	This branch isn't linked to a remote branch yet.	Say “push my work”: OSBox links it the first time.
+could not resolve host	The Mac couldn't find that server name: no internet, DNS trouble, or a typo.	Say “is wifi on”. Check the address spelling.
+connection refused	Nothing is listening at that address and port; the server isn't running.	Start the server, or check the port number.
+timed out	The other side didn't answer in time: network trouble, a firewall, or a proxy.	Check the internet connection and any company proxy or VPN.
+ssl certificate problem	The secure connection couldn't be verified. Often a company proxy/firewall, or the date/time on the Mac is wrong.	Check the Mac's date and time. On a company network ask IT for the proxy certificate. Don't turn off certificate checks.
+certificate verify failed	The secure connection couldn't be verified. Often a company proxy/firewall, or the date/time on the Mac is wrong.	Check the Mac's date and time. On a company network ask IT for the proxy certificate.
+developer cannot be verified	macOS Gatekeeper blocked a downloaded program it doesn't recognise.	If you trust where it came from, say “allow this blocked tool”, or use System Settings › Privacy & Security › Open Anyway.
+is damaged and can't be opened	macOS blocked a downloaded app, usually because of its quarantine flag, not real damage.	Only if you trust its source: remove the quarantine flag (xattr -d com.apple.quarantine on the app).
+bad cpu type in executable	This program was built for Intel Macs and Rosetta isn't installed.	Run softwareupdate --install-rosetta, or get the Apple Silicon version.
+killed: 9	macOS stopped the program: often blocked by security (unsigned or quarantined) or it used too much memory.	If it's a downloaded tool, see “allow this blocked tool”. Otherwise close other apps and try again.
+segmentation fault	The program crashed.	Update or reinstall the program. Not caused by you.
+no space left on device	The disk is full.	Say “what is using space” or “clean developer space”.
+too many open files	The program opened more files than the limit allows.	Close other programs; for development servers run ulimit -n 10240 in that Terminal first.
+read-only file system	That disk or folder can't be written: a Windows (NTFS) drive, a disk image, or a protected system folder.	Copy the file somewhere in your home folder instead.
+is a directory	A command expected a file but got a folder.	Point it at a file inside the folder, or use the option for folders (for example cp -r).
+not a directory	A path used a file as if it were a folder.	Check the path.
+no matches found	zsh treats ?, * and [ ] as file patterns, often inside a web address.	Put the web address or pattern in quotes.
+parse error	The shell couldn't read the command, often because of an unclosed quote or bracket.	Check quotes come in pairs. If Terminal shows quote> or dquote>, press Ctrl-C and type the line again.
+quote>	The shell is waiting for a closing quote.	Press Ctrl-C, then type the command again with quotes in pairs.
+library not loaded	A program can't find a library it was built against, usually after an update.	Reinstall the program (for Homebrew: brew reinstall NAME).
+dyld	A program can't find a library it was built against, usually after an update.	Reinstall the program (for Homebrew: brew reinstall NAME).
+a terminal is required	sudo needs to ask for your password in a real Terminal window.	Run that command in Terminal yourself.
+lf will be replaced by crlf	Harmless warning about line endings.	You can ignore it.
+npm warn deprecated	Harmless warning: a package used by your project is old.	You can usually ignore it.
+the default interactive shell is now zsh	Information only: macOS uses zsh, and you're in bash.	Run chsh -s /bin/zsh to switch, or ignore it.

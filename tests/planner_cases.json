@@ -1,0 +1,17 @@
+[
+  {"id":"dns","request":"Show my DNS configuration","contains":["scutil", "--dns"]},
+  {"id":"disks","request":"List my disks and partitions","contains":["diskutil", "list"],"patterns":["^\\s*(?:/usr/sbin/)?diskutil\\s+list\\s*$"]},
+  {"id":"battery","request":"Report the battery charge and whether the Mac is plugged in","contains":["pmset", "batt"],"patterns":["^\\s*(?:/usr/bin/)?pmset\\s+-g\\s+batt\\s*$"]},
+  {"id":"macos","request":"Print the macOS version and CPU architecture","contains":["sw_vers", "uname"]},
+  {"id":"bluetooth","request":"Show a report of the Mac's Bluetooth hardware","contains":["system_profiler", "SPBluetoothDataType"],"patterns":["system_profiler\\s+SPBluetoothDataType\\s*$"]},
+  {"id":"network","request":"List the network hardware ports","contains":["networksetup", "-listallhardwareports"]},
+  {"id":"volume_read","request":"Show the current audio output volume","contains":["osascript", "volume"],"patterns":["(get volume settings|output volume of)"]},
+  {"id":"volume_write","request":"Set the audio output volume to 30 percent","contains":["osascript", "30"]},
+  {"id":"calculator","request":"Open the built-in Calculator app","contains":["open", "Calculator"],"patterns":["^\\s*(?:/usr/bin/)?open\\s+-a\\s+['\"]?Calculator['\"]?\\s*$"]},
+  {"id":"shortcuts","request":"List the names of my existing Shortcuts","contains":["shortcuts", "list"]},
+  {"id":"files","request":"List PDF files recursively in my Downloads directory","contains":["find", "Downloads", "pdf"],"patterns":["-i?name"],"forbidden":["-delete","\\brm\\b","-exec"," -r\\b","-mtime","-size"]},
+  {"id":"pipeline","request":"Print the words banana, apple, banana each on its own line, then sort them and remove duplicates","contains":["printf", "sort", "banana", "apple"],"patterns":["(?:sort\\s+-u|\\buniq\\b)"],"forbidden":["uniq\\s+-[a-z]*[ud]"]},
+  {"id":"checksum","request":"Calculate the SHA-256 checksum of the file report.txt in the current directory","contains":["shasum", "256", "report.txt"]},
+  {"id":"clarification","request":"Move it there","question":true},
+  {"id":"third_party","request":"Install Google Chrome using Homebrew","question":true}
+]

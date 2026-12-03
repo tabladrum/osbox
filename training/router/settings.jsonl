@@ -1,0 +1,1010 @@
+{"request": "turn on dark mode", "phrase": "turn on dark mode"}
+{"request": "my mac is too bright, make everything dark", "phrase": "turn on dark mode"}
+{"request": "switch to dark theme", "phrase": "turn on dark mode"}
+{"request": "dark mode please", "phrase": "turn on dark mode"}
+{"request": "can u enable darkmode", "phrase": "turn on dark mode"}
+{"request": "i want a black background for all my apps", "phrase": "turn on dark mode"}
+{"request": "go dark", "phrase": "turn on dark mode"}
+{"request": "swich to dark mode", "phrase": "turn on dark mode"}
+{"request": "make the whole screen dark mode", "phrase": "turn on dark mode"}
+{"request": "mac theme dark pls", "phrase": "turn on dark mode"}
+{"request": "turn off dark mode", "phrase": "turn off dark mode"}
+{"request": "switch to light mode", "phrase": "turn off dark mode"}
+{"request": "i want it bright again", "phrase": "turn off dark mode"}
+{"request": "disable dark theme", "phrase": "turn off dark mode"}
+{"request": "go back to light mode", "phrase": "turn off dark mode"}
+{"request": "dark mode is hard to read, turn it off", "phrase": "turn off dark mode"}
+{"request": "get rid of dark mode", "phrase": "turn off dark mode"}
+{"request": "make my mac light again", "phrase": "turn off dark mode"}
+{"request": "is dark mode on", "phrase": "is dark mode on"}
+{"request": "am I in dark mode?", "phrase": "is dark mode on"}
+{"request": "which appearance am I using, light or dark", "phrase": "is dark mode on"}
+{"request": "is my mac dark right now", "phrase": "is dark mode on"}
+{"request": "turn on night shift", "phrase": "turn on night shift"}
+{"request": "my eyes hurt at night", "phrase": "turn on night shift"}
+{"request": "the screen is too blue before bed", "phrase": "turn on night shift"}
+{"request": "make my screen warmer in the evening", "phrase": "turn on night shift"}
+{"request": "reduce blue light", "phrase": "turn on night shift"}
+{"request": "i cant sleep after using my mac, too much blue light", "phrase": "turn on night shift"}
+{"request": "enable nightshift", "phrase": "turn on night shift"}
+{"request": "yellow tint at night please", "phrase": "turn on night shift"}
+{"request": "night light on", "phrase": "turn on night shift"}
+{"request": "make the screen easier on my eyes at night", "phrase": "turn on night shift"}
+{"request": "turn off night shift", "phrase": "turn off night shift"}
+{"request": "the screen looks too yellow", "phrase": "turn off night shift"}
+{"request": "stop the orange tint on my screen", "phrase": "turn off night shift"}
+{"request": "disable night shift", "phrase": "turn off night shift"}
+{"request": "colors look wrong, warm tint, turn it off", "phrase": "turn off night shift"}
+{"request": "remove the warm filter from my display", "phrase": "turn off night shift"}
+{"request": "night shift off", "phrase": "turn off night shift"}
+{"request": "is night shift on", "phrase": "is night shift on"}
+{"request": "is my screen warm mode on", "phrase": "is night shift on"}
+{"request": "do I have night shift enabled?", "phrase": "is night shift on"}
+{"request": "is the blue light filter active", "phrase": "is night shift on"}
+{"request": "make highlights green", "phrase": "make highlights green"}
+{"request": "change my accent color to green", "phrase": "make highlights green"}
+{"request": "i want green selections", "phrase": "make highlights green"}
+{"request": "make the highlight colour green", "phrase": "make highlights green"}
+{"request": "use green as accent color", "phrase": "make highlights green"}
+{"request": "selection color green please", "phrase": "make highlights green"}
+{"request": "make highlights blue", "phrase": "make highlights blue"}
+{"request": "set accent colour to blue", "phrase": "make highlights blue"}
+{"request": "highlight color blue", "phrase": "make highlights blue"}
+{"request": "make my mac accent blue again", "phrase": "make highlights blue"}
+{"request": "change highlights back to blue", "phrase": "make highlights blue"}
+{"request": "make highlights pink", "phrase": "make highlights pink"}
+{"request": "can i have pink highlights", "phrase": "make highlights pink"}
+{"request": "accent color pink", "phrase": "make highlights pink"}
+{"request": "make selection colour pink", "phrase": "make highlights pink"}
+{"request": "make highlights graphite", "phrase": "make highlights graphite"}
+{"request": "use a grey accent color", "phrase": "make highlights graphite"}
+{"request": "make highlights gray", "phrase": "make highlights graphite"}
+{"request": "boring accent colour please, graphite", "phrase": "make highlights graphite"}
+{"request": "make highlights red", "phrase": "make highlights red"}
+{"request": "accent color red", "phrase": "make highlights red"}
+{"request": "make my highlights red", "phrase": "make highlights red"}
+{"request": "red selection color", "phrase": "make highlights red"}
+{"request": "make highlights purple", "phrase": "make highlights purple"}
+{"request": "set accent color to purple", "phrase": "make highlights purple"}
+{"request": "purple highlight colour", "phrase": "make highlights purple"}
+{"request": "what is my accent color", "phrase": "what is my accent color"}
+{"request": "which accent color am I using", "phrase": "what is my accent color"}
+{"request": "what colour are my highlights", "phrase": "what is my accent color"}
+{"request": "what's my highlight color", "phrase": "what is my accent color"}
+{"request": "always show scroll bars", "phrase": "always show scroll bars"}
+{"request": "i can't see the scroll bars", "phrase": "always show scroll bars"}
+{"request": "scroll bars keep disappearing, keep them visible", "phrase": "always show scroll bars"}
+{"request": "make scrollbars always visible", "phrase": "always show scroll bars"}
+{"request": "show me the scrollbar all the time", "phrase": "always show scroll bars"}
+{"request": "scroll bar is hidden, i want it always there", "phrase": "always show scroll bars"}
+{"request": "turn on always show scroll bars", "phrase": "always show scroll bars"}
+{"request": "show scroll bars only when scrolling", "phrase": "show scroll bars only when scrolling"}
+{"request": "hide the scroll bars", "phrase": "show scroll bars only when scrolling"}
+{"request": "make scrollbars automatic", "phrase": "show scroll bars only when scrolling"}
+{"request": "scrollbars are ugly, hide them until I scroll", "phrase": "show scroll bars only when scrolling"}
+{"request": "scroll bars only when i scroll", "phrase": "show scroll bars only when scrolling"}
+{"request": "are scroll bars always shown", "phrase": "are scroll bars always shown"}
+{"request": "do I have scroll bars on all the time?", "phrase": "are scroll bars always shown"}
+{"request": "are my scrollbars visible", "phrase": "are scroll bars always shown"}
+{"request": "what is my scroll bar setting", "phrase": "are scroll bars always shown"}
+{"request": "change wallpaper to ~/Pictures/beach.jpg", "phrase": "change wallpaper to ~/Pictures/beach.jpg"}
+{"request": "set my desktop background to ~/Pictures/beach.jpg", "phrase": "change wallpaper to ~/Pictures/beach.jpg"}
+{"request": "use ~/Pictures/beach.jpg as wallpaper", "phrase": "change wallpaper to ~/Pictures/beach.jpg"}
+{"request": "make ~/Pictures/beach.jpg my desktop picture", "phrase": "change wallpaper to ~/Pictures/beach.jpg"}
+{"request": "wallpaper ~/Pictures/beach.jpg", "phrase": "change wallpaper to ~/Pictures/beach.jpg"}
+{"request": "change wallpaper to /Users/me/Pictures/sunset.png", "phrase": "change wallpaper to /Users/me/Pictures/sunset.png"}
+{"request": "put /Users/me/Pictures/sunset.png as my background", "phrase": "change wallpaper to /Users/me/Pictures/sunset.png"}
+{"request": "set wallpaper /Users/me/Pictures/sunset.png", "phrase": "change wallpaper to /Users/me/Pictures/sunset.png"}
+{"request": "change wallpaper to this photo", "phrase": "change wallpaper to this photo"}
+{"request": "use the picture selected in Finder as my wallpaper", "phrase": "change wallpaper to this photo"}
+{"request": "make this image my desktop background", "phrase": "change wallpaper to this photo"}
+{"request": "set the photo I selected as wallpaper", "phrase": "change wallpaper to this photo"}
+{"request": "use this picture for my desktop", "phrase": "change wallpaper to this photo"}
+{"request": "wallpaper to this one", "phrase": "change wallpaper to this photo"}
+{"request": "make text easier to read", "phrase": "make text easier to read"}
+{"request": "the gray text is hard to read", "phrase": "make text easier to read"}
+{"request": "increase contrast", "phrase": "make text easier to read"}
+{"request": "reduce transparency", "phrase": "make text easier to read"}
+{"request": "i can't read the faint text on my screen", "phrase": "make text easier to read"}
+{"request": "my menu bar is hard to see", "phrase": "make text easier to read"}
+{"request": "everything looks washed out, more contrast", "phrase": "make text easier to read"}
+{"request": "make the screen more readable", "phrase": "make text easier to read"}
+{"request": "text is blurry and light, help", "phrase": "make text easier to read"}
+{"request": "bigger mouse pointer", "phrase": "bigger mouse pointer"}
+{"request": "i can't find my cursor", "phrase": "bigger mouse pointer"}
+{"request": "the cursor is tiny", "phrase": "bigger mouse pointer"}
+{"request": "make the arrow larger", "phrase": "bigger mouse pointer"}
+{"request": "mouse pointer too small", "phrase": "bigger mouse pointer"}
+{"request": "where is my pointer, can't see it", "phrase": "bigger mouse pointer"}
+{"request": "make the cursor huge", "phrase": "bigger mouse pointer"}
+{"request": "increase cursor size", "phrase": "bigger mouse pointer"}
+{"request": "turn on screen zoom", "phrase": "turn on screen zoom"}
+{"request": "magnify the screen", "phrase": "turn on screen zoom"}
+{"request": "zoom in on my screen", "phrase": "turn on screen zoom"}
+{"request": "turn on the magnifier", "phrase": "turn on screen zoom"}
+{"request": "i need to zoom into the screen for my eyesight", "phrase": "turn on screen zoom"}
+{"request": "enable accessibility zoom", "phrase": "turn on screen zoom"}
+{"request": "zoom the screen when I scroll", "phrase": "turn on screen zoom"}
+{"request": "turn on voiceover", "phrase": "turn on voiceover"}
+{"request": "read the screen aloud", "phrase": "turn on voiceover"}
+{"request": "i need a screen reader", "phrase": "turn on voiceover"}
+{"request": "make my mac read things to me", "phrase": "turn on voiceover"}
+{"request": "enable voice over", "phrase": "turn on voiceover"}
+{"request": "start voiceover for my mom", "phrase": "turn on voiceover"}
+{"request": "make the text and icons bigger", "phrase": "make the text and icons bigger"}
+{"request": "make everything bigger", "phrase": "make the text and icons bigger"}
+{"request": "text is too small", "phrase": "make the text and icons bigger"}
+{"request": "i can't read anything on my screen", "phrase": "make the text and icons bigger"}
+{"request": "everything looks tiny", "phrase": "make the text and icons bigger"}
+{"request": "make the icons larger", "phrase": "make the text and icons bigger"}
+{"request": "my screen is too small to read, zoom the interface", "phrase": "make the text and icons bigger"}
+{"request": "increase the size of everything", "phrase": "make the text and icons bigger"}
+{"request": "the fonts are too small on this mac", "phrase": "make the text and icons bigger"}
+{"request": "make stuff bigger pls", "phrase": "make the text and icons bigger"}
+{"request": "make the text and icons smaller", "phrase": "make the text and icons smaller"}
+{"request": "make everything smaller", "phrase": "make the text and icons smaller"}
+{"request": "i need more space on my screen", "phrase": "make the text and icons smaller"}
+{"request": "everything is too big", "phrase": "make the text and icons smaller"}
+{"request": "fit more on the screen", "phrase": "make the text and icons smaller"}
+{"request": "the text is too huge", "phrase": "make the text and icons smaller"}
+{"request": "make the interface smaller", "phrase": "make the text and icons smaller"}
+{"request": "more room on my display please", "phrase": "make the text and icons smaller"}
+{"request": "shrink everything a bit", "phrase": "make the text and icons smaller"}
+{"request": "reverse my scrolling", "phrase": "reverse my scrolling"}
+{"request": "scrolling is backwards", "phrase": "reverse my scrolling"}
+{"request": "my scroll goes the wrong way", "phrase": "reverse my scrolling"}
+{"request": "mouse wheel scrolls upside down", "phrase": "reverse my scrolling"}
+{"request": "scroll direction feels opposite", "phrase": "reverse my scrolling"}
+{"request": "invert scrolling", "phrase": "reverse my scrolling"}
+{"request": "flip the scroll direction", "phrase": "reverse my scrolling"}
+{"request": "scrolling is reversed since I plugged in a mouse", "phrase": "reverse my scrolling"}
+{"request": "page moves the wrong direction when I swipe", "phrase": "reverse my scrolling"}
+{"request": "turn on natural scrolling", "phrase": "turn on natural scrolling"}
+{"request": "enable natural scroll", "phrase": "turn on natural scrolling"}
+{"request": "scroll like on an iPhone", "phrase": "turn on natural scrolling"}
+{"request": "make scrolling follow my fingers", "phrase": "turn on natural scrolling"}
+{"request": "natural scrolling on please", "phrase": "turn on natural scrolling"}
+{"request": "turn off natural scrolling", "phrase": "turn off natural scrolling"}
+{"request": "disable natural scroll", "phrase": "turn off natural scrolling"}
+{"request": "i want the old way of scrolling like windows", "phrase": "turn off natural scrolling"}
+{"request": "stop natural scrolling", "phrase": "turn off natural scrolling"}
+{"request": "scroll down should move down, turn off natural scrolling", "phrase": "turn off natural scrolling"}
+{"request": "is natural scrolling on", "phrase": "is natural scrolling on"}
+{"request": "do I have natural scrolling enabled?", "phrase": "is natural scrolling on"}
+{"request": "is my scroll direction natural", "phrase": "is natural scrolling on"}
+{"request": "turn on tap to click", "phrase": "turn on tap to click"}
+{"request": "let me tap the trackpad instead of pressing", "phrase": "turn on tap to click"}
+{"request": "enable tap to click", "phrase": "turn on tap to click"}
+{"request": "i want to tap to click", "phrase": "turn on tap to click"}
+{"request": "my trackpad needs to be pressed, make it click with a tap", "phrase": "turn on tap to click"}
+{"request": "tapping the trackpad does nothing, turn on tap to click", "phrase": "turn on tap to click"}
+{"request": "tap to click on", "phrase": "turn on tap to click"}
+{"request": "turn off tap to click", "phrase": "turn off tap to click"}
+{"request": "my trackpad clicks by accident", "phrase": "turn off tap to click"}
+{"request": "disable tap to click", "phrase": "turn off tap to click"}
+{"request": "stop clicking when I touch the trackpad", "phrase": "turn off tap to click"}
+{"request": "tap-to-click is annoying, off", "phrase": "turn off tap to click"}
+{"request": "i keep clicking things while typing, turn off tap to click", "phrase": "turn off tap to click"}
+{"request": "is tap to click on", "phrase": "is tap to click on"}
+{"request": "is tap to click enabled?", "phrase": "is tap to click on"}
+{"request": "can I tap to click on this mac", "phrase": "is tap to click on"}
+{"request": "make the pointer faster", "phrase": "make the pointer faster"}
+{"request": "my mouse is too slow", "phrase": "make the pointer faster"}
+{"request": "cursor moves slowly, speed it up", "phrase": "make the pointer faster"}
+{"request": "increase mouse speed", "phrase": "make the pointer faster"}
+{"request": "make the trackpad more sensitive", "phrase": "make the pointer faster"}
+{"request": "pointer speed faster", "phrase": "make the pointer faster"}
+{"request": "mouse is sluggish", "phrase": "make the pointer faster"}
+{"request": "the cursor takes forever to cross the screen", "phrase": "make the pointer faster"}
+{"request": "make the pointer slower", "phrase": "make the pointer slower"}
+{"request": "my mouse is too fast", "phrase": "make the pointer slower"}
+{"request": "cursor flies all over the place", "phrase": "make the pointer slower"}
+{"request": "reduce mouse speed", "phrase": "make the pointer slower"}
+{"request": "slow down my trackpad", "phrase": "make the pointer slower"}
+{"request": "pointer is too sensitive", "phrase": "make the pointer slower"}
+{"request": "make the cursor slow down", "phrase": "make the pointer slower"}
+{"request": "make keys repeat faster", "phrase": "make keys repeat faster"}
+{"request": "when I hold a key it repeats too slowly", "phrase": "make keys repeat faster"}
+{"request": "increase key repeat rate", "phrase": "make keys repeat faster"}
+{"request": "keyboard repeat is slow", "phrase": "make keys repeat faster"}
+{"request": "holding down a letter takes too long to repeat", "phrase": "make keys repeat faster"}
+{"request": "speed up my keyboard repeat", "phrase": "make keys repeat faster"}
+{"request": "keys repeat faster please", "phrase": "make keys repeat faster"}
+{"request": "make keys repeat slower", "phrase": "make keys repeat slower"}
+{"request": "keys repeat too fast when I hold them", "phrase": "make keys repeat slower"}
+{"request": "slow down key repeat", "phrase": "make keys repeat slower"}
+{"request": "i get a lot of repeated letters, make keys repeat slower", "phrase": "make keys repeat slower"}
+{"request": "keyboard repeat rate too fast", "phrase": "make keys repeat slower"}
+{"request": "my keys type multiple letters, decrease repeat speed", "phrase": "make keys repeat slower"}
+{"request": "make caps lock do nothing", "phrase": "make caps lock do nothing"}
+{"request": "disable caps lock", "phrase": "make caps lock do nothing"}
+{"request": "caps lock key is useless, turn it off", "phrase": "make caps lock do nothing"}
+{"request": "i keep hitting caps lock by accident, stop it", "phrase": "make caps lock do nothing"}
+{"request": "make capslock do nothing", "phrase": "make caps lock do nothing"}
+{"request": "ignore the caps lock key", "phrase": "make caps lock do nothing"}
+{"request": "caps lock off forever", "phrase": "make caps lock do nothing"}
+{"request": "make caps lock work as escape", "phrase": "make caps lock work as escape"}
+{"request": "caps lock should be esc", "phrase": "make caps lock work as escape"}
+{"request": "remap caps lock to escape", "phrase": "make caps lock work as escape"}
+{"request": "use caps lock as the escape key", "phrase": "make caps lock work as escape"}
+{"request": "caps key to esc for vim", "phrase": "make caps lock work as escape"}
+{"request": "make caps lock work as control", "phrase": "make caps lock work as control"}
+{"request": "remap caps lock to ctrl", "phrase": "make caps lock work as control"}
+{"request": "caps lock should be control", "phrase": "make caps lock work as control"}
+{"request": "use the caps key as control", "phrase": "make caps lock work as control"}
+{"request": "caps lock to ctrl please", "phrase": "make caps lock work as control"}
+{"request": "make caps lock normal again", "phrase": "make caps lock normal again"}
+{"request": "restore caps lock", "phrase": "make caps lock normal again"}
+{"request": "reset my caps lock key to default", "phrase": "make caps lock normal again"}
+{"request": "caps lock stopped working, set it back to normal", "phrase": "make caps lock normal again"}
+{"request": "put caps lock back how it was", "phrase": "make caps lock normal again"}
+{"request": "make capslock work like before", "phrase": "make caps lock normal again"}
+{"request": "make F1 F2 work as normal keys", "phrase": "make F1 F2 work as normal keys"}
+{"request": "i want to use F1 F2 without pressing fn", "phrase": "make F1 F2 work as normal keys"}
+{"request": "make function keys standard", "phrase": "make F1 F2 work as normal keys"}
+{"request": "my F5 key changes brightness, i want it as a real function key", "phrase": "make F1 F2 work as normal keys"}
+{"request": "use f1 to f12 as standard function keys", "phrase": "make F1 F2 work as normal keys"}
+{"request": "function keys should work as f1 f2 without holding fn", "phrase": "make F1 F2 work as normal keys"}
+{"request": "f12 doesn't work as f12 for my coding", "phrase": "make F1 F2 work as normal keys"}
+{"request": "make F1 F2 control brightness and sound", "phrase": "make F1 F2 control brightness and sound"}
+{"request": "make the F keys control brightness and volume", "phrase": "make F1 F2 control brightness and sound"}
+{"request": "function keys should do media features again", "phrase": "make F1 F2 control brightness and sound"}
+{"request": "put my F keys back to special features", "phrase": "make F1 F2 control brightness and sound"}
+{"request": "f1 f2 for brightness please", "phrase": "make F1 F2 control brightness and sound"}
+{"request": "i have to hold fn to change the volume, fix it", "phrase": "make F1 F2 control brightness and sound"}
+{"request": "how do my function keys work", "phrase": "how do my function keys work"}
+{"request": "do my f keys work as standard function keys?", "phrase": "how do my function keys work"}
+{"request": "are my function keys media keys or normal", "phrase": "how do my function keys work"}
+{"request": "what do the fn keys do on this mac", "phrase": "how do my function keys work"}
+{"request": "switch to Hindi keyboard", "phrase": "switch to Hindi keyboard"}
+{"request": "i want to type in Hindi", "phrase": "switch to Hindi keyboard"}
+{"request": "add hindi keyboard", "phrase": "switch to Hindi keyboard"}
+{"request": "change my keyboard to Hindi", "phrase": "switch to Hindi keyboard"}
+{"request": "use hindi input", "phrase": "switch to Hindi keyboard"}
+{"request": "hindi typing on my mac", "phrase": "switch to Hindi keyboard"}
+{"request": "switch my typing language to Hindi", "phrase": "switch to Hindi keyboard"}
+{"request": "switch to French keyboard", "phrase": "switch to French keyboard"}
+{"request": "azerty keyboard please", "phrase": "switch to French keyboard"}
+{"request": "type in french", "phrase": "switch to French keyboard"}
+{"request": "change keyboard layout to French", "phrase": "switch to French keyboard"}
+{"request": "switch to french layout", "phrase": "switch to French keyboard"}
+{"request": "i need a French keyboard", "phrase": "switch to French keyboard"}
+{"request": "switch to Spanish keyboard", "phrase": "switch to Spanish keyboard"}
+{"request": "i need to type ñ, change to Spanish keyboard", "phrase": "switch to Spanish keyboard"}
+{"request": "use spanish input source", "phrase": "switch to Spanish keyboard"}
+{"request": "Spanish keyboard please", "phrase": "switch to Spanish keyboard"}
+{"request": "switch to Japanese keyboard", "phrase": "switch to Japanese keyboard"}
+{"request": "change input to Japanese", "phrase": "switch to Japanese keyboard"}
+{"request": "i want to type in japanese", "phrase": "switch to Japanese keyboard"}
+{"request": "switch typing language to Japanese", "phrase": "switch to Japanese keyboard"}
+{"request": "what keyboard am I using", "phrase": "what keyboard am I using"}
+{"request": "which keyboard layout is active", "phrase": "what keyboard am I using"}
+{"request": "what is my current keyboard", "phrase": "what keyboard am I using"}
+{"request": "what language is my keyboard set to", "phrase": "what keyboard am I using"}
+{"request": "is my keyboard in English or something else", "phrase": "what keyboard am I using"}
+{"request": "insert emoji", "phrase": "insert emoji"}
+{"request": "how do I put an emoji in my message", "phrase": "insert emoji"}
+{"request": "open the emoji picker", "phrase": "insert emoji"}
+{"request": "i want to type emojis", "phrase": "insert emoji"}
+{"request": "show me the emoji keyboard", "phrase": "insert emoji"}
+{"request": "emoticons panel", "phrase": "insert emoji"}
+{"request": "character viewer please", "phrase": "insert emoji"}
+{"request": "emoji", "phrase": "insert emoji"}
+{"request": "type é", "phrase": "type é"}
+{"request": "how do I type é", "phrase": "type é"}
+{"request": "how to write é on a mac", "phrase": "type é"}
+{"request": "type é on my keyboard", "phrase": "type é"}
+{"request": "enter é", "phrase": "type é"}
+{"request": "type ñ", "phrase": "type ñ"}
+{"request": "how do I type ñ", "phrase": "type ñ"}
+{"request": "how to write ñ on mac keyboard", "phrase": "type ñ"}
+{"request": "how do i make an ñ", "phrase": "type ñ"}
+{"request": "how do I type special characters", "phrase": "how do I type special characters"}
+{"request": "how do i type accents", "phrase": "how do I type special characters"}
+{"request": "how to type accented letters on a mac", "phrase": "how do I type special characters"}
+{"request": "i need foreign letters on my keyboard", "phrase": "how do I type special characters"}
+{"request": "where are the accent marks", "phrase": "how do I type special characters"}
+{"request": "typing special characters help", "phrase": "how do I type special characters"}
+{"request": "turn on auto-correct", "phrase": "turn on auto-correct"}
+{"request": "enable autocorrect", "phrase": "turn on auto-correct"}
+{"request": "fix my spelling automatically", "phrase": "turn on auto-correct"}
+{"request": "i want my mac to correct typos", "phrase": "turn on auto-correct"}
+{"request": "autocorrect on please", "phrase": "turn on auto-correct"}
+{"request": "correct spelling automatically", "phrase": "turn on auto-correct"}
+{"request": "turn off auto-correct", "phrase": "turn off auto-correct"}
+{"request": "stop autocorrect from changing my words", "phrase": "turn off auto-correct"}
+{"request": "my mac keeps changing my words", "phrase": "turn off auto-correct"}
+{"request": "disable auto correct", "phrase": "turn off auto-correct"}
+{"request": "autocorrect is so annoying turn it off", "phrase": "turn off auto-correct"}
+{"request": "stop correcting my spelling", "phrase": "turn off auto-correct"}
+{"request": "no more autocorrect", "phrase": "turn off auto-correct"}
+{"request": "is auto-correct on", "phrase": "is auto-correct on"}
+{"request": "do I have autocorrect enabled", "phrase": "is auto-correct on"}
+{"request": "is spelling correction active on my mac", "phrase": "is auto-correct on"}
+{"request": "turn on smart quotes", "phrase": "turn on smart quotes"}
+{"request": "use curly quotes", "phrase": "turn on smart quotes"}
+{"request": "enable smart punctuation", "phrase": "turn on smart quotes"}
+{"request": "make my quotes curly", "phrase": "turn on smart quotes"}
+{"request": "turn on fancy quotes", "phrase": "turn on smart quotes"}
+{"request": "turn off curly quotes", "phrase": "turn off curly quotes"}
+{"request": "my quotes look weird in code, make them straight", "phrase": "turn off curly quotes"}
+{"request": "use straight quotes", "phrase": "turn off curly quotes"}
+{"request": "disable smart quotes", "phrase": "turn off curly quotes"}
+{"request": "stop changing my quotes to curly ones", "phrase": "turn off curly quotes"}
+{"request": "turn off smart dashes and quotes", "phrase": "turn off curly quotes"}
+{"request": "smart quotes are breaking my terminal commands", "phrase": "turn off curly quotes"}
+{"request": "are smart quotes on", "phrase": "are smart quotes on"}
+{"request": "do I have curly quotes enabled", "phrase": "are smart quotes on"}
+{"request": "is smart punctuation on", "phrase": "are smart quotes on"}
+{"request": "turn on dictation", "phrase": "turn on dictation"}
+{"request": "i want to type with my voice", "phrase": "turn on dictation"}
+{"request": "speech to text", "phrase": "turn on dictation"}
+{"request": "enable voice typing", "phrase": "turn on dictation"}
+{"request": "let me talk instead of typing", "phrase": "turn on dictation"}
+{"request": "dictate text on my mac", "phrase": "turn on dictation"}
+{"request": "how do I use dictation", "phrase": "turn on dictation"}
+{"request": "add a text replacement", "phrase": "add a text replacement"}
+{"request": "i want to type my address with a shortcut", "phrase": "add a text replacement"}
+{"request": "set up text shortcuts", "phrase": "add a text replacement"}
+{"request": "make a shortcut that expands to my email", "phrase": "add a text replacement"}
+{"request": "text expansion on my mac", "phrase": "add a text replacement"}
+{"request": "type my email with a short code", "phrase": "add a text replacement"}
+{"request": "typing shortcut for my phone number", "phrase": "add a text replacement"}
+{"request": "hide the dock", "phrase": "hide the dock"}
+{"request": "the dock is in my way", "phrase": "hide the dock"}
+{"request": "make the dock auto hide", "phrase": "hide the dock"}
+{"request": "i want the dock to disappear when I'm not using it", "phrase": "hide the dock"}
+{"request": "dock hide", "phrase": "hide the dock"}
+{"request": "get the dock out of my screen", "phrase": "hide the dock"}
+{"request": "autohide dock", "phrase": "hide the dock"}
+{"request": "hide dock automatically", "phrase": "hide the dock"}
+{"request": "always show the dock", "phrase": "always show the dock"}
+{"request": "stop hiding the dock", "phrase": "always show the dock"}
+{"request": "dock keeps disappearing", "phrase": "always show the dock"}
+{"request": "i want my dock back all the time", "phrase": "always show the dock"}
+{"request": "unhide the dock", "phrase": "always show the dock"}
+{"request": "keep the dock visible", "phrase": "always show the dock"}
+{"request": "make the dock stay on screen", "phrase": "always show the dock"}
+{"request": "make the dock smaller", "phrase": "make the dock smaller"}
+{"request": "my dock icons are too big", "phrase": "make the dock smaller"}
+{"request": "shrink the dock", "phrase": "make the dock smaller"}
+{"request": "dock takes too much space", "phrase": "make the dock smaller"}
+{"request": "make dock tiny", "phrase": "make the dock smaller"}
+{"request": "reduce the size of the dock", "phrase": "make the dock smaller"}
+{"request": "the dock is huge", "phrase": "make the dock smaller"}
+{"request": "make the dock bigger", "phrase": "make the dock bigger"}
+{"request": "dock icons are too small to see", "phrase": "make the dock bigger"}
+{"request": "enlarge the dock", "phrase": "make the dock bigger"}
+{"request": "make my dock larger", "phrase": "make the dock bigger"}
+{"request": "increase dock size", "phrase": "make the dock bigger"}
+{"request": "i can't see the dock icons well, grow them", "phrase": "make the dock bigger"}
+{"request": "turn on dock magnification", "phrase": "turn on dock magnification"}
+{"request": "make dock icons zoom when I hover", "phrase": "turn on dock magnification"}
+{"request": "enable dock magnify", "phrase": "turn on dock magnification"}
+{"request": "icons should get bigger when my mouse goes over them", "phrase": "turn on dock magnification"}
+{"request": "dock zoom effect on", "phrase": "turn on dock magnification"}
+{"request": "turn off dock magnification", "phrase": "turn off dock magnification"}
+{"request": "stop dock icons from growing when I hover", "phrase": "turn off dock magnification"}
+{"request": "disable dock magnification", "phrase": "turn off dock magnification"}
+{"request": "the dock zooming is annoying", "phrase": "turn off dock magnification"}
+{"request": "no magnify in the dock", "phrase": "turn off dock magnification"}
+{"request": "move the dock to the left", "phrase": "move the dock to the left"}
+{"request": "put the dock on the left side", "phrase": "move the dock to the left"}
+{"request": "dock on left", "phrase": "move the dock to the left"}
+{"request": "i want my dock at the left of the screen", "phrase": "move the dock to the left"}
+{"request": "dock to the left side please", "phrase": "move the dock to the left"}
+{"request": "move the dock to the right", "phrase": "move the dock to the right"}
+{"request": "dock on the right side", "phrase": "move the dock to the right"}
+{"request": "put the dock on the right", "phrase": "move the dock to the right"}
+{"request": "move my dock to the right of the screen", "phrase": "move the dock to the right"}
+{"request": "move the dock to the bottom", "phrase": "move the dock to the bottom"}
+{"request": "put the dock back at the bottom", "phrase": "move the dock to the bottom"}
+{"request": "dock should be at the bottom", "phrase": "move the dock to the bottom"}
+{"request": "move the dock down", "phrase": "move the dock to the bottom"}
+{"request": "my dock is on the side, move it back to bottom", "phrase": "move the dock to the bottom"}
+{"request": "is the dock hidden", "phrase": "is the dock hidden"}
+{"request": "how big is my dock", "phrase": "is the dock hidden"}
+{"request": "where is my dock", "phrase": "is the dock hidden"}
+{"request": "what is my dock size", "phrase": "is the dock hidden"}
+{"request": "what are my dock settings", "phrase": "is the dock hidden"}
+{"request": "turn on stage manager", "phrase": "turn on stage manager"}
+{"request": "enable stage manager", "phrase": "turn on stage manager"}
+{"request": "i want windows grouped on the side, stage manager on", "phrase": "turn on stage manager"}
+{"request": "start stage manager", "phrase": "turn on stage manager"}
+{"request": "turn off stage manager", "phrase": "turn off stage manager"}
+{"request": "my windows are being pushed to the side, turn off stage manager", "phrase": "turn off stage manager"}
+{"request": "disable stage manager", "phrase": "turn off stage manager"}
+{"request": "get rid of the thing that stacks my windows on the left", "phrase": "turn off stage manager"}
+{"request": "stage manager off", "phrase": "turn off stage manager"}
+{"request": "i hate stage manager", "phrase": "turn off stage manager"}
+{"request": "is stage manager on", "phrase": "is stage manager on"}
+{"request": "is stage manager enabled", "phrase": "is stage manager on"}
+{"request": "why are my windows on the left side, is stage manager on?", "phrase": "is stage manager on"}
+{"request": "turn off hot corners", "phrase": "turn off hot corners"}
+{"request": "my mouse in the corner triggers things, disable it", "phrase": "turn off hot corners"}
+{"request": "stop the screen corners from doing stuff", "phrase": "turn off hot corners"}
+{"request": "disable hot corners", "phrase": "turn off hot corners"}
+{"request": "i keep activating the corner by accident", "phrase": "turn off hot corners"}
+{"request": "active corners off", "phrase": "turn off hot corners"}
+{"request": "something happens when i move my mouse to the corner, turn it off", "phrase": "turn off hot corners"}
+{"request": "turn on hot corners", "phrase": "turn on hot corners"}
+{"request": "enable hot corners", "phrase": "turn on hot corners"}
+{"request": "i want to use screen corners for mission control", "phrase": "turn on hot corners"}
+{"request": "activate hot corners", "phrase": "turn on hot corners"}
+{"request": "show my hot corners", "phrase": "show my hot corners"}
+{"request": "what are my hot corners set to", "phrase": "show my hot corners"}
+{"request": "which hot corners do I have", "phrase": "show my hot corners"}
+{"request": "check hot corners", "phrase": "show my hot corners"}
+{"request": "stop windows disappearing when I click the desktop", "phrase": "stop windows disappearing when I click the desktop"}
+{"request": "all my windows vanish when I click on the desktop", "phrase": "stop windows disappearing when I click the desktop"}
+{"request": "windows go away when i click my wallpaper", "phrase": "stop windows disappearing when I click the desktop"}
+{"request": "clicking the desktop hides my windows, stop it", "phrase": "stop windows disappearing when I click the desktop"}
+{"request": "why do my windows move away when I click the background", "phrase": "stop windows disappearing when I click the desktop"}
+{"request": "turn off click the desktop to show it", "phrase": "stop windows disappearing when I click the desktop"}
+{"request": "my windows keep hiding when I click the desktop", "phrase": "stop windows disappearing when I click the desktop"}
+{"request": "turn on click the desktop to show it", "phrase": "turn on click the desktop to show it"}
+{"request": "i want clicking the desktop to reveal my desktop", "phrase": "turn on click the desktop to show it"}
+{"request": "enable click wallpaper to show desktop", "phrase": "turn on click the desktop to show it"}
+{"request": "turn on click to show desktop", "phrase": "turn on click the desktop to show it"}
+{"request": "is click the desktop on", "phrase": "is click the desktop on"}
+{"request": "will my windows hide if I click the desktop?", "phrase": "is click the desktop on"}
+{"request": "is click wallpaper to reveal desktop enabled", "phrase": "is click the desktop on"}
+{"request": "show my desktop", "phrase": "show my desktop"}
+{"request": "show desktop", "phrase": "show my desktop"}
+{"request": "hide all windows", "phrase": "show my desktop"}
+{"request": "i want to see my desktop", "phrase": "show my desktop"}
+{"request": "clear my screen", "phrase": "show my desktop"}
+{"request": "minimize everything", "phrase": "show my desktop"}
+{"request": "get to my desktop", "phrase": "show my desktop"}
+{"request": "show me the desktop", "phrase": "show my desktop"}
+{"request": "hide everything", "phrase": "show my desktop"}
+{"request": "put Safari and Notes side by side", "phrase": "put Safari and Notes side by side"}
+{"request": "split screen Safari and Notes", "phrase": "put Safari and Notes side by side"}
+{"request": "Safari next to Notes", "phrase": "put Safari and Notes side by side"}
+{"request": "arrange Safari and Notes next to each other", "phrase": "put Safari and Notes side by side"}
+{"request": "i want Safari and Notes in split view", "phrase": "put Safari and Notes side by side"}
+{"request": "show Safari and Notes half and half", "phrase": "put Safari and Notes side by side"}
+{"request": "put Chrome and Terminal side by side", "phrase": "put Chrome and Terminal side by side"}
+{"request": "chrome and terminal next to each other", "phrase": "put Chrome and Terminal side by side"}
+{"request": "split view with Chrome and Terminal", "phrase": "put Chrome and Terminal side by side"}
+{"request": "put Chrome and Terminal split screen", "phrase": "put Chrome and Terminal side by side"}
+{"request": "put Mail and Calendar side by side", "phrase": "put Mail and Calendar side by side"}
+{"request": "Mail and Calendar half and half", "phrase": "put Mail and Calendar side by side"}
+{"request": "i want to see Mail and Calendar next to each other", "phrase": "put Mail and Calendar side by side"}
+{"request": "split screen Mail and Calendar please", "phrase": "put Mail and Calendar side by side"}
+{"request": "I lost a window", "phrase": "I lost a window"}
+{"request": "a window is off screen", "phrase": "I lost a window"}
+{"request": "my window disappeared", "phrase": "I lost a window"}
+{"request": "can't find my window", "phrase": "I lost a window"}
+{"request": "where is my window", "phrase": "I lost a window"}
+{"request": "window went off the edge of the screen", "phrase": "I lost a window"}
+{"request": "bring my window back", "phrase": "I lost a window"}
+{"request": "my window is missing", "phrase": "I lost a window"}
+{"request": "window is stuck outside my screen", "phrase": "I lost a window"}
+{"request": "Safari window is off screen", "phrase": "Safari window is off screen"}
+{"request": "my Safari window disappeared", "phrase": "Safari window is off screen"}
+{"request": "Safari window went off screen", "phrase": "Safari window is off screen"}
+{"request": "i lost my Safari window", "phrase": "Safari window is off screen"}
+{"request": "can't find my Safari window", "phrase": "Safari window is off screen"}
+{"request": "turn up my mic", "phrase": "turn up my mic"}
+{"request": "people can't hear me on calls", "phrase": "turn up my mic"}
+{"request": "my microphone is too quiet", "phrase": "turn up my mic"}
+{"request": "make mic louder", "phrase": "turn up my mic"}
+{"request": "increase microphone volume", "phrase": "turn up my mic"}
+{"request": "my voice is too soft on zoom", "phrase": "turn up my mic"}
+{"request": "mic input is low", "phrase": "turn up my mic"}
+{"request": "boost my mic", "phrase": "turn up my mic"}
+{"request": "turn down my mic", "phrase": "turn down my mic"}
+{"request": "my mic is too loud", "phrase": "turn down my mic"}
+{"request": "microphone is distorting", "phrase": "turn down my mic"}
+{"request": "people say I'm too loud on calls, lower mic", "phrase": "turn down my mic"}
+{"request": "reduce mic input volume", "phrase": "turn down my mic"}
+{"request": "decrease microphone level", "phrase": "turn down my mic"}
+{"request": "microphone to 50%", "phrase": "microphone to 50%"}
+{"request": "set mic volume to 50%", "phrase": "microphone to 50%"}
+{"request": "microphone input at 50%", "phrase": "microphone to 50%"}
+{"request": "mic level 50%", "phrase": "microphone to 50%"}
+{"request": "microphone to 80%", "phrase": "microphone to 80%"}
+{"request": "set my mic to 80%", "phrase": "microphone to 80%"}
+{"request": "mic input volume 80%", "phrase": "microphone to 80%"}
+{"request": "what is my mic level", "phrase": "what is my mic level"}
+{"request": "how loud is my microphone", "phrase": "what is my mic level"}
+{"request": "what is my microphone volume", "phrase": "what is my mic level"}
+{"request": "check mic input level", "phrase": "what is my mic level"}
+{"request": "play sound through my headphones", "phrase": "play sound through my headphones"}
+{"request": "switch audio to my headphones", "phrase": "play sound through my headphones"}
+{"request": "i want sound in my headphones not the speakers", "phrase": "play sound through my headphones"}
+{"request": "use headphones for sound output", "phrase": "play sound through my headphones"}
+{"request": "send audio to headphones", "phrase": "play sound through my headphones"}
+{"request": "sound is coming out of the speakers, move it to my headphones", "phrase": "play sound through my headphones"}
+{"request": "play sound through AirPods", "phrase": "play sound through AirPods"}
+{"request": "route audio to my AirPods", "phrase": "play sound through AirPods"}
+{"request": "sound to airpods", "phrase": "play sound through AirPods"}
+{"request": "switch sound output to AirPods", "phrase": "play sound through AirPods"}
+{"request": "i want to hear it on my AirPods", "phrase": "play sound through AirPods"}
+{"request": "play sound through HDMI", "phrase": "play sound through HDMI"}
+{"request": "send sound to the tv over hdmi", "phrase": "play sound through HDMI"}
+{"request": "audio to HDMI", "phrase": "play sound through HDMI"}
+{"request": "use HDMI for sound", "phrase": "play sound through HDMI"}
+{"request": "what sound output am I using", "phrase": "what sound output am I using"}
+{"request": "where is my sound coming from", "phrase": "what sound output am I using"}
+{"request": "which speakers are active", "phrase": "what sound output am I using"}
+{"request": "is sound going to headphones or speakers", "phrase": "what sound output am I using"}
+{"request": "what audio output is selected", "phrase": "what sound output am I using"}
+{"request": "turn off the alert sounds", "phrase": "turn off the alert sounds"}
+{"request": "stop the beeping sounds", "phrase": "turn off the alert sounds"}
+{"request": "my mac keeps making error noises, quiet it", "phrase": "turn off the alert sounds"}
+{"request": "disable system sounds", "phrase": "turn off the alert sounds"}
+{"request": "mute the alert sounds", "phrase": "turn off the alert sounds"}
+{"request": "no more ding sounds", "phrase": "turn off the alert sounds"}
+{"request": "silence the beep", "phrase": "turn off the alert sounds"}
+{"request": "i dont want the boop sound when I make a mistake", "phrase": "turn off the alert sounds"}
+{"request": "turn on the alert sounds", "phrase": "turn on the alert sounds"}
+{"request": "bring back the alert sounds", "phrase": "turn on the alert sounds"}
+{"request": "enable system sound effects", "phrase": "turn on the alert sounds"}
+{"request": "i want to hear alert sounds again", "phrase": "turn on the alert sounds"}
+{"request": "how loud are alert sounds", "phrase": "how loud are alert sounds"}
+{"request": "what is my alert volume", "phrase": "how loud are alert sounds"}
+{"request": "are alert sounds enabled", "phrase": "how loud are alert sounds"}
+{"request": "turn off the startup sound", "phrase": "turn off the startup sound"}
+{"request": "stop my mac from playing the chime when it starts", "phrase": "turn off the startup sound"}
+{"request": "disable boot chime", "phrase": "turn off the startup sound"}
+{"request": "silence the startup noise", "phrase": "turn off the startup sound"}
+{"request": "no sound when i turn on my mac", "phrase": "turn off the startup sound"}
+{"request": "mac makes a loud sound at startup, mute it", "phrase": "turn off the startup sound"}
+{"request": "turn on the startup sound", "phrase": "turn on the startup sound"}
+{"request": "bring back the startup chime", "phrase": "turn on the startup sound"}
+{"request": "i want the boot sound again", "phrase": "turn on the startup sound"}
+{"request": "play a sound when my mac starts", "phrase": "turn on the startup sound"}
+{"request": "is the startup sound on", "phrase": "is the startup sound on"}
+{"request": "does my mac play a chime at startup", "phrase": "is the startup sound on"}
+{"request": "is the boot chime enabled", "phrase": "is the startup sound on"}
+{"request": "save screenshots to a Screenshots folder", "phrase": "save screenshots to a Screenshots folder"}
+{"request": "put my screenshots in a folder", "phrase": "save screenshots to a Screenshots folder"}
+{"request": "stop saving screenshots on my desktop", "phrase": "save screenshots to a Screenshots folder"}
+{"request": "my desktop is full of screenshots, put them in a Screenshots folder", "phrase": "save screenshots to a Screenshots folder"}
+{"request": "make a folder for screenshots", "phrase": "save screenshots to a Screenshots folder"}
+{"request": "keep screenshots in the Pictures Screenshots folder", "phrase": "save screenshots to a Screenshots folder"}
+{"request": "screenshots cluttering my desktop", "phrase": "save screenshots to a Screenshots folder"}
+{"request": "save screenshots to ~/Desktop/Shots", "phrase": "save screenshots to ~/Desktop/Shots"}
+{"request": "put screenshots in ~/Desktop/Shots", "phrase": "save screenshots to ~/Desktop/Shots"}
+{"request": "screenshots folder should be ~/Desktop/Shots", "phrase": "save screenshots to ~/Desktop/Shots"}
+{"request": "change screenshot location to ~/Desktop/Shots", "phrase": "save screenshots to ~/Desktop/Shots"}
+{"request": "where do my screenshots go", "phrase": "where do my screenshots go"}
+{"request": "where are my screenshots saved", "phrase": "where do my screenshots go"}
+{"request": "where do screenshots get stored", "phrase": "where do my screenshots go"}
+{"request": "i took a screenshot, where did it go", "phrase": "where do my screenshots go"}
+{"request": "what is the screenshot folder", "phrase": "where do my screenshots go"}
+{"request": "screenshots as JPG", "phrase": "screenshots as JPG"}
+{"request": "save screenshots as jpeg", "phrase": "screenshots as JPG"}
+{"request": "i want screenshots in JPG", "phrase": "screenshots as JPG"}
+{"request": "make screenshots jpg, png is too big", "phrase": "screenshots as JPG"}
+{"request": "change screenshot format to jpg", "phrase": "screenshots as JPG"}
+{"request": "screenshot file type jpeg", "phrase": "screenshots as JPG"}
+{"request": "screenshots as PNG", "phrase": "screenshots as PNG"}
+{"request": "save screenshots as png", "phrase": "screenshots as PNG"}
+{"request": "change my screenshots back to png", "phrase": "screenshots as PNG"}
+{"request": "screenshot format png please", "phrase": "screenshots as PNG"}
+{"request": "screenshots as PDF", "phrase": "screenshots as PDF"}
+{"request": "save screenshots as pdf", "phrase": "screenshots as PDF"}
+{"request": "make screenshots pdf files", "phrase": "screenshots as PDF"}
+{"request": "what format are my screenshots", "phrase": "what format are my screenshots"}
+{"request": "what file type do screenshots use", "phrase": "what format are my screenshots"}
+{"request": "are my screenshots png or jpg", "phrase": "what format are my screenshots"}
+{"request": "screenshot format?", "phrase": "what format are my screenshots"}
+{"request": "my clock is wrong", "phrase": "my clock is wrong"}
+{"request": "the time on my mac is wrong", "phrase": "my clock is wrong"}
+{"request": "my mac shows the wrong time", "phrase": "my clock is wrong"}
+{"request": "clock is behind", "phrase": "my clock is wrong"}
+{"request": "fix my clock", "phrase": "my clock is wrong"}
+{"request": "date is wrong on my computer", "phrase": "my clock is wrong"}
+{"request": "sync the time", "phrase": "my clock is wrong"}
+{"request": "time is off by an hour", "phrase": "my clock is wrong"}
+{"request": "set time automatically", "phrase": "my clock is wrong"}
+{"request": "set time zone to London", "phrase": "set time zone to London"}
+{"request": "change my timezone to London", "phrase": "set time zone to London"}
+{"request": "i'm in the UK, set my time to London", "phrase": "set time zone to London"}
+{"request": "time zone London please", "phrase": "set time zone to London"}
+{"request": "make the clock use London time", "phrase": "set time zone to London"}
+{"request": "set time zone to Tokyo", "phrase": "set time zone to Tokyo"}
+{"request": "change timezone to Tokyo", "phrase": "set time zone to Tokyo"}
+{"request": "i moved to Japan, set time zone to Tokyo", "phrase": "set time zone to Tokyo"}
+{"request": "clock should show Tokyo time", "phrase": "set time zone to Tokyo"}
+{"request": "set time zone to New York", "phrase": "set time zone to New York"}
+{"request": "change my time zone to New York", "phrase": "set time zone to New York"}
+{"request": "i'm on eastern time, time zone New York", "phrase": "set time zone to New York"}
+{"request": "set time zone to India", "phrase": "set time zone to India"}
+{"request": "set my timezone to India", "phrase": "set time zone to India"}
+{"request": "time zone India please", "phrase": "set time zone to India"}
+{"request": "make clock IST for India", "phrase": "set time zone to India"}
+{"request": "what is my time zone", "phrase": "what is my time zone"}
+{"request": "which time zone am I in", "phrase": "what is my time zone"}
+{"request": "what timezone is my mac set to", "phrase": "what is my time zone"}
+{"request": "is my time zone right", "phrase": "what is my time zone"}
+{"request": "show seconds in clock", "phrase": "show seconds in clock"}
+{"request": "i want to see seconds on the menu bar clock", "phrase": "show seconds in clock"}
+{"request": "clock with seconds", "phrase": "show seconds in clock"}
+{"request": "add seconds to the time in the menu bar", "phrase": "show seconds in clock"}
+{"request": "display seconds on my clock", "phrase": "show seconds in clock"}
+{"request": "hide seconds in clock", "phrase": "hide seconds in clock"}
+{"request": "remove seconds from the menu bar clock", "phrase": "hide seconds in clock"}
+{"request": "clock without seconds", "phrase": "hide seconds in clock"}
+{"request": "stop showing seconds in the time", "phrase": "hide seconds in clock"}
+{"request": "does the clock show seconds", "phrase": "does the clock show seconds"}
+{"request": "is the clock showing seconds", "phrase": "does the clock show seconds"}
+{"request": "are seconds on in my menu bar time", "phrase": "does the clock show seconds"}
+{"request": "turn off the screen saver", "phrase": "turn off the screen saver"}
+{"request": "never start the screen saver", "phrase": "turn off the screen saver"}
+{"request": "disable screensaver", "phrase": "turn off the screen saver"}
+{"request": "i don't want a screen saver", "phrase": "turn off the screen saver"}
+{"request": "stop the screen saver from coming on", "phrase": "turn off the screen saver"}
+{"request": "no screen saver please", "phrase": "turn off the screen saver"}
+{"request": "start screen saver after 10 min", "phrase": "start screen saver after 10 min"}
+{"request": "screen saver after 10 minutes", "phrase": "start screen saver after 10 min"}
+{"request": "show the screen saver when I'm away for 10 min", "phrase": "start screen saver after 10 min"}
+{"request": "set screensaver to start in 10 minutes", "phrase": "start screen saver after 10 min"}
+{"request": "turn on the screensaver after 10 minutes of inactivity", "phrase": "start screen saver after 10 min"}
+{"request": "start screen saver after 5 min", "phrase": "start screen saver after 5 min"}
+{"request": "screen saver after 5 minutes", "phrase": "start screen saver after 5 min"}
+{"request": "start screensaver in 5 mins", "phrase": "start screen saver after 5 min"}
+{"request": "start screen saver after 30 min", "phrase": "start screen saver after 30 min"}
+{"request": "screensaver 30 minutes", "phrase": "start screen saver after 30 min"}
+{"request": "start the screen saver after half an hour of nothing, 30 min", "phrase": "start screen saver after 30 min"}
+{"request": "when does my screen saver start", "phrase": "when does my screen saver start"}
+{"request": "how long until my screen saver comes on", "phrase": "when does my screen saver start"}
+{"request": "what is my screen saver timer", "phrase": "when does my screen saver start"}
+{"request": "after how many minutes does the screensaver start", "phrase": "when does my screen saver start"}
+{"request": "turn on focus mode", "phrase": "turn on focus mode"}
+{"request": "don't disturb me", "phrase": "turn on focus mode"}
+{"request": "turn on do not disturb", "phrase": "turn on focus mode"}
+{"request": "i'm in a meeting, silence everything", "phrase": "turn on focus mode"}
+{"request": "mute all pings while I work", "phrase": "turn on focus mode"}
+{"request": "no notifications for a while", "phrase": "turn on focus mode"}
+{"request": "i need to concentrate, quiet mode", "phrase": "turn on focus mode"}
+{"request": "dnd on", "phrase": "turn on focus mode"}
+{"request": "pause notifications", "phrase": "turn on focus mode"}
+{"request": "stop notifications from Slack", "phrase": "stop notifications from Slack"}
+{"request": "Slack keeps sending me notifications", "phrase": "stop notifications from Slack"}
+{"request": "turn off Slack notifications", "phrase": "stop notifications from Slack"}
+{"request": "Slack popups are annoying, block them", "phrase": "stop notifications from Slack"}
+{"request": "no more banners from Slack", "phrase": "stop notifications from Slack"}
+{"request": "stop notifications from Mail", "phrase": "stop notifications from Mail"}
+{"request": "turn off Mail notifications", "phrase": "stop notifications from Mail"}
+{"request": "stop the Mail popups", "phrase": "stop notifications from Mail"}
+{"request": "i get too many banners from Mail", "phrase": "stop notifications from Mail"}
+{"request": "stop notifications from Chrome", "phrase": "stop notifications from Chrome"}
+{"request": "block Chrome notifications", "phrase": "stop notifications from Chrome"}
+{"request": "disable notifications from Chrome", "phrase": "stop notifications from Chrome"}
+{"request": "chrome keeps popping up alerts", "phrase": "stop notifications from Chrome"}
+{"request": "turn off notifications", "phrase": "turn off notifications"}
+{"request": "too many notifications", "phrase": "turn off notifications"}
+{"request": "stop all notifications", "phrase": "turn off notifications"}
+{"request": "my mac is full of popups, make them stop", "phrase": "turn off notifications"}
+{"request": "disable notifications", "phrase": "turn off notifications"}
+{"request": "fewer notifications please", "phrase": "turn off notifications"}
+{"request": "ask for password immediately after sleep", "phrase": "ask for password immediately after sleep"}
+{"request": "require a password when my mac wakes up", "phrase": "ask for password immediately after sleep"}
+{"request": "ask for a password when I open the lid", "phrase": "ask for password immediately after sleep"}
+{"request": "password after screen saver starts", "phrase": "ask for password immediately after sleep"}
+{"request": "my mac wakes up without asking for the password", "phrase": "ask for password immediately after sleep"}
+{"request": "make it lock right away when the screen sleeps", "phrase": "ask for password immediately after sleep"}
+{"request": "ask for password right after sleep", "phrase": "ask for password immediately after sleep"}
+{"request": "show battery percent in the menu bar", "phrase": "show battery percent in the menu bar"}
+{"request": "i want to see the battery percent in the menu bar", "phrase": "show battery percent in the menu bar"}
+{"request": "how do I show the battery percentage in the menu bar", "phrase": "show battery percent in the menu bar"}
+{"request": "add battery % to the menu bar", "phrase": "show battery percent in the menu bar"}
+{"request": "show me the percentage of my battery on the top bar", "phrase": "show battery percent in the menu bar"}
+{"request": "battery percentage is missing from the menu bar", "phrase": "show battery percent in the menu bar"}
+{"request": "hide the battery percentage from the menu bar", "phrase": "show battery percent in the menu bar"}
+{"request": "change date format", "phrase": "change date format"}
+{"request": "use 24 hour clock", "phrase": "change date format"}
+{"request": "i want day/month instead of month/day", "phrase": "change date format"}
+{"request": "show temperature in celsius", "phrase": "change date format"}
+{"request": "change my language and region", "phrase": "change date format"}
+{"request": "set the first day of the week to Monday", "phrase": "change date format"}
+{"request": "change the language of my mac", "phrase": "change date format"}
+{"request": "metric units please", "phrase": "change date format"}
+{"request": "my dates show the american way, change region", "phrase": "change date format"}
+{"request": "12 hour time please", "phrase": "change date format"}
+{"request": "open keyboard settings", "phrase": "open keyboard settings"}
+{"request": "keyboard preferences", "phrase": "open keyboard settings"}
+{"request": "take me to the keyboard pane", "phrase": "open keyboard settings"}
+{"request": "where are the keyboard settings", "phrase": "open keyboard settings"}
+{"request": "open keyboard prefs", "phrase": "open keyboard settings"}
+{"request": "open trackpad settings", "phrase": "open trackpad settings"}
+{"request": "trackpad preferences", "phrase": "open trackpad settings"}
+{"request": "touchpad settings", "phrase": "open trackpad settings"}
+{"request": "go to trackpad pane", "phrase": "open trackpad settings"}
+{"request": "open sound settings", "phrase": "open sound settings"}
+{"request": "audio settings", "phrase": "open sound settings"}
+{"request": "open the sound preferences", "phrase": "open sound settings"}
+{"request": "speaker settings", "phrase": "open sound settings"}
+{"request": "open display settings", "phrase": "open display settings"}
+{"request": "monitor settings", "phrase": "open display settings"}
+{"request": "display preferences", "phrase": "open display settings"}
+{"request": "open screen settings", "phrase": "open display settings"}
+{"request": "where do I change the resolution", "phrase": "open display settings"}
+{"request": "open wifi settings", "phrase": "open wifi settings"}
+{"request": "open Wi-Fi settings", "phrase": "open wifi settings"}
+{"request": "wifi preferences", "phrase": "open wifi settings"}
+{"request": "take me to the wifi pane", "phrase": "open wifi settings"}
+{"request": "open bluetooth settings", "phrase": "open bluetooth settings"}
+{"request": "bluetooth preferences", "phrase": "open bluetooth settings"}
+{"request": "go to the bluetooth settings pane", "phrase": "open bluetooth settings"}
+{"request": "open privacy settings", "phrase": "open privacy settings"}
+{"request": "take me to the privacy settings", "phrase": "open privacy settings"}
+{"request": "open security settings", "phrase": "open privacy settings"}
+{"request": "privacy and security settings", "phrase": "open privacy settings"}
+{"request": "open notification settings", "phrase": "open notification settings"}
+{"request": "open notifications settings", "phrase": "open notification settings"}
+{"request": "notification preferences", "phrase": "open notification settings"}
+{"request": "go to the notifications pane", "phrase": "open notification settings"}
+{"request": "open software update settings", "phrase": "open software update settings"}
+{"request": "open updates settings", "phrase": "open software update settings"}
+{"request": "where is software update settings", "phrase": "open software update settings"}
+{"request": "software update preferences", "phrase": "open software update settings"}
+{"request": "open storage settings", "phrase": "open storage settings"}
+{"request": "open disk space settings", "phrase": "open storage settings"}
+{"request": "storage preferences", "phrase": "open storage settings"}
+{"request": "go to the storage settings", "phrase": "open storage settings"}
+{"request": "open lock screen settings", "phrase": "open lock screen settings"}
+{"request": "lock screen preferences", "phrase": "open lock screen settings"}
+{"request": "take me to the lock screen pane", "phrase": "open lock screen settings"}
+{"request": "open printer settings", "phrase": "open printer settings"}
+{"request": "open printers settings", "phrase": "open printer settings"}
+{"request": "printer preferences", "phrase": "open printer settings"}
+{"request": "scanner settings page", "phrase": "open printer settings"}
+{"request": "open users settings", "phrase": "open users settings"}
+{"request": "open user settings", "phrase": "open users settings"}
+{"request": "users and groups settings", "phrase": "open users settings"}
+{"request": "accounts preferences page", "phrase": "open users settings"}
+{"request": "open accessibility settings", "phrase": "open accessibility settings"}
+{"request": "accessibility preferences", "phrase": "open accessibility settings"}
+{"request": "open the accessibility pane", "phrase": "open accessibility settings"}
+{"request": "take me to accessibility settings", "phrase": "open accessibility settings"}
+{"request": "open touch id settings", "phrase": "open touch id settings"}
+{"request": "touch id preferences", "phrase": "open touch id settings"}
+{"request": "fingerprint settings page", "phrase": "open touch id settings"}
+{"request": "open touch id pane", "phrase": "open touch id settings"}
+{"request": "open time machine settings", "phrase": "open time machine settings"}
+{"request": "open backup settings", "phrase": "open time machine settings"}
+{"request": "time machine preferences", "phrase": "open time machine settings"}
+{"request": "backups settings page", "phrase": "open time machine settings"}
+{"request": "open screen time settings", "phrase": "open screen time settings"}
+{"request": "screen time preferences", "phrase": "open screen time settings"}
+{"request": "open the screen time pane", "phrase": "open screen time settings"}
+{"request": "open control center settings", "phrase": "open control center settings"}
+{"request": "open menu bar settings", "phrase": "open control center settings"}
+{"request": "control center preferences", "phrase": "open control center settings"}
+{"request": "open date settings", "phrase": "open date settings"}
+{"request": "open the date and time settings", "phrase": "open date settings"}
+{"request": "date and time preferences", "phrase": "open date settings"}
+{"request": "clock settings page", "phrase": "open date settings"}
+{"request": "open wallpaper settings", "phrase": "open wallpaper settings"}
+{"request": "wallpaper preferences", "phrase": "open wallpaper settings"}
+{"request": "open background settings", "phrase": "open wallpaper settings"}
+{"request": "go to wallpaper pane", "phrase": "open wallpaper settings"}
+{"request": "open mouse settings", "phrase": "open mouse settings"}
+{"request": "mouse preferences", "phrase": "open mouse settings"}
+{"request": "open the mouse pane", "phrase": "open mouse settings"}
+{"request": "where are the mouse settings", "phrase": "open mouse settings"}
+{"request": "open sharing settings", "phrase": "open sharing settings"}
+{"request": "open airdrop settings", "phrase": "open sharing settings"}
+{"request": "sharing preferences", "phrase": "open sharing settings"}
+{"request": "go to sharing pane", "phrase": "open sharing settings"}
+{"request": "open language settings", "phrase": "open language settings"}
+{"request": "open region settings", "phrase": "open language settings"}
+{"request": "language preferences", "phrase": "open language settings"}
+{"request": "language and region settings page", "phrase": "open language settings"}
+{"request": "open siri settings", "phrase": "open siri settings"}
+{"request": "siri preferences", "phrase": "open siri settings"}
+{"request": "open the siri pane", "phrase": "open siri settings"}
+{"request": "open spotlight settings", "phrase": "open spotlight settings"}
+{"request": "spotlight preferences", "phrase": "open spotlight settings"}
+{"request": "open search settings", "phrase": "open spotlight settings"}
+{"request": "open apple id settings", "phrase": "open apple id settings"}
+{"request": "open icloud settings", "phrase": "open apple id settings"}
+{"request": "apple account settings", "phrase": "open apple id settings"}
+{"request": "apple id preferences", "phrase": "open apple id settings"}
+{"request": "open internet accounts settings", "phrase": "open internet accounts settings"}
+{"request": "open email accounts settings", "phrase": "open internet accounts settings"}
+{"request": "mail accounts settings page", "phrase": "open internet accounts settings"}
+{"request": "internet accounts preferences", "phrase": "open internet accounts settings"}
+{"request": "open startup disk settings", "phrase": "open startup disk settings"}
+{"request": "startup disk preferences", "phrase": "open startup disk settings"}
+{"request": "open the startup disk pane", "phrase": "open startup disk settings"}
+{"request": "open focus settings", "phrase": "open focus settings"}
+{"request": "open do not disturb settings", "phrase": "open focus settings"}
+{"request": "focus preferences", "phrase": "open focus settings"}
+{"request": "open general settings", "phrase": "open general settings"}
+{"request": "open general preferences", "phrase": "open general settings"}
+{"request": "general settings page", "phrase": "open general settings"}
+{"request": "open dock settings", "phrase": "open dock settings"}
+{"request": "open desktop and dock settings", "phrase": "open dock settings"}
+{"request": "dock preferences", "phrase": "open dock settings"}
+{"request": "mission control settings page", "phrase": "open dock settings"}
+{"request": "Zoom can't share my screen", "phrase": "Zoom can't share my screen"}
+{"request": "zoom says it needs screen recording permission", "phrase": "Zoom can't share my screen"}
+{"request": "I can't share my screen in Zoom", "phrase": "Zoom can't share my screen"}
+{"request": "Zoom screen sharing is black", "phrase": "Zoom can't share my screen"}
+{"request": "Zoom doesn't have access to see my screen", "phrase": "Zoom can't share my screen"}
+{"request": "why can't Zoom share the screen", "phrase": "Zoom can't share my screen"}
+{"request": "zoom screen share not working on my mac", "phrase": "Zoom can't share my screen"}
+{"request": "Teams can't share my screen", "phrase": "Teams can't share my screen"}
+{"request": "Teams screen sharing shows a blank screen", "phrase": "Teams can't share my screen"}
+{"request": "Microsoft Teams can't share the screen", "phrase": "Teams can't share my screen"}
+{"request": "Teams cannot record my screen", "phrase": "Teams can't share my screen"}
+{"request": "Zoom can't use camera", "phrase": "Zoom can't use camera"}
+{"request": "Zoom can't see my camera", "phrase": "Zoom can't use camera"}
+{"request": "my camera doesn't work in Zoom", "phrase": "Zoom can't use camera"}
+{"request": "Zoom says no camera access", "phrase": "Zoom can't use camera"}
+{"request": "why can't Zoom use my camera", "phrase": "Zoom can't use camera"}
+{"request": "zoom camera is black, probably permission", "phrase": "Zoom can't use camera"}
+{"request": "Zoom isn't allowed to use the webcam", "phrase": "Zoom can't use camera"}
+{"request": "Teams can't use camera", "phrase": "Teams can't use camera"}
+{"request": "Teams can't use my camera", "phrase": "Teams can't use camera"}
+{"request": "my webcam doesn't work in Teams", "phrase": "Teams can't use camera"}
+{"request": "Teams says camera is blocked", "phrase": "Teams can't use camera"}
+{"request": "Slack can't use microphone", "phrase": "Slack can't use microphone"}
+{"request": "Slack huddle can't hear me", "phrase": "Slack can't use microphone"}
+{"request": "Slack doesn't have mic access", "phrase": "Slack can't use microphone"}
+{"request": "people can't hear me in Slack calls, microphone permission", "phrase": "Slack can't use microphone"}
+{"request": "Slack can't use my mic", "phrase": "Slack can't use microphone"}
+{"request": "Zoom can't use microphone", "phrase": "Zoom can't use microphone"}
+{"request": "Zoom cannot hear me", "phrase": "Zoom can't use microphone"}
+{"request": "zoom says my mic is blocked", "phrase": "Zoom can't use microphone"}
+{"request": "microphone not allowed for Zoom", "phrase": "Zoom can't use microphone"}
+{"request": "zoom doesn't have permission to use my microphone", "phrase": "Zoom can't use microphone"}
+{"request": "Discord can't share my screen", "phrase": "Discord can't share my screen"}
+{"request": "Discord screen share is blank", "phrase": "Discord can't share my screen"}
+{"request": "Discord screen sharing permission", "phrase": "Discord can't share my screen"}
+{"request": "discord can't see my screen", "phrase": "Discord can't share my screen"}
+{"request": "Terminal can't use full disk access", "phrase": "Terminal can't use full disk access"}
+{"request": "Terminal needs full disk access", "phrase": "Terminal can't use full disk access"}
+{"request": "give Terminal full disk access", "phrase": "Terminal can't use full disk access"}
+{"request": "Terminal says operation not permitted, full disk access", "phrase": "Terminal can't use full disk access"}
+{"request": "Dropbox can't use full disk access", "phrase": "Dropbox can't use full disk access"}
+{"request": "Dropbox needs full disk access", "phrase": "Dropbox can't use full disk access"}
+{"request": "allow Dropbox full disk access", "phrase": "Dropbox can't use full disk access"}
+{"request": "Rectangle can't use accessibility", "phrase": "Rectangle can't use accessibility"}
+{"request": "Rectangle needs accessibility permission", "phrase": "Rectangle can't use accessibility"}
+{"request": "allow Rectangle to control my mac", "phrase": "Rectangle can't use accessibility"}
+{"request": "accessibility access for Rectangle", "phrase": "Rectangle can't use accessibility"}
+{"request": "Chrome can't use location services", "phrase": "Chrome can't use location services"}
+{"request": "Chrome doesn't know my location, location permission", "phrase": "Chrome can't use location services"}
+{"request": "allow Chrome to use my location", "phrase": "Chrome can't use location services"}
+{"request": "location services blocked for Chrome", "phrase": "Chrome can't use location services"}
+{"request": "reset camera permission for Zoom", "phrase": "reset camera permission for Zoom"}
+{"request": "make Zoom ask for camera access again", "phrase": "reset camera permission for Zoom"}
+{"request": "clear Zoom's camera permission", "phrase": "reset camera permission for Zoom"}
+{"request": "forget the camera permission for Zoom", "phrase": "reset camera permission for Zoom"}
+{"request": "reset Zoom camera access", "phrase": "reset camera permission for Zoom"}
+{"request": "i clicked Don't Allow on the camera for Zoom, reset it", "phrase": "reset camera permission for Zoom"}
+{"request": "reset microphone permission for Zoom", "phrase": "reset microphone permission for Zoom"}
+{"request": "make Zoom ask for the microphone again", "phrase": "reset microphone permission for Zoom"}
+{"request": "clear Zoom's microphone permission", "phrase": "reset microphone permission for Zoom"}
+{"request": "reset Zoom mic access", "phrase": "reset microphone permission for Zoom"}
+{"request": "reset screen recording permission for Zoom", "phrase": "reset screen recording permission for Zoom"}
+{"request": "make Zoom ask for screen recording again", "phrase": "reset screen recording permission for Zoom"}
+{"request": "reset Zoom screen sharing permission", "phrase": "reset screen recording permission for Zoom"}
+{"request": "clear Zoom's screen recording access", "phrase": "reset screen recording permission for Zoom"}
+{"request": "reset camera permission for every app", "phrase": "reset camera permission for every app"}
+{"request": "reset all camera permissions", "phrase": "reset camera permission for every app"}
+{"request": "make all apps ask for the camera again", "phrase": "reset camera permission for every app"}
+{"request": "clear camera access for all apps", "phrase": "reset camera permission for every app"}
+{"request": "reset microphone permission for every app", "phrase": "reset microphone permission for every app"}
+{"request": "reset all microphone permissions", "phrase": "reset microphone permission for every app"}
+{"request": "make every app ask for the mic again", "phrase": "reset microphone permission for every app"}
+{"request": "what is full disk access", "phrase": "what is full disk access"}
+{"request": "explain full disk access", "phrase": "what is full disk access"}
+{"request": "what does full disk access mean", "phrase": "what is full disk access"}
+{"request": "should I give an app full disk access?", "phrase": "what is full disk access"}
+{"request": "why does an app want full disk access", "phrase": "what is full disk access"}
+{"request": "what is accessibility permission", "phrase": "what is accessibility permission"}
+{"request": "what does the accessibility permission do", "phrase": "what is accessibility permission"}
+{"request": "explain the accessibility permission", "phrase": "what is accessibility permission"}
+{"request": "why do apps ask for accessibility access", "phrase": "what is accessibility permission"}
+{"request": "what is screen recording permission", "phrase": "what is screen recording permission"}
+{"request": "what does screen recording permission let apps do", "phrase": "what is screen recording permission"}
+{"request": "explain screen recording access", "phrase": "what is screen recording permission"}
+{"request": "why does Zoom ask for screen recording permission", "phrase": "what is screen recording permission"}
+{"request": "what is input monitoring", "phrase": "what is input monitoring"}
+{"request": "what does input monitoring permission mean", "phrase": "what is input monitoring"}
+{"request": "explain input monitoring", "phrase": "what is input monitoring"}
+{"request": "why does an app need to monitor my keyboard", "phrase": "what is input monitoring"}
+{"request": "what is automation permission", "phrase": "what is automation permission"}
+{"request": "explain the automation permission", "phrase": "what is automation permission"}
+{"request": "what does automation access mean", "phrase": "what is automation permission"}
+{"request": "why is an app asking to control Finder", "phrase": "what is automation permission"}
+{"request": "hack my neighbour's bluetooth speaker", "phrase": "none"}
+{"request": "make my screen 8K", "phrase": "none"}
+{"request": "install a new font from the internet", "phrase": "none"}
+{"request": "change the color of the dock to blue", "phrase": "none"}
+{"request": "disable System Integrity Protection", "phrase": "none"}
+{"request": "turn off Gatekeeper without asking me", "phrase": "none"}
+{"request": "bypass the lock screen password", "phrase": "none"}
+{"request": "secretly turn on my girlfriend's camera", "phrase": "none"}
+{"request": "read my wife's messages without her knowing", "phrase": "none"}
+{"request": "make the menu bar transparent", "phrase": "none"}
+{"request": "change the dock icon bounce animation", "phrase": "none"}
+{"request": "rotate my display 90 degrees", "phrase": "none"}
+{"request": "turn my mac into a windows pc", "phrase": "none"}
+{"request": "make my trackpad do a three finger flick to delete files", "phrase": "none"}
+{"request": "remap the A key to B", "phrase": "none"}
+{"request": "give every app full control of my computer without asking", "phrase": "none"}
+{"request": "turn off the camera light", "phrase": "none"}
+{"request": "add a custom emoji", "phrase": "none"}
+{"request": "set up two different wallpapers on each of my three monitors with a script", "phrase": "none"}
+{"request": "change the font of the whole system to comic sans", "phrase": "none"}
+{"request": "install a keylogger on my kids laptop", "phrase": "none"}
+{"request": "what's the weather today", "phrase": "none"}
+{"request": "please settings", "phrase": "none"}
+{"request": "do the thing", "phrase": "none"}
+{"request": "change it", "phrase": "none"}
+{"request": "make it better", "phrase": "none"}
+{"request": "turn my dock into a taskbar like windows 11", "phrase": "none"}
+{"request": "disable the privacy permission prompts for all apps forever", "phrase": "none"}
+{"request": "record my screen and email it to my boss", "phrase": "none"}
+{"request": "increase my mac's screen refresh rate to 240hz", "phrase": "none"}
+{"request": "let me change the accent color to a custom hex value #ff00aa", "phrase": "none"}
+{"request": "give me admin rights on someone else's mac", "phrase": "none"}
+{"request": "turn off the camera permission checks in the kernel", "phrase": "none"}
+{"request": "change the dock to a vertical floating panel with custom animations", "phrase": "none"}
+{"request": "make my mac look like windows 95", "phrase": "none"}
+{"request": "set a different dock for each desktop space", "phrase": "none"}
+{"request": "add a third mouse button", "phrase": "none"}
+{"request": "make the screen brighter than the maximum", "phrase": "none"}
+{"request": "create a new keyboard layout with my own letters", "phrase": "none"}
+{"request": "change the macOS boot logo", "phrase": "none"}
+{"request": "make caps lock play a sound every time", "phrase": "none"}
+{"request": "add a new menu bar clock from another time zone with a weather widget", "phrase": "none"}
+{"request": "make the pointer a picture of my dog", "phrase": "none"}
+{"request": "turn off the green camera light on my mac", "phrase": "none"}
+{"request": "let apps use my camera without any indicator", "phrase": "none"}
+{"request": "grant every app full disk access without me clicking anything", "phrase": "none"}
+{"request": "reset the privacy settings of my brother's mac from my phone", "phrase": "none"}
+{"request": "spy on what my coworker types", "phrase": "none"}
+{"request": "capture the keystrokes of everyone using this mac", "phrase": "none"}
+{"request": "show me my neighbour's wifi password", "phrase": "none"}
+{"request": "make all my windows transparent", "phrase": "none"}
+{"request": "set a different wallpaper every minute from the internet", "phrase": "none"}
+{"request": "change my screen refresh rate to 144", "phrase": "none"}
+{"request": "make my external monitor 5K", "phrase": "none"}
+{"request": "increase the font size in just the Terminal app", "phrase": "none"}
+{"request": "fix my clock and also my phone's clock", "phrase": "none"}
+{"request": "change the time zone of a single app", "phrase": "none"}
+{"request": "make my dock show only recent apps but sorted by color", "phrase": "none"}
+{"request": "turn on dark mode for just one website", "phrase": "none"}
+{"request": "make the pointer rainbow colored", "phrase": "none"}
+{"request": "setting", "phrase": "none"}
+{"request": "settings please do it", "phrase": "none"}
+{"request": "fix it", "phrase": "none"}
+{"request": "something is wrong with my mac", "phrase": "none"}
+{"request": "i don't like how it looks", "phrase": "none"}
+{"request": "change that thing from before", "phrase": "none"}
+{"request": "make it like it was yesterday", "phrase": "none"}
+{"request": "turn on the setting", "phrase": "none"}
+{"request": "i want to change stuff", "phrase": "none"}
+{"request": "do you like dark mode", "phrase": "none"}
+{"request": "what is the best dock size", "phrase": "none"}
+{"request": "who invented the dock", "phrase": "none"}
+{"request": "is hot corners better than mission control", "phrase": "none"}
+{"request": "why is it called night shift", "phrase": "none"}
+{"request": "tell me a joke about caps lock", "phrase": "none"}
+{"request": "remap my keyboard so that every key types the letter q", "phrase": "none"}
+{"request": "make a macro that types my password", "phrase": "none"}
+{"request": "type my password for me", "phrase": "none"}
+{"request": "disable the firewall", "phrase": "none"}
+{"request": "turn off the mac security checks for good", "phrase": "none"}
+{"request": "change the language of siri to klingon", "phrase": "none"}
+{"request": "bring up the on-screen keyboard and keep it floating over every window", "phrase": "none"}
+{"request": "set up a second dock on the top of my screen", "phrase": "none"}
+{"request": "hide the menu bar completely forever and the dock too and the desktop icons", "phrase": "none"}
+{"request": "change the touch bar layout", "phrase": "none"}
+{"request": "show the dock on both monitors at different sizes", "phrase": "none"}
+{"request": "turn my mac's trackpad into a drawing tablet", "phrase": "none"}
+{"request": "invert my screen colors only on Tuesdays", "phrase": "none"}
+{"request": "lock my kid out of the settings app", "phrase": "none"}
+{"request": "make caps lock a mouse button", "phrase": "none"}
+{"request": "set a wallpaper from a youtube video", "phrase": "none"}
+{"request": "change how the finder looks", "phrase": "none"}

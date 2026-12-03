@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>OSBox-native</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.osbox.desktop</string>
+	<key>CFBundleName</key>
+	<string>OSBox</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.3.0</string>
+	<key>CFBundleVersion</key>
+	<string>3</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>OSBox uses AppleScript to carry out the native app actions you request and approve.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>OSBox shows and adds calendar events when you ask it to, for example “what’s on my calendar today”.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>OSBox shows and adds calendar events when you ask it to.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>OSBox looks up a contact when you ask it to, for example “what’s Sam’s number”.</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>OSBox finds, tidies and changes files on your Desktop when you ask it to.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>OSBox finds and changes files in Documents when you ask it to.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>OSBox finds, sorts and cleans up files in Downloads when you ask it to.</string>
+	<key>NSLocationUsageDescription</key>
+	<string>macOS shows the name of your Wi-Fi network only to apps with Location access.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>OSBox records a voice memo when you ask it to.</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>OSBox shows and adds reminders when you ask it to, for example “remind me to call mom at 5pm”.</string>
+	<key>NSRemindersUsageDescription</key>
+	<string>OSBox shows and adds reminders when you ask it to.</string>
+</dict>
+</plist>

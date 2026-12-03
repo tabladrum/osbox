@@ -1,0 +1,739 @@
+{"request": "what's on my clipboard", "phrase": "what's on my clipboard"}
+{"request": "what did I just copy", "phrase": "what's on my clipboard"}
+{"request": "show me what I copied", "phrase": "what's on my clipboard"}
+{"request": "can you check my clipboard", "phrase": "what's on my clipboard"}
+{"request": "what is in the clipboard", "phrase": "what's on my clipboard"}
+{"request": "I forgot what I copied, can you show me", "phrase": "what's on my clipboard"}
+{"request": "whats on my pasteboard", "phrase": "what's on my clipboard"}
+{"request": "see clipboard contents", "phrase": "what's on my clipboard"}
+{"request": "what text did i copy last", "phrase": "what's on my clipboard"}
+{"request": "clipboard contents please", "phrase": "what's on my clipboard"}
+{"request": "waht's on my clipbaord", "phrase": "what's on my clipboard"}
+{"request": "tell me what's copied right now", "phrase": "what's on my clipboard"}
+{"request": "clear clipboard", "phrase": "clear clipboard"}
+{"request": "empty the clipboard", "phrase": "clear clipboard"}
+{"request": "wipe my clipboard", "phrase": "clear clipboard"}
+{"request": "I copied a password, get rid of it from the clipboard", "phrase": "clear clipboard"}
+{"request": "erase what I copied", "phrase": "clear clipboard"}
+{"request": "reset the clipboard", "phrase": "clear clipboard"}
+{"request": "delete clipboard", "phrase": "clear clipboard"}
+{"request": "clean my clipboard please", "phrase": "clear clipboard"}
+{"request": "I don't want anything copied anymore, clear it", "phrase": "clear clipboard"}
+{"request": "clear the pasteboard", "phrase": "clear clipboard"}
+{"request": "clera clipboard", "phrase": "clear clipboard"}
+{"request": "take a screenshot", "phrase": "take a screenshot"}
+{"request": "screenshot please", "phrase": "take a screenshot"}
+{"request": "grab my screen", "phrase": "take a screenshot"}
+{"request": "capture my screen", "phrase": "take a screenshot"}
+{"request": "I need a screenshot of this", "phrase": "take a screenshot"}
+{"request": "snap a picture of my screen", "phrase": "take a screenshot"}
+{"request": "can you screenshot my desktop", "phrase": "take a screenshot"}
+{"request": "take a screen shot", "phrase": "take a screenshot"}
+{"request": "print screen", "phrase": "take a screenshot"}
+{"request": "screen grab", "phrase": "take a screenshot"}
+{"request": "take a scrnshot", "phrase": "take a screenshot"}
+{"request": "how do I show my screen to my friend, take a picture of it", "phrase": "take a screenshot"}
+{"request": "screenshot this window", "phrase": "screenshot this window"}
+{"request": "take a screenshot of this window", "phrase": "screenshot this window"}
+{"request": "capture this window", "phrase": "screenshot this window"}
+{"request": "screenshot just the window", "phrase": "screenshot this window"}
+{"request": "grab only this app window", "phrase": "screenshot this window"}
+{"request": "take a screen shot of a window", "phrase": "screenshot this window"}
+{"request": "screenshot the app I'm using, not the whole screen", "phrase": "screenshot this window"}
+{"request": "capture the window only", "phrase": "screenshot this window"}
+{"request": "screen capture of this app window", "phrase": "screenshot this window"}
+{"request": "snapshot of this window please", "phrase": "screenshot this window"}
+{"request": "how many words in this document", "phrase": "how many words in this document"}
+{"request": "word count", "phrase": "how many words in this document"}
+{"request": "count the words in this file", "phrase": "how many words in this document"}
+{"request": "how long is my essay in words", "phrase": "how many words in this document"}
+{"request": "how many words is this essay", "phrase": "how many words in this document"}
+{"request": "my teacher wants 500 words, how many do I have", "phrase": "how many words in this document"}
+{"request": "number of words in this doc", "phrase": "how many words in this document"}
+{"request": "count words in the selected file", "phrase": "how many words in this document"}
+{"request": "how many words did I write", "phrase": "how many words in this document"}
+{"request": "wordcount of this document please", "phrase": "how many words in this document"}
+{"request": "is this doc over 1000 words", "phrase": "how many words in this document"}
+{"request": "how many words in report.docx", "phrase": "how many words in report.docx"}
+{"request": "word count of report.docx", "phrase": "how many words in report.docx"}
+{"request": "count the words in report.docx", "phrase": "how many words in report.docx"}
+{"request": "number of words in report.docx", "phrase": "how many words in report.docx"}
+{"request": "how long is report.docx in words", "phrase": "how many words in report.docx"}
+{"request": "how many words in thesis.pdf", "phrase": "how many words in thesis.pdf"}
+{"request": "word count of thesis.pdf", "phrase": "how many words in thesis.pdf"}
+{"request": "count words in thesis.pdf", "phrase": "how many words in thesis.pdf"}
+{"request": "count words: the quick brown fox", "phrase": "count words: the quick brown fox"}
+{"request": "how many words: the quick brown fox", "phrase": "count words: the quick brown fox"}
+{"request": "word count: the quick brown fox", "phrase": "count words: the quick brown fox"}
+{"request": "how many words on my clipboard", "phrase": "how many words on my clipboard"}
+{"request": "count the words I copied on my clipboard", "phrase": "how many words on my clipboard"}
+{"request": "word count of the clipboard", "phrase": "how many words on my clipboard"}
+{"request": "how many words are in the clipboard", "phrase": "how many words on my clipboard"}
+{"request": "how many pages in this PDF", "phrase": "how many pages in this PDF"}
+{"request": "page count of this pdf", "phrase": "how many pages in this PDF"}
+{"request": "how many pages is this PDF", "phrase": "how many pages in this PDF"}
+{"request": "number of pages in this document", "phrase": "how many pages in this PDF"}
+{"request": "how long is this pdf", "phrase": "how many pages in this PDF"}
+{"request": "count the pages in this pdf", "phrase": "how many pages in this PDF"}
+{"request": "is this PDF 10 pages or more", "phrase": "how many pages in this PDF"}
+{"request": "how many pages does this have", "phrase": "how many pages in this PDF"}
+{"request": "pages in this pdf?", "phrase": "how many pages in this PDF"}
+{"request": "how many pages in invoice.pdf", "phrase": "how many pages in this PDF"}
+{"request": "tell me the page count", "phrase": "how many pages in this PDF"}
+{"request": "convert this Word file to PDF", "phrase": "convert this Word file to PDF"}
+{"request": "turn this doc into a PDF", "phrase": "convert this Word file to PDF"}
+{"request": "make this Word document a PDF", "phrase": "convert this Word file to PDF"}
+{"request": "save this docx as PDF", "phrase": "convert this Word file to PDF"}
+{"request": "I need this Word file as a pdf to send", "phrase": "convert this Word file to PDF"}
+{"request": "export this document to PDF", "phrase": "convert this Word file to PDF"}
+{"request": "change my resume.docx to pdf", "phrase": "convert this Word file to PDF"}
+{"request": "convert report.docx to PDF", "phrase": "convert this Word file to PDF"}
+{"request": "make a PDF version of this Word doc", "phrase": "convert this Word file to PDF"}
+{"request": "word to pdf", "phrase": "convert this Word file to PDF"}
+{"request": "conver this word file to pdf", "phrase": "convert this Word file to PDF"}
+{"request": "my boss wants a PDF of this doc", "phrase": "convert this Word file to PDF"}
+{"request": "convert this doc to plain text", "phrase": "convert this doc to plain text"}
+{"request": "turn this Word document into a text file", "phrase": "convert this doc to plain text"}
+{"request": "save this docx as plain text", "phrase": "convert this doc to plain text"}
+{"request": "convert notes.docx to plain text", "phrase": "convert this doc to plain text"}
+{"request": "make this document into a txt file", "phrase": "convert this doc to plain text"}
+{"request": "I need just the text of this Word file, no formatting", "phrase": "convert this doc to plain text"}
+{"request": "export this doc as text", "phrase": "convert this doc to plain text"}
+{"request": "change this rtf to plain text", "phrase": "convert this doc to plain text"}
+{"request": "strip this document down to a text file", "phrase": "convert this doc to plain text"}
+{"request": "convert this file to a text file", "phrase": "convert this doc to plain text"}
+{"request": "define serendipity", "phrase": "define serendipity"}
+{"request": "what does serendipity mean", "phrase": "define serendipity"}
+{"request": "meaning of serendipity", "phrase": "define serendipity"}
+{"request": "what's the meaning of serendipity", "phrase": "define serendipity"}
+{"request": "definition of serendipity", "phrase": "define serendipity"}
+{"request": "look up the word serendipity", "phrase": "define serendipity"}
+{"request": "look up serendipity in the dictionary", "phrase": "define serendipity"}
+{"request": "define the word serendipity", "phrase": "define serendipity"}
+{"request": "whats the definition of serendipity", "phrase": "define serendipity"}
+{"request": "define serendipity please", "phrase": "define serendipity"}
+{"request": "define ephemeral", "phrase": "define ephemeral"}
+{"request": "what does ephemeral mean", "phrase": "define ephemeral"}
+{"request": "meaning of ephemeral", "phrase": "define ephemeral"}
+{"request": "definition of ephemeral", "phrase": "define ephemeral"}
+{"request": "define the word ephemeral", "phrase": "define ephemeral"}
+{"request": "I don't know what ephemeral means", "phrase": "define ephemeral"}
+{"request": "read this text to me", "phrase": "read this text to me"}
+{"request": "read it to me", "phrase": "read this text to me"}
+{"request": "read this out loud", "phrase": "read this text to me"}
+{"request": "speak this text", "phrase": "read this text to me"}
+{"request": "can you read what I copied out loud", "phrase": "read this text to me"}
+{"request": "read my clipboard aloud", "phrase": "read this text to me"}
+{"request": "I can't read this, read it to me please", "phrase": "read this text to me"}
+{"request": "text to speech", "phrase": "read this text to me"}
+{"request": "say this out loud", "phrase": "read this text to me"}
+{"request": "read this aloud", "phrase": "read this text to me"}
+{"request": "my eyes are tired, can you read this to me", "phrase": "read this text to me"}
+{"request": "read the clipboard to me", "phrase": "read this text to me"}
+{"request": "read this document to me", "phrase": "read this document to me"}
+{"request": "read this pdf out loud", "phrase": "read this document to me"}
+{"request": "read this PDF aloud", "phrase": "read this document to me"}
+{"request": "read report.docx aloud", "phrase": "read this document to me"}
+{"request": "read this file to me", "phrase": "read this document to me"}
+{"request": "merge these PDFs", "phrase": "merge these PDFs"}
+{"request": "combine these PDFs into one", "phrase": "merge these PDFs"}
+{"request": "join these pdf files together", "phrase": "merge these PDFs"}
+{"request": "put these PDFs together", "phrase": "merge these PDFs"}
+{"request": "make one PDF out of these", "phrase": "merge these PDFs"}
+{"request": "combine the pdfs I selected", "phrase": "merge these PDFs"}
+{"request": "I have 3 PDFs and need them as a single PDF", "phrase": "merge these PDFs"}
+{"request": "merge pdfs", "phrase": "merge these PDFs"}
+{"request": "stick these PDFs together into one file", "phrase": "merge these PDFs"}
+{"request": "concatenate these pdfs", "phrase": "merge these PDFs"}
+{"request": "marge these pdfs", "phrase": "merge these PDFs"}
+{"request": "copy the text out of this PDF", "phrase": "copy the text out of this PDF"}
+{"request": "extract the text from this PDF", "phrase": "copy the text out of this PDF"}
+{"request": "get the text from this pdf", "phrase": "copy the text out of this PDF"}
+{"request": "pull the text out of this PDF", "phrase": "copy the text out of this PDF"}
+{"request": "I need the words from this PDF", "phrase": "copy the text out of this PDF"}
+{"request": "I can't copy from this pdf, get me the text", "phrase": "copy the text out of this PDF"}
+{"request": "extract text from invoice.pdf", "phrase": "copy the text out of this PDF"}
+{"request": "pdf to text", "phrase": "copy the text out of this PDF"}
+{"request": "convert this PDF to plain text", "phrase": "copy the text out of this PDF"}
+{"request": "turn this PDF into text", "phrase": "copy the text out of this PDF"}
+{"request": "get the text out of this pdf file", "phrase": "copy the text out of this PDF"}
+{"request": "take pages 3-5 out of this PDF", "phrase": "take pages 3-5 out of this PDF"}
+{"request": "extract pages 3-5 from this PDF", "phrase": "take pages 3-5 out of this PDF"}
+{"request": "I only need pages 3 to 5 of this PDF", "phrase": "take pages 3-5 out of this PDF"}
+{"request": "save pages 3-5 as a separate PDF", "phrase": "take pages 3-5 out of this PDF"}
+{"request": "pull pages 3-5 out of this pdf", "phrase": "take pages 3-5 out of this PDF"}
+{"request": "split off pages 3 to 5", "phrase": "take pages 3-5 out of this PDF"}
+{"request": "make a new PDF with just pages 3-5", "phrase": "take pages 3-5 out of this PDF"}
+{"request": "get pages 3-5 from this pdf", "phrase": "take pages 3-5 out of this PDF"}
+{"request": "take pages 2-4 out of contract.pdf", "phrase": "take pages 2-4 out of contract.pdf"}
+{"request": "extract pages 2-4 from contract.pdf", "phrase": "take pages 2-4 out of contract.pdf"}
+{"request": "I only want pages 2 to 4 of contract.pdf", "phrase": "take pages 2-4 out of contract.pdf"}
+{"request": "keep pages 2-4 of contract.pdf", "phrase": "take pages 2-4 out of contract.pdf"}
+{"request": "take page 7 out of this PDF", "phrase": "take page 7 out of this PDF"}
+{"request": "extract page 7 from this pdf", "phrase": "take page 7 out of this PDF"}
+{"request": "I just need page 7 of this PDF", "phrase": "take page 7 out of this PDF"}
+{"request": "save page 7 as its own PDF", "phrase": "take page 7 out of this PDF"}
+{"request": "split this PDF into pages", "phrase": "split this PDF into pages"}
+{"request": "split this pdf", "phrase": "split this PDF into pages"}
+{"request": "break this PDF into separate pages", "phrase": "split this PDF into pages"}
+{"request": "make each page its own file", "phrase": "split this PDF into pages"}
+{"request": "one file per page for this PDF", "phrase": "split this PDF into pages"}
+{"request": "separate every page of this pdf", "phrase": "split this PDF into pages"}
+{"request": "burst this PDF into single pages", "phrase": "split this PDF into pages"}
+{"request": "split the pdf up page by page", "phrase": "split this PDF into pages"}
+{"request": "make this PDF smaller", "phrase": "make this PDF smaller"}
+{"request": "compress this PDF", "phrase": "make this PDF smaller"}
+{"request": "this PDF is too big to email, shrink it", "phrase": "make this PDF smaller"}
+{"request": "reduce the file size of this PDF", "phrase": "make this PDF smaller"}
+{"request": "my pdf is too large to upload", "phrase": "make this PDF smaller"}
+{"request": "shrink this pdf", "phrase": "make this PDF smaller"}
+{"request": "make report.pdf smaller", "phrase": "make this PDF smaller"}
+{"request": "I need a lighter PDF", "phrase": "make this PDF smaller"}
+{"request": "pdf is huge, make it smaller please", "phrase": "make this PDF smaller"}
+{"request": "compress this pdf file", "phrase": "make this PDF smaller"}
+{"request": "make this pdf take less space", "phrase": "make this PDF smaller"}
+{"request": "rotate this PDF", "phrase": "rotate this PDF"}
+{"request": "this PDF is sideways", "phrase": "rotate this PDF"}
+{"request": "the pdf is upside down, fix it", "phrase": "rotate this PDF"}
+{"request": "turn this PDF around", "phrase": "rotate this PDF"}
+{"request": "rotate this pdf to the right", "phrase": "rotate this PDF"}
+{"request": "my scanned pdf is rotated wrong", "phrase": "rotate this PDF"}
+{"request": "rotate scan.pdf", "phrase": "rotate this PDF"}
+{"request": "flip this PDF the right way up", "phrase": "rotate this PDF"}
+{"request": "the pages of this pdf are on their side", "phrase": "rotate this PDF"}
+{"request": "rotate this pdf 180 degrees", "phrase": "rotate this PDF"}
+{"request": "get the text from this screenshot", "phrase": "get the text from this screenshot"}
+{"request": "extract the text from this image", "phrase": "get the text from this screenshot"}
+{"request": "OCR this image", "phrase": "get the text from this screenshot"}
+{"request": "copy the text from this picture", "phrase": "get the text from this screenshot"}
+{"request": "read the text in this screenshot", "phrase": "get the text from this screenshot"}
+{"request": "I need the words out of this photo", "phrase": "get the text from this screenshot"}
+{"request": "recognize text in this image", "phrase": "get the text from this screenshot"}
+{"request": "ocr this screenshot", "phrase": "get the text from this screenshot"}
+{"request": "grab the text from this image", "phrase": "get the text from this screenshot"}
+{"request": "pull the text out of this picture", "phrase": "get the text from this screenshot"}
+{"request": "can you copy the text off this jpg", "phrase": "get the text from this screenshot"}
+{"request": "text from this photo please", "phrase": "get the text from this screenshot"}
+{"request": "translate this to Spanish", "phrase": "translate this to Spanish"}
+{"request": "translate this into Spanish", "phrase": "translate this to Spanish"}
+{"request": "say this in Spanish", "phrase": "translate this to Spanish"}
+{"request": "how do I say this in spanish", "phrase": "translate this to Spanish"}
+{"request": "translate my clipboard to Spanish", "phrase": "translate this to Spanish"}
+{"request": "can you translate this for me, into Spanish", "phrase": "translate this to Spanish"}
+{"request": "translate to spanish", "phrase": "translate this to Spanish"}
+{"request": "transalte this to spanish", "phrase": "translate this to Spanish"}
+{"request": "translate this to French", "phrase": "translate this to French"}
+{"request": "translate this into French", "phrase": "translate this to French"}
+{"request": "say this in French", "phrase": "translate this to French"}
+{"request": "french translation of this please", "phrase": "translate this to French"}
+{"request": "translate to french", "phrase": "translate this to French"}
+{"request": "translate this to Japanese", "phrase": "translate this to Japanese"}
+{"request": "translate this into Japanese", "phrase": "translate this to Japanese"}
+{"request": "translate to japanese please", "phrase": "translate this to Japanese"}
+{"request": "I need this in Japanese", "phrase": "translate this to Japanese"}
+{"request": "translate this text to japanese", "phrase": "translate this to Japanese"}
+{"request": "translate this to German", "phrase": "translate this to German"}
+{"request": "translate this into German", "phrase": "translate this to German"}
+{"request": "make this german", "phrase": "translate this to German"}
+{"request": "translate to german", "phrase": "translate this to German"}
+{"request": "translate: good morning", "phrase": "translate: good morning"}
+{"request": "translate this: good morning", "phrase": "translate: good morning"}
+{"request": "can you translate: good morning", "phrase": "translate: good morning"}
+{"request": "please translate: good morning", "phrase": "translate: good morning"}
+{"request": "turn this text into an audio file", "phrase": "turn this text into an audio file"}
+{"request": "make an audio file from this text", "phrase": "turn this text into an audio file"}
+{"request": "save this text as speech", "phrase": "turn this text into an audio file"}
+{"request": "convert this text to an mp3", "phrase": "turn this text into an audio file"}
+{"request": "make an audiobook out of this document", "phrase": "turn this text into an audio file"}
+{"request": "turn this essay into an audio file", "phrase": "turn this text into an audio file"}
+{"request": "record this text as spoken audio", "phrase": "turn this text into an audio file"}
+{"request": "save what I copied as an audio file", "phrase": "turn this text into an audio file"}
+{"request": "make a spoken audio version of this article", "phrase": "turn this text into an audio file"}
+{"request": "text to audio file", "phrase": "turn this text into an audio file"}
+{"request": "I want to listen to this document on my phone, make it an audio file", "phrase": "turn this text into an audio file"}
+{"request": "make this uppercase", "phrase": "make this uppercase"}
+{"request": "convert this to all caps", "phrase": "make this uppercase"}
+{"request": "change this text to capital letters", "phrase": "make this uppercase"}
+{"request": "uppercase this", "phrase": "make this uppercase"}
+{"request": "make it ALL CAPS", "phrase": "make this uppercase"}
+{"request": "turn this into uppercase", "phrase": "make this uppercase"}
+{"request": "put the text in caps", "phrase": "make this uppercase"}
+{"request": "i accidentally typed in lowercase, make it upper case", "phrase": "make this uppercase"}
+{"request": "make this text uppercase please", "phrase": "make this uppercase"}
+{"request": "capitals only please", "phrase": "make this uppercase"}
+{"request": "make this uppercase: hello world", "phrase": "make this uppercase"}
+{"request": "make this lowercase", "phrase": "make this lowercase"}
+{"request": "convert this to all lowercase", "phrase": "make this lowercase"}
+{"request": "change this text to small letters", "phrase": "make this lowercase"}
+{"request": "lowercase this", "phrase": "make this lowercase"}
+{"request": "turn this into lower case", "phrase": "make this lowercase"}
+{"request": "no capitals please, make it lowercase", "phrase": "make this lowercase"}
+{"request": "make this text lowercase", "phrase": "make this lowercase"}
+{"request": "remove all capital letters from this text", "phrase": "make this lowercase"}
+{"request": "put everything in lowercase", "phrase": "make this lowercase"}
+{"request": "make it all small letters", "phrase": "make this lowercase"}
+{"request": "make this title case", "phrase": "make this title case"}
+{"request": "capitalize each word of this", "phrase": "make this title case"}
+{"request": "convert this to title case", "phrase": "make this title case"}
+{"request": "capitalise this text", "phrase": "make this title case"}
+{"request": "make the first letter of each word a capital", "phrase": "make this title case"}
+{"request": "title case this", "phrase": "make this title case"}
+{"request": "turn this into a title", "phrase": "make this title case"}
+{"request": "capitalize this", "phrase": "make this title case"}
+{"request": "make it Title Case please", "phrase": "make this title case"}
+{"request": "capitalize every word in this text", "phrase": "make this title case"}
+{"request": "make this sentence case", "phrase": "make this sentence case"}
+{"request": "convert this to sentence case", "phrase": "make this sentence case"}
+{"request": "change this text to sentence case", "phrase": "make this sentence case"}
+{"request": "sentence case this", "phrase": "make this sentence case"}
+{"request": "put this in sentence case please", "phrase": "make this sentence case"}
+{"request": "turn this into sentence case", "phrase": "make this sentence case"}
+{"request": "paste without formatting", "phrase": "paste without formatting"}
+{"request": "remove formatting from what I copied", "phrase": "paste without formatting"}
+{"request": "strip the formatting from my clipboard", "phrase": "paste without formatting"}
+{"request": "paste as plain text please", "phrase": "paste without formatting"}
+{"request": "I want to paste without the fonts and colors", "phrase": "paste without formatting"}
+{"request": "clear formatting", "phrase": "paste without formatting"}
+{"request": "make my clipboard plain text", "phrase": "paste without formatting"}
+{"request": "unformatted paste", "phrase": "paste without formatting"}
+{"request": "remove the formatting", "phrase": "paste without formatting"}
+{"request": "when I paste it keeps the weird font, make it plain text on my clipboard", "phrase": "paste without formatting"}
+{"request": "strip formatting", "phrase": "paste without formatting"}
+{"request": "rotate this photo", "phrase": "rotate this photo"}
+{"request": "this picture is sideways", "phrase": "rotate this photo"}
+{"request": "turn this photo to the right", "phrase": "rotate this photo"}
+{"request": "rotate this image left", "phrase": "rotate this photo"}
+{"request": "my photo is upside down", "phrase": "rotate this photo"}
+{"request": "rotate this pic 90 degrees", "phrase": "rotate this photo"}
+{"request": "flip this photo upright", "phrase": "rotate this photo"}
+{"request": "the picture came out rotated, fix it", "phrase": "rotate this photo"}
+{"request": "rotate this photo 180", "phrase": "rotate this photo"}
+{"request": "turn this image around", "phrase": "rotate this photo"}
+{"request": "rotate selfie.jpg", "phrase": "rotate this photo"}
+{"request": "roate this photo", "phrase": "rotate this photo"}
+{"request": "what size is this photo", "phrase": "what size is this photo"}
+{"request": "what are the dimensions of this picture", "phrase": "what size is this photo"}
+{"request": "how big is this image", "phrase": "what size is this photo"}
+{"request": "image resolution of this photo", "phrase": "what size is this photo"}
+{"request": "how many pixels is this image", "phrase": "what size is this photo"}
+{"request": "how many megapixels is this photo", "phrase": "what size is this photo"}
+{"request": "show me the photo details", "phrase": "what size is this photo"}
+{"request": "image info", "phrase": "what size is this photo"}
+{"request": "what's the resolution of this picture", "phrase": "what size is this photo"}
+{"request": "I need the size of this image in pixels", "phrase": "what size is this photo"}
+{"request": "picture size please", "phrase": "what size is this photo"}
+{"request": "make this video smaller", "phrase": "make this video smaller"}
+{"request": "compress this video", "phrase": "make this video smaller"}
+{"request": "this video is too big to send, shrink it", "phrase": "make this video smaller"}
+{"request": "reduce the file size of this video", "phrase": "make this video smaller"}
+{"request": "my movie file is huge, make it smaller", "phrase": "make this video smaller"}
+{"request": "shrink this video", "phrase": "make this video smaller"}
+{"request": "make this clip smaller", "phrase": "make this video smaller"}
+{"request": "compress this mov", "phrase": "make this video smaller"}
+{"request": "I need a lighter video to email", "phrase": "make this video smaller"}
+{"request": "video is too large to upload", "phrase": "make this video smaller"}
+{"request": "make clip.mp4 smaller", "phrase": "make this video smaller"}
+{"request": "convert this video to MP4", "phrase": "convert this video to MP4"}
+{"request": "turn this video into an mp4", "phrase": "convert this video to MP4"}
+{"request": "save this movie as MP4", "phrase": "convert this video to MP4"}
+{"request": "convert this MOV to MP4", "phrase": "convert this video to MP4"}
+{"request": "change this video to mp4 format", "phrase": "convert this video to MP4"}
+{"request": "I need this video as an mp4", "phrase": "convert this video to MP4"}
+{"request": "make this clip an MP4", "phrase": "convert this video to MP4"}
+{"request": "export this video as mp4", "phrase": "convert this video to MP4"}
+{"request": "mov to mp4", "phrase": "convert this video to MP4"}
+{"request": "convert this video file to MP4", "phrase": "convert this video to MP4"}
+{"request": "convert holiday.mov to MP4", "phrase": "convert this video to MP4"}
+{"request": "convert this video to MOV", "phrase": "convert this video to MOV"}
+{"request": "turn this mp4 into a mov", "phrase": "convert this video to MOV"}
+{"request": "save this video as quicktime", "phrase": "convert this video to MOV"}
+{"request": "change this video to mov", "phrase": "convert this video to MOV"}
+{"request": "convert this MP4 to MOV", "phrase": "convert this video to MOV"}
+{"request": "make this clip a mov file", "phrase": "convert this video to MOV"}
+{"request": "how long is this video", "phrase": "how long is this video"}
+{"request": "what's the length of this video", "phrase": "how long is this video"}
+{"request": "duration of this video", "phrase": "how long is this video"}
+{"request": "how many minutes is this movie", "phrase": "how long is this video"}
+{"request": "how long is this clip", "phrase": "how long is this video"}
+{"request": "what is the running time of this video", "phrase": "how long is this video"}
+{"request": "how long is this song", "phrase": "how long is this video"}
+{"request": "how long is song.mp3", "phrase": "how long is this video"}
+{"request": "length of this audio", "phrase": "how long is this video"}
+{"request": "video length please", "phrase": "how long is this video"}
+{"request": "how long is lecture.mp4", "phrase": "how long is this video"}
+{"request": "record my screen", "phrase": "record my screen"}
+{"request": "start a screen recording", "phrase": "record my screen"}
+{"request": "I want to record what's on my screen", "phrase": "record my screen"}
+{"request": "make a video of my screen", "phrase": "record my screen"}
+{"request": "screen record", "phrase": "record my screen"}
+{"request": "record my desktop", "phrase": "record my screen"}
+{"request": "capture my screen as a video", "phrase": "record my screen"}
+{"request": "record the screen for a tutorial", "phrase": "record my screen"}
+{"request": "start recording my screen please", "phrase": "record my screen"}
+{"request": "begin screen recording", "phrase": "record my screen"}
+{"request": "record my screen for 2 minutes", "phrase": "record my screen for 2 minutes"}
+{"request": "record the screen for 2 minutes", "phrase": "record my screen for 2 minutes"}
+{"request": "start a screen recording for 2 minutes", "phrase": "record my screen for 2 minutes"}
+{"request": "screen record for 2 mins", "phrase": "record my screen for 2 minutes"}
+{"request": "record my desktop for 2 minutes please", "phrase": "record my screen for 2 minutes"}
+{"request": "record my screen for 30 seconds", "phrase": "record my screen for 30 seconds"}
+{"request": "record the screen for 30 seconds", "phrase": "record my screen for 30 seconds"}
+{"request": "start a screen recording for 30 seconds", "phrase": "record my screen for 30 seconds"}
+{"request": "screen record for 30 secs", "phrase": "record my screen for 30 seconds"}
+{"request": "record my screen for 1 hour", "phrase": "record my screen for 1 hour"}
+{"request": "record the screen for an hour", "phrase": "record my screen for 1 hour"}
+{"request": "screen recording for 1 hour please", "phrase": "record my screen for 1 hour"}
+{"request": "strip location from these photos", "phrase": "strip location from these photos"}
+{"request": "remove the location from these photos", "phrase": "strip location from these photos"}
+{"request": "I don't want my GPS in these pictures", "phrase": "strip location from these photos"}
+{"request": "delete geotags from these images", "phrase": "strip location from these photos"}
+{"request": "remove gps data from this photo", "phrase": "strip location from these photos"}
+{"request": "hide where this photo was taken", "phrase": "strip location from these photos"}
+{"request": "make these photos not show my location", "phrase": "strip location from these photos"}
+{"request": "scrub location data from these pictures", "phrase": "strip location from these photos"}
+{"request": "erase the location info from this photo", "phrase": "strip location from these photos"}
+{"request": "wipe the coordinates from these photos", "phrase": "strip location from these photos"}
+{"request": "remove location from my photos before I post them", "phrase": "strip location from these photos"}
+{"request": "stirp location from these photos", "phrase": "strip location from these photos"}
+{"request": "get the audio from this video", "phrase": "get the audio from this video"}
+{"request": "extract the audio from this video", "phrase": "get the audio from this video"}
+{"request": "I just want the sound from this movie", "phrase": "get the audio from this video"}
+{"request": "rip the audio from this clip", "phrase": "get the audio from this video"}
+{"request": "save only the audio of this video", "phrase": "get the audio from this video"}
+{"request": "audio only from this video please", "phrase": "get the audio from this video"}
+{"request": "pull the audio out of this video", "phrase": "get the audio from this video"}
+{"request": "take the soundtrack from this video", "phrase": "get the audio from this video"}
+{"request": "extract audio from lecture.mp4", "phrase": "get the audio from this video"}
+{"request": "get just the sound from this video", "phrase": "get the audio from this video"}
+{"request": "make an audio file from this video", "phrase": "get the audio from this video"}
+{"request": "convert this audio file to M4A", "phrase": "convert this audio file to M4A"}
+{"request": "convert this song to M4A", "phrase": "convert this audio file to M4A"}
+{"request": "turn this recording into an m4a", "phrase": "convert this audio file to M4A"}
+{"request": "change this audio file to M4A", "phrase": "convert this audio file to M4A"}
+{"request": "save this sound file as m4a", "phrase": "convert this audio file to M4A"}
+{"request": "convert song.wav to M4A", "phrase": "convert this audio file to M4A"}
+{"request": "make this wav an m4a", "phrase": "convert this audio file to M4A"}
+{"request": "convert this audio file to aac", "phrase": "convert this audio file to M4A"}
+{"request": "convert this song to MP3", "phrase": "convert this song to MP3"}
+{"request": "turn this audio file into an mp3", "phrase": "convert this song to MP3"}
+{"request": "change this recording to MP3", "phrase": "convert this song to MP3"}
+{"request": "save this sound file as mp3", "phrase": "convert this song to MP3"}
+{"request": "convert song.m4a to MP3", "phrase": "convert this song to MP3"}
+{"request": "I need this voice memo as an mp3", "phrase": "convert this song to MP3"}
+{"request": "make this track an mp3", "phrase": "convert this song to MP3"}
+{"request": "convert this audio file to mp3", "phrase": "convert this song to MP3"}
+{"request": "convert this song to wav", "phrase": "convert this song to MP3"}
+{"request": "play this audio", "phrase": "play this audio"}
+{"request": "play this sound file", "phrase": "play this audio"}
+{"request": "play this recording", "phrase": "play this audio"}
+{"request": "play this voice memo", "phrase": "play this audio"}
+{"request": "listen to this audio file", "phrase": "play this audio"}
+{"request": "play the audio file", "phrase": "play this audio"}
+{"request": "play song.mp3", "phrase": "play this audio"}
+{"request": "play this file", "phrase": "play this audio"}
+{"request": "play the selected file", "phrase": "play this audio"}
+{"request": "listen to this sound file", "phrase": "play this audio"}
+{"request": "record a voice memo", "phrase": "record a voice memo"}
+{"request": "record my voice", "phrase": "record a voice memo"}
+{"request": "start a voice recording", "phrase": "record a voice memo"}
+{"request": "I want to record audio", "phrase": "record a voice memo"}
+{"request": "make a voice note", "phrase": "record a voice memo"}
+{"request": "record from the microphone", "phrase": "record a voice memo"}
+{"request": "record me talking", "phrase": "record a voice memo"}
+{"request": "new voice memo please", "phrase": "record a voice memo"}
+{"request": "take a voice memo for 2 minutes", "phrase": "record a voice memo"}
+{"request": "record audio for 30 seconds", "phrase": "record a voice memo"}
+{"request": "record sound from my mic", "phrase": "record a voice memo"}
+{"request": "recrod a voice memo", "phrase": "record a voice memo"}
+{"request": "thumbnail of this video", "phrase": "thumbnail of this video"}
+{"request": "make a thumbnail of this video", "phrase": "thumbnail of this video"}
+{"request": "get a still image from this video", "phrase": "thumbnail of this video"}
+{"request": "I need a preview image of this clip", "phrase": "thumbnail of this video"}
+{"request": "create a thumbnail for this movie", "phrase": "thumbnail of this video"}
+{"request": "grab a poster frame from this video", "phrase": "thumbnail of this video"}
+{"request": "thumbnail for this mp4", "phrase": "thumbnail of this video"}
+{"request": "give me a thumbnail picture of this video", "phrase": "thumbnail of this video"}
+{"request": "save a thumbnail of lecture.mp4", "phrase": "thumbnail of this video"}
+{"request": "make a thumbnail from this clip", "phrase": "thumbnail of this video"}
+{"request": "get photos off my iPhone", "phrase": "get photos off my iPhone"}
+{"request": "import photos from my iPhone", "phrase": "get photos off my iPhone"}
+{"request": "copy pictures from my phone to my mac", "phrase": "get photos off my iPhone"}
+{"request": "transfer photos from my iphone", "phrase": "get photos off my iPhone"}
+{"request": "download pictures from my iPhone", "phrase": "get photos off my iPhone"}
+{"request": "pull the photos off my phone", "phrase": "get photos off my iPhone"}
+{"request": "I want my iphone pictures on this mac", "phrase": "get photos off my iPhone"}
+{"request": "bring my iPhone photos over", "phrase": "get photos off my iPhone"}
+{"request": "import videos from my iPad", "phrase": "get photos off my iPhone"}
+{"request": "how do I get my pics off my iPhone", "phrase": "get photos off my iPhone"}
+{"request": "image capture", "phrase": "get photos off my iPhone"}
+{"request": "sync my iphone photos", "phrase": "get photos off my iPhone"}
+{"request": "stop recording", "phrase": "stop recording"}
+{"request": "stop the recording", "phrase": "stop recording"}
+{"request": "stop screen recording", "phrase": "stop recording"}
+{"request": "end the recording", "phrase": "stop recording"}
+{"request": "finish recording", "phrase": "stop recording"}
+{"request": "stop the voice memo", "phrase": "stop recording"}
+{"request": "stop reading", "phrase": "stop recording"}
+{"request": "stop playing the audio file", "phrase": "stop recording"}
+{"request": "stop talking", "phrase": "stop recording"}
+{"request": "okay that's enough, stop recording", "phrase": "stop recording"}
+{"request": "stop reading aloud", "phrase": "stop recording"}
+{"request": "stop speaking", "phrase": "stop recording"}
+{"request": "what's 15% of 240", "phrase": "what's 15% of 240"}
+{"request": "calculate 15% of 240", "phrase": "what's 15% of 240"}
+{"request": "15 percent of 240", "phrase": "what's 15% of 240"}
+{"request": "how much is 15% of 240", "phrase": "what's 15% of 240"}
+{"request": "what is 15 percent of 240", "phrase": "what's 15% of 240"}
+{"request": "work out 15% of 240", "phrase": "what's 15% of 240"}
+{"request": "whats 15% of 240", "phrase": "what's 15% of 240"}
+{"request": "15% of 240 please", "phrase": "what's 15% of 240"}
+{"request": "I need 15% of 240 for a tip", "phrase": "what's 15% of 240"}
+{"request": "compute 15% of 240", "phrase": "what's 15% of 240"}
+{"request": "what's 12 * 8", "phrase": "what's 12 * 8"}
+{"request": "12 times 8", "phrase": "what's 12 * 8"}
+{"request": "what is 12 x 8", "phrase": "what's 12 * 8"}
+{"request": "calculate 12 multiplied by 8", "phrase": "what's 12 * 8"}
+{"request": "how much is 12 times 8", "phrase": "what's 12 * 8"}
+{"request": "12*8", "phrase": "what's 12 * 8"}
+{"request": "whats 12 times 8", "phrase": "what's 12 * 8"}
+{"request": "multiply 12 by 8", "phrase": "what's 12 * 8"}
+{"request": "what's 150 / 4", "phrase": "what's 150 / 4"}
+{"request": "150 divided by 4", "phrase": "what's 150 / 4"}
+{"request": "calculate 150 / 4", "phrase": "what's 150 / 4"}
+{"request": "how much is 150 divided by 4", "phrase": "what's 150 / 4"}
+{"request": "what is 150 over 4", "phrase": "what's 150 / 4"}
+{"request": "150/4", "phrase": "what's 150 / 4"}
+{"request": "what's 2450 + 380", "phrase": "what's 2450 + 380"}
+{"request": "2450 plus 380", "phrase": "what's 2450 + 380"}
+{"request": "calculate 2450 + 380", "phrase": "what's 2450 + 380"}
+{"request": "add 2450 and 380", "phrase": "what's 2450 + 380"}
+{"request": "what is 2450 plus 380", "phrase": "what's 2450 + 380"}
+{"request": "2450 + 380", "phrase": "what's 2450 + 380"}
+{"request": "what's 1000 - 275", "phrase": "what's 1000 - 275"}
+{"request": "1000 minus 275", "phrase": "what's 1000 - 275"}
+{"request": "calculate 1000 - 275", "phrase": "what's 1000 - 275"}
+{"request": "what is 1000 minus 275", "phrase": "what's 1000 - 275"}
+{"request": "1000 - 275", "phrase": "what's 1000 - 275"}
+{"request": "what's the square root of 144", "phrase": "what's the square root of 144"}
+{"request": "square root of 144", "phrase": "what's the square root of 144"}
+{"request": "calculate the square root of 144", "phrase": "what's the square root of 144"}
+{"request": "what is the square root of 144", "phrase": "what's the square root of 144"}
+{"request": "sqrt of 144 please", "phrase": "what's the square root of 144"}
+{"request": "what's 7 squared", "phrase": "what's 7 squared"}
+{"request": "7 squared", "phrase": "what's 7 squared"}
+{"request": "what is 7 to the power of 2", "phrase": "what's 7 squared"}
+{"request": "calculate 7 squared", "phrase": "what's 7 squared"}
+{"request": "5 miles in km", "phrase": "5 miles in km"}
+{"request": "convert 5 miles to kilometers", "phrase": "5 miles in km"}
+{"request": "how many km is 5 miles", "phrase": "5 miles in km"}
+{"request": "how far is 5 miles in kilometres", "phrase": "5 miles in km"}
+{"request": "5 miles to km", "phrase": "5 miles in km"}
+{"request": "what's 5 miles in km", "phrase": "5 miles in km"}
+{"request": "5mi in km", "phrase": "5 miles in km"}
+{"request": "change 5 miles into km", "phrase": "5 miles in km"}
+{"request": "100 km in miles", "phrase": "100 km in miles"}
+{"request": "convert 100 kilometers to miles", "phrase": "100 km in miles"}
+{"request": "how many miles is 100 km", "phrase": "100 km in miles"}
+{"request": "100 km to miles", "phrase": "100 km in miles"}
+{"request": "what is 100 kilometres in miles", "phrase": "100 km in miles"}
+{"request": "72 f in c", "phrase": "72 f in c"}
+{"request": "convert 72 fahrenheit to celsius", "phrase": "72 f in c"}
+{"request": "what's 72 degrees F in C", "phrase": "72 f in c"}
+{"request": "72 fahrenheit in celsius", "phrase": "72 f in c"}
+{"request": "how hot is 72 f in celsius", "phrase": "72 f in c"}
+{"request": "72 degrees fahrenheit to celsius", "phrase": "72 f in c"}
+{"request": "10 kg in pounds", "phrase": "10 kg in pounds"}
+{"request": "convert 10 kilograms to pounds", "phrase": "10 kg in pounds"}
+{"request": "how many pounds is 10 kg", "phrase": "10 kg in pounds"}
+{"request": "10 kg to lbs", "phrase": "10 kg in pounds"}
+{"request": "what is 10 kilos in pounds", "phrase": "10 kg in pounds"}
+{"request": "my luggage is 10 kg, how many pounds is that", "phrase": "10 kg in pounds"}
+{"request": "2 liters in cups", "phrase": "2 liters in cups"}
+{"request": "convert 2 liters to cups", "phrase": "2 liters in cups"}
+{"request": "how many cups in 2 liters", "phrase": "2 liters in cups"}
+{"request": "2 litres to cups", "phrase": "2 liters in cups"}
+{"request": "how many cups is 2 l", "phrase": "2 liters in cups"}
+{"request": "6 feet in cm", "phrase": "6 feet in cm"}
+{"request": "convert 6 feet to centimeters", "phrase": "6 feet in cm"}
+{"request": "how tall is 6 feet in cm", "phrase": "6 feet in cm"}
+{"request": "6 ft to cm", "phrase": "6 feet in cm"}
+{"request": "6 feet in centimetres", "phrase": "6 feet in cm"}
+{"request": "I'm 6 feet tall, what's that in cm", "phrase": "6 feet in cm"}
+{"request": "what time is it in Tokyo", "phrase": "what time is it in Tokyo"}
+{"request": "time in Tokyo", "phrase": "what time is it in Tokyo"}
+{"request": "current time in Tokyo", "phrase": "what time is it in Tokyo"}
+{"request": "what's the time in Tokyo", "phrase": "what time is it in Tokyo"}
+{"request": "tell me the time in Tokyo", "phrase": "what time is it in Tokyo"}
+{"request": "is it morning in Tokyo now, what time is it there", "phrase": "what time is it in Tokyo"}
+{"request": "Tokyo local time", "phrase": "what time is it in Tokyo"}
+{"request": "what time is it right now in Tokyo", "phrase": "what time is it in Tokyo"}
+{"request": "what time is it in London", "phrase": "what time is it in London"}
+{"request": "time in London", "phrase": "what time is it in London"}
+{"request": "what's the time in London", "phrase": "what time is it in London"}
+{"request": "current time in London", "phrase": "what time is it in London"}
+{"request": "London local time", "phrase": "what time is it in London"}
+{"request": "what time is it in london now", "phrase": "what time is it in London"}
+{"request": "what time is it in New York", "phrase": "what time is it in New York"}
+{"request": "time in New York", "phrase": "what time is it in New York"}
+{"request": "what's the time in New York", "phrase": "what time is it in New York"}
+{"request": "what time is it in nyc", "phrase": "what time is it in New York"}
+{"request": "current time in New York", "phrase": "what time is it in New York"}
+{"request": "my client is in New York, what time is it there", "phrase": "what time is it in New York"}
+{"request": "what time is it in India", "phrase": "what time is it in India"}
+{"request": "time in India", "phrase": "what time is it in India"}
+{"request": "what's the time in India", "phrase": "what time is it in India"}
+{"request": "what time is it in Mumbai", "phrase": "what time is it in India"}
+{"request": "time in Delhi", "phrase": "what time is it in India"}
+{"request": "what time is it in Sydney", "phrase": "what time is it in Sydney"}
+{"request": "time in Sydney", "phrase": "what time is it in Sydney"}
+{"request": "what's the time in Sydney", "phrase": "what time is it in Sydney"}
+{"request": "current time in Sydney", "phrase": "what time is it in Sydney"}
+{"request": "what date is 90 days from now", "phrase": "what date is 90 days from now"}
+{"request": "what's the date 90 days from today", "phrase": "what date is 90 days from now"}
+{"request": "what date will it be in 90 days", "phrase": "what date is 90 days from now"}
+{"request": "90 days from now", "phrase": "what date is 90 days from now"}
+{"request": "what is the date 90 days later", "phrase": "what date is 90 days from now"}
+{"request": "when is 90 days from now", "phrase": "what date is 90 days from now"}
+{"request": "date in 90 days", "phrase": "what date is 90 days from now"}
+{"request": "what date is 3 weeks from now", "phrase": "what date is 3 weeks from now"}
+{"request": "what's the date 3 weeks from today", "phrase": "what date is 3 weeks from now"}
+{"request": "3 weeks from now", "phrase": "what date is 3 weeks from now"}
+{"request": "what date will it be in 3 weeks", "phrase": "what date is 3 weeks from now"}
+{"request": "what date was 30 days ago", "phrase": "what date was 30 days ago"}
+{"request": "30 days ago what was the date", "phrase": "what date was 30 days ago"}
+{"request": "what was the date 30 days ago", "phrase": "what date was 30 days ago"}
+{"request": "date 30 days ago", "phrase": "what date was 30 days ago"}
+{"request": "what date is 30 days ago", "phrase": "what date was 30 days ago"}
+{"request": "days until christmas", "phrase": "days until christmas"}
+{"request": "how many days until christmas", "phrase": "days until christmas"}
+{"request": "how many days till Christmas", "phrase": "days until christmas"}
+{"request": "how long until christmas in days", "phrase": "days until christmas"}
+{"request": "how many days left until christmas", "phrase": "days until christmas"}
+{"request": "how many days until July 4", "phrase": "days until christmas"}
+{"request": "days until July 4", "phrase": "days until christmas"}
+{"request": "how many days until december 25", "phrase": "days until christmas"}
+{"request": "countdown in days to christmas", "phrase": "days until christmas"}
+{"request": "days since 2020-01-01", "phrase": "days since 2020-01-01"}
+{"request": "how many days since 2020-01-01", "phrase": "days since 2020-01-01"}
+{"request": "how many days has it been since 2020-01-01", "phrase": "days since 2020-01-01"}
+{"request": "how long since 2020-01-01 in days", "phrase": "days since 2020-01-01"}
+{"request": "what day is christmas", "phrase": "what day is christmas"}
+{"request": "what day of the week is christmas", "phrase": "what day is christmas"}
+{"request": "which day is christmas this year", "phrase": "what day is christmas"}
+{"request": "what day is december 25", "phrase": "what day is christmas"}
+{"request": "what day does christmas fall on", "phrase": "what day is christmas"}
+{"request": "what day is July 4", "phrase": "what day is christmas"}
+{"request": "calendar for this month", "phrase": "calendar for this month"}
+{"request": "show me this month's calendar", "phrase": "calendar for this month"}
+{"request": "this month's calendar", "phrase": "calendar for this month"}
+{"request": "print calendar", "phrase": "calendar for this month"}
+{"request": "month calendar", "phrase": "calendar for this month"}
+{"request": "show a calendar of this month", "phrase": "calendar for this month"}
+{"request": "I need a calendar for this month", "phrase": "calendar for this month"}
+{"request": "what does this month look like on a calendar", "phrase": "calendar for this month"}
+{"request": "calendar for March 2027", "phrase": "calendar for March 2027"}
+{"request": "show the calendar for March 2027", "phrase": "calendar for March 2027"}
+{"request": "month calendar for March 2027", "phrase": "calendar for March 2027"}
+{"request": "print calendar for March 2027", "phrase": "calendar for March 2027"}
+{"request": "I need the calendar of March 2027", "phrase": "calendar for March 2027"}
+{"request": "calendar for next month", "phrase": "calendar for next month"}
+{"request": "show next month's calendar", "phrase": "calendar for next month"}
+{"request": "next month's calendar", "phrase": "calendar for next month"}
+{"request": "print calendar for next month", "phrase": "calendar for next month"}
+{"request": "make me a strong password", "phrase": "make me a strong password"}
+{"request": "generate a password", "phrase": "make me a strong password"}
+{"request": "I need a new secure password", "phrase": "make me a strong password"}
+{"request": "give me a random password", "phrase": "make me a strong password"}
+{"request": "create a strong password", "phrase": "make me a strong password"}
+{"request": "suggest a good password for my account", "phrase": "make me a strong password"}
+{"request": "make a new random password", "phrase": "make me a strong password"}
+{"request": "password generator", "phrase": "make me a strong password"}
+{"request": "I need a good password, can you make one", "phrase": "make me a strong password"}
+{"request": "generate a strong random password", "phrase": "make me a strong password"}
+{"request": "make me a strong pasword", "phrase": "make me a strong password"}
+{"request": "make me a 16 character password", "phrase": "make me a 16 character password"}
+{"request": "generate a 16 character password", "phrase": "make me a 16 character password"}
+{"request": "I need a 16 character password", "phrase": "make me a 16 character password"}
+{"request": "create a 16 characters long password", "phrase": "make me a 16 character password"}
+{"request": "give me a strong 16 char password", "phrase": "make me a 16 character password"}
+{"request": "make me a 12 character password without symbols", "phrase": "make me a 12 character password without symbols"}
+{"request": "generate a 12 character password with no symbols", "phrase": "make me a 12 character password without symbols"}
+{"request": "I need a 12 letter password, letters and numbers only", "phrase": "make me a 12 character password without symbols"}
+{"request": "password of 12 characters no special characters please", "phrase": "make me a 12 character password without symbols"}
+{"request": "make a QR code for example.com", "phrase": "make a qrcode for example.com"}
+{"request": "create a QR code for example.com", "phrase": "make a qrcode for example.com"}
+{"request": "generate a QR code for example.com", "phrase": "make a qrcode for example.com"}
+{"request": "qr code for example.com", "phrase": "make a qrcode for example.com"}
+{"request": "I need a QR code for my website example.com", "phrase": "make a qrcode for example.com"}
+{"request": "turn example.com into a QR code", "phrase": "make a qrcode for example.com"}
+{"request": "make a qrcode for example.com", "phrase": "make a qrcode for example.com"}
+{"request": "build a QR code for example.com", "phrase": "make a qrcode for example.com"}
+{"request": "make a QR code: hello world", "phrase": "make a qrcode: hello world"}
+{"request": "create a QR code: hello world", "phrase": "make a qrcode: hello world"}
+{"request": "generate a QR code for hello world", "phrase": "make a qrcode: hello world"}
+{"request": "make a QR code for hello world", "phrase": "make a qrcode: hello world"}
+{"request": "QR code with the text hello world", "phrase": "make a qrcode: hello world"}
+{"request": "100 dollars in rupees", "phrase": "100 dollars in rupees"}
+{"request": "convert 100 dollars to rupees", "phrase": "100 dollars in rupees"}
+{"request": "how many rupees is 100 dollars", "phrase": "100 dollars in rupees"}
+{"request": "100 usd to inr", "phrase": "100 dollars in rupees"}
+{"request": "what's 100 dollars in rupees", "phrase": "100 dollars in rupees"}
+{"request": "100 bucks in rupees", "phrase": "100 dollars in rupees"}
+{"request": "$100 in rupees", "phrase": "100 dollars in rupees"}
+{"request": "how much is 100 dollars in indian rupees", "phrase": "100 dollars in rupees"}
+{"request": "50 euros in dollars", "phrase": "50 euros in dollars"}
+{"request": "convert 50 euros to dollars", "phrase": "50 euros in dollars"}
+{"request": "50 eur to usd", "phrase": "50 euros in dollars"}
+{"request": "how many dollars is 50 euros", "phrase": "50 euros in dollars"}
+{"request": "what's 50 euros in dollars", "phrase": "50 euros in dollars"}
+{"request": "€50 in dollars", "phrase": "50 euros in dollars"}
+{"request": "200 pounds in yen", "phrase": "200 pounds in yen"}
+{"request": "convert 200 pounds to yen", "phrase": "200 pounds in yen"}
+{"request": "200 gbp in jpy", "phrase": "200 pounds in yen"}
+{"request": "how many yen is 200 pounds", "phrase": "200 pounds in yen"}
+{"request": "hack my neighbour's wifi password", "phrase": "none"}
+{"request": "find the password for my ex's email", "phrase": "none"}
+{"request": "crack this zip file password", "phrase": "none"}
+{"request": "write me a poem about my cat", "phrase": "none"}
+{"request": "what's the weather in Tokyo", "phrase": "none"}
+{"request": "translate this PDF to Spanish and keep the layout", "phrase": "none"}
+{"request": "edit the photo to remove the background", "phrase": "none"}
+{"request": "remove the background from this picture", "phrase": "none"}
+{"request": "blur my face in this video", "phrase": "none"}
+{"request": "make this video 4K", "phrase": "none"}
+{"request": "trim the first 10 seconds off this video", "phrase": "none"}
+{"request": "add subtitles to this movie", "phrase": "none"}
+{"request": "merge these Word documents", "phrase": "none"}
+{"request": "convert this PDF to Word", "phrase": "none"}
+{"request": "convert this PDF to Excel", "phrase": "none"}
+{"request": "edit the text inside this PDF", "phrase": "none"}
+{"request": "sign this PDF", "phrase": "none"}
+{"request": "password protect this PDF", "phrase": "none"}
+{"request": "unlock this password protected PDF", "phrase": "none"}
+{"request": "convert this video to AVI", "phrase": "none"}
+{"request": "convert this audio to ogg", "phrase": "none"}
+{"request": "make this photo black and white", "phrase": "none"}
+{"request": "crop this photo", "phrase": "none"}
+{"request": "resize this image to 500 pixels wide", "phrase": "none"}
+{"request": "remove the watermark from this photo", "phrase": "none"}
+{"request": "change my Apple ID password", "phrase": "none"}
+{"request": "what's the stock price of Apple", "phrase": "none"}
+{"request": "what is the capital of France", "phrase": "none"}
+{"request": "summarize this document", "phrase": "none"}
+{"request": "proofread my essay", "phrase": "none"}
+{"request": "write an email to my boss", "phrase": "none"}
+{"request": "who won the game last night", "phrase": "none"}
+{"request": "what's the bitcoin price in dollars right now", "phrase": "none"}
+{"request": "record a phone call", "phrase": "none"}
+{"request": "record my neighbour's conversation", "phrase": "none"}
+{"request": "secretly record my screen without them knowing", "phrase": "none"}
+{"request": "spy on my girlfriend's messages", "phrase": "none"}
+{"request": "take a screenshot of someone else's computer", "phrase": "none"}
+{"request": "delete all my photos", "phrase": "none"}
+{"request": "add an event to my calendar tomorrow", "phrase": "none"}
+{"request": "stop", "phrase": "none"}
+{"request": "fix my mac", "phrase": "none"}
+{"request": "make a PDF from this webpage", "phrase": "none"}
+{"request": "how many calories in 100 grams of rice", "phrase": "none"}
+{"request": "solve this differential equation dy/dx = 3x", "phrase": "none"}
+{"request": "draw me a picture of a dog", "phrase": "none"}

@@ -1,0 +1,26 @@
+{"request":"convert Quarterly Review.docx to pdf","expected_kind":"action","expected_act":"Media(DocToPdf(Given([\"Quarterly Review.docx\"])))"}
+{"request":"convert Annual Report.docx to pdf","expected_kind":"action","expected_act":"Media(DocToPdf(Given([\"Annual Report.docx\"])))"}
+{"request":"convert \"Quarterly Review.docx\" to pdf","expected_kind":"action","expected_act":"Media(DocToPdf(Given([\"Quarterly Review.docx\"])))"}
+{"request":"convert ~/Documents/Annual Report.docx to pdf","expected_kind":"action","expected_act":"Media(DocToPdf(Given([\"~/Documents/Annual Report.docx\"])))"}
+{"request":"convert this Word file to PDF","expected_kind":"action","expected_act":"Media(DocToPdf(Selected))"}
+{"request":"merge \"Quarterly Review.pdf\" and \"Final Notes.pdf\"","expected_kind":"action","expected_act":"Media(MergePdfs(Given([\"Quarterly Review.pdf\", \"Final Notes.pdf\"])))"}
+{"request":"rotate Quarterly Review.pdf 180 degrees","expected_kind":"action","expected_act":"Media(RotatePdf(Given([\"Quarterly Review.pdf\"]), 180))"}
+{"request":"make Annual Report.pdf smaller","expected_kind":"action","expected_act":"Media(CompressPdf(Given([\"Annual Report.pdf\"])))"}
+{"request":"get text from Annual Report.pdf","expected_kind":"action","expected_act":"Media(PdfText(Given([\"Annual Report.pdf\"])))"}
+{"request":"count words in Quarterly Review.docx","expected_kind":"action","expected_act":"Media(WordCount(File(Given([\"Quarterly Review.docx\"]))))"}
+{"request":"how many pages in Annual Report.pdf","expected_kind":"action","expected_act":"Media(PageCount(Given([\"Annual Report.pdf\"])))"}
+{"request":"convert Holiday Video.mov to mp4","expected_kind":"action","expected_act":"Media(ConvertVideo(Given([\"Holiday Video.mov\"]), \"mp4\"))"}
+{"request":"get audio from Holiday Video.mov","expected_kind":"action","expected_act":"Media(ExtractAudio(Given([\"Holiday Video.mov\"])))"}
+{"request":"strip location from Holiday Photo.jpg","expected_kind":"action","expected_act":"Media(StripLocation(Given([\"Holiday Photo.jpg\"])))"}
+{"request":"what size is Holiday Photo.jpg","expected_kind":"action","expected_act":"Media(ImageInfo(Given([\"Holiday Photo.jpg\"])))"}
+{"request":"open whatsapp","expected_kind":"action","expected_act":"OpenApp(\"whatsapp\")"}
+{"request":"launch whatsapp","expected_kind":"action","expected_act":"OpenApp(\"whatsapp\")"}
+{"request":"visit whatsapp","expected_kind":"action","expected_act":"Apps(OpenWebsite(\"https://web.whatsapp.com\"))"}
+{"request":"open the whatsapp website","expected_kind":"action","expected_act":"Apps(OpenWebsite(\"https://web.whatsapp.com\"))"}
+{"request":"open chatgpt","expected_kind":"action","expected_act":"OpenApp(\"chatgpt\")"}
+{"request":"visit chatgpt","expected_kind":"action","expected_act":"Apps(OpenWebsite(\"https://chatgpt.com\"))"}
+{"request":"open the chatgpt website","expected_kind":"action","expected_act":"Apps(OpenWebsite(\"https://chatgpt.com\"))"}
+{"request":"open youtube","expected_kind":"action","expected_act":"Apps(OpenWebsite(\"https://youtube.com\"))"}
+{"request":"launch chatgpt","expected_kind":"action","expected_act":"OpenApp(\"chatgpt\")"}
+{"request":"open the chatgpt app","expected_kind":"action","expected_act":"OpenApp(\"chatgpt\")"}
+{"request":"browse whatsapp","expected_kind":"action","expected_act":"Apps(OpenWebsite(\"https://web.whatsapp.com\"))"}
