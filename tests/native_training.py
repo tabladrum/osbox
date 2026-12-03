@@ -1,4 +1,4 @@
-"""Integration test for an ephemeral macOS/Windows GitHub-hosted runner."""
+"""Legacy trainer activation on an ephemeral hosted runner; catalog routing is separate."""
 import json
 import os
 import pathlib
@@ -25,10 +25,16 @@ def start():
 
 process, ask = start()
 try:
-    assert "bundled" in ask("show the host name")["debug"]
+    locations = ask("Show training files")["text"]
+    fields = dict(line.split(": ", 1) for line in locations.splitlines())
+    active = pathlib.Path(fields["Active model"])
+    generated = pathlib.Path(fields["Models and evaluation reports"]) / active.name
+    assert not active.exists(), "This check requires a fresh per-user model directory"
     receipt = ask("Train my model")
     trained = ask("Apply", receipt["pending"])
     assert "Activated" in trained["text"], trained
+    trained_bytes = active.read_bytes()
+    assert trained_bytes and trained_bytes == generated.read_bytes()
     ask("Quit")
     assert process.wait(timeout=5) == 0
 finally:
@@ -38,9 +44,10 @@ finally:
 
 process, ask = start()
 try:
+    assert str(active) in ask("Show training files")["text"]
+    assert active.read_bytes() == trained_bytes
     result = ask("show the host name")
-    assert "installed" in result["debug"] and "hostname" in result["debug"], result
-    assert result["text"].strip()
+    assert result["text"].strip() and not result.get("error"), result
     ask("Quit")
     assert process.wait(timeout=5) == 0
 finally:

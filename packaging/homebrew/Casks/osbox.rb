@@ -2,7 +2,8 @@ cask "osbox" do
   version "0.3.0-beta.1"
   sha256 "9fe6b48ceb35823d9656c8dc0eb8fcce623bcd512bf81e65ec973ddd136e138a"
 
-  url "https://github.com/tabladrum/osbox/releases/download/v0.3.0-beta.1/OSBox-lite.zip"
+  url "https://api.github.com/repos/tabladrum/osbox/releases/assets/829446205",
+      header: ["Accept: application/octet-stream", ("Authorization: Bearer #{ENV['HOMEBREW_GITHUB_API_TOKEN']}" if ENV['HOMEBREW_GITHUB_API_TOKEN'])].compact
   name "OSBox"
   desc "Offline Mac assistant with a native command bar"
   homepage "https://github.com/tabladrum/osbox"
