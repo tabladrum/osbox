@@ -17,6 +17,7 @@ __pycache__/
 !/validation/broad-training/parent-provenance.json
 !/validation/independent-products/release.json
 !/validation/independent-products/lifecycle.json
+!/validation/beta-release/release.json
 !/validation/mismatch40/review.md
 !/validation/mismatch40/label-review.json
 !/validation/mismatch40/remaining-corpus-failures.md

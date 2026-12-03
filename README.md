@@ -16,9 +16,9 @@
 
 Ask OSBox to find a file, explain a terminal error, adjust a setting or help with a project. It interprets requests locally using a trained intent model and an action catalog. No cloud inference, subscription or runtime account is required. Actions such as visiting a website or using an online service still need a connection.
 
-**Private beta · Apple Silicon · macOS 14+**
+**Public beta · Apple Silicon · macOS 14+**
 
-Repository access is required to download this beta. Packages are signed ad hoc and are **not notarized**; macOS may block the app's first launch. Supported-version, permission and workflow testing is still in progress.
+Packages are signed ad hoc and are **not notarized**; macOS may block the app's first launch. Supported-version, permission and workflow testing is still in progress. This is an early beta, not a stable release.
 
 ## Two ways to use it
 
@@ -50,16 +50,9 @@ OSBox can help with files, sound and display settings, system checks, apps, Git,
 
 ## Install with Homebrew
 
-You need access to both [this repository](https://github.com/tabladrum/osbox) and the [private Homebrew tap](https://github.com/tabladrum/homebrew-osbox).
-
-Authenticate GitHub CLI once, then use your existing GitHub credentials for the private downloads:
+Install from the [public Homebrew tap](https://github.com/tabladrum/homebrew-osbox). No GitHub account or token is required:
 
 ```sh
-# If GitHub CLI is not installed: brew install gh
-gh auth login
-gh auth setup-git
-export HOMEBREW_GITHUB_API_TOKEN="$(gh auth token)"
-
 brew tap tabladrum/osbox
 
 # Terminal command
@@ -69,17 +62,15 @@ brew install tabladrum/osbox/osbox-cli
 brew install --cask tabladrum/osbox/osbox
 ```
 
-Keep the token out of scripts and repository files. Set it again in a new shell before private Homebrew downloads or upgrades. OSBox itself does not use this token.
-
 If you already installed `o` manually, remove that installation with `~/.local/bin/o install-command --remove` before switching to Homebrew. Remove a manually installed OSBox.app before installing the cask. Shared user data is preserved.
 
 ## Install from the release
 
-Get [v0.3.0-beta.1](https://github.com/tabladrum/osbox/releases/tag/v0.3.0-beta.1) while signed in, or download with GitHub CLI:
+Get [v0.3.0-beta.1](https://github.com/tabladrum/osbox/releases/tag/v0.3.0-beta.1) in your browser, or download the CLI and checksums directly:
 
 ```sh
-gh release download v0.3.0-beta.1 --repo tabladrum/osbox \
-  --pattern OSBox-cli.zip --pattern OSBox-lite.zip --pattern SHA256SUMS.txt
+curl -fLO https://github.com/tabladrum/osbox/releases/download/v0.3.0-beta.1/OSBox-cli.zip
+curl -fLO https://github.com/tabladrum/osbox/releases/download/v0.3.0-beta.1/SHA256SUMS.txt
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
@@ -114,7 +105,7 @@ The optional legacy router has not shown additional useful recoveries in the rev
 
 ## Update or remove
 
-For Homebrew installs, authenticate as above and use:
+For Homebrew installs, use:
 
 ```sh
 brew upgrade tabladrum/osbox/osbox-cli

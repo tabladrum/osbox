@@ -53,7 +53,7 @@ def download(name, cask=False):
 
   def caveats
     <<~EOS
-      OSBox is a private beta, signed ad hoc and not notarized.
+      OSBox is an early beta, signed ad hoc and not notarized.
       Some catalog actions run immediately; review requests and results.
       macOS permissions must be granted when needed.
       The app is installed separately: brew install --cask tabladrum/osbox/osbox
@@ -75,7 +75,7 @@ end
   app "OSBox-native.app", target: "OSBox.app"
 
   caveats <<~EOS
-    Private beta: signed ad hoc, not notarized. macOS may block first launch.
+    Early beta: signed ad hoc, not notarized. macOS may block first launch.
     Press Option-Space to open the command bar.
     The CLI is separate: brew install tabladrum/osbox/osbox-cli
     Removing the app preserves shared journals, undo records and optional models.
