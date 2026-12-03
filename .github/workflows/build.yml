@@ -4,27 +4,18 @@ permissions:
   contents: read
 jobs:
   build:
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [macos-latest, windows-latest, ubuntu-latest]
-    runs-on: ${{ matrix.os }}
+    name: Mac engine
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
       - run: cargo run --locked --bin osbox-train -- --data training/corpus.tsv --check
       - run: cargo test --locked
       - run: cargo build --release --locked
       - name: Train, activate, restart and route on macOS
-        if: runner.os == 'macOS'
         run: python3 tests/native_training.py target/release/osbox
-      - name: Train, activate, restart and route on Windows
-        if: runner.os == 'Windows'
-        run: python tests/native_training.py target/release/osbox.exe
       - uses: actions/upload-artifact@v4
         with:
-          name: osbox-${{ matrix.os }}
+          name: osbox-macos-developer-binaries
           path: |
-            target/release/osbox.exe
             target/release/osbox
-            target/release/osbox-train.exe
             target/release/osbox-train

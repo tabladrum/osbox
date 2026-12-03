@@ -89,6 +89,7 @@ def inventory():
     for index, line in enumerate(phrases.read_text().splitlines(), 1):
         if line.strip() and not line.startswith("#"):
             request, expected = line.split("\t", 1)
+            expected = expected.replace("/Users/tapabratapal", str(pathlib.Path.home()))
             cases.append(dict(id=f"permanent:{index}", suite="permanent phrases", check="substring", request=request, expected=expected))
     for index, row in enumerate(training, 1):
         cases.append(dict(id=f"corpus:{index}", suite="training corpus (label discrepancies)", check="family",

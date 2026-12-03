@@ -145,6 +145,8 @@ cargo build --release --locked
 
 A source build alone does not include the approved intent-model weights. Complete Mac packaging requires those model inputs plus Rust, Swift and CMake; end users need none of these tools. See [independent product builds](INDEPENDENT_PRODUCTS.md) and [training](TRAINING.md).
 
+This release supports macOS only. Historical Windows/Linux engine code is not currently build-qualified. Source CI checks the Mac engine; a separate workflow checks the model-inclusive release packages on a fresh Mac runner.
+
 | Documentation | Contents |
 |---|---|
 | [ACTIONS.md](ACTIONS.md) | Capabilities and supported operations |

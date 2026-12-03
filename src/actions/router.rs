@@ -1530,15 +1530,19 @@ mod tests {
     #[test]
     fn user_tested_phrases() {
         let mut failures = vec![];
+        let home = dirs::home_dir().expect("home directory").to_string_lossy().into_owned();
         for line in include_str!("user_phrases.tsv").lines().filter(|l| !l.starts_with('#') && !l.trim().is_empty()) {
             let (input, want) = line.split_once('\t').expect("tab-separated");
+            // The historical fixture records the author's Downloads path.
+            // Keep the complete expected action, resolving it for this runner.
+            let want = want.replace("/Users/tapabratapal", &home);
             // As OSBox really routes: with spelling correction.
             let got = match super::super::route_fixing(input).map(|r| r.0) {
                 Some(Routed::Act(a)) => format!("{a:?}"),
                 Some(Routed::Reply(t)) => format!("reply:{t}"),
                 None => "none".into(),
             };
-            let ok = match want {
+            let ok = match want.as_str() {
                 "none" => got == "none",
                 "!none" => got != "none",
                 w if w.starts_with('!') => !got.contains(&w[1..]),

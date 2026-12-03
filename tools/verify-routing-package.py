@@ -75,6 +75,7 @@ def main():
         assert len(routed) == len(phrases)
         checks = []
         for (request, want), row in zip(phrases, routed):
+            want = want.replace("/Users/tapabratapal", str(pathlib.Path.home()))
             assert row["input"] == request
             route = row["routed"] or {}
             actual = route.get("act") or ("reply:" + route["reply"] if "reply" in route else "none")
