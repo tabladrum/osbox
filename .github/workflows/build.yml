@@ -19,3 +19,15 @@ jobs:
           path: |
             target/release/osbox
             target/release/osbox-train
+  trainer:
+    name: Portable trainer (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo test --locked --lib --bin osbox-train
+      - run: cargo build --release --locked --bin osbox-train
+      - run: cargo run --locked --bin osbox-train -- --data training/corpus.tsv --check
