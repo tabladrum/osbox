@@ -8,8 +8,8 @@
 <p align="center">
   <a href="https://github.com/tabladrum/osbox/releases/tag/v0.3.0-beta.1">Download beta</a> ·
   <a href="#install-with-homebrew">Install</a> ·
-  <a href="ACTIONS.md">Actions</a> ·
-  <a href="RELEASE_READINESS.md">Release status</a>
+  <a href="#try-it">Examples</a> ·
+  <a href="#beta-status">Beta status</a>
 </p>
 
 ---
@@ -44,7 +44,7 @@ o undo
 
 Run `o` without arguments for a conversation. The app accepts the same requests.
 
-OSBox can help with files, sound and display settings, system checks, apps, Git, documents and more. See the [action catalog](ACTIONS.md) for scope and limitations.
+OSBox can help with files, sound and display settings, system checks, apps, Git, documents and more. Ask `o help` for supported task areas.
 
 **Confirmation is not universal.** Explicit shell commands and operations that require a preview wait for approval. Some reversible catalog actions execute immediately. Routing can be wrong, and undo is available only for supported changes. `--json` and `Plan:` are not dry-run modes; use `--route-lines` for interpretation-only checks.
 
@@ -119,11 +119,11 @@ For a manual CLI install, run the new archive's installer with the same prefix t
 
 These operations preserve shared user data under `~/Library/Application Support/osbox`.
 
-## What has been checked
+## Beta status
 
-The common runtime passed **179 Rust tests** and **15 lifecycle check groups**, including independent installation, update, uninstall, damaged-upgrade rejection and model discovery. Across **1,656 acceptance requests**, the CLI, app and preceding engine routed identically. Package checks also cover signatures, dependencies and argument fidelity.
+Automated checks cover routing, arguments, shell previews, exit status, model discovery and independent installation/update/removal. Release packages are also checked on a fresh Mac runner. These checks do not establish an accuracy percentage for arbitrary requests.
 
-These are regression results, not an independent accuracy percentage. Visible UI, clean-machine permission flows and real communications/admin/power workflows remain incompletely tested. [Validation](VALIDATION.md) and [release readiness](RELEASE_READINESS.md) describe the evidence and gaps.
+Visible UI, interactive permission flows, the supported macOS version matrix and real communications/admin/power workflows remain incompletely tested. Packages are signed ad hoc and are not notarized. Review requests and results, especially for actions that change files or settings.
 
 ## Build and contribute
 
@@ -134,17 +134,14 @@ cargo test --locked
 cargo build --release --locked
 ```
 
-A source build alone does not include the approved intent-model weights. Complete Mac packaging requires those model inputs plus Rust, Swift and CMake; end users need none of these tools. See [independent product builds](INDEPENDENT_PRODUCTS.md) and [training](TRAINING.md).
+A source build alone does not include the trained intent-model weights. Complete Mac packaging requires model inputs plus Rust, Swift and CMake; end users need none of these tools. See the [build guide](docs/BUILDING.md).
 
 This release supports macOS only. Historical Windows/Linux engine code is not currently build-qualified. Source CI checks the Mac engine; a separate workflow checks the model-inclusive release packages on a fresh Mac runner.
 
 | Documentation | Contents |
 |---|---|
-| [ACTIONS.md](ACTIONS.md) | Capabilities and supported operations |
-| [INDEPENDENT_PRODUCTS.md](INDEPENDENT_PRODUCTS.md) | Shared runtime, packaging and lifecycle |
-| [VALIDATION.md](VALIDATION.md) | Tests and their limits |
-| [RELEASE_READINESS.md](RELEASE_READINESS.md) | Remaining public-release work |
-| [TRAINING.md](TRAINING.md) | Model development and evaluation |
+| [Build guide](docs/BUILDING.md) | Source checks, shared runtime and Mac packaging |
+| [CLI guide](packaging/cli/README.md) | Standalone installation, updates and removal |
 | [THIRD_PARTY.md](THIRD_PARTY.md) | Dependency and content notices |
 
 Report a reproducible problem in [Issues](https://github.com/tabladrum/osbox/issues), including your macOS version, the request and the result. Remove personal data before attaching logs.

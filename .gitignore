@@ -7,20 +7,16 @@ __pycache__/
 .env.*
 !.env.example
 
-# Local machine inventories, command output and repeated bulk audit dumps.
-# Preserve the small evaluation inputs and selected reviewed evidence below.
+# Public Markdown is an explicit allowlist. Internal notes stay local.
+*.md
+!/README.md
+!/THIRD_PARTY.md
+!/packaging/cli/README.md
+!/docs/BUILDING.md
+/prism.yaml
+
+# Local audit output stays local; retain only required evaluation inputs.
 /validation/**
 !/validation/**/
-!/validation/README.md
 !/validation/official-training/frozen-probes.json
 !/validation/release-readiness/holdout-manifest.json
-!/validation/broad-training/parent-provenance.json
-!/validation/independent-products/release.json
-!/validation/independent-products/lifecycle.json
-!/validation/beta-release/release.json
-!/validation/mismatch40/review.md
-!/validation/mismatch40/label-review.json
-!/validation/mismatch40/remaining-corpus-failures.md
-!/validation/mismatch90/review.md
-!/validation/mismatch90/label-review.json
-!/validation/release-readiness/remaining-failures.md
