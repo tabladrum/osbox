@@ -7,14 +7,15 @@ const BAR: usize = 10;
 
 /// The body of an answer, one string per printed line, indented under the title.
 pub(super) fn body(lines: &[&str], style: &Style) -> Vec<String> {
-    let mut out = vec![];
+    // Each line with where its continuation starts when it wraps (None: under its text).
+    let mut out: Vec<(String, Option<usize>)> = vec![];
     let mut blank = true; // no blank line straight after the title
     let mut i = 0;
     while i < lines.len() {
         let line = lines[i].trim_end();
         if line.is_empty() {
             if !blank {
-                out.push(String::new());
+                out.push((String::new(), None));
             }
             blank = true;
             i += 1;
@@ -23,7 +24,7 @@ pub(super) fn body(lines: &[&str], style: &Style) -> Vec<String> {
         blank = false;
         let run = lines[i..].iter().take_while(|l| pair(l).is_some()).count();
         if run > 0 {
-            out.extend(pairs(&lines[i..i + run], style));
+            out.extend(pairs(&lines[i..i + run], style).into_iter().map(|l| (l, None)));
             i += run;
             continue;
         }
@@ -34,15 +35,15 @@ pub(super) fn body(lines: &[&str], style: &Style) -> Vec<String> {
             continue;
         }
         let over_list = lines.get(i + 1).is_some_and(|n| n.starts_with(' ') && !n.trim().is_empty());
-        out.push(format!("  {}", one(line, over_list, style)));
+        out.push((format!("  {}", one(line, over_list, style)), None));
         i += 1;
     }
-    while out.last().is_some_and(String::is_empty) {
+    while out.last().is_some_and(|(l, _)| l.is_empty()) {
         out.pop();
     }
     match width() {
-        Some(w) => out.iter().flat_map(|l| wrap(l, w, None)).collect(),
-        None => out,
+        Some(w) => out.iter().flat_map(|(l, hang)| wrap(l, w, *hang)).collect(),
+        None => out.into_iter().map(|(l, _)| l).collect(),
     }
 }
 
@@ -202,7 +203,8 @@ fn sized(line: &str) -> Option<(usize, &str, f64, &str)> {
     rest.starts_with(' ').then(|| (line.len() - t.len(), &t[..number.len() + 1 + unit.len()], size, rest.trim()))
 }
 
-fn sizes(lines: &[&str], style: &Style) -> Vec<String> {
+/// Size rows; a wrapped row continues under its name, past the bar.
+fn sizes(lines: &[&str], style: &Style) -> Vec<(String, Option<usize>)> {
     let rows: Vec<(usize, &str, f64, &str)> = lines.iter().filter_map(|l| sized(l)).collect();
     let width = rows.iter().map(|r| r.1.chars().count()).max().unwrap_or(0);
     let shares = relative(rows.iter().map(|r| r.2).collect());
@@ -215,7 +217,8 @@ fn sizes(lines: &[&str], style: &Style) -> Vec<String> {
                 Some((w, h)) => (w.trim_end(), format!("  {} {}", style.dim("→"), inline(h, style, ""))),
                 None => (*rest, String::new()),
             };
-            format!("{}{pad}{}  {}  {}{hint}", " ".repeat(indent + 2), style.paint("1;33", size), bar(shares[n], style), soften(what, style))
+            let line = format!("{}{pad}{}  {}  {}{hint}", " ".repeat(indent + 2), style.paint("1;33", size), bar(shares[n], style), soften(what, style));
+            (line, Some(indent + 2 + width + 2 + BAR + 2))
         })
         .collect()
 }
@@ -354,8 +357,9 @@ mod tests {
     fn sizes_and_hints_keep_their_text() {
         let on = Style { on: true };
         let lines = ["  145.76 GB  ~/Projects", "   73.70 GB  App caches (Library/Caches)   → say “how big are my caches”"];
-        let out: Vec<String> = body(&lines, &on).iter().map(|l| plain(l)).collect();
+        let out: Vec<String> = sizes(&lines, &on).iter().map(|(l, _)| plain(l)).collect();
         assert_eq!(out[0], "    145.76 GB  ██████████  ~/Projects");
+        assert_eq!(sizes(&lines, &on)[0].1, Some(27));
         assert!(out[1].starts_with("     73.70 GB  █████"), "{}", out[1]);
         assert!(out[1].ends_with("App caches (Library/Caches)  → say “how big are my caches”"), "{}", out[1]);
     }
