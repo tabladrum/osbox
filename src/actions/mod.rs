@@ -619,7 +619,7 @@ fn pinned(input: &str) -> bool {
 /// names precisely); otherwise the model's family wins, with its template filled
 /// from the detail words it found, accepted only if that routes back to the same
 /// family. None when it isn't sure or can't fill the template.
-fn route_by_model(input: &str, rules: &Option<Routed>) -> Option<Routed> {
+fn route_by_model(input: &str, rules: &Option<Routed>, prediction: Option<&crate::intent::Prediction>) -> Option<Routed> {
     if std::env::var("OSBOX_INTENT").as_deref() == Ok("off") {
         return None;
     }
@@ -688,7 +688,7 @@ fn route_by_model(input: &str, rules: &Option<Routed>) -> Option<Routed> {
     if shell::pasted_command(input).is_some() || pinned(input) {
         return None;
     }
-    let p = crate::intent::predict(input)?;
+    let p = prediction?;
     let sure = std::env::var("OSBOX_INTENT_MIN").ok().and_then(|v| v.parse().ok()).unwrap_or(INTENT_SURE);
     if p.prob < sure || p.family == "NONE" {
         return None;
@@ -828,6 +828,65 @@ mod model_argument_tests {
 }
 
 pub fn route_fixing(input: &str) -> Option<(Routed, String)> {
+    let req = router::normalize(input);
+    let prediction = (std::env::var("OSBOX_INTENT").as_deref() != Ok("off"))
+        .then(|| crate::intent::predict(input)).flatten();
+    let explain = crate::intent::explanation_probability(input) >= 0.8
+        || ["how to", "how do i", "how can i", "how do you", "how would i", "how should i", "teach me", "show me how"].iter().any(|phrase| req.starts(phrase));
+    if !explain {
+        return resolve_request(input, prediction.as_ref());
+    }
+    let rules = route(input);
+    if matches!(rules, Some(Routed::Act(Act::Everyday(everyday::Action::Apple(..) | everyday::Action::AppleChoices(_) | everyday::Action::Guide(_))))) {
+        return rules.map(|r| (r, String::new()));
+    }
+    let threshold = std::env::var("OSBOX_INTENT_MIN").ok().and_then(|v| v.parse().ok()).unwrap_or(INTENT_SURE);
+    // Preserve specific instructional answers and refusals from the catalog.
+    if let Some(Routed::Reply(ref text)) = rules {
+        if !text.starts_with("I can do that for you.") {
+            return rules.map(|r| (r, String::new()));
+        }
+    }
+    // A long lead-in can dilute the topic score. Trust a second reading of
+    // the infinitive only when it agrees with the original top family.
+    let focused = prediction.as_ref().filter(|p| p.prob < threshold).and_then(|original| {
+        let lower = input.to_ascii_lowercase();
+        let (prefix, _) = lower.split_once(" to ")?;
+        let topic = input.get(prefix.len() + 4..)?;
+        crate::intent::predict(topic).filter(|p| p.family == original.family && p.prob >= threshold)
+    });
+    if let Some(pred) = focused.as_ref().or(prediction.as_ref()).filter(|p| p.prob >= threshold) {
+        if pred.family == "Git(Init)" {
+            return Some((Routed::Reply("Open Terminal in your project folder and run `git init`. This creates a hidden .git directory. Run `git status` to check the result.".into()), String::new()));
+        }
+        if rules.is_none() {
+            if let Some((phrase, slots)) = crate::intent::model().and_then(|m| m.template(&pred.family)) {
+                let filled = slots.iter().try_fold(phrase.clone(), |text, name| {
+                    let (_, value) = pred.slots.iter().find(|(slot, value)| slot == name && !value.trim().is_empty())?;
+                    Some(text.replace(&format!("{{{name}}}"), value))
+                });
+                if let Some(phrase) = filled {
+                    if matches!(route(&phrase), Some(Routed::Act(ref a)) if crate::intent::family_of(&format!("{a:?}")) == pred.family) {
+                        return Some((Routed::Reply(format!("In OSBox, ask “{phrase}”.")), String::new()));
+                    }
+                }
+            }
+        }
+    }
+    let (route, note) = resolve_request(input, prediction.as_ref()).unwrap_or_else(|| (Routed::Reply("Which task would you like instructions for? Include the app or command name.".into()), String::new()));
+    match route {
+        Routed::Act(a) if !read_only(&a) => {
+            let text = router::say_it(&a)
+                .filter(|s| matches!(router::route(s), Some(Routed::Act(actual)) if actual == a))
+                .map(|s| format!("In OSBox, ask “{s}”."))
+                .unwrap_or_else(|| "Which part would you like instructions for?".into());
+            Some((Routed::Reply(text), note))
+        }
+        other => Some((other, note)),
+    }
+}
+
+fn resolve_request(input: &str, prediction: Option<&crate::intent::Prediction>) -> Option<(Routed, String)> {
     let as_typed = route(input);
     // Names in an OS warning are data, not vocabulary to spell-correct.
     if matches!(&as_typed, Some(Routed::Act(Act::Apps(apps::Action::CantOpen(Some(_))))))
@@ -842,16 +901,18 @@ pub fn route_fixing(input: &str) -> Option<(Routed, String)> {
         None => (input, String::new()),
     };
     let rules_for_text = if corrected.is_some() { route(text) } else { as_typed.clone() };
+    let corrected_prediction = corrected.as_ref().and_then(|_| prediction.and_then(|_| crate::intent::predict(text)));
+    let prediction = corrected_prediction.as_ref().or(prediction);
     let fallback = std::env::var("OSBOX_INTENT").as_deref() == Ok("fallback");
     if !fallback {
-        if let Some(r) = route_by_model(text, &rules_for_text) {
+        if let Some(r) = route_by_model(text, &rules_for_text, prediction) {
             return Some((r, note));
         }
     }
     let as_typed = route(input);
     // Rules first, the model only when the rules found no action.
     if fallback && !matches!(as_typed, Some(Routed::Act(ref a)) if !matches!(a, Act::Everyday(everyday::Action::Apple(..) | everyday::Action::AppleChoices(_)))) {
-        if let Some(r) = route_by_model(text, &None) {
+        if let Some(r) = route_by_model(text, &None, prediction) {
             return Some((r, note));
         }
     }

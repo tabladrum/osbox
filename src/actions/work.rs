@@ -1358,7 +1358,7 @@ pub fn say_it(a: &Action) -> Option<String> {
         Action::Cancel(_) => "cancel my 3pm meeting".into(),
         Action::ReminderDone(_) => "mark buy milk as done".into(),
         Action::AddContact { .. } => "add Sam Lee to my contacts 555 123 4567".into(),
-        Action::Directions(_) => "directions to the airport".into(),
+        Action::Directions(place) => format!("directions to {place}"),
         Action::Weather => "what's the weather".into(),
         Action::UnreadDigest => "catch me up on email".into(),
         Action::ReplyWith { .. } => "reply yes to the last email".into(),

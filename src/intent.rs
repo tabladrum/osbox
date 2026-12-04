@@ -47,6 +47,18 @@ pub struct Prediction {
     pub slots: Vec<(String, String)>,
 }
 
+/// A compact logistic classifier trained on paired instruction and action
+/// requests. The operation encoder and this classifier share the original text.
+pub fn explanation_probability(text: &str) -> f32 {
+    static MODE: OnceLock<(f32, HashMap<String, f32>)> = OnceLock::new();
+    let (bias, weights) = MODE.get_or_init(|| serde_json::from_str(include_str!("request-mode.json")).expect("valid request mode weights"));
+    // Politeness can precede either mode ("could you show me how to ...").
+    let normalized = crate::actions::router::normalize(text);
+    let words: Vec<_> = normalized.s.split_whitespace().take(6).collect();
+    let logit = (1..=words.len()).filter_map(|n| weights.get(&words[..n].join(" "))).sum::<f32>() + bias;
+    1.0 / (1.0 + (-logit).exp())
+}
+
 fn f16_to_f32(h: u16) -> f32 {
     let sign = ((h >> 15) as u32) << 31;
     let exp = ((h >> 10) & 0x1f) as u32;

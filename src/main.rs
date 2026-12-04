@@ -61,7 +61,7 @@ fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
         for line in std::io::stdin().lock().lines() {
             let line = line?;
             let p = intent::predict(&line);
-            println!("{}", serde_json::json!({"input": line, "family": p.as_ref().map(|p| p.family.clone()), "prob": p.as_ref().map(|p| p.prob), "slots": p.as_ref().map(|p| p.slots.clone()), "others": p.as_ref().map(|p| p.others.clone())}));
+            println!("{}", serde_json::json!({"input": line, "explain_probability": intent::explanation_probability(&line), "family": p.as_ref().map(|p| p.family.clone()), "prob": p.as_ref().map(|p| p.prob), "slots": p.as_ref().map(|p| p.slots.clone()), "others": p.as_ref().map(|p| p.others.clone())}));
         }
         return Ok(());
     }

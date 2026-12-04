@@ -760,7 +760,7 @@ fn route_git(r: &Req) -> Option<Act> {
         || (gitty && question(r) && r.any(&["author", "email", "identity", "name"])) {
         return g(GitAct::Identity);
     }
-    if r.any_ph(&["git init", "make this folder a git", "make this a git", "start tracking", "turn this into a git", "make this folder a repo", "create a repo", "create a git", "new git project", "new repository", "initialize git", "initialise git", "set up git in"]) {
+    if r.s.trim() == "start using git here" || r.any_ph(&["git init", "make this folder a git", "make this a git", "start tracking", "turn this into a git", "make this folder a repo", "create a repo", "create a git", "new git project", "new repository", "initialize git", "initialise git", "set up git in"]) {
         return g(GitAct::Init);
     }
     if r.any_ph(&["undo my last commit", "undo last commit", "undo the last commit", "uncommit", "undo my commit", "undo commit", "git reset --soft", "take back my last commit", "remove the last commit", "remove last commit"]) {

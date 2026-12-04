@@ -184,7 +184,7 @@ undo what claude did	Git(Discard(None))
 go back to my last checkpoint	Git(Discard(None))
 save a checkpoint	Git(Save(Some("Checkpoint")))
 run my app	Project(Run)
-how do I run my app	Project(Run)
+how do I run my app	reply:
 run the dev server	Project(Run)
 run the tests	Project(Test)
 test my app on my iphone	Phone
