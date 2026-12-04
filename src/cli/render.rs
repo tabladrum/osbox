@@ -40,7 +40,83 @@ pub(super) fn body(lines: &[&str], style: &Style) -> Vec<String> {
     while out.last().is_some_and(String::is_empty) {
         out.pop();
     }
-    out
+    match width() {
+        Some(w) => out.iter().flat_map(|l| wrap(l, w, None)).collect(),
+        None => out,
+    }
+}
+
+/// The terminal's width in columns, if known.
+pub(super) fn width() -> Option<usize> {
+    let mut size: libc::winsize = unsafe { std::mem::zeroed() };
+    // SAFETY: TIOCGWINSZ writes one winsize into the struct we pass.
+    if unsafe { libc::ioctl(libc::STDOUT_FILENO, libc::TIOCGWINSZ, &mut size) } == 0 && size.ws_col > 0 {
+        return Some(size.ws_col as usize);
+    }
+    std::env::var("COLUMNS").ok()?.parse().ok().filter(|w: &usize| *w > 0)
+}
+
+/// A long line broken at spaces to fit `width`. Continuation lines start under
+/// the text (after the indent and any bullet), or `hang` columns in, and carry
+/// the colour that was active where the line broke.
+pub(super) fn wrap(line: &str, width: usize, hang: Option<usize>) -> Vec<String> {
+    let mut cells: Vec<(usize, char)> = vec![];
+    let mut chars = line.char_indices();
+    while let Some((i, c)) = chars.next() {
+        if c == '\x1b' {
+            for (_, d) in chars.by_ref() {
+                if d == 'm' {
+                    break;
+                }
+            }
+            continue;
+        }
+        cells.push((i, c));
+    }
+    let lead = cells.iter().take_while(|(_, c)| *c == ' ').count();
+    let bullet = cells.get(lead).is_some_and(|(_, c)| *c == '•') && cells.get(lead + 1).is_some_and(|(_, c)| *c == ' ');
+    let hang = hang.unwrap_or(lead + if bullet { 2 } else { 0 });
+    if cells.len() <= width || width < hang + 20 {
+        return vec![line.to_string()];
+    }
+    let mut out = vec![];
+    let (mut cell, mut byte) = (0, 0);
+    loop {
+        let room = if out.is_empty() { width } else { width - hang };
+        let prefix = if out.is_empty() { String::new() } else { format!("{}{}", " ".repeat(hang), active(&line[..byte])) };
+        if cells.len() - cell <= room {
+            out.push(format!("{prefix}{}", &line[byte..]));
+            return out;
+        }
+        let Some(gap) = (cell + 1..=cell + room).rev().find(|k| cells[*k].1 == ' ') else {
+            out.push(format!("{prefix}{}", &line[byte..]));
+            return out;
+        };
+        let end = cells[gap].0;
+        let reset = if active(&line[..end]).is_empty() { "" } else { "\x1b[0m" };
+        out.push(format!("{prefix}{}{reset}", &line[byte..end]));
+        cell = gap;
+        while cell < cells.len() && cells[cell].1 == ' ' {
+            cell += 1;
+        }
+        if cell == cells.len() {
+            return out;
+        }
+        byte = cells[cell].0;
+    }
+}
+
+/// The colour codes still in effect at the end of `text`.
+fn active(text: &str) -> String {
+    let since = text.rfind("\x1b[0m").map(|i| i + 4).unwrap_or(0);
+    let mut codes = String::new();
+    let mut rest = &text[since..];
+    while let Some(i) = rest.find("\x1b[") {
+        let Some(j) = rest[i..].find('m') else { break };
+        codes.push_str(&rest[i..i + j + 1]);
+        rest = &rest[i + j + 1..];
+    }
+    codes
 }
 
 /// The headline: bold, with the same highlights as the body.
@@ -282,6 +358,16 @@ mod tests {
         assert_eq!(out[0], "    145.76 GB  ██████████  ~/Projects");
         assert!(out[1].starts_with("     73.70 GB  █████"), "{}", out[1]);
         assert!(out[1].ends_with("App caches (Library/Caches)  → say “how big are my caches”"), "{}", out[1]);
+    }
+
+    #[test]
+    fn long_lines_wrap_under_their_bullet_and_keep_colour() {
+        let line = format!("    • Restart soon. It clears out memory (say {}).", "\x1b[32m“restart my mac”\x1b[0m");
+        let out = wrap(&line, 40, None);
+        assert_eq!(out.iter().map(|l| plain(l)).collect::<Vec<_>>(), ["    • Restart soon. It clears out memory", "      (say “restart my mac”)."]);
+        let green = wrap(&format!("  aaaa bbbb cccc dddd eeee ffff {}", "\x1b[32mgggg hhhh iiii\x1b[0m"), 40, None);
+        assert!(green[0].ends_with("\x1b[0m") && green[1].starts_with("  \x1b[32m"), "{green:?}");
+        assert_eq!(wrap("short", 40, None), ["short"]);
     }
 
     #[test]

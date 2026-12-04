@@ -285,10 +285,18 @@ fn show(reply: &Value, style: &Style) {
     } else if reply["undo"] == true {
         style.green("✓")
     } else {
-        style.cyan("ℹ")
+        style.cyan("ℹ\u{FE0E}")
     };
     let title = strip_showing(&title);
-    println!("{icon} {}", render::title(title.trim(), style));
+    let title = render::title(title.trim(), style);
+    match render::width().filter(|_| style.on) {
+        Some(w) if w > 2 => {
+            for (n, line) in render::wrap(&title, w - 2, Some(0)).iter().enumerate() {
+                println!("{} {line}", if n == 0 { icon.as_str() } else { " " });
+            }
+        }
+        _ => println!("{icon} {title}"),
+    }
     // With numbered results, their lines in the text aren't repeated (nor a
     // heading over them), and the results come before the closing lines ("Total size…").
     let listed = |line: &str| {
