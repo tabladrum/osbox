@@ -6,6 +6,7 @@ import os
 from pathlib import Path
 import shutil
 import subprocess
+import re
 import tempfile
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -83,8 +84,10 @@ def main():
                            for suite in (ROOT/'tests/acceptance').glob('*.jsonl')
                            for line in suite.read_text().splitlines() if line.strip()})
         payload = '\n'.join(requests)+'\n'
-        cli_rows = run(package/'bin/o', '--route-lines', input=payload).stdout
-        app_rows = run(app_runtime/'MacOS/osbox', '--route-lines', input=payload).stdout
+        # Clock answers carry the current minute; the two runs may straddle one.
+        clock = lambda text: re.sub(r'\d{1,2}:\d{2}\s?[AP]M', '<time>', text)
+        cli_rows = clock(run(package/'bin/o', '--route-lines', input=payload).stdout)
+        app_rows = clock(run(app_runtime/'MacOS/osbox', '--route-lines', input=payload).stdout)
         if cli_rows != app_rows:
             # Show what differs, so a failure on another Mac can be diagnosed.
             for a, b in zip(cli_rows.splitlines(), app_rows.splitlines()):
