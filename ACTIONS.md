@@ -116,14 +116,16 @@ them before OSBox receives them.
 
 ## Confirmation, cancellation and undo
 
-Some reversible catalog actions run immediately. When OSBox presents a preview,
-review it before confirming. `Cancel` clears a pending request; it does not undo
-earlier changes. `undo` is available for supported changes only.
+Say what you want done. "Turn on dark mode" does it, "how do I turn on dark mode"
+only answers, and "don't turn on dark mode" changes nothing.
 
-`--json` changes the output format, and `--yes` approves a pending preview.
-Neither `--json` nor `Plan:` is a universal dry-run mode. Use `--route-lines` when
-you only want to inspect an interpretation.
+Some small, reversible changes happen right away. Other changes, `Shell:` scripts
+and anything OSBox is less sure you asked for are shown first and wait for you to
+apply them. `Cancel` clears a pending request but doesn't undo earlier changes.
+`undo` works for supported changes only.
 
-This is an early beta. Routing can be wrong, and interactive UI, permissions and
-all real-world workflows have not been fully tested. See the
-[beta status](README.md#beta-status) and [installation guide](README.md#install-with-homebrew).
+`--json` changes only the output format and `--yes` approves a pending preview.
+Use `--route-lines` to see how a request would be read without running it.
+
+OSBox can misread a request, so check what it did. See the
+[beta status](README.md#beta-status) for what has been tested.

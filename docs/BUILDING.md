@@ -14,8 +14,7 @@ python3 tests/public_docs.py
 ```
 
 The source build produces developer executables under `target/release/`. It does
-not include the trained intent-model weights. Windows/Linux desktop builds are
-not supported by this release; the portable trainer has separate CI checks.
+not include the trained intent-model weights. Only macOS is supported.
 
 ## Common runtime
 
@@ -70,8 +69,7 @@ The runtime builder downloads pinned inference build dependencies. Installed
 products do not download models automatically. Local packaging signs ad hoc;
 publisher signing and notarization are separate distribution steps.
 
-`tests/independent_products.py` verifies CLI/app lifecycle and routing without
-executing catalog actions. `tools/verify-routing-package.py` checks app package
-integrity and routing. GitHub Actions runs source checks and separately verifies
-published packages. These checks do not replace interactive UI, permission or
-real-workflow testing.
+To check built packages without running any actions, use
+`tests/independent_products.py` (CLI and app install, update, removal and
+routing) and `tools/verify-routing-package.py` (app package integrity). GitHub
+Actions runs the source checks and verifies published packages on a fresh Mac.

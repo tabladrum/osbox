@@ -1,10 +1,9 @@
 # OSBox CLI
 
-The `o` command runs locally, without OSBox.app. This package includes its engine,
-intent model and native helpers. It supports Apple Silicon Macs on macOS 14 or
-later; supported-version and permission testing is still incomplete.
+The `o` command works on its own, without OSBox.app. This package includes the
+engine, model and helpers. It needs an Apple Silicon Mac with macOS 14 or later.
 
-From this extracted directory:
+From this extracted folder:
 
 ```sh
 sh install.sh
@@ -12,37 +11,35 @@ sh install.sh
 ~/.local/bin/o "find pdf files in downloads"
 ```
 
-Installation defaults to `~/.local`. If its `bin` directory is not on PATH, use
-the full path above or add that directory to PATH yourself. The installer does
-not edit shell startup files. Use `sh install.sh --prefix /your/prefix` for a
-different location. A recognized link into `/Applications/OSBox.app` is migrated;
-an unrelated `o` executable or symlink is never overwritten.
+The installer puts `o` in `~/.local/bin` and never edits your shell files; if that
+folder is not on your PATH, add it yourself or use the full path. Use
+`sh install.sh --prefix /your/prefix` for another location. It never overwrites
+an unrelated `o`.
 
-To update, extract the new CLI archive and run its installer with the same prefix.
-Previous runtime versions are retained until uninstall. To remove it:
+To try it without installing, run `./bin/o` from this folder. Keep `runtime/`
+next to `bin/`.
+
+## Update or remove
+
+To update, extract the new archive and run its `install.sh` with the same prefix.
+Previous versions stay in `~/.local/libexec/osbox-cli/versions` until you remove
+the command:
 
 ```sh
 o install-command --remove
 ```
 
-You can also run `sh install.sh --remove --prefix /your/prefix`. Uninstall removes
-this CLI's files and owned link only. It leaves the app, journals, undo records,
-optional models and other shared user data intact. Homebrew installations are
-managed separately with `brew upgrade osbox-cli` / `brew uninstall osbox-cli`.
+Removing it keeps OSBox.app and your history, undo records and optional models.
+For a Homebrew install, use `brew upgrade osbox-cli` or `brew uninstall osbox-cli`
+instead.
 
-For a portable run, use `./bin/o` from the extracted archive. Keep `runtime/`
-beside `bin/`; copying the engine alone does not include its model or helpers.
+## Good to know
 
-Commands and risky operations ask for confirmation. Some reversible catalog
-actions run immediately; `--json` and `Plan:` are not universal dry-run modes.
-Use `--route-lines` to inspect routing without executing actions.
+- Some small, reversible changes happen right away and can be undone with
+  `o undo`. Other changes wait for your approval.
+- `o --route-lines` shows how requests on standard input would be read, without
+  running anything.
+- macOS asks for permissions separately for the terminal and the app.
 
-The CLI and app share engine code and user activity data, but each owns its own
-runtime files. Either product can be removed without breaking the other. macOS
-permissions depend on the launching app and signing identity; a grant to one
-frontend is not a promise of access for the other.
-
-This is an early beta, signed ad hoc, not notarized. Source, release notes and
-public Homebrew instructions: https://github.com/tabladrum/osbox
-No GitHub account or token is required. Clean-machine permissions, UI and
-workflow qualification remain incomplete.
+This is an early beta, signed ad hoc and not notarized.
+Source and documentation: https://github.com/tabladrum/osbox
