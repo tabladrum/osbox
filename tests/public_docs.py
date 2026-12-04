@@ -5,6 +5,7 @@ import subprocess
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC_MARKDOWN = {
     'README.md',
+    'ACTIONS.md',
     'THIRD_PARTY.md',
     'packaging/cli/README.md',
     'docs/BUILDING.md',

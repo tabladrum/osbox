@@ -10,6 +10,7 @@ __pycache__/
 # Public Markdown is an explicit allowlist. Internal notes stay local.
 *.md
 !/README.md
+!/ACTIONS.md
 !/THIRD_PARTY.md
 !/packaging/cli/README.md
 !/docs/BUILDING.md

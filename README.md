@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://github.com/tabladrum/osbox/releases/tag/v0.3.0-beta.1">Download beta</a> ·
   <a href="#install-with-homebrew">Install</a> ·
-  <a href="#try-it">Examples</a> ·
+  <a href="ACTIONS.md">Actions</a> ·
   <a href="#beta-status">Beta status</a>
 </p>
 
@@ -44,7 +44,7 @@ o undo
 
 Run `o` without arguments for a conversation. The app accepts the same requests.
 
-OSBox can help with files, sound and display settings, system checks, apps, Git, documents and more. Ask `o help` for supported task areas.
+OSBox can help with files, sound and display settings, system checks, apps, Git, documents and more. See the [action guide](ACTIONS.md), or ask `o help` for supported task areas.
 
 **Confirmation is not universal.** Explicit shell commands and operations that require a preview wait for approval. Some reversible catalog actions execute immediately. Routing can be wrong, and undo is available only for supported changes. `--json` and `Plan:` are not dry-run modes; use `--route-lines` for interpretation-only checks.
 
@@ -140,6 +140,7 @@ This release supports macOS only. Historical Windows/Linux engine code is not cu
 
 | Documentation | Contents |
 |---|---|
+| [Action guide](ACTIONS.md) | Supported task areas, examples and execution behavior |
 | [Build guide](docs/BUILDING.md) | Source checks, shared runtime and Mac packaging |
 | [CLI guide](packaging/cli/README.md) | Standalone installation, updates and removal |
 | [THIRD_PARTY.md](THIRD_PARTY.md) | Dependency and content notices |
