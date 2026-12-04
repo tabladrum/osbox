@@ -414,6 +414,14 @@ pub fn verb(act: &Act) -> (&'static str, bool) {
 
 thread_local! {
     static ITEMS: std::cell::RefCell<Vec<Value>> = const { std::cell::RefCell::new(Vec::new()) };
+    static CONFIRM: std::cell::Cell<bool> = const { std::cell::Cell::new(false) };
+}
+
+/// Whether the last request's action must be shown and wait for Apply even if
+/// it would normally run at once (see interpret::Outcome::needs_confirmation).
+/// Reading it clears it.
+pub fn take_confirm() -> bool {
+    CONFIRM.with(|c| c.replace(false))
 }
 
 /// A clickable row shown under the answer. `open` says what a click does:
@@ -849,8 +857,10 @@ pub fn typed_pipeline() -> bool {
 const DEFAULT_TYPED: bool = true;
 
 pub fn route_fixing(input: &str) -> Option<(Routed, String)> {
+    CONFIRM.with(|c| c.set(false));
     if typed_pipeline() {
         let outcome = interpret::interpret(input);
+        CONFIRM.with(|c| c.set(outcome.needs_confirmation(input)));
         return outcome.routed.map(|r| (r, outcome.note));
     }
     route_legacy(input)

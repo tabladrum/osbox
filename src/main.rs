@@ -48,8 +48,10 @@ fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
     if std::env::args().any(|a| a == "--route-lines") {
         for line in std::io::stdin().lock().lines() {
             let line = line?;
-            let routed = actions::route_fixing(&line).map(|(r, note)| match r {
-                actions::Routed::Act(a) => serde_json::json!({"act": format!("{a:?}"), "read_only": actions::read_only(&a), "note": note}),
+            let routed = actions::route_fixing(&line);
+            let confirm = actions::take_confirm();
+            let routed = routed.map(|(r, note)| match r {
+                actions::Routed::Act(a) => serde_json::json!({"act": format!("{a:?}"), "read_only": actions::read_only(&a), "confirm": confirm, "note": note}),
                 actions::Routed::Reply(t) => serde_json::json!({"reply": format!("{note}{t}")}),
             });
             println!("{}", serde_json::json!({"input": line, "routed": routed}));
@@ -70,8 +72,9 @@ fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
         for line in std::io::stdin().lock().lines() {
             let line = line?;
             let o = actions::interpret::interpret(&line);
+            let confirm = o.needs_confirmation(&line);
             let routed = o.routed.map(|r| match r {
-                actions::Routed::Act(a) => serde_json::json!({"act": format!("{a:?}"), "read_only": actions::read_only(&a), "note": o.note}),
+                actions::Routed::Act(a) => serde_json::json!({"act": format!("{a:?}"), "read_only": actions::read_only(&a), "confirm": confirm, "note": o.note}),
                 actions::Routed::Reply(t) => serde_json::json!({"reply": format!("{}{t}", o.note)}),
             });
             let reading = o.reading.map(|(b, p)| serde_json::json!({"behavior": format!("{b:?}"), "behavior_p": p.behavior, "op": p.family, "prob": p.prob, "slots": p.slots}));

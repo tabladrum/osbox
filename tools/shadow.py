@@ -38,7 +38,9 @@ def main():
     ap.add_argument("--baseline-model", type=pathlib.Path, default=ROOT / "target/intent-legacy/intent.bin", help="the model the installed reader shipped with")
     a = ap.parse_args()
     env = {k: v for k, v in os.environ.items() if not k.startswith("OSBOX_")}
-    env.update(OSBOX_NO_WINDOWS="1", OSBOX_NO_PINS=os.environ.get("OSBOX_NO_PINS", "0"), OSBOX_INTENT_MODEL=str(a.model.resolve()), HOME=os.environ["HOME"])
+    # Experiment switches pass through; everything else OSBOX_ is reset.
+    env.update({k: os.environ[k] for k in ("OSBOX_NO_PINS", "OSBOX_TYPED_FIRST", "OSBOX_INTENT_MIN") if k in os.environ})
+    env.update(OSBOX_NO_WINDOWS="1", OSBOX_INTENT_MODEL=str(a.model.resolve()), HOME=os.environ["HOME"])
     a.out.mkdir(parents=True, exist_ok=True)
     total = collections.Counter(); sources = collections.Counter(); regress = []; table = []
     suites = sorted((ROOT / "tests/acceptance").glob("*.jsonl"))

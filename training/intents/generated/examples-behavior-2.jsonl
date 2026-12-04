@@ -1,0 +1,1300 @@
+{"family": "Settings(DarkMode(On))", "request": "I like the light look, it stays", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(DarkMode(Off))", "request": "dark mode stays on, my eyes thank you", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NightShift(On))", "request": "I want true colors, so night shift stays off", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NightShift(Off))", "request": "night shift stays on, it helps me sleep", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(AutoHide(true)))", "request": "the dock stays visible", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(AutoHide(false)))", "request": "the dock can keep hiding itself", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(Magnify(true)))", "request": "no zooming icons in my dock please", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(Magnify(false)))", "request": "magnification stays on, I like the zoom effect", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(Size(Less)))", "request": "the dock is small enough already", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(Size(More)))", "request": "the dock is big enough, thanks", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(AutoCorrect(Off))", "request": "auto-correct stays on, I'm a terrible typist", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(AutoCorrect(On))", "request": "auto-correct stays off, it ruins my code", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NaturalScroll(Off))", "request": "natural scrolling stays on", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NaturalScroll(On))", "request": "keep scrolling the old way, natural scrolling stays off", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NaturalScroll(Toggle))", "request": "my scroll direction is not to be reversed", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(TapToClick(Off))", "request": "tap to click stays on, I hate pressing down", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(TapToClick(On))", "request": "I keep clicking by accident, so tap to click stays off", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(StageManager(On))", "request": "stage manager stays off, it confuses me", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(StageManager(Off))", "request": "I'm using stage manager, it stays on", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(StartupChime(Off))", "request": "I like the chime when it boots, it stays", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(StartupChime(On))", "request": "the startup chime stays off, the library is quiet", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(AlertSounds(Off))", "request": "alert sounds stay on, I need to hear them", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(AlertSounds(On))", "request": "the beeps stay off, I'm in an open office", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(SmartQuotes(Off))", "request": "curly quotes stay, I write books", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(SmartQuotes(On))", "request": "straight quotes only, smart quotes stay off, they break my code", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(HotCorners(Off))", "request": "hot corners stay on, I use them all day", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(HotCorners(On))", "request": "no hot corners for me, I trigger them by accident", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ClickDesktop(Off))", "request": "clicking the desktop can keep showing it", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ClickDesktop(On))", "request": "my windows should stay where they are when I click the desktop", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(CapsLock(Escape))", "request": "caps lock stays caps lock, not escape", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(CapsLock(Control))", "request": "keep caps lock as a normal key, no control remap", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(CapsLock(Nothing))", "request": "I actually use caps lock, it stays working", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(KeyRepeat(More))", "request": "key repeat speed is fine as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(KeyRepeat(Less))", "request": "keys repeat at a good speed already, keep it", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(PointerSpeed(More))", "request": "the mouse is fast enough, it stays", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(PointerSpeed(Less))", "request": "my cursor speed is perfect, keep it like that", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ScreenScale(More))", "request": "text and icons are big enough, keep them", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ScreenScale(Less))", "request": "everything stays this size, I can't read smaller text", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ScrollBars(On))", "request": "scroll bars can keep hiding until I scroll", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ScrollBars(Off))", "request": "scroll bars stay visible all the time", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(FnKeys(On))", "request": "the F keys stay as brightness and sound keys", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(FnKeys(Off))", "request": "my F keys are for coding, leave them as normal keys", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Notifications(None))", "request": "notifications stay on, I'm waiting for an important message", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ClockSeconds(Off))", "request": "seconds stay in the menu bar clock", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Guide(Focus))", "request": "focus mode stays off, I need my calls today", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Guide(VoiceOver))", "request": "voiceover stays off please, it talks over everything", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Guide(Zoom))", "request": "no screen zoom, the display stays at normal size", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Wallpaper(None))", "request": "my desktop picture stays, it's my kids", "slots": {}, "behavior": "prohibit"}
+{"family": "Mute(true)", "request": "the sound stays on, I'm on a call", "slots": {}, "behavior": "prohibit"}
+{"family": "Mute(false)", "request": "the mac stays muted, I'm in a meeting", "slots": {}, "behavior": "prohibit"}
+{"family": "LowPowerSet(true)", "request": "low power mode stays off, I need full speed for this render", "slots": {}, "behavior": "prohibit"}
+{"family": "LowPowerSet(false)", "request": "low power mode stays on until I find a charger", "slots": {}, "behavior": "prohibit"}
+{"family": "WifiSet(false)", "request": "leave my wifi alone", "slots": {}, "behavior": "prohibit"}
+{"family": "WifiSet(true)", "request": "wifi stays off on the plane", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(BluetoothSet(false))", "request": "keep bluetooth the way it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(BluetoothSet(true))", "request": "bluetooth stays off to save battery", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(VpnDisconnect(None))", "request": "the VPN stays connected", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(FirewallSet(false))", "request": "the firewall stays on, I'm on public wifi", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(FirewallSet(true))", "request": "the firewall stays off while I test this server", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(ProxyOff)", "request": "the proxy stays, work needs it", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(DnsReset)", "request": "my custom dns stays, I set it up on purpose", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(FlushDns)", "request": "the dns cache can stay as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(RenewIp)", "request": "my ip stays the same, the server whitelist depends on it", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(WifiRestart)", "request": "the wifi works, it stays as is, no reset", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(RemoteLogin(true))", "request": "remote login stays off, nobody gets in from outside", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(RemoteLogin(false))", "request": "I ssh in from my laptop, remote login stays on", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(ScreenSharing)", "request": "screen sharing stays off, nobody sees my screen", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(InternetSharing)", "request": "my connection is not to be shared with anyone", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(Ipv6 { on: false, service: None })", "request": "ipv6 stays on", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(DisconnectDrive(None))", "request": "the network drive stays mounted, I'm copying to it", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(Stealth(true))", "request": "my mac stays visible, the printer needs to find it", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(Hotspot)", "request": "the hotspot idea is a no, my data plan is tiny", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(WifiPrivateAddress)", "request": "my wifi address stays fixed, the router filters by it", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(AutoIp(None))", "request": "my static address stays, the server needs it", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Power(Restart))", "request": "no restarting today", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Power(ShutDown))", "request": "I'll pass on shutting down", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Power(LogOut))", "request": "I stay logged in, everything is open", "slots": {}, "behavior": "prohibit"}
+{"family": "System(SleepNow)", "request": "stay awake, the upload isn't done", "slots": {}, "behavior": "prohibit"}
+{"family": "System(QuitAll)", "request": "everything stays open, I'm working in all of it", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Lock)", "request": "the screen stays unlocked, I'm presenting", "slots": {}, "behavior": "prohibit"}
+{"family": "System(DisplayOff)", "request": "the display stays on, I'm reading", "slots": {}, "behavior": "prohibit"}
+{"family": "System(DockStuck(false))", "request": "the dock is working fine, no restart needed", "slots": {}, "behavior": "prohibit"}
+{"family": "System(FinderStuck)", "request": "Finder is copying files, it stays running", "slots": {}, "behavior": "prohibit"}
+{"family": "System(SoundRestart)", "request": "sound is working now, leave the audio system be", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Reinstall)", "request": "reinstalling the whole system is a hard no", "slots": {}, "behavior": "prohibit"}
+{"family": "System(SafeMode)", "request": "safe mode is overkill, my mac stays as is", "slots": {}, "behavior": "prohibit"}
+{"family": "System(ChangePassword)", "request": "my password stays the same, I just changed it", "slots": {}, "behavior": "prohibit"}
+{"family": "System(ChargeLimit)", "request": "charge it all the way, the charge limit stays off, I'm traveling tomorrow", "slots": {}, "behavior": "prohibit"}
+{"family": "System(KeepAwake(None))", "request": "let it sleep when it wants", "slots": {}, "behavior": "prohibit"}
+{"family": "System(ScheduleCancel)", "request": "the power schedule stays, I set it on purpose", "slots": {}, "behavior": "prohibit"}
+{"family": "System(SleepTimerCancel)", "request": "the sleep timer stays, I want it to sleep later", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Guest)", "request": "nobody else is using this mac, no guest login", "slots": {}, "behavior": "prohibit"}
+{"family": "EmptyTrash", "request": "hands off the trash", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(ClearDownloads)", "request": "I want to keep my downloads", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(TrashAutoEmpty(true))", "request": "the trash empties when I say so, not automatically", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(TrashWarning(false))", "request": "I want the warning before the trash empties, it stays", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(DesktopIcons(false))", "request": "my desktop icons stay visible, I need them", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(SleepBlockers)", "request": "whatever is keeping it awake can keep going, it's my backup", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Trash(Selection))", "request": "absolutely not, keep the files", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(DeleteSnapshots)", "request": "the snapshots stay, they're my safety net", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(CleanXcode)", "request": "the Xcode files stay, I need the caches for my build", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(OrganizeDownloads)", "request": "my downloads are organized how I like them, keep it that way", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(TidyDesktop)", "request": "my messy desktop stays messy, I know where everything is", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(ShowHidden(true))", "request": "hidden files stay hidden", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(ShowHidden(false))", "request": "I'm working with dotfiles, keep them visible", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(ShowExtensions(true))", "request": "the extensions stay hidden, it looks cleaner", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(ShowExtensions(false))", "request": "keep showing extensions, I need to see .pdf and .doc", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Zip(Folder(Here)))", "request": "this folder stays unzipped, I'm still adding to it", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Unzip(Selection))", "request": "this zip stays zipped for now", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(RestoreFromTrash)", "request": "what's in the trash stays in the trash", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(PutBack)", "request": "those files stay where they are now", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(RebuildIndex)", "request": "spotlight is fine, reindexing would take hours", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(LockFolder(Folder(Here)))", "request": "this folder stays unlocked, my family uses it", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(ExcludeFromSearch(Some(Folder(Here))))", "request": "this folder stays searchable", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Duplicate(Selection))", "request": "one copy is plenty, no duplicate", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(ClipboardClear)", "request": "what I copied stays on the clipboard, I'm about to paste it", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(StripLocation(Selected))", "request": "the location data stays, I want to know where I took them", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(CompressPdf(Selected))", "request": "this pdf stays full quality, it's for print", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(CompressVideo(Selected))", "request": "the video stays at full quality", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(Screenshot)", "request": "no screenshots please, my bank details are on screen", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(ReadAloud(Clipboard))", "request": "keep it quiet, I'm in an office, no reading aloud", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(ChangeCase(Upper, None))", "request": "the text stays as typed, no capitals", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(MergePdfs(Selected))", "request": "the PDFs stay separate files", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(ClearHistory(None))", "request": "my browser history stays, I need to find a page from last week", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(Media(PlayPause))", "request": "the music keeps playing", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(Media(Next))", "request": "this track stays on, I love it", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(Media(Start))", "request": "silence please, no music right now", "slots": {}, "behavior": "prohibit"}
+{"family": "Work(ReplyLatest)", "request": "the last email gets no reply from me yet", "slots": {}, "behavior": "prohibit"}
+{"family": "Work(JoinMeeting)", "request": "I'm not joining yet, my camera isn't ready", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(Eject(None))", "request": "the USB stays plugged in, it's still copying", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(FormatForBoth { drive: None, label: None })", "request": "the USB drive is not to be erased, it has my photos", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(ClearPrintJobs)", "request": "the print jobs stay, they're for the meeting", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(BackupNow)", "request": "the backup can wait until tonight, the drive is slow", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(ImportIphone)", "request": "the photos stay on my phone for now", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Push)", "request": "forget about pushing, I'm not ready", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(ForcePush))", "request": "scratch that, no force push", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Discard(None))", "request": "my uncommitted changes stay", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(UndoCommit)", "request": "the last commit stays", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Pull)", "request": "no pulling yet, my work isn't committed", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Save(None))", "request": "no committing yet, I'm still editing", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(StashSave)", "request": "the changes stay in my working tree, no stash", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(StashPop)", "request": "the stash stays where it is for now", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Clean))", "request": "my untracked files stay, some are new code", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(CleanMerged))", "request": "the merged branches stay, I like the record", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Revert(None)))", "request": "what's on github stays as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(RemoteRemove(None)))", "request": "the project stays linked to github", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(PushTags(None)))", "request": "the tags stay local for now", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Abort)", "request": "I'm almost done with the conflicts, the merge stays", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Init)", "request": "this folder stays a plain folder, no repo", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(SyncFork(None)))", "request": "my fork stays behind on purpose", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Tidy))", "request": "the repo is fast enough, no tidying", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Unstage(None)))", "request": "what I staged stays staged", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(NodeModules(None)))", "request": "node_modules stays, reinstalling takes forever", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(Brew))", "request": "the brew cache stays, my internet is slow", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(Npm))", "request": "npm's cache stays where it is", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(Simulators))", "request": "I test on those simulators, they stay", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(Pip))", "request": "the pip cache can stay", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(InstallDevTools)", "request": "the developer tools can wait, my disk is full", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(RepairProfile)", "request": "my shell config stays exactly as I wrote it", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(UndoProfile)", "request": "the zshrc changes stay, they work", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(SshKey)", "request": "my ssh keys stay as they are", "slots": {}, "behavior": "prohibit"}
+{"family": "Project(Stop)", "request": "the app keeps running, I'm testing it", "slots": {}, "behavior": "prohibit"}
+{"family": "Project(Run)", "request": "the app stays stopped until I fix the bug", "slots": {}, "behavior": "prohibit"}
+{"family": "Project(Build)", "request": "no builds right now, my laptop is hot", "slots": {}, "behavior": "prohibit"}
+{"family": "Project(Install)", "request": "the dependencies stay as they are, no install", "slots": {}, "behavior": "prohibit"}
+{"family": "Project(Test)", "request": "the tests can wait, I'm mid-refactor", "slots": {}, "behavior": "prohibit"}
+{"family": "Undo", "request": "that change stays, it was right", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Repeat)", "request": "once was enough, no repeat", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(DarkMode(On))", "request": "keep it light, dark mode is not happening", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(DarkMode(Off))", "request": "keep it dark please", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NightShift(On))", "request": "no warm yellow screen for me, I'm editing photos", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NightShift(Off))", "request": "keep the warm colors on tonight", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(AutoHide(true)))", "request": "I want to see my dock, it stays put", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(AutoHide(false)))", "request": "I like it auto-hidden, keep it that way", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(Magnify(true)))", "request": "the dock icons stay the same size when I hover", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(Magnify(false)))", "request": "dock magnification stays as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(Size(Less)))", "request": "my dock is the right size, it stays", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(Size(More)))", "request": "a bigger dock is the last thing I need", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(AutoCorrect(Off))", "request": "I need my spelling fixed, keep autocorrect on", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(AutoCorrect(On))", "request": "I turned autocorrect off on purpose, it stays off", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NaturalScroll(Off))", "request": "scroll direction is fine the way it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NaturalScroll(On))", "request": "let's not bother with flipping natural scrolling on", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NaturalScroll(Toggle))", "request": "please keep the scrolling direction as it is now", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(TapToClick(Off))", "request": "hold off on turning off tap to click for now", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(TapToClick(On))", "request": "trackpad taps should not click, leave that off", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(StageManager(On))", "request": "my windows stay normal, no stage manager", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(StageManager(Off))", "request": "let stage manager be", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(StartupChime(Off))", "request": "no muting the startup chime today", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(StartupChime(On))", "request": "I'll pass on bringing the startup sound back", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(AlertSounds(Off))", "request": "wait, no silencing the alert sounds", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(AlertSounds(On))", "request": "count me out on turning the alert sounds back on", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(SmartQuotes(Off))", "request": "keep smart quotes the way they are", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(SmartQuotes(On))", "request": "scratch that, no turning on smart quotes", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(HotCorners(Off))", "request": "I rely on hot corners, keep them", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(HotCorners(On))", "request": "forget about setting up hot corners, not now", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ClickDesktop(Off))", "request": "nope, not changing what clicking the desktop does", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ClickDesktop(On))", "request": "absolutely not, no turning on click the desktop to show it", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(CapsLock(Escape))", "request": "leave caps lock alone", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(CapsLock(Control))", "request": "put turning caps lock into control on hold", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(CapsLock(Nothing))", "request": "please refrain from disabling caps lock", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(KeyRepeat(More))", "request": "hands off key repeat", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(KeyRepeat(Less))", "request": "you're not slowing down key repeat today", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(PointerSpeed(More))", "request": "nobody touches the pointer speed", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(PointerSpeed(Less))", "request": "the last thing I want is slowing the pointer down", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ScreenScale(More))", "request": "no making everything bigger, thanks", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ScreenScale(Less))", "request": "making the text and icons smaller? not a chance", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ScrollBars(On))", "request": "no forcing scroll bars to always show without asking me first", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ScrollBars(Off))", "request": "the scroll bars are fine the way they are, thanks", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(FnKeys(On))", "request": "my function keys are off limits", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(FnKeys(Off))", "request": "nah, skip switching F1 F2 back to media keys", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Notifications(None))", "request": "I need my alerts, keep notifications coming", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ClockSeconds(Off))", "request": "hiding the seconds is a no from me", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Guide(Focus))", "request": "save turning on focus mode for another day", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Guide(VoiceOver))", "request": "I'm not okay with turning on voiceover", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Guide(Zoom))", "request": "cancel that, no turning on screen zoom", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Wallpaper(None))", "request": "the background is staying exactly as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Mute(true)", "request": "keep the audio on, I'm listening to music", "slots": {}, "behavior": "prohibit"}
+{"family": "Mute(false)", "request": "keep it silent, I'm in the library", "slots": {}, "behavior": "prohibit"}
+{"family": "LowPowerSet(true)", "request": "we are not turning on low power mode right now", "slots": {}, "behavior": "prohibit"}
+{"family": "LowPowerSet(false)", "request": "keep your hands off low power mode", "slots": {}, "behavior": "prohibit"}
+{"family": "WifiSet(false)", "request": "the wifi stays on, I'm downloading something", "slots": {}, "behavior": "prohibit"}
+{"family": "WifiSet(true)", "request": "I'm offline on purpose, keep wifi off", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(BluetoothSet(false))", "request": "bluetooth stays on, my headphones need it", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(BluetoothSet(true))", "request": "switching bluetooth on can wait", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(VpnDisconnect(None))", "request": "let's keep the vpn on", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(FirewallSet(false))", "request": "keep my firewall up no matter what", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(FirewallSet(true))", "request": "nope, no turning the firewall on for now", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(ProxyOff)", "request": "I'm happy with my proxy settings as they are", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(DnsReset)", "request": "my dns settings stay the way I set them", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(FlushDns)", "request": "no flushing the dns cache without asking me first", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(RenewIp)", "request": "stop! my ip address is fine", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(WifiRestart)", "request": "no resetting the wifi, thanks", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(RemoteLogin(true))", "request": "count me out on turning on remote login", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(RemoteLogin(false))", "request": "you can leave remote login as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(ScreenSharing)", "request": "let's skip turning on screen sharing", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(InternetSharing)", "request": "sharing my internet is off the table", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(Ipv6 { on: false, service: None })", "request": "please leave ipv6 exactly how it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(DisconnectDrive(None))", "request": "please, the NAS is staying put", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(Stealth(true))", "request": "let's not bother with hiding my mac on the network", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(Hotspot)", "request": "absolutely not, no using my iphone as a hotspot", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(WifiPrivateAddress)", "request": "the last thing I want is turning on private mac for wifi", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(AutoIp(None))", "request": "my fixed ip stays as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Power(Restart))", "request": "the last thing I want is a reboot", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Power(ShutDown))", "request": "the mac stays on overnight, it's downloading", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Power(LogOut))", "request": "I'll pass on logging me out, I'm in the middle of a project", "slots": {}, "behavior": "prohibit"}
+{"family": "System(SleepNow)", "request": "no sleeping, the download is still going", "slots": {}, "behavior": "prohibit"}
+{"family": "System(QuitAll)", "request": "my apps stay running", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Lock)", "request": "locking the screen? not a chance", "slots": {}, "behavior": "prohibit"}
+{"family": "System(DisplayOff)", "request": "the screen is fine as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "System(DockStuck(false))", "request": "cancel that, no restarting the dock", "slots": {}, "behavior": "prohibit"}
+{"family": "System(FinderStuck)", "request": "I'd rather you held off on relaunching Finder", "slots": {}, "behavior": "prohibit"}
+{"family": "System(SoundRestart)", "request": "forget about restarting the sound system, not now", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Reinstall)", "request": "under no circumstances is macOS getting reinstalled", "slots": {}, "behavior": "prohibit"}
+{"family": "System(SafeMode)", "request": "booting into safe mode can wait", "slots": {}, "behavior": "prohibit"}
+{"family": "System(ChangePassword)", "request": "put changing my password on hold", "slots": {}, "behavior": "prohibit"}
+{"family": "System(ChargeLimit)", "request": "wait, no capping the battery at 80%", "slots": {}, "behavior": "prohibit"}
+{"family": "System(KeepAwake(None))", "request": "nope, no keeping the mac awake for now", "slots": {}, "behavior": "prohibit"}
+{"family": "System(ScheduleCancel)", "request": "let my power schedule be", "slots": {}, "behavior": "prohibit"}
+{"family": "System(SleepTimerCancel)", "request": "nope, not cancelling the sleep timer", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Guest)", "request": "I'm not okay with making a guest account", "slots": {}, "behavior": "prohibit"}
+{"family": "EmptyTrash", "request": "nope, not emptying the trash", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(ClearDownloads)", "request": "nothing gets deleted from Downloads", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(TrashAutoEmpty(true))", "request": "no auto-emptying the trash after 30 days today", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(TrashWarning(false))", "request": "please, the trash warning is staying put", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(DesktopIcons(false))", "request": "I'm happy with my desktop icons as they are", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(SleepBlockers)", "request": "stopping whatever keeps the mac awake is a no from me", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Trash(Selection))", "request": "these files stay right where they are", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(DeleteSnapshots)", "request": "save removing local snapshots for another day", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(CleanXcode)", "request": "scratch that, no cleaning the Xcode junk", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(OrganizeDownloads)", "request": "keep my downloads folder the way it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(TidyDesktop)", "request": "the desktop files stay where I put them", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(ShowHidden(true))", "request": "you're not showing hidden files today", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(ShowHidden(false))", "request": "we are not hiding the hidden files again right now", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(ShowExtensions(true))", "request": "I'm not okay with showing file extensions", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(ShowExtensions(false))", "request": "keep your hands off the file extensions", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Zip(Folder(Here)))", "request": "you can leave this folder as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Unzip(Selection))", "request": "leave this archive alone", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(RestoreFromTrash)", "request": "let's not bother with pulling files back out of the trash", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(PutBack)", "request": "wait, no putting those files back", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(RebuildIndex)", "request": "nobody touches Spotlight", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(LockFolder(Folder(Here)))", "request": "this folder is fine the way it is, thanks", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(ExcludeFromSearch(Some(Folder(Here))))", "request": "we are not hiding this folder from search right now", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(ClipboardClear)", "request": "my clipboard is off limits", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(StripLocation(Selected))", "request": "hands off the photo locations", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(CompressPdf(Selected))", "request": "please leave this PDF exactly how it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(CompressVideo(Selected))", "request": "stop! this video is fine", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(Screenshot)", "request": "put taking a screenshot on hold", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(ReadAloud(Clipboard))", "request": "cancel that, no reading this out loud", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(ChangeCase(Upper, None))", "request": "forget about making this uppercase, not now", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(MergePdfs(Selected))", "request": "no merging these PDFs, thanks", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(ClearHistory(None))", "request": "you can leave my browsing history as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(Media(PlayPause))", "request": "let the song play, I love this one", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(Media(Next))", "request": "stop! this song is fine", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(Media(Start))", "request": "no playing music today", "slots": {}, "behavior": "prohibit"}
+{"family": "Work(ReplyLatest)", "request": "that last email is fine the way it is, thanks", "slots": {}, "behavior": "prohibit"}
+{"family": "Work(JoinMeeting)", "request": "my meeting stays as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(Eject(None))", "request": "my USB stays the way I set it, it's still copying", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(FormatForBoth { drive: None, label: None })", "request": "my USB keeps its files, no formatting", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(ClearPrintJobs)", "request": "nobody touches the print queue", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(BackupNow)", "request": "save starting a backup for another day", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(ImportIphone)", "request": "scratch that, no importing photos from my iPhone", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Push)", "request": "nothing goes to github yet", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(ForcePush))", "request": "a force push is the last thing this repo needs", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Discard(None))", "request": "every change I made stays put", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(UndoCommit)", "request": "keep your hands off my git history", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Pull)", "request": "hold off on pulling the latest changes for now", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Save(None))", "request": "the changes stay uncommitted for now", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(StashSave)", "request": "leave my working changes alone", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(StashPop)", "request": "I'm happy with my stash as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Clean))", "request": "my untracked files are fine as they are", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(CleanMerged))", "request": "let my old branches be", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Revert(None)))", "request": "no undoing the commit on github today", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(RemoteRemove(None)))", "request": "please leave the github remote exactly how it is", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(PushTags(None)))", "request": "hands off my tags", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Abort)", "request": "please, the merge is staying put", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Init)", "request": "let's skip starting git in this folder", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(SyncFork(None)))", "request": "keep your hands off my fork", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Tidy))", "request": "you're not running git cleanup on the repo today", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Unstage(None)))", "request": "the staged files are off limits", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(NodeModules(None)))", "request": "keep node_modules the way it is", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(DerivedData))", "request": "derived data is off limits", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(Brew))", "request": "you can leave the homebrew cache as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(Npm))", "request": "leave the npm cache alone", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(Simulators))", "request": "my simulators are fine the way they are, thanks", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(Pip))", "request": "clearing the pip cache? not a chance", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(InstallDevTools)", "request": "you're not installing the developer tools today", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(RepairProfile)", "request": "stop! my zshrc is fine", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(UndoProfile)", "request": "nobody touches my zshrc changes", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(SshKey)", "request": "put setting up github access on hold", "slots": {}, "behavior": "prohibit"}
+{"family": "Project(Stop)", "request": "I'm happy with my app as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Project(Run)", "request": "count me out on running my app", "slots": {}, "behavior": "prohibit"}
+{"family": "Project(Build)", "request": "absolutely not, no building the app", "slots": {}, "behavior": "prohibit"}
+{"family": "Project(Install)", "request": "installing the dependencies can wait", "slots": {}, "behavior": "prohibit"}
+{"family": "Project(Test)", "request": "running the tests is off the table", "slots": {}, "behavior": "prohibit"}
+{"family": "Undo", "request": "please, what you just did is staying put", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Repeat)", "request": "let's skip doing that again", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(DarkMode(On))", "request": "my screen stays in light mode", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(DarkMode(Off))", "request": "the dark theme is staying", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NightShift(On))", "request": "save turning on night shift for another day, I'm editing photos", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NightShift(Off))", "request": "night shift stays as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(AutoHide(true)))", "request": "keep the dock showing all the time", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(AutoHide(false)))", "request": "no pinning the dock open, thanks", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(Magnify(true)))", "request": "forget about adding dock magnification, not now", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(Magnify(false)))", "request": "let dock magnification be", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(Size(Less)))", "request": "keep your hands off the dock size", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(Size(More)))", "request": "I'll pass on making the dock bigger", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(AutoCorrect(Off))", "request": "hands off auto-correct", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(AutoCorrect(On))", "request": "no switching auto-correct back on today", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NaturalScroll(Off))", "request": "my scrolling stays the way I set it", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NaturalScroll(On))", "request": "nah, skip flipping natural scrolling on", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NaturalScroll(Toggle))", "request": "nope, not reversing my scrolling", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(TapToClick(Off))", "request": "please leave tap to click exactly how it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(TapToClick(On))", "request": "wait, no enabling tap to click", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(StageManager(On))", "request": "no turning on stage manager without asking me first", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(StageManager(Off))", "request": "keep stage manager the way it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(StartupChime(Off))", "request": "the startup sound is fine as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(StartupChime(On))", "request": "please refrain from bringing the startup sound back", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(AlertSounds(Off))", "request": "keep the alert sounds the way they are", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(AlertSounds(On))", "request": "cancel that, no turning the alert sounds back on", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(SmartQuotes(Off))", "request": "hands off smart quotes", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(SmartQuotes(On))", "request": "the last thing I want is turning on smart quotes", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(HotCorners(Off))", "request": "please, my hot corners are staying put", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(HotCorners(On))", "request": "we are not setting up hot corners right now", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ClickDesktop(Off))", "request": "hold off on changing what clicking the desktop does for now", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ClickDesktop(On))", "request": "turning on click the desktop to show it is off the table", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(CapsLock(Escape))", "request": "caps lock is off limits", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(CapsLock(Control))", "request": "I'm not okay with turning caps lock into control", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(CapsLock(Nothing))", "request": "save disabling caps lock for another day", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(KeyRepeat(More))", "request": "please leave key repeat exactly how it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(KeyRepeat(Less))", "request": "no slowing down key repeat without asking me first", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(PointerSpeed(More))", "request": "the pointer speed stays the way I set it", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ScreenScale(More))", "request": "I'm happy with the text size as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ScreenScale(Less))", "request": "let's skip making the text and icons smaller", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ScrollBars(On))", "request": "forcing scroll bars to always show is a no from me", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ScrollBars(Off))", "request": "stop! the scroll bars are fine", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(FnKeys(On))", "request": "keep your hands off my function keys", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(FnKeys(Off))", "request": "switching F1 F2 back to media keys can wait", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Notifications(None))", "request": "you can leave my notifications as they are", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ClockSeconds(Off))", "request": "the clock is fine as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Guide(Focus))", "request": "I'd rather you held off on turning on focus mode", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Guide(VoiceOver))", "request": "we are not turning on voiceover right now", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Guide(Zoom))", "request": "nope, no turning on screen zoom for now", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Wallpaper(None))", "request": "leave my wallpaper alone, it's a photo of my dog", "slots": {}, "behavior": "prohibit"}
+{"family": "Mute(true)", "request": "let the sound be", "slots": {}, "behavior": "prohibit"}
+{"family": "Mute(false)", "request": "absolutely not, no unmuting the mac", "slots": {}, "behavior": "prohibit"}
+{"family": "LowPowerSet(true)", "request": "count me out on turning on low power mode", "slots": {}, "behavior": "prohibit"}
+{"family": "LowPowerSet(false)", "request": "low power mode is fine the way it is, thanks", "slots": {}, "behavior": "prohibit"}
+{"family": "WifiSet(false)", "request": "stay connected to wifi, I'm mid-upload", "slots": {}, "behavior": "prohibit"}
+{"family": "WifiSet(true)", "request": "cancel that, no turning wifi on", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(BluetoothSet(false))", "request": "my keyboard is bluetooth, it stays on", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(BluetoothSet(true))", "request": "hold off on switching bluetooth on for now", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(VpnDisconnect(None))", "request": "stay on the vpn, I'm on the work network", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(FirewallSet(false))", "request": "nobody touches the firewall", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(FirewallSet(true))", "request": "no turning the firewall on today", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(ProxyOff)", "request": "my proxy settings stay as they are", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(DnsReset)", "request": "please leave my dns settings exactly how they are", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(FlushDns)", "request": "I'll pass on flushing the dns cache", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(RenewIp)", "request": "please, my ip address is staying put", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(WifiRestart)", "request": "count me out on resetting the wifi", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(RemoteLogin(true))", "request": "save turning on remote login for another day", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(RemoteLogin(false))", "request": "remote login is fine as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(ScreenSharing)", "request": "hold off on turning on screen sharing for now", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(InternetSharing)", "request": "forget about sharing my internet, not now", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(Ipv6 { on: false, service: None })", "request": "I'm happy with ipv6 as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(DisconnectDrive(None))", "request": "the NAS stays as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(Stealth(true))", "request": "hiding my mac on the network can wait", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(Hotspot)", "request": "nah, skip using my iphone as a hotspot", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(WifiPrivateAddress)", "request": "I'm not okay with turning on private mac for wifi", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(AutoIp(None))", "request": "leave my fixed ip alone", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Power(Restart))", "request": "no reboot, I have twenty tabs open", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Power(ShutDown))", "request": "keep it running, no power off", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Power(LogOut))", "request": "no logging me out today", "slots": {}, "behavior": "prohibit"}
+{"family": "System(SleepNow)", "request": "absolutely not, no putting the mac to sleep", "slots": {}, "behavior": "prohibit"}
+{"family": "System(QuitAll)", "request": "stop! my apps are fine", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Lock)", "request": "you're not locking the screen today", "slots": {}, "behavior": "prohibit"}
+{"family": "System(DisplayOff)", "request": "the screen is off limits", "slots": {}, "behavior": "prohibit"}
+{"family": "System(DockStuck(false))", "request": "nope, not restarting the dock", "slots": {}, "behavior": "prohibit"}
+{"family": "System(FinderStuck)", "request": "Finder stays the way I set it", "slots": {}, "behavior": "prohibit"}
+{"family": "System(SoundRestart)", "request": "put restarting the sound system on hold", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Reinstall)", "request": "nobody touches macOS", "slots": {}, "behavior": "prohibit"}
+{"family": "System(SafeMode)", "request": "we are not booting into safe mode right now", "slots": {}, "behavior": "prohibit"}
+{"family": "System(ChangePassword)", "request": "my login password is fine the way it is, thanks", "slots": {}, "behavior": "prohibit"}
+{"family": "System(ChargeLimit)", "request": "please refrain from capping the battery at 80%", "slots": {}, "behavior": "prohibit"}
+{"family": "System(KeepAwake(None))", "request": "let's skip keeping the mac awake", "slots": {}, "behavior": "prohibit"}
+{"family": "System(ScheduleCancel)", "request": "keep my power schedule the way it is", "slots": {}, "behavior": "prohibit"}
+{"family": "System(SleepTimerCancel)", "request": "you can leave the sleep timer as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Guest)", "request": "no making a guest account, thanks", "slots": {}, "behavior": "prohibit"}
+{"family": "EmptyTrash", "request": "the trash can stay full", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(ClearDownloads)", "request": "my downloads folder stays as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(TrashAutoEmpty(true))", "request": "no auto-emptying the trash after 30 days without asking me first", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(TrashWarning(false))", "request": "hands off the trash warning", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(DesktopIcons(false))", "request": "let my desktop icons be", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(SleepBlockers)", "request": "the last thing I want is stopping whatever keeps the mac awake", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Trash(Selection))", "request": "nothing I selected goes in the trash", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(DeleteSnapshots)", "request": "please leave my local snapshots exactly how they are", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(CleanXcode)", "request": "you're not cleaning the Xcode junk today", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(OrganizeDownloads)", "request": "my downloads folder stays the way I set it", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(TidyDesktop)", "request": "my desktop is fine as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(ShowHidden(true))", "request": "I'm not okay with showing hidden files", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(ShowHidden(false))", "request": "hiding the hidden files again? not a chance", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(ShowExtensions(true))", "request": "no showing file extensions today", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(ShowExtensions(false))", "request": "the file extensions are fine the way they are, thanks", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Zip(Folder(Here)))", "request": "hands off this folder", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Unzip(Selection))", "request": "this archive is off limits", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(RestoreFromTrash)", "request": "put pulling files back out of the trash on hold", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(PutBack)", "request": "hold off on putting those files back for now", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(RebuildIndex)", "request": "stop! Spotlight is fine", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(LockFolder(Folder(Here)))", "request": "I'm happy with this folder as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(ExcludeFromSearch(Some(Folder(Here))))", "request": "no hiding this folder from search without asking me first", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Duplicate(Selection))", "request": "forget about duplicating this file, not now", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(ClipboardClear)", "request": "you can leave my clipboard as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(StripLocation(Selected))", "request": "leave the photo locations alone", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(CompressPdf(Selected))", "request": "let this PDF be", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(CompressVideo(Selected))", "request": "keep your hands off this video", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(Screenshot)", "request": "no taking a screenshot, thanks", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(ReadAloud(Clipboard))", "request": "reading this out loud is a no from me", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(ChangeCase(Upper, None))", "request": "nope, no making this uppercase for now", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(MergePdfs(Selected))", "request": "nah, skip merging these PDFs", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(ClearHistory(None))", "request": "nobody touches my browsing history", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(Media(PlayPause))", "request": "please, the music is staying put", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(Media(Next))", "request": "this song is fine the way it is, thanks", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(Media(Start))", "request": "absolutely not, no playing music", "slots": {}, "behavior": "prohibit"}
+{"family": "Work(ReplyLatest)", "request": "leave that last email alone", "slots": {}, "behavior": "prohibit"}
+{"family": "Work(JoinMeeting)", "request": "my meeting is off limits", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(Eject(None))", "request": "keep my USB the way it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(FormatForBoth { drive: None, label: None })", "request": "my USB drive stays as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(ClearPrintJobs)", "request": "the print queue is fine as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(BackupNow)", "request": "wait, no starting a backup", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(ImportIphone)", "request": "absolutely not, no importing photos from my iPhone", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Push)", "request": "keep it local, no push", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(ForcePush))", "request": "the remote stays as it is, no force", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Discard(None))", "request": "let my changes be, that's a day of work", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(UndoCommit)", "request": "please, my last commit is staying put", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Pull)", "request": "I'm not okay with pulling the latest changes", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Save(None))", "request": "I'll pass on committing", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(StashSave)", "request": "please leave my working changes exactly how they are", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(StashPop)", "request": "keep your hands off my stash", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Clean))", "request": "hands off my untracked files", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(CleanMerged))", "request": "nobody touches my old branches", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Revert(None)))", "request": "let's skip undoing the commit on github", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(RemoteRemove(None)))", "request": "stop! the github remote is fine", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(PushTags(None)))", "request": "you can leave my tags as they are", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Abort)", "request": "the merge stays the way I set it", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Init)", "request": "you're not starting git in this folder today", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(SyncFork(None)))", "request": "I'm happy with my fork as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Tidy))", "request": "hold off on running git cleanup on the repo for now", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Unstage(None)))", "request": "keep the staged files the way they are", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(NodeModules(None)))", "request": "node_modules is fine as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(DerivedData))", "request": "derived data is fine the way it is, thanks", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(Brew))", "request": "I'm happy with the homebrew cache as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(Npm))", "request": "the npm cache stays the way I set it", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(Position))", "request": "the dock stays at the bottom, not on the left", "slots": {"side": "left"}, "behavior": "prohibit"}
+{"family": "Settings(Wallpaper(Some))", "request": "~/Pictures/beach.jpg is not becoming my wallpaper", "slots": {"file": "~/Pictures/beach.jpg"}, "behavior": "prohibit"}
+{"family": "Settings(AccentColor(Some))", "request": "my accent color stays blue, not purple", "slots": {"color": "purple"}, "behavior": "prohibit"}
+{"family": "Settings(ScreenshotFormat(Some))", "request": "screenshots stay png, not jpg", "slots": {"format": "jpg"}, "behavior": "prohibit"}
+{"family": "Settings(Keyboard(Some))", "request": "my keyboard stays English, no French", "slots": {"language": "French"}, "behavior": "prohibit"}
+{"family": "Settings(ClockFix(Some))", "request": "my clock stays on local time, not Tokyo", "slots": {"place": "Tokyo"}, "behavior": "prohibit"}
+{"family": "Settings(SoundOutput(Some))", "request": "sound stays on the speakers, not AirPods", "slots": {"device": "AirPods"}, "behavior": "prohibit"}
+{"family": "Settings(ScreenSaver(Some))", "request": "5 minutes is too short, the screen saver stays as it is", "slots": {"number": "5"}, "behavior": "prohibit"}
+{"family": "Settings(MicLevel(Some(To)))", "request": "the microphone stays where it is, 40% is wrong", "slots": {"number": "40"}, "behavior": "prohibit"}
+{"family": "Settings(MicLevel(Some(Up)))", "request": "my mic is loud enough, no 10% boost, people can hear me", "slots": {"number": "10"}, "behavior": "prohibit"}
+{"family": "VolumeSet(Up)", "request": "my volume is fine as it is, no 10 louder", "slots": {"number": "10"}, "behavior": "prohibit"}
+{"family": "VolumeSet(Down)", "request": "the volume stays up, no dropping it by 10, I'm listening to this", "slots": {"number": "10"}, "behavior": "prohibit"}
+{"family": "VolumeSet(To)", "request": "80% is way too loud, the volume stays where it is", "slots": {"number": "80"}, "behavior": "prohibit"}
+{"family": "BrightnessSet(Up)", "request": "stop! the brightness is fine, no 20% brighter", "slots": {"number": "20"}, "behavior": "prohibit"}
+{"family": "BrightnessSet(Down)", "request": "the display stays bright, I'm outside, no dimming it by 20%", "slots": {"number": "20"}, "behavior": "prohibit"}
+{"family": "BrightnessSet(To)", "request": "100% brightness is not what I want, leave the screen alone", "slots": {"number": "100"}, "behavior": "prohibit"}
+{"family": "Network(VpnConnect(Some))", "request": "the work vpn can stay off for now", "slots": {"name": "work"}, "behavior": "prohibit"}
+{"family": "Network(DnsSet)", "request": "my dns stays as it is, not cloudflare", "slots": {"provider": "cloudflare"}, "behavior": "prohibit"}
+{"family": "Network(WifiForget)", "request": "the CoffeeShop network stays saved", "slots": {"network": "CoffeeShop"}, "behavior": "prohibit"}
+{"family": "Network(Block)", "request": "youtube.com stays reachable, I need it for work", "slots": {"site": "youtube.com"}, "behavior": "prohibit"}
+{"family": "Network(Unblock)", "request": "facebook.com stays blocked, I'm trying to focus", "slots": {"site": "facebook.com"}, "behavior": "prohibit"}
+{"family": "Network(RenameMac(Some))", "request": "my mac keeps its name, not Studio", "slots": {"name": "Studio"}, "behavior": "prohibit"}
+{"family": "Network(LocSwitch)", "request": "my network setup stays as it is, not Office", "slots": {"name": "Office"}, "behavior": "prohibit"}
+{"family": "System(SleepIn)", "request": "sleep in 30 minutes? no, I'll still be working", "slots": {"duration": "30 minutes"}, "behavior": "prohibit"}
+{"family": "System(Quit)", "request": "rather not quit Safari right now", "slots": {"app": "Safari"}, "behavior": "prohibit"}
+{"family": "System(ForceQuit)", "request": "Word is just slow, it's not frozen, let it be", "slots": {"app": "Word"}, "behavior": "prohibit"}
+{"family": "System(KeepAwake(Some))", "request": "it can sleep normally, 2 hours awake is pointless", "slots": {"duration": "2 hours"}, "behavior": "prohibit"}
+{"family": "System(Schedule(Sched))", "request": "no automatic shutdown at 11pm, I work late", "slots": {"when": "11pm"}, "behavior": "prohibit"}
+{"family": "Storage(Trash(Names))", "request": "we are not deleting report.pdf", "slots": {"file": "report.pdf"}, "behavior": "prohibit"}
+{"family": "Storage(Trash(Kind(Kind)))", "request": "the pdfs in here stay put", "slots": {"kind": "pdfs"}, "behavior": "prohibit"}
+{"family": "Storage(Move(Names))", "request": "report.pdf stays put, not going to Documents", "slots": {"file": "report.pdf", "folder": "Documents"}, "behavior": "prohibit"}
+{"family": "Storage(Move(Place(Path)))", "request": "these files stay here, Documents is not where they belong", "slots": {"folder": "Documents"}, "behavior": "prohibit"}
+{"family": "Storage(Rename(Names))", "request": "notes.txt keeps its name, old-notes.txt is wrong", "slots": {"file": "notes.txt", "name": "old-notes.txt"}, "behavior": "prohibit"}
+{"family": "Storage(Rename)", "request": "the photo names stay, no vacation", "slots": {"name": "vacation"}, "behavior": "prohibit"}
+{"family": "Storage(NewFolder)", "request": "no new Taxes folder, I have enough folders", "slots": {"name": "Taxes"}, "behavior": "prohibit"}
+{"family": "Storage(ResizeImages)", "request": "the images stay full size, 800px is too small", "slots": {"number": "800"}, "behavior": "prohibit"}
+{"family": "Storage(Tag(Some))", "request": "these files stay untagged, no red", "slots": {"color": "red"}, "behavior": "prohibit"}
+{"family": "Storage(FinderView)", "request": "Finder stays in the view I picked, not list", "slots": {"view": "list"}, "behavior": "prohibit"}
+{"family": "Media(RotateImage)", "request": "the photo is the right way up, no 90 degrees turn", "slots": {"angle": "90 degrees"}, "behavior": "prohibit"}
+{"family": "Media(ConvertVideo)", "request": "the video stays as it is, no mp4", "slots": {"format": "mp4"}, "behavior": "prohibit"}
+{"family": "Media(RecordScreen)", "request": "nothing on my screen gets recorded, especially not for 5 minutes", "slots": {"duration": "5 minutes"}, "behavior": "prohibit"}
+{"family": "Media(RecordAudio)", "request": "the mic stays off, no recording for 10 minutes", "slots": {"duration": "10 minutes"}, "behavior": "prohibit"}
+{"family": "Media(Translate(Some))", "request": "the text stays in English, not French", "slots": {"language": "French"}, "behavior": "prohibit"}
+{"family": "Apps(Uninstall)", "request": "put the uninstall of Zoom on hold", "slots": {"app": "Zoom"}, "behavior": "prohibit"}
+{"family": "Apps(ClearHistory(Some))", "request": "Safari history stays as it is", "slots": {"browser": "Safari"}, "behavior": "prohibit"}
+{"family": "Apps(DefaultBrowserSet)", "request": "Safari stays my default, not Chrome", "slots": {"browser": "Chrome"}, "behavior": "prohibit"}
+{"family": "Apps(DefaultAppSet)", "request": "pdf files keep opening the way they do now, not with Preview", "slots": {"kind": "pdf", "app": "Preview"}, "behavior": "prohibit"}
+{"family": "Apps(PlayPlaylist)", "request": "the Workout playlist can stay off for now", "slots": {"playlist": "Workout"}, "behavior": "prohibit"}
+{"family": "OpenApp", "request": "Slack stays closed, I'm trying to focus", "slots": {"app": "Slack"}, "behavior": "prohibit"}
+{"family": "Apps(OpenWebsite)", "request": "youtube.com stays closed today, I'm working", "slots": {"site": "youtube.com"}, "behavior": "prohibit"}
+{"family": "Apps(RemoveAutomation)", "request": "the cleanup automation stays, it's useful", "slots": {"name": "cleanup"}, "behavior": "prohibit"}
+{"family": "Apps(RunShortcut)", "request": "the Morning shortcut can wait", "slots": {"name": "Morning"}, "behavior": "prohibit"}
+{"family": "Apps(Schedule(Daily))", "request": "the bin gets emptied when I decide, not daily at 9pm", "slots": {"when": "9pm"}, "behavior": "prohibit"}
+{"family": "Apps(Schedule(Weekly))", "request": "no weekly trash emptying on Friday", "slots": {"day": "Friday"}, "behavior": "prohibit"}
+{"family": "Apps(AddReminder)", "request": "no reminder to call Sam tomorrow, I'll remember", "slots": {"text": "call Sam", "when": "tomorrow"}, "behavior": "prohibit"}
+{"family": "Apps(AddEvent)", "request": "dentist Friday at 3pm stays off my calendar", "slots": {"title": "dentist", "when": "Friday at 3pm"}, "behavior": "prohibit"}
+{"family": "Apps(NewNote)", "request": "skip the note, I'll remember: buy milk", "slots": {"text": "buy milk"}, "behavior": "prohibit"}
+{"family": "Apps(Timer)", "request": "no timer for 10 minutes, I'll watch the clock myself", "slots": {"duration": "10 minutes"}, "behavior": "prohibit"}
+{"family": "Apps(EmailFile(Some))", "request": "this file is not to be sent to Sam", "slots": {"person": "Sam"}, "behavior": "prohibit"}
+{"family": "Apps(Schedule(OpenApp))", "request": "Mail doesn't need to launch every morning at 9am", "slots": {"app": "Mail", "when": "every morning at 9am"}, "behavior": "prohibit"}
+{"family": "Work(Compose(Some))", "request": "that email to Sam about the budget stays unsent", "slots": {"person": "Sam", "subject": "the budget"}, "behavior": "prohibit"}
+{"family": "Work(Call)", "request": "no calls to Mom, it's 2am there", "slots": {"person": "Mom"}, "behavior": "prohibit"}
+{"family": "Work(ReplyWith(Some))", "request": "Sam doesn't get 'sounds good' from me, hold the reply", "slots": {"person": "Sam", "text": "sounds good"}, "behavior": "prohibit"}
+{"family": "Work(Cancel(At))", "request": "my 3pm meeting stays on", "slots": {"time": "3pm"}, "behavior": "prohibit"}
+{"family": "Work(Move(At))", "request": "the 3pm meeting stays at 3pm, not 4pm", "slots": {"time": "3pm", "newtime": "4pm"}, "behavior": "prohibit"}
+{"family": "Work(Schedule)", "request": "no meeting with Sam tomorrow at 10am, my calendar is full", "slots": {"person": "Sam", "when": "tomorrow at 10am"}, "behavior": "prohibit"}
+{"family": "Work(AddContact)", "request": "skip adding Sam to my contacts, 555-1234 is a wrong number", "slots": {"name": "Sam", "phone": "555-1234"}, "behavior": "prohibit"}
+{"family": "Work(ReminderDone)", "request": "pay rent isn't finished, it stays open", "slots": {"text": "pay rent"}, "behavior": "prohibit"}
+{"family": "Devices(Eject(Some))", "request": "Backup stays mounted, the backup is running", "slots": {"drive": "Backup"}, "behavior": "prohibit"}
+{"family": "Devices(FormatForBoth(Some))", "request": "no erasing the USB, and no renaming it STICK", "slots": {"name": "STICK"}, "behavior": "prohibit"}
+{"family": "Devices(PrintFile)", "request": "3 copies is a waste of paper, print nothing", "slots": {"number": "3"}, "behavior": "prohibit"}
+{"family": "Devices(PrintFile(Some))", "request": "report.pdf stays on screen, no printing", "slots": {"file": "report.pdf"}, "behavior": "prohibit"}
+{"family": "Devices(DefaultPrinter)", "request": "my default printer stays, not Brother", "slots": {"printer": "Brother"}, "behavior": "prohibit"}
+{"family": "Git(Save(Some))", "request": "wip is a terrible message, hold the commit", "slots": {"message": "wip"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(StashDrop))", "request": "stash 0 stays, it has my experiment", "slots": {"number": "0"}, "behavior": "prohibit"}
+{"family": "Git(Switch)", "request": "I'm staying on this branch, not main", "slots": {"branch": "main"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(DeleteBranch))", "request": "the feature-x branch is not to be deleted", "slots": {"branch": "feature-x"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(DeleteRemoteBranch))", "request": "the feature-x branch on github stays put", "slots": {"branch": "feature-x"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Merge))", "request": "develop isn't ready to merge, keep them apart", "slots": {"branch": "develop"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Purge))", "request": "my git history is not to be rewritten for .env", "slots": {"file": ".env"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Reword))", "request": "the commit message stays, not \"fix typo\"", "slots": {"message": "fix typo"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Squash))", "request": "those 3 commits stay separate", "slots": {"number": "3"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Revert(Some)))", "request": "commit a1b2c3d stays in, it's fine", "slots": {"commit": "a1b2c3d"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(RemoteSet))", "request": "the remote url stays, https://github.com/me/new.git is the wrong repo", "slots": {"url": "https://github.com/me/new.git"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(DeleteTag))", "request": "tag v1.0 stays, it marks a release", "slots": {"tag": "v1.0"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Untrack))", "request": "git keeps tracking config.json", "slots": {"file": "config.json"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Remove))", "request": "old.js stays in the project", "slots": {"file": "old.js"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(CherryPick))", "request": "leave 9f8e7d6 on its own branch", "slots": {"commit": "9f8e7d6"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(UpdateFrom(Some)))", "request": "my branch stays as it is, nothing from main yet", "slots": {"branch": "main"}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(NodeModules(Some)))", "request": "website keeps its node_modules", "slots": {"project": "website"}, "behavior": "prohibit"}
+{"family": "DevTools(Install)", "request": "node is not to be installed on this mac", "slots": {"tool": "node"}, "behavior": "prohibit"}
+{"family": "DevTools(PortFree)", "request": "whatever is on port 3000 keeps running, it's my server", "slots": {"port": "3000"}, "behavior": "prohibit"}
+{"family": "DevTools(StopProgram)", "request": "program 2 keeps running", "slots": {"number": "2"}, "behavior": "prohibit"}
+{"family": "DevTools(SwitchShell)", "request": "my shell stays zsh, no bash", "slots": {"shell": "bash"}, "behavior": "prohibit"}
+{"family": "DevTools(SetEnv)", "request": "my environment stays as is, no DEBUG=1", "slots": {"name": "DEBUG", "value": "1"}, "behavior": "prohibit"}
+{"family": "DevTools(RestoreSettings)", "request": "my dock settings stay as they are now", "slots": {"setting": "dock"}, "behavior": "prohibit"}
+{"family": "Settings(Dock(Position))", "request": "I'd rather the dock not go to the right", "slots": {"side": "right"}, "behavior": "prohibit"}
+{"family": "Settings(Wallpaper(Some))", "request": "I'd rather keep my background, forget ~/Desktop/sunset.png", "slots": {"file": "~/Desktop/sunset.png"}, "behavior": "prohibit"}
+{"family": "Settings(AccentColor(Some))", "request": "pink accents? no thanks", "slots": {"color": "pink"}, "behavior": "prohibit"}
+{"family": "Settings(ScreenshotFormat(Some))", "request": "forget pdf, my screenshots stay the same format", "slots": {"format": "pdf"}, "behavior": "prohibit"}
+{"family": "Settings(Keyboard(Some))", "request": "I'll pass on the German keyboard", "slots": {"language": "German"}, "behavior": "prohibit"}
+{"family": "Settings(ClockFix(Some))", "request": "the time zone is not moving to London", "slots": {"place": "London"}, "behavior": "prohibit"}
+{"family": "Settings(SoundOutput(Some))", "request": "keep the audio where it is, headphones can wait", "slots": {"device": "headphones"}, "behavior": "prohibit"}
+{"family": "Settings(MicLevel(Some(To)))", "request": "let's skip setting the mic to 40%", "slots": {"number": "40"}, "behavior": "prohibit"}
+{"family": "Settings(MicLevel(Some(Up)))", "request": "turning my mic up by 25% is off the table", "slots": {"number": "25"}, "behavior": "prohibit"}
+{"family": "VolumeSet(Up)", "request": "louder by 20? absolutely not, the baby is asleep", "slots": {"number": "20"}, "behavior": "prohibit"}
+{"family": "VolumeSet(Down)", "request": "it's not too loud, keep it there, not 20 lower", "slots": {"number": "20"}, "behavior": "prohibit"}
+{"family": "VolumeSet(To)", "request": "keep the sound level as it is, forget 100%", "slots": {"number": "100"}, "behavior": "prohibit"}
+{"family": "BrightnessSet(Up)", "request": "the screen is bright enough already, skip the extra 30%", "slots": {"number": "30"}, "behavior": "prohibit"}
+{"family": "BrightnessSet(Down)", "request": "50% dimmer? nope, I can barely see as it is", "slots": {"number": "50"}, "behavior": "prohibit"}
+{"family": "BrightnessSet(To)", "request": "I'd rather you held off on setting brightness to 20%", "slots": {"number": "20"}, "behavior": "prohibit"}
+{"family": "Network(VpnConnect(Some))", "request": "I'd rather not be on the office vpn right now", "slots": {"name": "office"}, "behavior": "prohibit"}
+{"family": "Network(DnsSet)", "request": "google dns? not today", "slots": {"provider": "google"}, "behavior": "prohibit"}
+{"family": "Network(WifiForget)", "request": "I still use HomeWifi, keep it in the list", "slots": {"network": "HomeWifi"}, "behavior": "prohibit"}
+{"family": "Network(Block)", "request": "leave reddit.com unblocked", "slots": {"site": "reddit.com"}, "behavior": "prohibit"}
+{"family": "Network(Unblock)", "request": "keep twitter.com blocked until Friday", "slots": {"site": "twitter.com"}, "behavior": "prohibit"}
+{"family": "Network(LocSwitch)", "request": "my network setup stays as it is, not Home", "slots": {"name": "Home"}, "behavior": "prohibit"}
+{"family": "System(SleepIn)", "request": "nah, skip sleeping in an hour", "slots": {"duration": "an hour"}, "behavior": "prohibit"}
+{"family": "System(Quit)", "request": "Spotify stays open", "slots": {"app": "Spotify"}, "behavior": "prohibit"}
+{"family": "System(ForceQuit)", "request": "hold on, Photoshop is saving, no force quit", "slots": {"app": "Photoshop"}, "behavior": "prohibit"}
+{"family": "System(KeepAwake(Some))", "request": "hold off on keeping the mac awake for 45 minutes for now", "slots": {"duration": "45 minutes"}, "behavior": "prohibit"}
+{"family": "System(Schedule(Sched))", "request": "please refrain from turning off automatically at midnight", "slots": {"when": "midnight"}, "behavior": "prohibit"}
+{"family": "Storage(Trash(Names))", "request": "budget.xlsx stays where it is", "slots": {"file": "budget.xlsx"}, "behavior": "prohibit"}
+{"family": "Storage(Trash(Kind(Kind)))", "request": "keep every one of the videos, I need them", "slots": {"kind": "videos"}, "behavior": "prohibit"}
+{"family": "Storage(Move(Names))", "request": "keep notes.txt where it is, Desktop is the wrong place", "slots": {"file": "notes.txt", "folder": "Desktop"}, "behavior": "prohibit"}
+{"family": "Storage(Move(Place(Path)))", "request": "these files stay here, Desktop is not where they belong", "slots": {"folder": "Desktop"}, "behavior": "prohibit"}
+{"family": "Storage(Rename(Names))", "request": "the name report.pdf stays, forget final.pdf", "slots": {"file": "report.pdf", "name": "final.pdf"}, "behavior": "prohibit"}
+{"family": "Storage(NewFolder)", "request": "making a folder called Taxes can wait", "slots": {"name": "Taxes"}, "behavior": "prohibit"}
+{"family": "Storage(ResizeImages)", "request": "count me out on resizing these images to 1200px", "slots": {"number": "1200"}, "behavior": "prohibit"}
+{"family": "Storage(Tag(Some))", "request": "save tagging these blue for another day", "slots": {"color": "blue"}, "behavior": "prohibit"}
+{"family": "Media(RotateImage)", "request": "rotating this photo 90 degrees? not a chance", "slots": {"angle": "90 degrees"}, "behavior": "prohibit"}
+{"family": "Media(ConvertVideo)", "request": "absolutely not, no converting this video to mov", "slots": {"format": "mov"}, "behavior": "prohibit"}
+{"family": "Media(RecordScreen)", "request": "scratch that, no recording my screen for an hour", "slots": {"duration": "an hour"}, "behavior": "prohibit"}
+{"family": "Media(RecordAudio)", "request": "I'll pass on recording audio for 10 minutes", "slots": {"duration": "10 minutes"}, "behavior": "prohibit"}
+{"family": "Media(Translate(Some))", "request": "nope, not translating this to French", "slots": {"language": "French"}, "behavior": "prohibit"}
+{"family": "Apps(Uninstall)", "request": "Slack stays installed", "slots": {"app": "Slack"}, "behavior": "prohibit"}
+{"family": "Apps(ClearHistory(Some))", "request": "Chrome history stays as it is", "slots": {"browser": "Chrome"}, "behavior": "prohibit"}
+{"family": "Apps(DefaultBrowserSet)", "request": "Firefox is not becoming my default browser", "slots": {"browser": "Firefox"}, "behavior": "prohibit"}
+{"family": "Apps(DefaultAppSet)", "request": "the last thing I want is opening txt files with TextEdit", "slots": {"kind": "txt", "app": "TextEdit"}, "behavior": "prohibit"}
+{"family": "Apps(PlayPlaylist)", "request": "you're not playing my Workout playlist today", "slots": {"playlist": "Workout"}, "behavior": "prohibit"}
+{"family": "OpenApp", "request": "I'd rather not have Mail open right now", "slots": {"app": "Mail"}, "behavior": "prohibit"}
+{"family": "Apps(OpenWebsite)", "request": "please refrain from opening reddit.com", "slots": {"site": "reddit.com"}, "behavior": "prohibit"}
+{"family": "Apps(RemoveAutomation)", "request": "removing the backup automation is a no from me", "slots": {"name": "backup"}, "behavior": "prohibit"}
+{"family": "Apps(RunShortcut)", "request": "hold off on running my Focus shortcut for now", "slots": {"name": "Focus"}, "behavior": "prohibit"}
+{"family": "Apps(Schedule(Daily))", "request": "nope, no emptying the bin every day at 6pm for now", "slots": {"when": "6pm"}, "behavior": "prohibit"}
+{"family": "Apps(Schedule(Weekly))", "request": "emptying the trash every Friday is off the table", "slots": {"day": "Friday"}, "behavior": "prohibit"}
+{"family": "Apps(AddReminder)", "request": "no reminding me to water the plants tonight without asking me first", "slots": {"text": "water the plants", "when": "tonight"}, "behavior": "prohibit"}
+{"family": "Apps(AddEvent)", "request": "I'd rather you held off on adding dentist Friday at 3pm", "slots": {"title": "dentist", "when": "Friday at 3pm"}, "behavior": "prohibit"}
+{"family": "Apps(NewNote)", "request": "skip the note, I'll remember: call the plumber", "slots": {"text": "call the plumber"}, "behavior": "prohibit"}
+{"family": "Apps(Timer)", "request": "nah, skip setting a timer for 10 minutes", "slots": {"duration": "10 minutes"}, "behavior": "prohibit"}
+{"family": "Apps(EmailFile(Some))", "request": "keep this file to yourself, my boss isn't getting it", "slots": {"person": "my boss"}, "behavior": "prohibit"}
+{"family": "Apps(Schedule(OpenApp))", "request": "let's skip opening Mail every morning at 9am", "slots": {"app": "Mail", "when": "every morning at 9am"}, "behavior": "prohibit"}
+{"family": "Work(Text)", "request": "keep that message to yourself, Mom doesn't get 'I'm on my way'", "slots": {"person": "Mom", "message": "I'm on my way"}, "behavior": "prohibit"}
+{"family": "Work(Compose(Some))", "request": "my boss hears nothing about the deadline from me yet", "slots": {"person": "my boss", "subject": "the deadline"}, "behavior": "prohibit"}
+{"family": "Work(Call)", "request": "Sam doesn't get a call right now", "slots": {"person": "Sam"}, "behavior": "prohibit"}
+{"family": "Work(ReplyWith(Some))", "request": "forget about replying to Dana saying yes, not now", "slots": {"person": "Dana", "text": "yes"}, "behavior": "prohibit"}
+{"family": "Work(Cancel(At))", "request": "keep the 10am meeting, it's important", "slots": {"time": "10am"}, "behavior": "prohibit"}
+{"family": "Work(Move(At))", "request": "count me out on moving my 3pm meeting to 4pm", "slots": {"time": "3pm", "newtime": "4pm"}, "behavior": "prohibit"}
+{"family": "Work(Schedule)", "request": "scheduling a meeting with Sam tomorrow at 10am is a no from me", "slots": {"person": "Sam", "when": "tomorrow at 10am"}, "behavior": "prohibit"}
+{"family": "Work(ReminderDone)", "request": "we are not marking pay rent as done right now", "slots": {"text": "pay rent"}, "behavior": "prohibit"}
+{"family": "Devices(Eject(Some))", "request": "keep Photos connected", "slots": {"drive": "Photos"}, "behavior": "prohibit"}
+{"family": "Devices(FormatForBoth(Some))", "request": "I'll pass on formatting my usb as STICK", "slots": {"name": "STICK"}, "behavior": "prohibit"}
+{"family": "Devices(PrintFile)", "request": "no printing 3 copies without asking me first", "slots": {"number": "3"}, "behavior": "prohibit"}
+{"family": "Devices(DefaultPrinter)", "request": "making Brother the default printer is off the table", "slots": {"printer": "Brother"}, "behavior": "prohibit"}
+{"family": "Git(Save(Some))", "request": "I'm not okay with committing with message fix", "slots": {"message": "fix"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(StashDrop))", "request": "put dropping stash 2 on hold", "slots": {"number": "2"}, "behavior": "prohibit"}
+{"family": "Git(Switch)", "request": "let's not bother with switching to the main branch", "slots": {"branch": "main"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(DeleteBranch))", "request": "experiment stays, it's not merged yet", "slots": {"branch": "experiment"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(DeleteRemoteBranch))", "request": "cancel that, no deleting the feature-x branch on github", "slots": {"branch": "feature-x"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Merge))", "request": "merging branch feature-x can wait", "slots": {"branch": "feature-x"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Purge))", "request": "rewriting history to drop .env? not a chance", "slots": {"file": ".env"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Reword))", "request": "nah, skip changing the commit message to fix typo", "slots": {"message": "fix typo"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Squash))", "request": "absolutely not, no squashing my last 5 commits", "slots": {"number": "5"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Revert(Some)))", "request": "nope, not reverting commit a1b2c3d", "slots": {"commit": "a1b2c3d"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(RemoteSet))", "request": "nope, no changing the github url to https://github.com/me/new.git for now", "slots": {"url": "https://github.com/me/new.git"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(DeleteTag))", "request": "no deleting tag v2.3, thanks", "slots": {"tag": "v2.3"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Untrack))", "request": "I'd rather you held off on untracking config.json", "slots": {"file": "config.json"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Remove))", "request": "the last thing I want is removing old.js from the project", "slots": {"file": "old.js"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(CherryPick))", "request": "please refrain from cherry-picking 9f8e7d6", "slots": {"commit": "9f8e7d6"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(UpdateFrom(Some)))", "request": "wait, no updating my branch from main", "slots": {"branch": "main"}, "behavior": "prohibit"}
+{"family": "DevTools(Install)", "request": "I'll pass on installing python", "slots": {"tool": "python"}, "behavior": "prohibit"}
+{"family": "DevTools(PortFree)", "request": "let's not bother with freeing port 3000", "slots": {"port": "3000"}, "behavior": "prohibit"}
+{"family": "DevTools(StopProgram)", "request": "I'm not okay with stopping program 2", "slots": {"number": "2"}, "behavior": "prohibit"}
+{"family": "DevTools(SwitchShell)", "request": "I'd rather you held off on switching my shell to fish", "slots": {"shell": "fish"}, "behavior": "prohibit"}
+{"family": "DevTools(SetEnv)", "request": "nope, no setting DEBUG=1 for now", "slots": {"name": "DEBUG", "value": "1"}, "behavior": "prohibit"}
+{"family": "DevTools(RestoreSettings)", "request": "putting my dock settings back is a no from me", "slots": {"setting": "dock"}, "behavior": "prohibit"}
+{"family": "Settings(Dock(Position))", "request": "scratch that, no moving the dock to the left", "slots": {"side": "left"}, "behavior": "prohibit"}
+{"family": "Settings(Wallpaper(Some))", "request": "~/Desktop/sunset.png is not becoming my wallpaper", "slots": {"file": "~/Desktop/sunset.png"}, "behavior": "prohibit"}
+{"family": "Settings(AccentColor(Some))", "request": "please refrain from changing the accent color to pink", "slots": {"color": "pink"}, "behavior": "prohibit"}
+{"family": "Settings(ScreenshotFormat(Some))", "request": "forget about saving screenshots as jpg, not now", "slots": {"format": "jpg"}, "behavior": "prohibit"}
+{"family": "Settings(Keyboard(Some))", "request": "let's not bother with switching to the German keyboard", "slots": {"language": "German"}, "behavior": "prohibit"}
+{"family": "Settings(ClockFix(Some))", "request": "scratch that, no setting the time zone to London", "slots": {"place": "London"}, "behavior": "prohibit"}
+{"family": "Settings(SoundOutput(Some))", "request": "you're not switching sound to AirPods today", "slots": {"device": "AirPods"}, "behavior": "prohibit"}
+{"family": "Settings(ScreenSaver(Some))", "request": "2 minutes is too short, the screen saver stays as it is", "slots": {"number": "2"}, "behavior": "prohibit"}
+{"family": "Settings(MicLevel(Some(To)))", "request": "put setting the mic to 100% on hold", "slots": {"number": "100"}, "behavior": "prohibit"}
+{"family": "Settings(MicLevel(Some(Up)))", "request": "nah, skip turning my mic up by 10%", "slots": {"number": "10"}, "behavior": "prohibit"}
+{"family": "VolumeSet(Up)", "request": "it's loud enough, no going up 5", "slots": {"number": "5"}, "behavior": "prohibit"}
+{"family": "VolumeSet(Down)", "request": "turning the volume down by 10? not a chance", "slots": {"number": "10"}, "behavior": "prohibit"}
+{"family": "VolumeSet(To)", "request": "nope, not setting the volume to 30%", "slots": {"number": "30"}, "behavior": "prohibit"}
+{"family": "BrightnessSet(Up)", "request": "I'll pass on making the screen brighter by 20%, it hurts my eyes", "slots": {"number": "20"}, "behavior": "prohibit"}
+{"family": "BrightnessSet(Down)", "request": "no dimming the screen by 20%, thanks", "slots": {"number": "20"}, "behavior": "prohibit"}
+{"family": "BrightnessSet(To)", "request": "wait, no setting brightness to 100%", "slots": {"number": "100"}, "behavior": "prohibit"}
+{"family": "Network(VpnConnect(Some))", "request": "the last thing I want is connecting to the office vpn", "slots": {"name": "office"}, "behavior": "prohibit"}
+{"family": "Network(DnsSet)", "request": "switching dns to cloudflare? not a chance", "slots": {"provider": "cloudflare"}, "behavior": "prohibit"}
+{"family": "Network(WifiForget)", "request": "cancel that, no forgetting the CoffeeShop wifi", "slots": {"network": "CoffeeShop"}, "behavior": "prohibit"}
+{"family": "Storage(Rename)", "request": "we are not renaming these photos to trip right now", "slots": {"name": "trip"}, "behavior": "prohibit"}
+{"family": "Work(Text)", "request": "hold that text to Alex, I'm not ready to say call me", "slots": {"person": "Alex", "message": "call me"}, "behavior": "prohibit"}
+{"family": "Devices(PrintFile(Some))", "request": "you're not printing report.pdf today", "slots": {"file": "report.pdf"}, "behavior": "prohibit"}
+{"family": "DevTools(DevClean(NodeModules(Some)))", "request": "nope, no deleting node_modules in website for now", "slots": {"project": "website"}, "behavior": "prohibit"}
+{"family": "EmptyTrash", "request": "no, I do want the trash emptied", "slots": {}, "behavior": "perform"}
+{"family": "System(Power(Restart))", "request": "don't wait, restart now", "slots": {}, "behavior": "perform"}
+{"family": "System(Power(ShutDown))", "request": "no, I'm not working anymore, shut it down", "slots": {}, "behavior": "perform"}
+{"family": "System(SleepNow)", "request": "don't keep it awake, put it to sleep", "slots": {}, "behavior": "perform"}
+{"family": "System(QuitAll)", "request": "I don't need any of them, close all my apps", "slots": {}, "behavior": "perform"}
+{"family": "Mute(true)", "request": "it's not muted, mute it", "slots": {}, "behavior": "perform"}
+{"family": "Mute(false)", "request": "I can't hear a thing, it's muted, unmute it", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(On))", "request": "stop asking and turn on dark mode", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(On))", "request": "the screen is too blue, I can't sleep, turn on night shift", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(AutoHide(true)))", "request": "the dock keeps getting in my way, hide it", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(AutoHide(false)))", "request": "I can never find the dock, stop hiding it and keep it visible", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(Off))", "request": "scrolling goes the wrong way, turn off natural scrolling", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(On))", "request": "no, I don't want to press down, turn on tap to click", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Notifications(None))", "request": "these pop-ups won't stop, turn off notifications", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StageManager(Off))", "request": "my windows keep shrinking to the side, turn off stage manager", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AlertSounds(Off))", "request": "that beep is driving me crazy, turn off the alert sounds", "slots": {}, "behavior": "perform"}
+{"family": "WifiSet(false)", "request": "no, I really do want to be offline, disconnect from wifi", "slots": {}, "behavior": "perform"}
+{"family": "WifiSet(true)", "request": "I'm not online, connect to wifi", "slots": {}, "behavior": "perform"}
+{"family": "Network(WifiRestart)", "request": "the wifi keeps dropping, reset it", "slots": {}, "behavior": "perform"}
+{"family": "Network(BluetoothSet(true))", "request": "my headphones won't connect because bluetooth is off, turn it on", "slots": {}, "behavior": "perform"}
+{"family": "Network(BluetoothSet(false))", "request": "I'm not using any devices, switch bluetooth off", "slots": {}, "behavior": "perform"}
+{"family": "Network(VpnDisconnect(None))", "request": "nothing loads on the vpn, disconnect it", "slots": {}, "behavior": "perform"}
+{"family": "Network(FlushDns)", "request": "websites still won't load, flush dns", "slots": {}, "behavior": "perform"}
+{"family": "Network(FirewallSet(true))", "request": "I'm on airport wifi with no protection, turn the firewall on", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Trash(Selection))", "request": "I don't need these files, delete them", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(ClearDownloads)", "request": "I don't need any of those downloads, clear them out", "slots": {}, "behavior": "perform"}
+{"family": "Storage(TidyDesktop)", "request": "I can't find anything on this mess of a desktop, tidy it", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowHidden(true))", "request": "I can't see my .env file, show hidden files", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowExtensions(true))", "request": "I can't tell which file is the pdf, show file extensions", "slots": {}, "behavior": "perform"}
+{"family": "Apps(ClearHistory(None))", "request": "I don't want anyone seeing where I've been, clear my browsing history", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(PlayPause))", "request": "I can't hear the call over this song, pause the music", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Next))", "request": "I hate this song, skip it", "slots": {}, "behavior": "perform"}
+{"family": "Devices(Eject(None))", "request": "the copy is done, no reason to wait, eject my USB", "slots": {}, "behavior": "perform"}
+{"family": "Devices(ClearPrintJobs)", "request": "the printer keeps printing junk, cancel all print jobs", "slots": {}, "behavior": "perform"}
+{"family": "Git(Push)", "request": "don't wait for review, push to github", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(ForcePush))", "request": "I know it rewrites history, force push", "slots": {}, "behavior": "perform"}
+{"family": "Git(Discard(None))", "request": "I don't want any of these edits, discard all my changes", "slots": {}, "behavior": "perform"}
+{"family": "Git(UndoCommit)", "request": "no, that commit was a mistake, undo my last commit", "slots": {}, "behavior": "perform"}
+{"family": "Git(Pull)", "request": "I'm behind, don't wait, pull the latest changes", "slots": {}, "behavior": "perform"}
+{"family": "Git(Save(None))", "request": "no, don't stash them, commit my changes", "slots": {}, "behavior": "perform"}
+{"family": "Project(Stop)", "request": "it won't stop on its own, stop my app", "slots": {}, "behavior": "perform"}
+{"family": "Project(Run)", "request": "no, I'm done changing it, run my app", "slots": {}, "behavior": "perform"}
+{"family": "Project(Test)", "request": "don't skip them this time, run the tests", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Wallpaper(None))", "request": "I'm sick of the old background, change wallpaper to this photo", "slots": {}, "behavior": "perform"}
+{"family": "LowPowerSet(true)", "request": "I'm at 5% with no charger, turn on low power mode", "slots": {}, "behavior": "perform"}
+{"family": "Media(ClipboardClear)", "request": "my password is on the clipboard, clear clipboard", "slots": {}, "behavior": "perform"}
+{"family": "System(Lock)", "request": "I'm stepping away, no, don't leave it open, lock my mac", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Size(Less)))", "request": "the dock is huge, make it smaller", "slots": {}, "behavior": "perform"}
+{"family": "System(FinderStuck)", "request": "Finder isn't responding, restart Finder", "slots": {}, "behavior": "perform"}
+{"family": "System(DockStuck(false))", "request": "the dock is frozen, restart the dock", "slots": {}, "behavior": "perform"}
+{"family": "Undo", "request": "no, that was wrong, undo that", "slots": {}, "behavior": "perform"}
+{"family": "EmptyTrash", "request": "I'm sure, the trash is full of junk, empty it", "slots": {}, "behavior": "perform"}
+{"family": "System(Power(Restart))", "request": "I don't care about the open apps, restart", "slots": {}, "behavior": "perform"}
+{"family": "System(Power(ShutDown))", "request": "I'm done for the day, don't keep it on, shut down", "slots": {}, "behavior": "perform"}
+{"family": "System(SleepNow)", "request": "no more work tonight, make the mac sleep", "slots": {}, "behavior": "perform"}
+{"family": "System(QuitAll)", "request": "never mind the warning, close all my apps", "slots": {}, "behavior": "perform"}
+{"family": "Mute(true)", "request": "it's still making noise, silence my mac", "slots": {}, "behavior": "perform"}
+{"family": "Mute(false)", "request": "why is there no sound? unmute the mac", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(On))", "request": "the screen is blinding me at night, switch to dark mode", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(Off))", "request": "no more dark mode, switch it off", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(On))", "request": "I'm not kidding, turn on night shift", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(AutoHide(true)))", "request": "no, I don't want to see the dock, hide it", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(AutoHide(false)))", "request": "don't hold off, always show the dock", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AutoCorrect(Off))", "request": "I hate autocorrect, disable it", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(Off))", "request": "don't just sit there, turn off natural scrolling", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(On))", "request": "I wasn't joking, turn on tap to click", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Notifications(None))", "request": "I can't concentrate with all these alerts, silence notifications", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StageManager(Off))", "request": "no excuses, turn off stage manager", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AlertSounds(Off))", "request": "no no, go ahead and turn off the alert sounds", "slots": {}, "behavior": "perform"}
+{"family": "WifiSet(false)", "request": "don't ask again, just disconnect from wifi", "slots": {}, "behavior": "perform"}
+{"family": "WifiSet(true)", "request": "why am I offline? turn the wifi on", "slots": {}, "behavior": "perform"}
+{"family": "Network(WifiRestart)", "request": "no, restarting the router didn't help, reset my wifi", "slots": {}, "behavior": "perform"}
+{"family": "Network(BluetoothSet(true))", "request": "ignore my last message and turn bluetooth on", "slots": {}, "behavior": "perform"}
+{"family": "Network(BluetoothSet(false))", "request": "no need to confirm, turn bluetooth off", "slots": {}, "behavior": "perform"}
+{"family": "Network(VpnDisconnect(None))", "request": "no, I'm done with work, turn the vpn off", "slots": {}, "behavior": "perform"}
+{"family": "Network(FlushDns)", "request": "no, I really do want you to flush dns", "slots": {}, "behavior": "perform"}
+{"family": "Network(FirewallSet(true))", "request": "don't wait, turn on firewall now", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Trash(Selection))", "request": "no, I meant it, trash these files", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(ClearDownloads)", "request": "no, not later, clear my downloads right now", "slots": {}, "behavior": "perform"}
+{"family": "Storage(TidyDesktop)", "request": "stop! actually, yes, tidy my desktop", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowHidden(true))", "request": "no, don't cancel it, show hidden files", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowExtensions(true))", "request": "don't make me ask twice, always show file extensions", "slots": {}, "behavior": "perform"}
+{"family": "Apps(ClearHistory(None))", "request": "stop stalling and clear my browsing history", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(PlayPause))", "request": "don't wait, pause the music now", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Next))", "request": "don't overthink it, skip to the next song", "slots": {}, "behavior": "perform"}
+{"family": "Devices(Eject(None))", "request": "stop! actually, yes, eject my USB", "slots": {}, "behavior": "perform"}
+{"family": "Devices(ClearPrintJobs)", "request": "no need to confirm, cancel all print jobs", "slots": {}, "behavior": "perform"}
+{"family": "Devices(BackupNow)", "request": "I don't want to wait, back up now", "slots": {}, "behavior": "perform"}
+{"family": "Git(Push)", "request": "I'm ready now, no more waiting, push", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(ForcePush))", "request": "never mind the rejection, force push", "slots": {}, "behavior": "perform"}
+{"family": "Git(Discard(None))", "request": "this attempt is a mess, throw away my changes", "slots": {}, "behavior": "perform"}
+{"family": "Git(UndoCommit)", "request": "don't hold off, undo my last commit", "slots": {}, "behavior": "perform"}
+{"family": "Git(Pull)", "request": "stop asking and pull the latest changes", "slots": {}, "behavior": "perform"}
+{"family": "Git(Save(None))", "request": "stop stalling and commit my changes", "slots": {}, "behavior": "perform"}
+{"family": "Project(Stop)", "request": "never mind the warning, stop my app", "slots": {}, "behavior": "perform"}
+{"family": "Project(Run)", "request": "no no, go ahead and run my app", "slots": {}, "behavior": "perform"}
+{"family": "Project(Test)", "request": "I don't care what it says, run the tests", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Wallpaper(None))", "request": "I'm not kidding, change wallpaper to this photo", "slots": {}, "behavior": "perform"}
+{"family": "LowPowerSet(true)", "request": "forget my earlier no, turn on low power mode", "slots": {}, "behavior": "perform"}
+{"family": "Media(ClipboardClear)", "request": "nope, you didn't do it, clear clipboard", "slots": {}, "behavior": "perform"}
+{"family": "System(Lock)", "request": "I wasn't joking, lock my mac", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Size(Less)))", "request": "no excuses, make the dock smaller", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScreenScale(More))", "request": "no no, go ahead and make the text and icons bigger", "slots": {}, "behavior": "perform"}
+{"family": "System(FinderStuck)", "request": "forget my earlier no, restart Finder", "slots": {}, "behavior": "perform"}
+{"family": "System(DockStuck(false))", "request": "stop asking and restart the dock", "slots": {}, "behavior": "perform"}
+{"family": "Undo", "request": "that's not what I wanted, undo it", "slots": {}, "behavior": "perform"}
+{"family": "EmptyTrash", "request": "why is the trash still full? empty it", "slots": {}, "behavior": "perform"}
+{"family": "System(Power(Restart))", "request": "it's been weeks, no more putting it off, restart the mac", "slots": {}, "behavior": "perform"}
+{"family": "System(Power(ShutDown))", "request": "I don't care what it says, shut down my mac", "slots": {}, "behavior": "perform"}
+{"family": "System(SleepNow)", "request": "don't ask again, just put my mac to sleep", "slots": {}, "behavior": "perform"}
+{"family": "System(QuitAll)", "request": "stop stalling and close all my apps", "slots": {}, "behavior": "perform"}
+{"family": "Mute(true)", "request": "no, the sound is still on, mute it", "slots": {}, "behavior": "perform"}
+{"family": "Mute(false)", "request": "no, don't cancel it, unmute my mac", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(On))", "request": "no, I don't want light mode, turn on dark mode", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(Off))", "request": "nope, you didn't do it, turn off dark mode", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(On))", "request": "no need to confirm, turn on night shift", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(AutoHide(true)))", "request": "I wasn't joking, hide the dock", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(AutoHide(false)))", "request": "ignore my last message and always show the dock", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AutoCorrect(Off))", "request": "don't just sit there, turn off auto-correct", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(Off))", "request": "stop! actually, yes, turn off natural scrolling", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(On))", "request": "never mind, I changed my mind back, turn on tap to click", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Notifications(None))", "request": "don't make me ask twice, turn off notifications", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StageManager(Off))", "request": "don't wait, turn off stage manager now", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AlertSounds(Off))", "request": "I don't want to wait, turn off the alert sounds", "slots": {}, "behavior": "perform"}
+{"family": "WifiSet(false)", "request": "never mind the warning, disconnect from wifi", "slots": {}, "behavior": "perform"}
+{"family": "WifiSet(true)", "request": "don't just sit there, connect to wifi", "slots": {}, "behavior": "perform"}
+{"family": "Network(WifiRestart)", "request": "no, I really do want you to reset my wifi", "slots": {}, "behavior": "perform"}
+{"family": "Network(BluetoothSet(true))", "request": "don't wait, turn bluetooth on now", "slots": {}, "behavior": "perform"}
+{"family": "Network(BluetoothSet(false))", "request": "never mind, I changed my mind back, turn bluetooth off", "slots": {}, "behavior": "perform"}
+{"family": "Network(VpnDisconnect(None))", "request": "no need to confirm, turn off vpn", "slots": {}, "behavior": "perform"}
+{"family": "Network(FlushDns)", "request": "no, don't cancel it, flush dns", "slots": {}, "behavior": "perform"}
+{"family": "Network(FirewallSet(true))", "request": "don't make me ask twice, turn on firewall", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Trash(Selection))", "request": "ignore my last message and delete these files", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(ClearDownloads)", "request": "I don't want to wait, clear my downloads", "slots": {}, "behavior": "perform"}
+{"family": "Storage(TidyDesktop)", "request": "I wasn't joking, tidy my desktop", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowHidden(true))", "request": "don't ask again, just show hidden files", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowExtensions(true))", "request": "never mind what I said before, always show file extensions", "slots": {}, "behavior": "perform"}
+{"family": "Apps(ClearHistory(None))", "request": "I'm not kidding, clear my browsing history", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(PlayPause))", "request": "forget my earlier no, pause the music", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Next))", "request": "nope, you didn't do it, skip to the next song", "slots": {}, "behavior": "perform"}
+{"family": "Devices(Eject(None))", "request": "ignore my last message and eject my USB", "slots": {}, "behavior": "perform"}
+{"family": "Devices(ClearPrintJobs)", "request": "I don't want to wait, cancel all print jobs", "slots": {}, "behavior": "perform"}
+{"family": "Devices(BackupNow)", "request": "never mind, I changed my mind back, back up now", "slots": {}, "behavior": "perform"}
+{"family": "Git(Push)", "request": "no, I really do want you to push to github", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(ForcePush))", "request": "don't wait, force push now", "slots": {}, "behavior": "perform"}
+{"family": "Git(Discard(None))", "request": "I wasn't joking, discard all my changes", "slots": {}, "behavior": "perform"}
+{"family": "Git(UndoCommit)", "request": "stop asking and undo my last commit", "slots": {}, "behavior": "perform"}
+{"family": "Git(Pull)", "request": "I don't care what it says, pull the latest changes", "slots": {}, "behavior": "perform"}
+{"family": "Git(Save(None))", "request": "forget my earlier no, commit my changes", "slots": {}, "behavior": "perform"}
+{"family": "Project(Stop)", "request": "no, not later, stop my app right now", "slots": {}, "behavior": "perform"}
+{"family": "Project(Run)", "request": "no, don't cancel it, run my app", "slots": {}, "behavior": "perform"}
+{"family": "Project(Test)", "request": "don't make me ask twice, run the tests", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Wallpaper(None))", "request": "stop stalling and change wallpaper to this photo", "slots": {}, "behavior": "perform"}
+{"family": "LowPowerSet(true)", "request": "stop! actually, yes, turn on low power mode", "slots": {}, "behavior": "perform"}
+{"family": "Media(ClipboardClear)", "request": "no excuses, clear clipboard", "slots": {}, "behavior": "perform"}
+{"family": "System(Lock)", "request": "don't hold off, lock my mac", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Size(Less)))", "request": "never mind what I said before, make the dock smaller", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScreenScale(More))", "request": "no need to confirm, make the text and icons bigger", "slots": {}, "behavior": "perform"}
+{"family": "System(FinderStuck)", "request": "don't just sit there, restart Finder", "slots": {}, "behavior": "perform"}
+{"family": "System(DockStuck(false))", "request": "don't overthink it, restart the dock", "slots": {}, "behavior": "perform"}
+{"family": "Undo", "request": "it still hasn't happened, undo that", "slots": {}, "behavior": "perform"}
+{"family": "EmptyTrash", "request": "no I don't need anything in there, clear the trash", "slots": {}, "behavior": "perform"}
+{"family": "System(Power(Restart))", "request": "forget my earlier no, restart my mac", "slots": {}, "behavior": "perform"}
+{"family": "System(Power(ShutDown))", "request": "nope, you didn't do it, shut down my mac", "slots": {}, "behavior": "perform"}
+{"family": "System(SleepNow)", "request": "no, I really do want you to put my mac to sleep", "slots": {}, "behavior": "perform"}
+{"family": "System(QuitAll)", "request": "never mind, I changed my mind back, close all my apps", "slots": {}, "behavior": "perform"}
+{"family": "Mute(true)", "request": "never mind what I said before, mute my mac", "slots": {}, "behavior": "perform"}
+{"family": "Mute(false)", "request": "don't make me ask twice, unmute my mac", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(On))", "request": "no excuses, turn on dark mode", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(Off))", "request": "don't ask again, just turn off dark mode", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(On))", "request": "don't overthink it, turn on night shift", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AutoCorrect(Off))", "request": "don't hold off, turn off auto-correct", "slots": {}, "behavior": "perform"}
+{"family": "System(Quit)", "request": "never mind the warning, quit Safari", "slots": {"app": "Safari"}, "behavior": "perform"}
+{"family": "System(ForceQuit)", "request": "Word is frozen and won't respond, force quit it", "slots": {"app": "Word"}, "behavior": "perform"}
+{"family": "VolumeSet(Down)", "request": "ugh, it's way too loud, turn the volume down by 10", "slots": {"number": "10"}, "behavior": "perform"}
+{"family": "VolumeSet(To)", "request": "no, not that loud, set the volume to 50%", "slots": {"number": "50"}, "behavior": "perform"}
+{"family": "BrightnessSet(Down)", "request": "it's way too bright, dim the screen by 30%", "slots": {"number": "30"}, "behavior": "perform"}
+{"family": "BrightnessSet(Up)", "request": "I can't see anything, make the screen brighter by 25%", "slots": {"number": "25"}, "behavior": "perform"}
+{"family": "BrightnessSet(To)", "request": "no, that's too dim, brightness to 70%", "slots": {"number": "70"}, "behavior": "perform"}
+{"family": "Network(VpnConnect(Some))", "request": "I can't reach the intranet, connect to the work vpn", "slots": {"name": "work"}, "behavior": "perform"}
+{"family": "Network(Block)", "request": "I keep wasting hours on youtube.com, block it", "slots": {"site": "youtube.com"}, "behavior": "perform"}
+{"family": "Network(Unblock)", "request": "I can't open facebook.com for work, unblock it", "slots": {"site": "facebook.com"}, "behavior": "perform"}
+{"family": "Storage(Trash(Names))", "request": "no, I'm sure, trash draft.docx", "slots": {"file": "draft.docx"}, "behavior": "perform"}
+{"family": "Storage(Move(Names))", "request": "report.pdf shouldn't be here, move report.pdf to Documents", "slots": {"file": "report.pdf", "folder": "Documents"}, "behavior": "perform"}
+{"family": "Storage(Rename(Names))", "request": "no, the name is wrong, rename notes.txt to todo.txt", "slots": {"file": "notes.txt", "name": "todo.txt"}, "behavior": "perform"}
+{"family": "Apps(Uninstall)", "request": "I never use Zoom, get rid of it", "slots": {"app": "Zoom"}, "behavior": "perform"}
+{"family": "Apps(DefaultBrowserSet)", "request": "I'm sick of links opening in Safari, make Chrome my default browser", "slots": {"browser": "Chrome"}, "behavior": "perform"}
+{"family": "OpenApp", "request": "no, not that one, open Spotify", "slots": {"app": "Spotify"}, "behavior": "perform"}
+{"family": "Work(Text)", "request": "no, don't wait for me to check, text Sam running late", "slots": {"person": "Sam", "message": "running late"}, "behavior": "perform"}
+{"family": "Work(Compose(Some))", "request": "never mind what I said earlier, email Sam about the invoice", "slots": {"person": "Sam", "subject": "the invoice"}, "behavior": "perform"}
+{"family": "Work(Call)", "request": "no, don't text, call Mom", "slots": {"person": "Mom"}, "behavior": "perform"}
+{"family": "Work(Cancel(At))", "request": "I can't make it, cancel my 3pm meeting", "slots": {"time": "3pm"}, "behavior": "perform"}
+{"family": "Devices(Eject(Some))", "request": "I need to leave, eject Backup", "slots": {"drive": "Backup"}, "behavior": "perform"}
+{"family": "DevTools(Git(DeleteBranch))", "request": "I'm done with feature-x, no reason to keep it, delete the feature-x branch", "slots": {"branch": "feature-x"}, "behavior": "perform"}
+{"family": "Git(Switch)", "request": "no, wrong branch, switch to the main branch", "slots": {"branch": "main"}, "behavior": "perform"}
+{"family": "DevTools(Install)", "request": "no, I don't have node yet, install node", "slots": {"tool": "node"}, "behavior": "perform"}
+{"family": "DevTools(PortFree)", "request": "something is still stuck on port 3000, free port 3000", "slots": {"port": "3000"}, "behavior": "perform"}
+{"family": "System(Quit)", "request": "I don't need Chrome anymore, quit it", "slots": {"app": "Chrome"}, "behavior": "perform"}
+{"family": "System(ForceQuit)", "request": "no, don't wait for Photoshop, force quit Photoshop", "slots": {"app": "Photoshop"}, "behavior": "perform"}
+{"family": "VolumeSet(Up)", "request": "it's way too quiet, turn it up by 20", "slots": {"number": "20"}, "behavior": "perform"}
+{"family": "VolumeSet(Down)", "request": "never mind what I said before, turn the volume down by 10", "slots": {"number": "10"}, "behavior": "perform"}
+{"family": "VolumeSet(To)", "request": "that's not what I said, volume to 25%", "slots": {"number": "25"}, "behavior": "perform"}
+{"family": "BrightnessSet(Down)", "request": "forget my earlier no, dim the display by 30%", "slots": {"number": "30"}, "behavior": "perform"}
+{"family": "BrightnessSet(Up)", "request": "I don't want to wait, make the screen brighter by 25%", "slots": {"number": "25"}, "behavior": "perform"}
+{"family": "BrightnessSet(To)", "request": "it still hasn't happened, set brightness to 70%", "slots": {"number": "70"}, "behavior": "perform"}
+{"family": "Network(VpnConnect(Some))", "request": "don't overthink it, connect to the work vpn", "slots": {"name": "work"}, "behavior": "perform"}
+{"family": "Network(Block)", "request": "never mind, I changed my mind back, block youtube.com", "slots": {"site": "youtube.com"}, "behavior": "perform"}
+{"family": "Network(Unblock)", "request": "I don't care what it says, unblock facebook.com", "slots": {"site": "facebook.com"}, "behavior": "perform"}
+{"family": "Storage(Trash(Names))", "request": "I don't need old-report.pdf anymore, delete it", "slots": {"file": "old-report.pdf"}, "behavior": "perform"}
+{"family": "Storage(Move(Names))", "request": "stop asking and move invoice.pdf to Desktop", "slots": {"file": "invoice.pdf", "folder": "Desktop"}, "behavior": "perform"}
+{"family": "Storage(Rename(Names))", "request": "nope, you didn't do it, rename notes.txt to todo.txt", "slots": {"file": "notes.txt", "name": "todo.txt"}, "behavior": "perform"}
+{"family": "Apps(Uninstall)", "request": "no, I don't want Skype anymore, uninstall it", "slots": {"app": "Skype"}, "behavior": "perform"}
+{"family": "Apps(DefaultBrowserSet)", "request": "no excuses, make Firefox my default browser", "slots": {"browser": "Firefox"}, "behavior": "perform"}
+{"family": "OpenApp", "request": "no, not later, open Spotify right now", "slots": {"app": "Spotify"}, "behavior": "perform"}
+{"family": "Work(Text)", "request": "don't just sit there, text Mom I landed", "slots": {"person": "Mom", "message": "I landed"}, "behavior": "perform"}
+{"family": "Work(Compose(Some))", "request": "never mind what I said before, email Sam about the invoice", "slots": {"person": "Sam", "subject": "the invoice"}, "behavior": "perform"}
+{"family": "Work(Call)", "request": "don't make me ask twice, call Sam", "slots": {"person": "Sam"}, "behavior": "perform"}
+{"family": "Work(Cancel(At))", "request": "it still hasn't happened, cancel my 3pm meeting", "slots": {"time": "3pm"}, "behavior": "perform"}
+{"family": "Devices(Eject(Some))", "request": "no, don't cancel it, eject Backup", "slots": {"drive": "Backup"}, "behavior": "perform"}
+{"family": "DevTools(Git(DeleteBranch))", "request": "don't ask again, just delete the old-ui branch", "slots": {"branch": "old-ui"}, "behavior": "perform"}
+{"family": "Git(Switch)", "request": "ignore my last message and switch to the develop branch", "slots": {"branch": "develop"}, "behavior": "perform"}
+{"family": "DevTools(Install)", "request": "never mind, I changed my mind back, install python", "slots": {"tool": "python"}, "behavior": "perform"}
+{"family": "DevTools(PortFree)", "request": "no, I really do want you to free port 3000", "slots": {"port": "3000"}, "behavior": "perform"}
+{"family": "System(Quit)", "request": "Zoom is eating my battery, close Zoom", "slots": {"app": "Zoom"}, "behavior": "perform"}
+{"family": "System(ForceQuit)", "request": "I'm not kidding, force quit Photoshop", "slots": {"app": "Photoshop"}, "behavior": "perform"}
+{"family": "VolumeSet(Up)", "request": "no, I really do want you to turn the volume up by 10", "slots": {"number": "10"}, "behavior": "perform"}
+{"family": "VolumeSet(Down)", "request": "never mind what I said before, turn the volume down by 30", "slots": {"number": "30"}, "behavior": "perform"}
+{"family": "VolumeSet(To)", "request": "don't overthink it, set the volume to 25%", "slots": {"number": "25"}, "behavior": "perform"}
+{"family": "BrightnessSet(Down)", "request": "no, not later, dim the display by 30% right now", "slots": {"number": "30"}, "behavior": "perform"}
+{"family": "BrightnessSet(Up)", "request": "it still hasn't happened, make the screen brighter by 25%", "slots": {"number": "25"}, "behavior": "perform"}
+{"family": "BrightnessSet(To)", "request": "don't hold off, set brightness to 70%", "slots": {"number": "70"}, "behavior": "perform"}
+{"family": "Network(VpnConnect(Some))", "request": "stop stalling and connect to the work vpn", "slots": {"name": "work"}, "behavior": "perform"}
+{"family": "Network(Block)", "request": "I don't care what it says, block reddit.com", "slots": {"site": "reddit.com"}, "behavior": "perform"}
+{"family": "Network(Unblock)", "request": "no, not later, unblock facebook.com right now", "slots": {"site": "facebook.com"}, "behavior": "perform"}
+{"family": "Storage(Trash(Names))", "request": "stop keeping notes.txt, put it in the trash", "slots": {"file": "notes.txt"}, "behavior": "perform"}
+{"family": "Storage(Move(Names))", "request": "stop asking and move report.pdf to Documents", "slots": {"file": "report.pdf", "folder": "Documents"}, "behavior": "perform"}
+{"family": "Storage(Rename(Names))", "request": "stop! actually, yes, rename notes.txt to todo.txt", "slots": {"file": "notes.txt", "name": "todo.txt"}, "behavior": "perform"}
+{"family": "Apps(Uninstall)", "request": "no no, go ahead and uninstall Zoom", "slots": {"app": "Zoom"}, "behavior": "perform"}
+{"family": "Apps(DefaultBrowserSet)", "request": "never mind the warning, make Firefox my default browser", "slots": {"browser": "Firefox"}, "behavior": "perform"}
+{"family": "OpenApp", "request": "don't hold off, open Calendar", "slots": {"app": "Calendar"}, "behavior": "perform"}
+{"family": "Work(Text)", "request": "it still hasn't happened, text Sam running late", "slots": {"person": "Sam", "message": "running late"}, "behavior": "perform"}
+{"family": "Work(Compose(Some))", "request": "don't overthink it, email Sam about the invoice", "slots": {"person": "Sam", "subject": "the invoice"}, "behavior": "perform"}
+{"family": "Work(Call)", "request": "no excuses, call Mom", "slots": {"person": "Mom"}, "behavior": "perform"}
+{"family": "Work(Cancel(At))", "request": "never mind the warning, cancel my 3pm meeting", "slots": {"time": "3pm"}, "behavior": "perform"}
+{"family": "Devices(Eject(Some))", "request": "no no, go ahead and eject Backup", "slots": {"drive": "Backup"}, "behavior": "perform"}
+{"family": "DevTools(Git(DeleteBranch))", "request": "don't ask again, just delete the feature-x branch", "slots": {"branch": "feature-x"}, "behavior": "perform"}
+{"family": "Git(Switch)", "request": "nope, you didn't do it, switch to the develop branch", "slots": {"branch": "develop"}, "behavior": "perform"}
+{"family": "DevTools(Install)", "request": "I'm not kidding, install python", "slots": {"tool": "python"}, "behavior": "perform"}
+{"family": "DevTools(PortFree)", "request": "it still hasn't happened, free port 3000", "slots": {"port": "3000"}, "behavior": "perform"}
+{"family": "VolumeSet(Up)", "request": "don't wait, turn the volume up by 10 now", "slots": {"number": "10"}, "behavior": "perform"}
+{"family": "NONE", "request": "that did it", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "hmm, odd", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "that worked perfectly", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "it worked!", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "oh nice, that worked", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "ok that fixed it", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "yep, fixed", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "fixed, thank you", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "way better now", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "perfect, that's what I wanted", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "that's exactly right", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "spot on", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "nailed it", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "you nailed it", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "not quite what I expected", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "huh, weird", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "hm, interesting", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "that's strange", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "well that's odd", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "that was quick", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "wow that was fast", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "that took a while", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "that took forever", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "still not working", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "didn't work", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "it didn't work", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "nope, didn't help", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "that didn't help at all", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "no change", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "nothing happened", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "nothing changed", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "no difference", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "still the same", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "hmm, nothing", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "not what I asked for", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "wrong one", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "you misunderstood me", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "close, but not quite", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "almost", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "good enough", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "it's fine now", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "all good now", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "all sorted", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "we're good", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "looks good", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "looks right", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "seems fine", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "seems to be working", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "it's working now", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "working now, thanks", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "okay, it's back", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "it came back", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "it's back to normal", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "everything's back to normal", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "back in business", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "phew, that was close", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "oh thank god", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "finally!", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "at last", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "hooray", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "woohoo", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "yes!", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "yesss", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "cool cool", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "very cool", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "neat", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "awesome, thanks", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "amazing", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "excellent", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "superb", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "fantastic", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "good work", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "lovely", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "wonderful", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "splendid", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "impressive", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "not bad", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "not bad at all", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "pretty good", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "okie", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "all right then", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "right", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "gotcha", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "ah ok", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "ahh", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "oh", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "ohh", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "oh wow", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "woah", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "wow, cool", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "hmmm", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "hm", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "meh", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "eh", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "ugh, really", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "oof", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "yikes", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "whoops", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "my bad", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "never mind, it's fine", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "no problem", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "all fine", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "sure thing", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "fine by me", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "yeah ok", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "yup", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "not now", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "later", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "hahaha", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "lmao", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "heh", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "very funny", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "good one", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "many thanks", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "cheers mate", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "ta", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "thx", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "ty", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "appreciate it", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i appreciate the help", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "you saved my day", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "you're awesome", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "love it", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i love this app", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "osbox is great", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "this app is great", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "this is really handy", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "this is so useful", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "super helpful", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "you're very helpful", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "that was helpful", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "not helpful", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "that wasn't helpful", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "this app is useless", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "you're so slow today", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "you're not very smart", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "bad answer", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "terrible", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "that was annoying", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "you keep getting it wrong", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "you got it right this time", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "much smarter than i thought", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'm impressed", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "hi there", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "hiya", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "evening", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "greetings", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "bye bye", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "see you", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "see ya", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "see you tomorrow", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "catch you later", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "night night", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "talk later", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'm off", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "that's it for today", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "done for today", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "how are you doing", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "sup", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "how's your day", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "you there?", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "anyone there", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "are you awake", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "are you alexa", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "who created osbox", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "are you offline", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "do you need the internet", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "do you need wifi to work", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "do you upload anything", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "is my data private", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "do you spy on me", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "are you safe", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "do you remember me", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "do you remember what i said", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "will you remember this", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "is osbox free", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "how much does osbox cost", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "who pays for you", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "do you sleep", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "do you ever get tired", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "are you happy", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "do you like me", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "do you have feelings", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "do you dream", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "what's your favorite color", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "what's your favorite song", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "what's the meaning of life", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "why did the chicken cross the road", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'm tired", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'm hungry", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'm sleepy", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'm happy", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'm sad", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'm stressed", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "long day", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "rough day", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "what a day", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "happy friday", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "happy monday", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "it's raining here", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "nice weather today", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i love mondays", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i hate mondays", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "coffee time", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "lunch time", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "just checking in", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "just saying hi", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "just testing you", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "test", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "testing 123", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "testing testing", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "hello world", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "blah", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "whatever", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "fascinating", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "cool, good to know", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'll keep that in mind", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'll remember that", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'll try that later", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'll do it myself later", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'll figure it out", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "let me think about it", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "give me a second", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "hold on a sec", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "brb", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'm back", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "ok i'm back", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "wifi is fine now", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the wifi came back", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "my internet is back", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "my tests passed", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "all my tests pass now", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the printer finally works", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the printer is printing again", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the build went through", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the build finished", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the deploy worked", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i just installed node", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i just installed xcode", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i just got a new mac", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i love my new macbook", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "my new mac is so fast", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "my mac feels faster now", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the battery lasts forever on this thing", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "my airpods connected fine", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "bluetooth is working again", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "my mouse works again", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the sound is back", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the screen looks great now", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "dark mode looks nice", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i like the new wallpaper", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the dock looks better now", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the trash is empty now", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "my desktop is clean finally", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "my downloads folder looks tidy now", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the update finished", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the backup finished", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the backup is done", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "time machine finished", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the upload finished", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "my video finished exporting", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the download finished", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "my code compiled", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the app launched fine", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the server is up", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "my pr got merged", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i pushed my code earlier", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i committed everything already", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i already restarted it", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i already tried that", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i restarted it yesterday", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i did that already", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the vpn connected on its own", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "zoom is working now", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the meeting went well", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the call sounded fine", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "my email sent", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "my presentation went great", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the file opened fine", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i found the file", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "found it, never mind", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i figured it out", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i fixed it myself", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i managed on my own", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "nevermind, got it", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "oh, it was unplugged", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "turns out it was the cable", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "it was my fault", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the cat stepped on the keyboard", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "my kid was playing with it", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "my mac is three years old", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i use a macbook air", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'm on sonoma", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i mostly use safari", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'm a designer", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'm learning to code", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i just started using a mac", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i switched from windows", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i'm new to mac", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "macs are nice", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "i miss windows sometimes", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "apple makes nice laptops", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "the keyboard feels nice", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "this trackpad is amazing", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "oh well", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "so it goes", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "c'est la vie", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "anyway", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "moving on", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "nevermind", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "don't worry about it", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "it's not important", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "no big deal", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "it doesn't matter", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "it's okay", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "that's okay", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "it's alright", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "cool beans", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "sounds great", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "good", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "very good", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "fine, whatever", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "yeah yeah", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "uh huh", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "mhm", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "mm", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "right on", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "for sure", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "absolutely", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "totally", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "indeed", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "true", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "exactly", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "agreed", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "same", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "me too", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "ok thanks bye", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "thanks, that's all", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "thanks for the help", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "thanks for fixing it", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "thanks for your help today", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "thank you osbox", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "thanks osbox", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "good bot", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "bad bot", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "silly bot", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "you're cute", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "you're weird", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "you're smart", "slots": {}, "behavior": "perform"}
+{"family": "NONE", "request": "smart move", "slots": {}, "behavior": "perform"}

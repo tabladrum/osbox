@@ -94,7 +94,9 @@ const PERFORM_SURE: f32 = 0.9;
 /// action that changes the Mac, the person is asked first. ("My wifi won't
 /// connect" describes a problem and is not such wording.)
 fn forbidding(input: &str) -> bool {
-    let r = router::normalize(input);
+    // Feature names aren't instructions.
+    let lower = input.to_lowercase().replace("do not disturb", "focus");
+    let r = router::normalize(&lower);
     r.any(&["don't", "dont", "shouldn't", "mustn't"]) || r.any_ph(&["do not", "must not", "should not", "no need to", "hold off"])
 }
 
@@ -103,8 +105,10 @@ fn forbidding(input: &str) -> bool {
 fn gate(input: &str, act: Act, source: Source, perform: f32) -> (Routed, Source) {
     // Two readers agreeing on "do it" is enough; the model alone, on wording
     // that usually forbids, is not.
-    let alone = matches!(source, Source::Typed | Source::Untyped);
-    if super::read_only(&act) || (perform >= PERFORM_SURE && !(alone && forbidding(input))) {
+    let alone = forbidding(input) && same_operation(input, &intent::family_of(&format!("{act:?}"))).is_none();
+    // A how-to page only shows steps.
+    let shows_steps = matches!(act, Act::Everyday(everyday::Action::Guide(_) | everyday::Action::Apple(..) | everyday::Action::AppleChoices(_)) | Act::Settings(super::settings::Action::Guide(_)));
+    if super::read_only(&act) || shows_steps || (perform >= PERFORM_SURE && !alone) {
         return (Routed::Act(act), source);
     }
     match router::say_it(&act) {
@@ -163,25 +167,90 @@ fn apps_in(input: &str) -> Vec<String> {
     found
 }
 
-/// The details as the action code needs them: without stray quotes, and an app
-/// detail matched to a real app name from the request ("up vs code" -> "vs code").
-fn tidy(slots: &[(String, String)], input: &str, needs_app: bool) -> Vec<(String, String)> {
+/// Words a command line can be made of: a known command, a flag, or code-like
+/// text (paths, ~, =, dots).
+fn code_like(w: &str) -> bool {
+    shell::known_command(w) || w.starts_with('-') || w.contains(['~', '/', '=', '.', '_', '|', '*'])
+}
+
+/// A detail's words, stretched to the whole name or command they are part of.
+/// The tagger sometimes marks only the end of one ("Mix" in "Running Mix",
+/// "-p" in "mkdir -p").
+fn stretch(family: &str, name: &str, value: &str, input: &str) -> String {
+    let words: Vec<&str> = input.split_whitespace().collect();
+    let first = value.split_whitespace().next().unwrap_or("");
+    let Some(at) = words.iter().position(|w| *w == first) else {
+        return value.to_string();
+    };
+    let mut start = at;
+    // Only when the detail is a whole command line ("what does … do"), not one
+    // program's name ("which python", "command not found: pip3").
+    if name == "command" && matches!(family, "Shell(Explain)" | "Shell(Safety)") {
+        // Back over the command and sub-command: "git rebase -i" for "-i".
+        while start > 0 {
+            let w = words[start - 1];
+            let sub = start >= 2 && shell::known_command(words[start - 2]) && w.chars().all(|c| c.is_ascii_lowercase() || c == '-');
+            if code_like(w) || sub {
+                start -= 1;
+            } else {
+                break;
+            }
+        }
+    } else if matches!(name, "playlist" | "network" | "person" | "name" | "title" | "note" | "album" | "device" | "printer") {
+        // Back over capitalised words of the same name ("Lantern Guest"), but
+        // never to the request's first word, which is capitalised anyway.
+        let capital = |w: &str| w.chars().next().is_some_and(char::is_uppercase);
+        if capital(first) {
+            while start > 1 && capital(words[start - 1]) {
+                start -= 1;
+            }
+        }
+    }
+    if start == at {
+        return value.to_string();
+    }
+    format!("{} {value}", words[start..at].join(" "))
+}
+
+/// The details as the action code needs them: without stray punctuation or a
+/// possessive ("Sam:", "john's"), stretched to the whole name, one value per
+/// kind (the longest), and an app detail matched to a real app in the request.
+fn tidy(family: &str, slots: &[(String, String)], input: &str, needs_app: bool) -> Vec<(String, String)> {
     let apps = apps_in(input);
-    let mut out: Vec<(String, String)> = slots
-        .iter()
-        .map(|(name, text)| {
-            let mut t = text.trim().trim_matches(|c| matches!(c, '"' | '“' | '”' | '‘' | '’' | ',' | ';')).trim().to_string();
-            if name == "app" {
-                let lower = t.to_lowercase();
-                let words: Vec<&str> = lower.split_whitespace().collect();
-                if let Some(best) = apps.iter().filter(|a| a.split(' ').any(|w| words.contains(&w))).max_by_key(|a| a.len()) {
-                    t = best.clone();
+    let mut out: Vec<(String, String)> = vec![];
+    for (name, text) in slots {
+        let mut t = text.trim().trim_matches(|c| matches!(c, '"' | '“' | '”' | '‘' | '’' | ',' | ';' | ':')).trim().to_string();
+        if matches!(name.as_str(), "person" | "app" | "browser" | "contact") {
+            for tail in ["'s", "’s"] {
+                if let Some(cut) = t.strip_suffix(tail) {
+                    t = cut.to_string();
                 }
             }
-            (name.clone(), t)
-        })
-        .filter(|s| !s.1.is_empty())
-        .collect();
+        }
+        if t.is_empty() {
+            continue;
+        }
+        t = stretch(family, name, &t, input);
+        if name == "app" {
+            let lower = t.to_lowercase();
+            let words: Vec<&str> = lower.split_whitespace().collect();
+            if let Some(best) = apps.iter().filter(|a| a.split(' ').any(|w| words.contains(&w))).max_by_key(|a| a.len()) {
+                // As the person wrote it ("Slack", not "slack").
+                let lower_input = input.to_lowercase();
+                t = match lower_input.find(best.as_str()) {
+                    Some(at) if input.is_char_boundary(at) && input.is_char_boundary(at + best.len()) => input[at..at + best.len()].to_string(),
+                    _ => best.clone(),
+                };
+            }
+        }
+        match out.iter_mut().find(|s| s.0 == *name) {
+            // Two values of one kind: the longer, unless it's an app (the
+            // first named app is the one meant: "open in Acrobat instead of Preview").
+            Some(s) if t.len() > s.1.len() && name != "app" => s.1 = t,
+            Some(_) => {}
+            None => out.push((name.clone(), t)),
+        }
+    }
     // The app wasn't tagged but the request names exactly one.
     if needs_app && !out.iter().any(|s| s.0 == "app") && apps.len() == 1 {
         out.push(("app".into(), apps[0].clone()));
@@ -220,10 +289,24 @@ fn second_choice(input: &str, p: &Prediction) -> Option<(Act, Source)> {
 ///      fall back to their canonical wording, checked to be the same operation
 ///      and to keep every marked detail.
 fn build(input: &str, p: &Prediction) -> Result<(Act, Source), typed::BuildError> {
-    if let Some(mut act) = same_operation(input, &p.family) {
-        super::restore_file_arguments(input, &mut act);
-        return Ok((act, Source::Agreed));
+    let typed_first = std::env::var("OSBOX_TYPED_FIRST").as_deref() == Ok("1");
+    if !typed_first {
+        if let Some(mut act) = same_operation(input, &p.family) {
+            super::restore_file_arguments(input, &mut act);
+            return Ok((act, Source::Agreed));
+        }
     }
+    let result = build_typed(input, p);
+    if typed_first && !matches!(result, Ok((_, Source::Typed))) {
+        if let Some(mut act) = same_operation(input, &p.family) {
+            super::restore_file_arguments(input, &mut act);
+            return Ok((act, Source::Agreed));
+        }
+    }
+    result
+}
+
+fn build_typed(input: &str, p: &Prediction) -> Result<(Act, Source), typed::BuildError> {
     // A command line is explicit syntax: the model may recognise one, but only
     // the command reader decides what it is (run it, explain it, or neither).
     if p.family.starts_with("Shell(Run") {
@@ -234,7 +317,7 @@ fn build(input: &str, p: &Prediction) -> Result<(Act, Source), typed::BuildError
     }
     let template = typed::template(&p.family);
     let needs_app = template.is_some_and(|t| t.holes.iter().any(|h| h.slot == "app"));
-    let mut slots = tidy(&p.slots, input, needs_app);
+    let mut slots = tidy(&p.family, &p.slots, input, needs_app);
     // Pasted program output is taken whole, never as the few words marked in it.
     if p.family == "Shell(ExplainError)" {
         slots.retain(|s| s.0 != "message");
@@ -346,6 +429,18 @@ fn clarify(p: &Prediction) -> Option<Routed> {
         super::item(o, "", &format!("ask:{o}"), None);
     }
     Some(Routed::Reply(format!("I'm not sure which you mean. Did you want one of these?\n{}\nOr say it another way.", options.iter().map(|o| format!("  • {o}")).collect::<Vec<_>>().join("\n"))))
+}
+
+impl Outcome {
+    /// Confirmation policy: an action that changes the Mac, read by the model
+    /// alone (no second reading names the same operation), is shown first and
+    /// waits for Apply instead of running at once.
+    pub fn needs_confirmation(&self, input: &str) -> bool {
+        let Some(Routed::Act(act)) = &self.routed else { return false };
+        matches!(self.source, Source::Typed | Source::Untyped)
+            && !super::read_only(act)
+            && same_operation(input, &intent::family_of(&format!("{act:?}"))).is_none()
+    }
 }
 
 pub fn interpret(input: &str) -> Outcome {
@@ -462,6 +557,10 @@ pub fn interpret(input: &str) -> Outcome {
     match (b, p.family.as_str()) {
         (_, "NONE") => match router::route(text) {
             Some(r @ Routed::Reply(_)) => out(Some(r), Source::Reply),
+            // Small talk with no fixed answer still gets one.
+            _ if b == Behavior::Perform && p.prob >= 0.9 && second_choice(text, &p).is_none() => {
+                out(Some(Routed::Reply("Okay. Tell me whenever you need something done on your Mac.".into())), Source::Reply)
+            }
             _ if b == Behavior::Perform => match second_choice(text, &p) {
                 Some((act, source)) => acted(act, source),
                 None => out(None, Source::None),

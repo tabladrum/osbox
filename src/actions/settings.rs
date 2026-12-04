@@ -400,6 +400,11 @@ pub fn route(r: &Req) -> Option<Action> {
         .or_else(|| route_clock(r))
 }
 
+/// The System Settings page a name means ("sound", "time zone"), as the rules read it.
+pub fn page_index(text: &str) -> Option<usize> {
+    page_for(&super::router::normalize(text))
+}
+
 fn page_for(r: &Req) -> Option<usize> {
     PAGES.iter().position(|(words, _, _)| words.iter().any(|w| r.ph(w)))
 }
@@ -434,7 +439,11 @@ fn app_in(r: &Req) -> Option<String> {
     for start in (0..words.len()).filter(|_| r.any(&["reset", "access", "permission", "permissions", "allow", "allowed", "authorize"])) {
         for end in (start + 1..=(start + 4).min(words.len())).rev() {
             let name = words[start..end].iter().map(|w| clean(w)).collect::<Vec<_>>().join(" ");
-            if !skip.contains(&name.to_lowercase().as_str()) && (mac::known_native_app(&name) || mac::is_app_name(&name)) {
+            // A permission's own name ("photos", "contacts", "calendar") is the
+            // permission, not the app, when it is followed by "permission"/"access".
+            let next = words.get(end).map(|w| w.to_lowercase()).unwrap_or_default();
+            let names_permission = matches!(next.as_str(), "permission" | "permissions" | "access") && PERMS.iter().any(|p| p.3.iter().any(|w| w.eq_ignore_ascii_case(&name)));
+            if !skip.contains(&name.to_lowercase().as_str()) && !names_permission && (mac::known_native_app(&name) || mac::is_app_name(&name)) {
                 return Some(name);
             }
         }
@@ -3085,6 +3094,8 @@ mod tests {
     #[test]
     fn pages_and_guides() {
         let kb = PAGES.iter().position(|p| p.2 == "Keyboard").unwrap();
+        assert_eq!(a("reset photos permission for Canva"), Some(Action::PrivacyReset { perm: PERMS.iter().position(|p| p.2 == "Photos").unwrap(), app: Some("Canva".into()) }));
+        assert_eq!(a("reset contacts permission for WhatsApp"), Some(Action::PrivacyReset { perm: PERMS.iter().position(|p| p.2 == "Contacts").unwrap(), app: Some("WhatsApp".into()) }));
         assert_eq!(a("open keyboard settings"), Some(Action::OpenPage(kb)));
         assert_eq!(a("keyboard settings"), Some(Action::OpenPage(kb)));
         let st = PAGES.iter().position(|p| p.2 == "Screen Time").unwrap();

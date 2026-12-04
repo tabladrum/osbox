@@ -743,8 +743,10 @@ impl Session {
             }
             Some((crate::actions::Routed::Act(act), typo)) => {
                 let trace = redact(&format!("Action catalog → {act:?}"));
-                // A corrected spelling that would change something asks first.
-                if !typo.is_empty() && !crate::actions::read_only(&act) {
+                // A corrected spelling, or a reading only the model made, that
+                // would change something asks first.
+                let unconfirmed = crate::actions::take_confirm();
+                if (!typo.is_empty() || unconfirmed) && !crate::actions::read_only(&act) {
                     let id = nonce();
                     let phrase = crate::actions::router::say_it(&act).unwrap_or_else(|| body.to_string());
                     self.pending = Some((id.clone(), Change::Interpreted(act), Instant::now()));

@@ -1424,6 +1424,20 @@ const FILE_EXTS: &[&str] = &[
 ];
 
 /// A web address typed by the person, normalised to https://… ; None for file names.
+/// A website the way the rules open it: a full address, a domain, or a well-known
+/// site's name ("youtube", "gmail").
+pub fn site_url(name: &str) -> Option<String> {
+    let lower = name.trim().to_lowercase();
+    let words: Vec<&str> = lower.split_whitespace().filter(|w| !matches!(*w, "the" | "website" | "site" | "page" | "web" | "my" | "homepage")).collect();
+    if let Some(url) = words.iter().find_map(|w| website(w)) {
+        return Some(url);
+    }
+    if words.len() == 1 {
+        return SITES.iter().find(|(k, _)| *k == words[0]).map(|(_, site)| format!("https://{site}"));
+    }
+    None
+}
+
 pub fn website(token: &str) -> Option<String> {
     let t = token.trim_matches(|c: char| "\"'“”,()<>".contains(c)).trim_end_matches(['.', '?', '!']);
     let lower = t.to_ascii_lowercase();

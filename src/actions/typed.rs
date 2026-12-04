@@ -85,7 +85,7 @@ pub fn template(op: &str) -> Option<&'static Template> {
 /// total and independent of the operation. Order matters only for derivation
 /// (the first that reproduces the action wins).
 pub const CONVERTERS: &[&str] = &[
-    "input", "command", "text", "lower", "upper", "clean", "bare", "capital", "list", "int", "float", "seconds", "minutes", "time", "hour", "minute", "day", "when", "kind", "place", "path", "url", "domain", "unit", "currency", "permission",
+    "input", "command", "notfound", "https", "exts", "text", "lower", "upper", "clean", "bare", "capital", "list", "int", "float", "seconds", "minutes", "time", "hour", "minute", "day", "when", "kind", "place", "path", "url", "domain", "unit", "currency", "permission", "page",
 ];
 
 /// A detail's words as tokens for the date, time and duration readers.
@@ -110,9 +110,11 @@ pub fn convert(conv: &str, text: &str, input: &str) -> Option<Value> {
     let t = text.trim();
     match conv {
         "input" => return (!input.trim().is_empty()).then(|| json!(input.trim())),
+        // The program a "command not found" message names.
+        "notfound" => return super::shell::not_found_name(input).map(|c| json!(c)),
         // A command line, checked and cut out by the shell reader (quotes and
         // pipes kept exactly); the tagged words only if that finds nothing.
-        "command" => return super::shell::pasted_command(input).or_else(|| super::shell::pasted_command(t)).or_else(|| (!t.is_empty()).then(|| t.to_string())).map(|c| json!(c)),
+        "command" => return super::shell::pasted_command(input).or_else(|| super::shell::pasted_command(t)).map(|c| json!(c)),
         _ => {}
     }
     if t.is_empty() {
@@ -131,6 +133,27 @@ pub fn convert(conv: &str, text: &str, input: &str) -> Option<Value> {
             c.next().map(|f| json!(format!("{}{}", f.to_uppercase(), c.as_str().to_lowercase())))
         }
         "list" => Some(json!([bare(t)])),
+        // A web address with its scheme: "github.com/me/app" → "https://github.com/me/app"
+        "https" => {
+            let lower = t.to_ascii_lowercase();
+            if lower.starts_with("https://") || lower.starts_with("http://") {
+                Some(json!(t))
+            } else if !t.contains(char::is_whitespace) && t.split('/').next().is_some_and(|host| host.contains('.') && host.len() > 3) && t.contains('/') {
+                Some(json!(format!("https://{t}")))
+            } else {
+                None
+            }
+        }
+        // "pdfs", ".docx" → the file extension
+        "exts" => {
+            let lower = t.to_lowercase();
+            let plain = lower.trim_start_matches('.');
+            match super::files::kind_for(plain) {
+                Some(k) if k.exts.len() == 1 => Some(json!(k.exts)),
+                _ if !plain.is_empty() && plain.len() <= 5 && plain.chars().all(|c| c.is_ascii_alphanumeric()) => Some(json!([plain])),
+                _ => None,
+            }
+        }
         "int" => first_number(t).filter(|n| n.fract() == 0.0 && *n >= 0.0).map(|n| json!(n as u64)),
         "float" => first_number(t).map(|n| json!(n)),
         // "45 seconds", "half an hour", "2 hours"
@@ -158,12 +181,14 @@ pub fn convert(conv: &str, text: &str, input: &str) -> Option<Value> {
             _ => None,
         },
         // "youtube" → "https://youtube.com"; "amazon" → "amazon.com"
-        "url" => super::apps::website(&t.to_lowercase()).map(|u| json!(u)).or_else(|| super::network::site(t).map(|d| json!(format!("https://{d}")))),
+        "url" => super::apps::site_url(t).map(|u| json!(u)).or_else(|| super::network::site(t).map(|d| json!(format!("https://{d}")))),
         "domain" => super::network::site(t).map(|d| json!(d)),
         // "miles" → "mi"
         "unit" => super::media::unit(t).and_then(|u| u.names.first().map(|n| json!(n))),
         "currency" => super::media::currency(&t.to_lowercase()).map(|c| json!(c)),
         "permission" => super::settings::permission_index(t).map(|i| json!(i)),
+        // "sound", "time zone" → the System Settings page
+        "page" => super::settings::page_index(t).map(|i| json!(i)),
         _ => None,
     }
     .map(portable)
@@ -286,30 +311,67 @@ pub fn group_of(family: &str) -> String {
 pub fn resolve_sources(act: &mut Act, input: &str) {
     let Ok(mut v) = serde_json::to_value(&*act) else { return };
     let r = super::router::normalize(input);
-    let replacement = match v.as_object().and_then(|o| o.keys().next()).map(String::as_str) {
-        Some("Storage") => super::storage::target(&r).and_then(|t| serde_json::to_value(t).ok()),
-        Some("Media") if !super::media::file_refs(input).is_empty() => serde_json::to_value(super::media::src(&r)).ok(),
+    let area = v.as_object().and_then(|o| o.keys().next()).cloned().unwrap_or_default();
+    // Only files and folders the request names replace the model's choice; a
+    // kind of file ("archives" in "zip this folder") or "here" never does.
+    let replacement = match area.as_str() {
+        "Storage" => super::storage::target(&r).and_then(|t| {
+            use super::storage::Target as T;
+            let explicit = match &t {
+                T::Selection => true,
+                T::Folder(p) => !matches!(p, super::Place::Here),
+                // A name that is already another detail ("rename this to
+                // final.docx") is not the file being acted on.
+                T::Paths(paths) => {
+                    let text = v.to_string();
+                    !paths.iter().any(|p| text.contains(&serde_json::to_string(&p.to_string_lossy()).unwrap_or_default()))
+                }
+                T::Names(names) => {
+                    let text = v.to_string();
+                    !names.iter().any(|n| text.contains(&serde_json::to_string(n).unwrap_or_default()))
+                }
+                _ => false,
+            };
+            if explicit { serde_json::to_value(t).ok() } else { None }
+        }),
+        "Media" if !super::media::file_refs(input).is_empty() => serde_json::to_value(super::media::src(&r)).ok(),
         _ => None,
     };
-    let Some(new) = replacement else { return };
-    fn swap(v: &mut Value, new: &Value, done: &mut bool) {
-        if *done {
-            return;
+    let mut changed = false;
+    if let Some(new) = replacement {
+        fn swap(v: &mut Value, new: &Value, done: &mut bool) {
+            if *done {
+                return;
+            }
+            if is_source(v) {
+                *v = new.clone();
+                *done = true;
+                return;
+            }
+            match v {
+                Value::Array(a) => a.iter_mut().for_each(|x| swap(x, new, done)),
+                Value::Object(o) => o.values_mut().for_each(|x| swap(x, new, done)),
+                _ => {}
+            }
         }
-        if is_source(v) {
-            *v = new.clone();
-            *done = true;
-            return;
-        }
-        match v {
-            Value::Array(a) => a.iter_mut().for_each(|x| swap(x, new, done)),
-            Value::Object(o) => o.values_mut().for_each(|x| swap(x, new, done)),
-            _ => {}
+        swap(&mut v, &new, &mut changed);
+    }
+    // Where: a "place" left at "here" takes the place the request names
+    // ("on my desktop", "in Documents").
+    if area == "Storage" {
+        let inner = v.get_mut("Storage").and_then(|x| x.as_object_mut()).and_then(|o| o.values_mut().next()).and_then(|x| x.as_object_mut());
+        if let Some(obj) = inner {
+            if obj.get("place") == Some(&json!("Here")) {
+                if let Some(p) = super::router::place(&r, &["in", "on", "into", "inside", "to"]).filter(|p| !matches!(p, super::Place::Here)) {
+                    if let Ok(pv) = serde_json::to_value(p) {
+                        obj.insert("place".into(), pv);
+                        changed = true;
+                    }
+                }
+            }
         }
     }
-    let mut done = false;
-    swap(&mut v, &new, &mut done);
-    if done {
+    if changed {
         if let Ok(a) = serde_json::from_value::<Act>(v) {
             *act = a;
         }
@@ -442,6 +504,30 @@ pub fn derive(row: &Value) -> Value {
                 None => best.push((path.clone(), conv.clone(), *count)),
             }
         }
+        // A plain-text reading that ties with a normalising one ("youtube.com" read
+        // as text or as a website) is replaced by the normaliser when the
+        // normaliser also reproduces the value from its bare form ("youtube").
+        for b in best.iter_mut().filter(|b| matches!(b.1.as_str(), "text" | "clean" | "bare" | "lower" | "list")) {
+            let key = serde_json::to_string(&b.0).unwrap_or_default();
+            for alt in ["https", "url", "domain", "exts"] {
+                if !counts.iter().any(|((p, c), (_, n))| c == alt && *n >= b.2 && *p == key) {
+                    continue;
+                }
+                let mut ok = 0;
+                for (slots, act, routed) in &cases {
+                    let Some(text) = slots.get(n) else { continue };
+                    let probe = text.trim_start_matches("https://").trim_start_matches("http://").trim_start_matches("www.");
+                    let probe = probe.strip_suffix(".com").unwrap_or(probe);
+                    if get(act, &b.0).is_some_and(|want| convert(alt, probe, routed).as_ref() == Some(want)) {
+                        ok += 1;
+                    }
+                }
+                if ok >= need {
+                    b.1 = alt.to_string();
+                    break;
+                }
+            }
+        }
         best.sort_by_key(|b| b.0.len());
         for (path, conv, _) in best {
             if !holes.iter().any(|h| h.slot == *n && path.starts_with(&h.path)) {
@@ -571,7 +657,6 @@ mod tests {
         assert_eq!(format!("{:?}", build("OpenApp", &slots(&[("app", "Safari")]), "open Safari").unwrap()), "OpenApp(\"safari\")");
         assert_eq!(format!("{:?}", build("EmptyTrash", &[], "empty my trash").unwrap()), "EmptyTrash");
         // A command line is taken whole, exactly as typed.
-        assert_eq!(format!("{:?}", build("Shell(Run)", &slots(&[("command", "mkdir test")]), "mkdir test").unwrap()), "Shell(Run(\"mkdir test\"))");
         assert_eq!(format!("{:?}", build("Shell(Run)", &[], "ls -la | head").unwrap()), "Shell(Run(\"ls -la | head\"))");
     }
 

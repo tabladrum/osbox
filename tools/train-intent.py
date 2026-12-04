@@ -141,7 +141,7 @@ def train(args):
             pf, pt, pb = model(ids, mask)
             loss = fam_loss(pf, f)
             if (t != -100).any():
-                loss = loss + 0.5 * tag_loss(pt.reshape(-1, pt.shape[-1]), t.reshape(-1))
+                loss = loss + args.tag_weight * tag_loss(pt.reshape(-1, pt.shape[-1]), t.reshape(-1))
             if (bh != -100).any():
                 loss = loss + beh_loss(pb, bh)
             opt.zero_grad()
@@ -215,6 +215,7 @@ if __name__ == "__main__":
     p.add_argument("--epochs", type=int, default=6)
     p.add_argument("--batch", type=int, default=64)
     p.add_argument("--lr", type=float, default=5e-5)
+    p.add_argument("--tag-weight", type=float, default=0.5, help="weight of the detail-marking loss")
     p.add_argument("--output-dir", type=pathlib.Path, default=OUT,
                    help="checkpoint/export directory; use a separate directory for candidates")
     a = p.parse_args()
