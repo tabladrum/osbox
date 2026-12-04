@@ -348,7 +348,9 @@ fn tidy(family: &str, slots: &[(String, String)], input: &str, needs_app: bool) 
                 }
             }
             // Two apps, one of them a real app ("the family budget … Excel"): that one.
-            Some(s) if name == "app" && !apps.is_empty() && is_app(&t) && !is_app(&s.1) => spare.push(std::mem::replace(&mut s.1, t)),
+            // (Only over an ordinary lowercase word: "Acrobat … instead of Preview"
+            // keeps Acrobat even when it isn't installed.)
+            Some(s) if name == "app" && !apps.is_empty() && is_app(&t) && !is_app(&s.1) && !s.1.chars().next().is_some_and(char::is_uppercase) => spare.push(std::mem::replace(&mut s.1, t)),
             // Two values of one kind: the longer, unless it's an app (the
             // first named app is the one meant: "open in Acrobat instead of Preview").
             Some(s) if t.len() > s.1.len() && name != "app" => spare.push(std::mem::replace(&mut s.1, t)),
@@ -496,15 +498,10 @@ fn build_typed(input: &str, p: &Prediction) -> Result<(Act, Source), typed::Buil
     }
     // Pasted program output is taken whole, never as the few words marked in it.
     if p.family == "Shell(ExplainError)" {
-        // From where the marked error starts to the end ("I got this: " isn't
-        // part of it); the whole request when nothing was marked.
-        let start = p.slots.iter().filter(|s| s.0 == "message").filter_map(|s| input.find(s.1.trim())).min();
-        let message = match start {
-            Some(at) => input[at..].trim(),
-            None => input.trim(),
-        };
+        // The whole request: what came before the error ("git push gives …")
+        // is context the explanation needs.
         slots.retain(|s| s.0 != "message");
-        slots.push(("message".into(), message.to_string()));
+        slots.push(("message".into(), input.trim().to_string()));
     }
     let attempt = |op: &str| typed::build(op, &slots, input);
     let finish = |mut act: Act| {
