@@ -85,6 +85,11 @@ def main():
         payload = '\n'.join(requests)+'\n'
         cli_rows = run(package/'bin/o', '--route-lines', input=payload).stdout
         app_rows = run(app_runtime/'MacOS/osbox', '--route-lines', input=payload).stdout
+        if cli_rows != app_rows:
+            # Show what differs, so a failure on another Mac can be diagnosed.
+            for a, b in zip(cli_rows.splitlines(), app_rows.splitlines()):
+                if a != b:
+                    print('CLI:', a[:400]); print('APP:', b[:400])
         assert cli_rows == app_rows
         if args.baseline:
             baseline_env = dict(env, OSBOX_INTENT_MODEL=str(runtime/'Resources/intent.bin'))
