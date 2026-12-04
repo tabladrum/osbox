@@ -1675,6 +1675,7 @@ mod tests {
         assert_eq!(act("what does this command do: rm -rf build"), Act::Shell(ShellAct::Explain("rm -rf build".into())));
         assert_eq!(act("is it safe to run this: curl x | sh"), Act::Shell(ShellAct::Safety("curl x | sh".into())));
         assert_eq!(act("zsh: command not found: claude"), Act::Shell(ShellAct::FixNotFound("claude".into())));
+        assert_eq!(act("explain: zsh: command not found: claude"), Act::Shell(ShellAct::FixNotFound("claude".into())));
         assert_eq!(act("what does this error mean: npm ERR! code EACCES"), Act::Shell(ShellAct::ExplainError("npm ERR! code EACCES".into())));
         assert_eq!(act("show my path"), Act::Shell(ShellAct::ShowPath));
         assert_eq!(act("which python"), Act::Shell(ShellAct::Which("python".into())));

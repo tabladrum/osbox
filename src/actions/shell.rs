@@ -1250,19 +1250,23 @@ fn fix_not_found(name: &str) -> Result<Outcome, String> {
     if name.is_empty() || !name.chars().all(|c| c.is_ascii_alphanumeric() || "-_.+".contains(c)) {
         return Err("Tell me the program name, like “fix command not found for claude”.".into());
     }
-    let (path, _) = user_path()?;
-    if let Ok(found) = user_shell(&format!("whence -p -- {name}"), &files::home(), 15) {
-        let found = found.stdout.trim();
-        if !found.is_empty() {
+    // Diagnostics must not source shell startup files: they can block, launch
+    // programs, or change state before our read-only PATH check even begins.
+    let path: Vec<PathBuf> = std::env::var_os("PATH")
+        .map(|value| std::env::split_paths(&value).collect())
+        .unwrap_or_default();
+    for dir in &path {
+        let found = dir.join(name);
+        if executable(&found) {
             return done(
-                format!("{name} is installed at {found}, and a new Terminal window can find it. If an old window still says “command not found”, close it and open a new one (old windows keep the old settings)."),
-                "Found with whence -p in a fresh login shell.",
+                format!("“command not found” means the shell couldn't find an executable named {name} in its PATH.\n\n{name} is available at {} in the PATH inherited by OSBox. The terminal that reported the error may have a different PATH. In that terminal, check with `command -v {name}`. Shell startup files were not loaded and the program was not run.", found.display()),
+                "Checked executable files in the inherited PATH; no shell or program was started.",
             );
         }
     }
     for dir in candidate_dirs() {
         let candidate = dir.join(name);
-        if executable(&candidate) && !path.iter().any(|p| Path::new(p) == dir) {
+        if executable(&candidate) && !path.contains(&dir) {
             let line = if dir == Path::new("/opt/homebrew/bin") && name != "brew" && executable(&dir.join("brew")) || name == "brew" {
                 format!("eval \"$({}/brew shellenv)\"", dir.display())
             } else {
@@ -1270,7 +1274,7 @@ fn fix_not_found(name: &str) -> Result<Outcome, String> {
             };
             return Ok(Outcome::Confirm {
                 text: format!(
-                    "{name} is installed at {}, but Terminal doesn't look in that folder.\n\nFix: add this line to your shell settings file ~/.zprofile:\n\n  {line}\n\nOSBox keeps a backup first, so “undo” puts the file back. New Terminal windows will then find {name}.",
+                    "“command not found” means the shell couldn't find {name} in its PATH.\n\n{name} is installed at {}, but that folder isn't in the PATH inherited by OSBox. Your terminal may have a different PATH; check there with `command -v {name}` before changing settings.\n\nIf the folder is missing there too, add this line to ~/.zprofile:\n\n  {line}\n\nApply to let OSBox add it with a backup; “undo” restores the file. Shell startup files were not loaded and no settings have been changed.",
                     candidate.display()
                 ),
                 act: super::Act::Shell(ShellAct::AddPath { name: name.into(), dir, line }),
@@ -1278,8 +1282,8 @@ fn fix_not_found(name: &str) -> Result<Outcome, String> {
         }
     }
     done(
-        format!("{name} isn't installed on this Mac (I checked Terminal's folders and the usual install locations).\n{}", install_hint(name)),
-        "Searched PATH and common install folders.",
+        format!("“command not found” means the shell couldn't find an executable named {name} in its PATH.\n\nI couldn't find {name} in OSBox's inherited PATH or common install folders. It may be missing or installed somewhere else; your terminal's PATH may differ.\n{}\nShell startup files were not loaded and the program was not run.", install_hint(name)),
+        "Checked executable files in the inherited PATH and common install folders; no shell or program was started.",
     )
 }
 
