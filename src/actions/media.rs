@@ -447,11 +447,20 @@ fn route_documents(r: &Req) -> Option<Action> {
     // Subtitles and captions in another language, languages for offline use: Apple's guide.
     let translate_guide = r.any(&["subtitles", "captions", "download", "offline", "translator"]) || r.ph("without internet");
     if (r.has("translate") || r.any_ph(&["in spanish", "into spanish"]) && r.any(&["say", "translate"])) && !translate_guide {
-        let text = super::router::after_colon(&r.raw).or_else(|| super::router::quoted(&r.raw));
         let lang = ["to", "into", "in"].iter().find_map(|k| {
             let w = r.after(k)?;
             language_name(w).map(str::to_string)
         });
+        // "translate thank you very much to italian": the words between.
+        let between = || {
+            let lower = r.raw.to_lowercase();
+            let start = lower.find("translate ")? + "translate ".len();
+            let lang = lang.as_ref()?.to_lowercase();
+            let end = [" to ", " into ", " in "].iter().filter_map(|k| lower.rfind(&format!("{k}{lang}"))).max()?;
+            let text = r.raw.get(start..end)?.trim();
+            (!text.is_empty() && !matches!(text.to_lowercase().as_str(), "this" | "it" | "that" | "the clipboard" | "my clipboard" | "this text" | "the selected text")).then(|| text.to_string())
+        };
+        let text = super::router::after_colon(&r.raw).or_else(|| super::router::quoted(&r.raw)).or_else(between);
         return Some(Action::Translate(text, lang));
     }
     // Dictionary

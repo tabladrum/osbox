@@ -686,7 +686,7 @@ fn route_appearance(r: &Req) -> Option<Action> {
         };
         return Some(Action::ScrollBars(s));
     }
-    if r.any(&["wallpaper", "wallpapers"]) || r.any_ph(&["desktop background", "desktop picture", "desktop image", "background picture", "background image", "background photo"]) {
+    if r.any(&["wallpaper", "wallpapers"]) || r.any_ph(&["desktop background", "desktop picture", "desktop image", "background picture", "background image", "background photo"]) || (r.has("background") && picture_path(&r.raw).is_some()) {
         // "remove my photos from wallpaper options": a question for the guide.
         if r.any(&["settings", "options", "remove", "delete"]) {
             return None;
@@ -888,7 +888,9 @@ fn route_desktop(r: &Req) -> Option<Action> {
 }
 
 fn route_sound(r: &Req) -> Option<Action> {
-    let mic = r.any(&["mic", "microphone", "mike"]) || r.any_ph(&["input volume", "input level", "recording volume"]);
+    // "Mike" written as a name is a person ("send Report.pdf to Mike").
+    let mike = r.has("mike") && !r.raw.split_whitespace().any(|w| w.trim_matches(|c: char| !c.is_alphanumeric()) == "Mike");
+    let mic = r.any(&["mic", "microphone"]) || mike || r.any_ph(&["input volume", "input level", "recording volume"]);
     // An iPhone, AirPods or Bluetooth mic, Mic Modes, the mic key, captions of the
     // mic: Continuity, settings and Apple's guide rather than the input level.
     let mic_elsewhere = r.any(&["iphone", "continuity", "airpods", "bluetooth", "mode", "modes", "spectrum", "better", "key", "caption", "captions"]);

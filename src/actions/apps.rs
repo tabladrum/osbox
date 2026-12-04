@@ -348,8 +348,20 @@ pub fn parse_time(t: &[String]) -> Option<(u8, u8)> {
         }
         let next = t.get(i + 1).map(String::as_str).unwrap_or("");
         let prev = i.checked_sub(1).and_then(|j| t.get(j)).map(String::as_str).unwrap_or("");
-        if let Some(c) = clock_token(w, next, prev) {
-            return Some(c);
+        if let Some((h, m)) = clock_token(w, next, prev) {
+            // No am/pm written: "in the morning" / "tonight" decide ("at 7 in
+            // the morning" is 7:00, not 19:00).
+            let explicit = ["am", "pm", "a.m", "p.m"].iter().any(|x| w.ends_with(x) || next == *x);
+            if !explicit && !w.contains(':') {
+                let has = |k: &str| t.iter().any(|x| x == k);
+                if has("morning") && (13..=23).contains(&h) {
+                    return Some((h - 12, m));
+                }
+                if (has("evening") || has("tonight") || has("night") || has("afternoon")) && (1..=11).contains(&h) {
+                    return Some((h + 12, m));
+                }
+            }
+            return Some((h, m));
         }
     }
     None
@@ -1007,7 +1019,9 @@ fn route_automation(r: &Req) -> Option<Action> {
     let t = toks(&r.raw);
     // Shortcuts app (not keyboard shortcuts).
     // Keyboard and accessibility shortcuts are not the Shortcuts app.
-    if r.any(&["shortcut", "shortcuts"]) && !r.any(&["keyboard", "key", "keys", "keystroke", "desktop", "dock", "accessibility", "menu", "menus", "conflicts", "spotlight", "vocal"]) {
+    // "run shortcut Clean Up Desktop": the name's words don't make it a keyboard shortcut.
+    let run_named = r.any_ph(&["run shortcut", "run the shortcut", "run my shortcut", "shortcut called", "shortcut named", "start the shortcut", "start shortcut"]) && !r.any(&["keyboard", "keystroke"]);
+    if r.any(&["shortcut", "shortcuts"]) && (run_named || !r.any(&["keyboard", "key", "keys", "keystroke", "desktop", "dock", "accessibility", "menu", "menus", "conflicts", "spotlight", "vocal"])) {
         let listing = (r.any(&["what", "which", "list", "show", "all", "how"]) || r.any_ph(&["my shortcuts", "shortcuts do i have"])) && !r.any(&["mac", "program", "app", "work"]);
         if listing && !r.any(&["run", "start", "trigger", "launch", "execute"]) {
             return Some(Action::ListShortcuts);
@@ -1214,6 +1228,19 @@ fn route_personal(r: &Req) -> Option<Action> {
     }
     // Reminders
     let add_reminder = r.starts("remind me") || r.any_ph(&["add a reminder", "add reminder", "new reminder", "create a reminder", "set a reminder", "make a reminder", "add to my reminders", "add to reminders", "put a reminder"]);
+    // "add buy milk to my reminders", "put call the vet on my reminders list"
+    let added_to = (r.starts("add") || r.starts("put")) && r.any_ph(&["to my reminders", "to reminders", "on my reminders", "to the reminders", "in my reminders", "to my reminder list", "on my reminders list", "to my to-do list", "to my todo list"]);
+    if added_to && !add_reminder {
+        let lower = r.raw.to_lowercase();
+        let end = [" to my", " to reminders", " to the reminders", " on my", " in my"].iter().filter_map(|k| lower.rfind(k)).max().unwrap_or(r.raw.len());
+        let start = r.raw.find(char::is_whitespace).unwrap_or(0);
+        let text = r.raw[start..end].trim().to_string();
+        if !text.is_empty() {
+            let when = parse_when(&t);
+            let when = (when.day.is_some() || when.time.is_some()).then_some(when);
+            return Some(Action::AddReminder { text: strip_when(&text), when });
+        }
+    }
     if add_reminder {
         let text = super::router::after_colon(&r.raw)
             .or_else(|| raw_after(&r.raw, &["remind me to", "remind me that", "remind me about", "remind me", "reminder to", "reminder for", "reminder that", "reminder:", "reminder", "reminders to", "reminders"]))

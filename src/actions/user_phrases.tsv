@@ -433,3 +433,14 @@ email my boss saying i'm sick today	Work(Compose { to: Some("boss"), subject: "i
 email the boss that i'm sick	subject: "i'm sick"
 show Resume Draft.docx in finder	Storage(Reveal(Names(["Resume Draft.docx"])))
 brew install ffmpeg for me	!Install("homebrew")
+set Lake Tahoe Sunset.jpg as my background	Settings(Wallpaper(Some("Lake Tahoe Sunset.jpg")))
+shut down at 11 tonight	PowerSchedule { what: Shutdown, hour: 23, minute: 0 }
+# Rules fixes found while writing the sixth untouched set (2026-12-04).
+send Report.pdf to Mike	Apps(EmailFile { file: Some("Report.pdf"), to: Some("Mike") })
+run shortcut Clean Up Desktop	Apps(RunShortcut("Clean Up Desktop"))
+translate thank you very much to italian	Media(Translate(Some("thank you very much"), Some("Italian")))
+open .zshrc	Storage(OpenFile(Names([".zshrc"])))
+add buy milk to my reminders	Apps(AddReminder { text: "buy milk"
+what does chmod 755 mean	Shell(Explain("chmod 755"))
+open a new terminal window	Shell(OpenTerminal(Here))
+what does ephemeral mean	Media(Define("ephemeral"))

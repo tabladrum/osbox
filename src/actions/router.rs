@@ -936,11 +936,15 @@ fn route_shell(r: &Req) -> Option<Act> {
             return sh(ShellAct::Explain(cmd));
         }
     }
-    if r.starts("what does") && r.w.last().map(String::as_str) == Some("do") && r.w.len() > 3 {
-        // "what does rm -rf do"
+    if r.starts("what does") && matches!(r.w.last().map(String::as_str), Some("do" | "mean")) && r.w.len() > 3 {
+        // "what does rm -rf do", "what does chmod 755 mean"
         let raw = r.raw.trim_end_matches('?').trim();
         let start = raw.to_lowercase().find("what does ").map(|i| i + 10)?;
-        let cmd = raw[start..].trim_end_matches(" do").trim_end_matches(" DO").trim();
+        let cmd = raw[start..].trim_end_matches(" do").trim_end_matches(" DO").trim_end_matches(" mean").trim();
+        // "what does <word> mean" is a definition unless it is a command line.
+        if r.w.last().map(String::as_str) == Some("mean") && !cmd.split_whitespace().next().is_some_and(super::shell::known_command) {
+            return None;
+        }
         // "what does icloud do", "what does the new macos do", "what does erase
         // assistant do": a Mac feature, not a command.
         let first = cmd.split_whitespace().next().unwrap_or("").to_lowercase();
@@ -972,7 +976,7 @@ fn route_shell(r: &Req) -> Option<Act> {
     if r.any_ph(&["show my path", "show path", "what is my path", "what's my path", "whats my path", "echo $path", "where does my mac look for programs", "where does terminal look", "path variable"]) {
         return sh(ShellAct::ShowPath);
     }
-    if r.has("terminal") && r.any(&["open", "launch", "start"]) && (r.any(&["here", "this", "folder", "in"]) ) {
+    if r.has("terminal") && r.any(&["open", "launch", "start"]) && (r.any(&["here", "this", "folder", "in", "window", "tab"]) ) {
         let p = place(r, &["in", "at", "inside"]).unwrap_or(Place::Here);
         return sh(ShellAct::OpenTerminal(p));
     }

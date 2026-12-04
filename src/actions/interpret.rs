@@ -336,6 +336,7 @@ fn tidy(family: &str, slots: &[(String, String)], input: &str, needs_app: bool) 
                 t = as_written(best, input);
             }
         }
+        let is_app = |v: &str| apps.iter().any(|a| a.eq_ignore_ascii_case(v));
         // A command line is the value that reads as one ("ls -a", not "the -a").
         let command_like = |v: &str| v.split_whitespace().next().is_some_and(shell::known_command);
         match out.iter_mut().find(|s| s.0 == *name) {
@@ -346,6 +347,8 @@ fn tidy(family: &str, slots: &[(String, String)], input: &str, needs_app: bool) 
                     spare.push(t);
                 }
             }
+            // Two apps, one of them a real app ("the family budget … Excel"): that one.
+            Some(s) if name == "app" && !apps.is_empty() && is_app(&t) && !is_app(&s.1) => spare.push(std::mem::replace(&mut s.1, t)),
             // Two values of one kind: the longer, unless it's an app (the
             // first named app is the one meant: "open in Acrobat instead of Preview").
             Some(s) if t.len() > s.1.len() && name != "app" => spare.push(std::mem::replace(&mut s.1, t)),
@@ -460,6 +463,24 @@ fn build_typed(input: &str, p: &Prediction) -> Result<(Act, Source), typed::Buil
             }
         }
     }
+    // The files the request names decide between an operation's PDF and image
+    // forms ("Receipt Scan.jpg is sideways" is not rotating a PDF).
+    let swapped;
+    let p = {
+        let names = super::media::file_refs(input);
+        let ext = |n: &String| n.rsplit_once('.').map(|(_, e)| e.to_lowercase()).unwrap_or_default();
+        let images = !names.is_empty() && names.iter().all(|n| super::files::kind_for("images").is_some_and(|k| k.exts.contains(&ext(n))));
+        let pdfs = !names.is_empty() && names.iter().all(|n| ext(n) == "pdf");
+        let other = if images && p.family.contains("Pdf") { Some(p.family.replace("Pdf", "Image")) } else if pdfs && p.family.contains("Image") { Some(p.family.replace("Image", "Pdf")) } else { None };
+        let other = other.and_then(|o| if typed::template(&o).is_some() { Some(o) } else { Some(typed::group_of(&o)).filter(|g| typed::template(g).is_some()) });
+        match other {
+            Some(o) => {
+                swapped = Prediction { family: o, ..p.clone() };
+                &swapped
+            }
+            None => p,
+        }
+    };
     let template = typed::template(&p.family);
     let needs_app = template.is_some_and(|t| t.holes.iter().any(|h| h.slot == "app"));
     let (mut slots, spare) = tidy(&p.family, &p.slots, input, needs_app);

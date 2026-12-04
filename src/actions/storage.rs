@@ -997,6 +997,10 @@ fn raw_paths(raw: &str) -> Vec<PathBuf> {
 }
 
 fn looks_like_file(t: &str) -> bool {
+    // A dotfile: ".zshrc", ".env".
+    if t.len() > 2 && t.starts_with('.') && !t[1..].contains('.') && t[1..].chars().all(|c| c.is_ascii_alphanumeric() || c == '_' || c == '-') {
+        return true;
+    }
     let Some((stem, ext)) = t.rsplit_once('.') else { return false };
     !stem.is_empty()
         && !stem.ends_with('.')
