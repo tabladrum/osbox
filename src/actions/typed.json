@@ -31,7 +31,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(AddReminder)": {
   "holes": [
@@ -65,7 +66,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(Agenda(Today))": {
   "holes": [],
@@ -73,7 +75,8 @@
    "Apps": {
     "Agenda": "Today"
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(Agenda(Tomorrow))": {
   "holes": [],
@@ -81,13 +84,15 @@
    "Apps": {
     "Agenda": "Tomorrow"
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(AirPlay)": {
   "holes": [],
   "skeleton": {
    "Apps": "AirPlay"
-  }
+  },
+  "trusted": true
  },
  "Apps(AlertAt(When(Some(In))))": {
   "holes": [
@@ -117,7 +122,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(AlertAt(When(Some)))": {
   "holes": [
@@ -140,7 +146,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(AppVersion)": {
   "holes": [
@@ -159,7 +166,8 @@
      "$": "app"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(BrowserDownloads(None))": {
   "holes": [],
@@ -167,7 +175,8 @@
    "Apps": {
     "BrowserDownloads": null
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(BrowserDownloads(Some))": {
   "holes": [
@@ -186,7 +195,8 @@
      "$": "browser"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(BrowserSlow(None))": {
   "holes": [],
@@ -194,7 +204,8 @@
    "Apps": {
     "BrowserSlow": null
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(BrowserSlow(Some))": {
   "holes": [
@@ -213,7 +224,8 @@
      "$": "browser"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(CantOpen(None))": {
   "holes": [],
@@ -221,7 +233,8 @@
    "Apps": {
     "CantOpen": null
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(CantOpen(Some))": {
   "holes": [
@@ -240,7 +253,8 @@
      "$": "app"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(ClearHistory(None))": {
   "holes": [],
@@ -248,7 +262,8 @@
    "Apps": {
     "ClearHistory": null
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(ClearHistory(Some))": {
   "holes": [
@@ -267,7 +282,8 @@
      "$": "browser"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(DefaultAppGet)": {
   "holes": [
@@ -286,7 +302,8 @@
      "$": "ext"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(DefaultAppSet)": {
   "holes": [
@@ -320,13 +337,15 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(DefaultBrowserGet)": {
   "holes": [],
   "skeleton": {
    "Apps": "DefaultBrowserGet"
-  }
+  },
+  "trusted": true
  },
  "Apps(DefaultBrowserSet)": {
   "holes": [
@@ -345,7 +364,8 @@
      "$": "browser"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(EmailFile(Some))": {
   "confirm": true,
@@ -369,7 +389,12 @@
      }
     }
    }
-  }
+  },
+  "variants": [
+   {
+    "words": []
+   }
+  ]
  },
  "Apps(FindContact)": {
   "holes": [
@@ -388,7 +413,8 @@
      "$": "person"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(FindNote)": {
   "holes": [
@@ -407,31 +433,36 @@
      "$": "query"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(ListApps)": {
   "holes": [],
   "skeleton": {
    "Apps": "ListApps"
-  }
+  },
+  "trusted": true
  },
  "Apps(ListAutomations)": {
   "holes": [],
   "skeleton": {
    "Apps": "ListAutomations"
-  }
+  },
+  "trusted": true
  },
  "Apps(ListShortcuts)": {
   "holes": [],
   "skeleton": {
    "Apps": "ListShortcuts"
-  }
+  },
+  "trusted": true
  },
  "Apps(MacUpdates)": {
   "holes": [],
   "skeleton": {
    "Apps": "MacUpdates"
-  }
+  },
+  "trusted": true
  },
  "Apps(Media(Next))": {
   "holes": [],
@@ -439,7 +470,8 @@
    "Apps": {
     "Media": "Next"
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(Media(PlayPause))": {
   "holes": [],
@@ -447,7 +479,8 @@
    "Apps": {
     "Media": "PlayPause"
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(Media(Previous))": {
   "holes": [],
@@ -455,7 +488,8 @@
    "Apps": {
     "Media": "Previous"
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(Media(Start))": {
   "holes": [],
@@ -463,7 +497,8 @@
    "Apps": {
     "Media": "Start"
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(NewNote)": {
   "holes": [
@@ -482,13 +517,15 @@
      "$": "text"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(NowPlaying)": {
   "holes": [],
   "skeleton": {
    "Apps": "NowPlaying"
-  }
+  },
+  "trusted": true
  },
  "Apps(OpenWebsite)": {
   "holes": [
@@ -507,7 +544,8 @@
      "$": "site"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(PlayPlaylist)": {
   "holes": [
@@ -526,7 +564,8 @@
      "$": "playlist"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(PrivateWindow(None))": {
   "holes": [],
@@ -534,7 +573,8 @@
    "Apps": {
     "PrivateWindow": null
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(PrivateWindow(Some))": {
   "holes": [
@@ -553,7 +593,8 @@
      "$": "browser"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(RemoveAutomation)": {
   "holes": [
@@ -572,7 +613,8 @@
      "$": "name"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(RunShortcut)": {
   "holes": [
@@ -591,7 +633,8 @@
      "$": "name"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(Schedule(Daily))": {
   "confirm": true,
@@ -618,7 +661,51 @@
      "task": "EmptyTrash"
     }
    }
-  }
+  },
+  "variants": [
+   {
+    "skeleton": {
+     "Apps": {
+      "Schedule": {
+       "repeat": {
+        "Daily": {
+         "$": "when"
+        }
+       },
+       "task": {
+        "DarkMode": true
+       }
+      }
+     }
+    },
+    "words": [
+     "mac",
+     "night",
+     "schedule"
+    ]
+   },
+   {
+    "skeleton": {
+     "Apps": {
+      "Schedule": {
+       "repeat": {
+        "Daily": {
+         "$": "when"
+        }
+       },
+       "task": {
+        "DarkMode": false
+       }
+      }
+     }
+    },
+    "words": [
+     "back",
+     "light",
+     "off"
+    ]
+   }
+  ]
  },
  "Apps(Schedule(Notify))": {
   "holes": [
@@ -644,7 +731,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(Schedule(OpenWebsite))": {
   "holes": [
@@ -684,7 +772,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(Schedule(Weekly))": {
   "holes": [
@@ -726,13 +815,15 @@
      "task": "EmptyTrash"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(ShowReminders)": {
   "holes": [],
   "skeleton": {
    "Apps": "ShowReminders"
-  }
+  },
+  "trusted": true
  },
  "Apps(Timer)": {
   "holes": [
@@ -755,7 +846,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(Uninstall)": {
   "holes": [
@@ -774,17 +866,20 @@
      "$": "app"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Apps(UnreadMail)": {
   "holes": [],
   "skeleton": {
    "Apps": "UnreadMail"
-  }
+  },
+  "trusted": true
  },
  "BrightnessGet": {
   "holes": [],
-  "skeleton": "BrightnessGet"
+  "skeleton": "BrightnessGet",
+  "trusted": true
  },
  "BrightnessSet(Down)": {
   "holes": [
@@ -804,7 +899,8 @@
      "$": "number"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "BrightnessSet(To)": {
   "holes": [
@@ -823,7 +919,8 @@
      "$": "number"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "BrightnessSet(Up)": {
   "holes": [
@@ -843,13 +940,15 @@
      "$": "number"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Background)": {
   "holes": [],
   "skeleton": {
    "DevTools": "Background"
-  }
+  },
+  "trusted": true
  },
  "DevTools(CertCheck)": {
   "holes": [
@@ -868,7 +967,8 @@
      "$": "site"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(DevClean(Brew))": {
   "holes": [],
@@ -876,7 +976,8 @@
    "DevTools": {
     "DevClean": "Brew"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(DevClean(DerivedData))": {
   "holes": [],
@@ -884,7 +985,8 @@
    "DevTools": {
     "DevClean": "DerivedData"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(DevClean(DeviceSupport))": {
   "holes": [],
@@ -892,7 +994,8 @@
    "DevTools": {
     "DevClean": "DeviceSupport"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(DevClean(Gradle))": {
   "holes": [],
@@ -900,7 +1003,8 @@
    "DevTools": {
     "DevClean": "Gradle"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(DevClean(NodeModules(None)))": {
   "holes": [],
@@ -910,7 +1014,8 @@
      "NodeModules": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(DevClean(NodeModules(Some)))": {
   "holes": [
@@ -932,7 +1037,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(DevClean(Npm))": {
   "holes": [],
@@ -940,7 +1046,8 @@
    "DevTools": {
     "DevClean": "Npm"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(DevClean(Pip))": {
   "holes": [],
@@ -948,7 +1055,8 @@
    "DevTools": {
     "DevClean": "Pip"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(DevClean(Pods))": {
   "holes": [],
@@ -956,7 +1064,8 @@
    "DevTools": {
     "DevClean": "Pods"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(DevClean(Simulators))": {
   "holes": [],
@@ -964,7 +1073,8 @@
    "DevTools": {
     "DevClean": "Simulators"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(DevClean(Yarn))": {
   "holes": [],
@@ -972,19 +1082,22 @@
    "DevTools": {
     "DevClean": "Yarn"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(DevReport)": {
   "holes": [],
   "skeleton": {
    "DevTools": "DevReport"
-  }
+  },
+  "trusted": true
  },
  "DevTools(DevSpace)": {
   "holes": [],
   "skeleton": {
    "DevTools": "DevSpace"
-  }
+  },
+  "trusted": true
  },
  "DevTools(FindProject(None))": {
   "holes": [],
@@ -992,7 +1105,8 @@
    "DevTools": {
     "FindProject": null
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(FindProject(Some))": {
   "holes": [
@@ -1011,7 +1125,8 @@
      "$": "project"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Alias))": {
   "holes": [
@@ -1049,7 +1164,8 @@
      ]
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(AmendAdd(None)))": {
   "holes": [],
@@ -1059,7 +1175,8 @@
      "AmendAdd": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(AmendAdd(Some)))": {
   "holes": [
@@ -1081,7 +1198,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(ApplyPatch))": {
   "holes": [
@@ -1103,7 +1221,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Bisect(Bad)))": {
   "holes": [],
@@ -1113,7 +1232,8 @@
      "Bisect": "Bad"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Bisect(Good)))": {
   "holes": [],
@@ -1123,7 +1243,8 @@
      "Bisect": "Good"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Bisect(Start(None))))": {
   "holes": [],
@@ -1135,7 +1256,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Bisect(Stop)))": {
   "holes": [],
@@ -1145,7 +1267,8 @@
      "Bisect": "Stop"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Blame))": {
   "confirm": true,
@@ -1173,7 +1296,15 @@
      }
     }
    }
-  }
+  },
+  "variants": [
+   {
+    "words": []
+   },
+   {
+    "words": []
+   }
+  ]
  },
  "DevTools(Git(CherryPick))": {
   "holes": [
@@ -1195,7 +1326,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Clean))": {
   "holes": [],
@@ -1203,7 +1335,8 @@
    "DevTools": {
     "Git": "Clean"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(CleanMerged))": {
   "holes": [],
@@ -1211,7 +1344,8 @@
    "DevTools": {
     "Git": "CleanMerged"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Clone))": {
   "confirm": true,
@@ -1238,7 +1372,27 @@
      }
     }
    }
-  }
+  },
+  "trusted": true,
+  "variants": [
+   {
+    "skeleton": {
+     "DevTools": {
+      "Git": {
+       "Clone": {
+        "shallow": true,
+        "url": {
+         "$": "url"
+        }
+       }
+      }
+     }
+    },
+    "words": [
+     "quickly"
+    ]
+   }
+  ]
  },
  "DevTools(Git(Compare(Some)))": {
   "confirm": true,
@@ -1265,7 +1419,12 @@
      }
     }
    }
-  }
+  },
+  "variants": [
+   {
+    "words": []
+   }
+  ]
  },
  "DevTools(Git(Continue))": {
   "holes": [],
@@ -1273,7 +1432,8 @@
    "DevTools": {
     "Git": "Continue"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Contributors))": {
   "holes": [],
@@ -1281,7 +1441,8 @@
    "DevTools": {
     "Git": "Contributors"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(DefaultBranch))": {
   "holes": [
@@ -1313,7 +1474,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(DeleteBranch))": {
   "holes": [
@@ -1335,7 +1497,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(DeleteRemoteBranch))": {
   "holes": [
@@ -1357,7 +1520,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(DeleteTag))": {
   "confirm": true,
@@ -1384,7 +1548,29 @@
      }
     }
    }
-  }
+  },
+  "trusted": true,
+  "variants": [
+   {
+    "skeleton": {
+     "DevTools": {
+      "Git": {
+       "DeleteTag": {
+        "name": {
+         "$": "tag"
+        },
+        "remote": true
+       }
+      }
+     }
+    },
+    "words": [
+     "github",
+     "on",
+     "remote"
+    ]
+   }
+  ]
  },
  "DevTools(Git(Describe))": {
   "holes": [],
@@ -1392,7 +1578,8 @@
    "DevTools": {
     "Git": "Describe"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Detached))": {
   "holes": [],
@@ -1400,7 +1587,8 @@
    "DevTools": {
     "Git": "Detached"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Editor))": {
   "holes": [
@@ -1427,7 +1615,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Fetch))": {
   "holes": [],
@@ -1435,7 +1624,8 @@
    "DevTools": {
     "Git": "Fetch"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(FileHistory))": {
   "holes": [
@@ -1457,7 +1647,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(FixRejected))": {
   "holes": [],
@@ -1465,7 +1656,8 @@
    "DevTools": {
     "Git": "FixRejected"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(ForcePush))": {
   "holes": [],
@@ -1473,7 +1665,8 @@
    "DevTools": {
     "Git": "ForcePush"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Fsck))": {
   "holes": [],
@@ -1481,7 +1674,8 @@
    "DevTools": {
     "Git": "Fsck"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Hooks))": {
   "holes": [],
@@ -1489,7 +1683,8 @@
    "DevTools": {
     "Git": "Hooks"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(IgnoreJunk))": {
   "holes": [],
@@ -1497,7 +1692,8 @@
    "DevTools": {
     "Git": "IgnoreJunk"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(IsRepo))": {
   "holes": [],
@@ -1505,7 +1701,8 @@
    "DevTools": {
     "Git": "IsRepo"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Keep { mine: true, file: None }))": {
   "holes": [],
@@ -1518,7 +1715,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Keep(Some)))": {
   "confirm": true,
@@ -1545,7 +1743,31 @@
      }
     }
    }
-  }
+  },
+  "trusted": true,
+  "variants": [
+   {
+    "skeleton": {
+     "DevTools": {
+      "Git": {
+       "Keep": {
+        "file": {
+         "$": "file"
+        },
+        "mine": false
+       }
+      }
+     }
+    },
+    "words": [
+     "changes",
+     "edits",
+     "take",
+     "their",
+     "theirs"
+    ]
+   }
+  ]
  },
  "DevTools(Git(Keychain))": {
   "holes": [],
@@ -1553,7 +1775,8 @@
    "DevTools": {
     "Git": "Keychain"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Lfs(None)))": {
   "holes": [],
@@ -1563,7 +1786,8 @@
      "Lfs": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Lfs(Some)))": {
   "holes": [
@@ -1585,7 +1809,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(LineEndings))": {
   "holes": [],
@@ -1593,7 +1818,8 @@
    "DevTools": {
     "Git": "LineEndings"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(MakePatch))": {
   "holes": [],
@@ -1601,7 +1827,8 @@
    "DevTools": {
     "Git": "MakePatch"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Merge))": {
   "confirm": true,
@@ -1628,7 +1855,14 @@
      }
     }
    }
-  }
+  },
+  "variants": [
+   {
+    "words": [
+     "cleanup"
+    ]
+   }
+  ]
  },
  "DevTools(Git(Move))": {
   "holes": [
@@ -1666,7 +1900,8 @@
      ]
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Protocol(Some(false))))": {
   "holes": [],
@@ -1676,7 +1911,8 @@
      "Protocol": false
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Protocol(Some(true))))": {
   "holes": [],
@@ -1686,7 +1922,8 @@
      "Protocol": true
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(PullMode(false)))": {
   "holes": [],
@@ -1696,7 +1933,8 @@
      "PullMode": false
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(PullMode(true)))": {
   "holes": [],
@@ -1706,7 +1944,8 @@
      "PullMode": true
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Purge))": {
   "holes": [
@@ -1728,7 +1967,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(PushTags(None)))": {
   "holes": [],
@@ -1738,7 +1978,8 @@
      "PushTags": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(PushTags(Some)))": {
   "holes": [
@@ -1760,7 +2001,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(RecoverAt))": {
   "holes": [
@@ -1782,7 +2024,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Reflog))": {
   "holes": [],
@@ -1790,7 +2033,8 @@
    "DevTools": {
     "Git": "Reflog"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(RemoteAdd))": {
   "holes": [
@@ -1812,7 +2056,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(RemoteRemove(None)))": {
   "holes": [],
@@ -1822,7 +2067,8 @@
      "RemoteRemove": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(RemoteRemove(Some)))": {
   "holes": [
@@ -1844,7 +2090,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(RemoteSet))": {
   "holes": [
@@ -1866,7 +2113,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Remove))": {
   "holes": [
@@ -1888,7 +2136,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(RemoveSecret(None)))": {
   "holes": [],
@@ -1898,7 +2147,8 @@
      "RemoveSecret": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(RemoveSecret(Some)))": {
   "holes": [
@@ -1920,7 +2170,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(RenameBranch(Some)))": {
   "holes": [
@@ -1958,7 +2209,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(RenameBranch))": {
   "holes": [
@@ -1984,7 +2236,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(RepoSize))": {
   "holes": [],
@@ -1992,7 +2245,8 @@
    "DevTools": {
     "Git": "RepoSize"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(RestoreDeleted))": {
   "holes": [
@@ -2014,7 +2268,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Revert(None)))": {
   "holes": [],
@@ -2024,7 +2279,8 @@
      "Revert": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Revert(Some)))": {
   "holes": [
@@ -2046,7 +2302,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Reword))": {
   "holes": [
@@ -2068,7 +2325,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(SearchCode))": {
   "holes": [
@@ -2090,7 +2348,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(ShowCommit(None)))": {
   "holes": [],
@@ -2100,7 +2359,8 @@
      "ShowCommit": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(ShowCommit(Some)))": {
   "holes": [
@@ -2122,7 +2382,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(SignCommits))": {
   "holes": [],
@@ -2130,7 +2391,8 @@
    "DevTools": {
     "Git": "SignCommits"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Sparse))": {
   "holes": [
@@ -2152,7 +2414,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(SparseOff))": {
   "holes": [],
@@ -2160,7 +2423,8 @@
    "DevTools": {
     "Git": "SparseOff"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Squash))": {
   "holes": [
@@ -2186,7 +2450,8 @@
      ]
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Stage))": {
   "confirm": true,
@@ -2212,7 +2477,12 @@
      ]
     }
    }
-  }
+  },
+  "variants": [
+   {
+    "words": []
+   }
+  ]
  },
  "DevTools(Git(StashDrop))": {
   "holes": [
@@ -2234,7 +2504,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(StashShow))": {
   "holes": [
@@ -2257,7 +2528,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Submodules))": {
   "holes": [],
@@ -2265,7 +2537,8 @@
    "DevTools": {
     "Git": "Submodules"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(SyncFork(None)))": {
   "holes": [],
@@ -2275,7 +2548,8 @@
      "SyncFork": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Tag))": {
   "confirm": true,
@@ -2302,7 +2576,15 @@
      }
     }
    }
-  }
+  },
+  "trusted": true,
+  "variants": [
+   {
+    "words": [
+     "message"
+    ]
+   }
+  ]
  },
  "DevTools(Git(Tags))": {
   "holes": [],
@@ -2310,7 +2592,8 @@
    "DevTools": {
     "Git": "Tags"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Tidy))": {
   "holes": [],
@@ -2318,7 +2601,8 @@
    "DevTools": {
     "Git": "Tidy"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Unstage(None)))": {
   "holes": [],
@@ -2328,7 +2612,8 @@
      "Unstage": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Unstage(Some)))": {
   "holes": [
@@ -2350,7 +2635,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Untrack))": {
   "holes": [
@@ -2372,7 +2658,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(UpdateFrom(Some)))": {
   "holes": [
@@ -2394,7 +2681,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(WhyIgnored))": {
   "holes": [
@@ -2416,7 +2704,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(WorktreeAdd))": {
   "holes": [
@@ -2438,7 +2727,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(WorktreeList))": {
   "holes": [],
@@ -2446,7 +2736,8 @@
    "DevTools": {
     "Git": "WorktreeList"
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(WorktreeRemove))": {
   "holes": [
@@ -2468,7 +2759,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Zip(None)))": {
   "holes": [],
@@ -2478,7 +2770,8 @@
      "Zip": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Git(Zip(Some)))": {
   "holes": [
@@ -2500,13 +2793,15 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(HistoryToday)": {
   "holes": [],
   "skeleton": {
    "DevTools": "HistoryToday"
-  }
+  },
+  "trusted": true
  },
  "DevTools(HttpTest)": {
   "holes": [
@@ -2525,7 +2820,8 @@
      "$": "url"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Install)": {
   "holes": [
@@ -2553,19 +2849,22 @@
      "$": "tool"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(InstallDevTools)": {
   "holes": [],
   "skeleton": {
    "DevTools": "InstallDevTools"
-  }
+  },
+  "trusted": true
  },
  "DevTools(ListEnv)": {
   "holes": [],
   "skeleton": {
    "DevTools": "ListEnv"
-  }
+  },
+  "trusted": true
  },
  "DevTools(MakeRunnable)": {
   "holes": [
@@ -2584,7 +2883,8 @@
      "$": "file"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(NewProject)": {
   "holes": [
@@ -2603,13 +2903,15 @@
      "$": "name"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(NpmFix)": {
   "holes": [],
   "skeleton": {
    "DevTools": "NpmFix"
-  }
+  },
+  "trusted": true
  },
  "DevTools(OpenLocal(None))": {
   "holes": [],
@@ -2617,7 +2919,8 @@
    "DevTools": {
     "OpenLocal": null
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(OpenLocal(Some))": {
   "holes": [
@@ -2636,7 +2939,8 @@
      "$": "port"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Phone(None))": {
   "holes": [],
@@ -2644,7 +2948,8 @@
    "DevTools": {
     "Phone": null
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Phone(Some))": {
   "holes": [
@@ -2663,7 +2968,8 @@
      "$": "port"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(PortFree)": {
   "holes": [
@@ -2682,7 +2988,8 @@
      "$": "port"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(PortWho)": {
   "holes": [
@@ -2701,7 +3008,8 @@
      "$": "port"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Reachable(None))": {
   "holes": [],
@@ -2709,7 +3017,8 @@
    "DevTools": {
     "Reachable": null
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Reachable(Some))": {
   "holes": [
@@ -2728,19 +3037,22 @@
      "$": "port"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(RepairProfile)": {
   "holes": [],
   "skeleton": {
    "DevTools": "RepairProfile"
-  }
+  },
+  "trusted": true
  },
  "DevTools(Repeat)": {
   "holes": [],
   "skeleton": {
    "DevTools": "Repeat"
-  }
+  },
+  "trusted": true
  },
  "DevTools(RestoreSettings)": {
   "holes": [
@@ -2759,7 +3071,8 @@
      "$": "setting"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(SaveScript)": {
   "holes": [
@@ -2793,7 +3106,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(SearchHistory { term: None, yesterday: true })": {
   "holes": [],
@@ -2804,13 +3118,15 @@
      "yesterday": true
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(SshKey)": {
   "holes": [],
   "skeleton": {
    "DevTools": "SshKey"
-  }
+  },
+  "trusted": true
  },
  "DevTools(StopProgram)": {
   "holes": [
@@ -2829,13 +3145,15 @@
      "$": "number"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(Stuck)": {
   "holes": [],
   "skeleton": {
    "DevTools": "Stuck"
-  }
+  },
+  "trusted": true
  },
  "DevTools(SwitchShell)": {
   "holes": [
@@ -2854,19 +3172,22 @@
      "$": "shell"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(TestGithub)": {
   "holes": [],
   "skeleton": {
    "DevTools": "TestGithub"
-  }
+  },
+  "trusted": true
  },
  "DevTools(UndoProfile)": {
   "holes": [],
   "skeleton": {
    "DevTools": "UndoProfile"
-  }
+  },
+  "trusted": true
  },
  "DevTools(Unquarantine)": {
   "holes": [
@@ -2885,7 +3206,8 @@
      "$": "file"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "DevTools(WhyNot)": {
   "holes": [
@@ -2904,25 +3226,29 @@
      "$": "task"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Devices(BackupNow)": {
   "holes": [],
   "skeleton": {
    "Devices": "BackupNow"
-  }
+  },
+  "trusted": true
  },
  "Devices(BackupSettings)": {
   "holes": [],
   "skeleton": {
    "Devices": "BackupSettings"
-  }
+  },
+  "trusted": true
  },
  "Devices(BackupStatus)": {
   "holes": [],
   "skeleton": {
    "Devices": "BackupStatus"
-  }
+  },
+  "trusted": true
  },
  "Devices(CheckDrive(None))": {
   "holes": [],
@@ -2930,13 +3256,15 @@
    "Devices": {
     "CheckDrive": null
    }
-  }
+  },
+  "trusted": true
  },
  "Devices(ClearPrintJobs)": {
   "holes": [],
   "skeleton": {
    "Devices": "ClearPrintJobs"
-  }
+  },
+  "trusted": true
  },
  "Devices(DefaultPrinter)": {
   "holes": [
@@ -2955,7 +3283,8 @@
      "$": "printer"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Devices(Eject(None))": {
   "holes": [],
@@ -2963,7 +3292,8 @@
    "Devices": {
     "Eject": null
    }
-  }
+  },
+  "trusted": true
  },
  "Devices(Eject(Some))": {
   "holes": [
@@ -2982,7 +3312,8 @@
      "$": "drive"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Devices(FixPrinter(None))": {
   "holes": [],
@@ -2990,7 +3321,8 @@
    "Devices": {
     "FixPrinter": null
    }
-  }
+  },
+  "trusted": true
  },
  "Devices(FixPrinter(Some))": {
   "holes": [
@@ -3009,13 +3341,15 @@
      "$": "printer"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Devices(FormatAdvice)": {
   "holes": [],
   "skeleton": {
    "Devices": "FormatAdvice"
-  }
+  },
+  "trusted": true
  },
  "Devices(FormatForBoth { drive: None, label: None })": {
   "holes": [],
@@ -3026,7 +3360,8 @@
      "label": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Devices(FormatForBoth(Some))": {
   "confirm": true,
@@ -3050,25 +3385,33 @@
      }
     }
    }
-  }
+  },
+  "variants": [
+   {
+    "words": []
+   }
+  ]
  },
  "Devices(ListDrives)": {
   "holes": [],
   "skeleton": {
    "Devices": "ListDrives"
-  }
+  },
+  "trusted": true
  },
  "Devices(ListPrinters)": {
   "holes": [],
   "skeleton": {
    "Devices": "ListPrinters"
-  }
+  },
+  "trusted": true
  },
  "Devices(MacDiskHealth)": {
   "holes": [],
   "skeleton": {
    "Devices": "MacDiskHealth"
-  }
+  },
+  "trusted": true
  },
  "Devices(PrintFile(Some))": {
   "confirm": true,
@@ -3094,7 +3437,14 @@
      "printer": null
     }
    }
-  }
+  },
+  "variants": [
+   {
+    "words": [
+     "on"
+    ]
+   }
+  ]
  },
  "Devices(PrintFile)": {
   "confirm": true,
@@ -3121,25 +3471,33 @@
      "printer": null
     }
    }
-  }
+  },
+  "variants": [
+   {
+    "words": []
+   }
+  ]
  },
  "Devices(PrinterSettings)": {
   "holes": [],
   "skeleton": {
    "Devices": "PrinterSettings"
-  }
+  },
+  "trusted": true
  },
  "Devices(ScamEscape)": {
   "holes": [],
   "skeleton": {
    "Devices": "ScamEscape"
-  }
+  },
+  "trusted": true
  },
  "Devices(SecurityCheck)": {
   "holes": [],
   "skeleton": {
    "Devices": "SecurityCheck"
-  }
+  },
+  "trusted": true
  },
  "Devices(WhereFrom(None))": {
   "holes": [],
@@ -3147,7 +3505,8 @@
    "Devices": {
     "WhereFrom": null
    }
-  }
+  },
+  "trusted": true
  },
  "Devices(WhyCantEject(None))": {
   "holes": [],
@@ -3155,7 +3514,8 @@
    "Devices": {
     "WhyCantEject": null
    }
-  }
+  },
+  "trusted": true
  },
  "Devices(WhyCantEject(Some))": {
   "holes": [
@@ -3174,7 +3534,8 @@
      "$": "drive"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Devices(WhyReadOnly(None))": {
   "holes": [],
@@ -3182,17 +3543,20 @@
    "Devices": {
     "WhyReadOnly": null
    }
-  }
+  },
+  "trusted": true
  },
  "EmptyTrash": {
   "holes": [],
-  "skeleton": "EmptyTrash"
+  "skeleton": "EmptyTrash",
+  "trusted": true
  },
  "Everyday(AllWindows)": {
   "holes": [],
   "skeleton": {
    "Everyday": "AllWindows"
-  }
+  },
+  "trusted": true
  },
  "Everyday(BackupExclude { path: None, exclude: true })": {
   "holes": [],
@@ -3203,25 +3567,29 @@
      "path": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Everyday(ClearDownloads)": {
   "holes": [],
   "skeleton": {
    "Everyday": "ClearDownloads"
-  }
+  },
+  "trusted": true
  },
  "Everyday(ClipboardOneLine)": {
   "holes": [],
   "skeleton": {
    "Everyday": "ClipboardOneLine"
-  }
+  },
+  "trusted": true
  },
  "Everyday(CopyDate)": {
   "holes": [],
   "skeleton": {
    "Everyday": "CopyDate"
-  }
+  },
+  "trusted": true
  },
  "Everyday(DesktopIcons(false))": {
   "holes": [],
@@ -3229,7 +3597,8 @@
    "Everyday": {
     "DesktopIcons": false
    }
-  }
+  },
+  "trusted": true
  },
  "Everyday(FoldersFirst(true))": {
   "holes": [],
@@ -3237,7 +3606,8 @@
    "Everyday": {
     "FoldersFirst": true
    }
-  }
+  },
+  "trusted": true
  },
  "Everyday(NewDocument(Text))": {
   "holes": [],
@@ -3245,13 +3615,15 @@
    "Everyday": {
     "NewDocument": "Text"
    }
-  }
+  },
+  "trusted": true
  },
  "Everyday(NewFinderWindow)": {
   "holes": [],
   "skeleton": {
    "Everyday": "NewFinderWindow"
-  }
+  },
+  "trusted": true
  },
  "Everyday(NoteAppend)": {
   "holes": [
@@ -3285,55 +3657,64 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Everyday(NotesList)": {
   "holes": [],
   "skeleton": {
    "Everyday": "NotesList"
-  }
+  },
+  "trusted": true
  },
  "Everyday(OpenClipboardLink)": {
   "holes": [],
   "skeleton": {
    "Everyday": "OpenClipboardLink"
-  }
+  },
+  "trusted": true
  },
  "Everyday(OpenSiri)": {
   "holes": [],
   "skeleton": {
    "Everyday": "OpenSiri"
-  }
+  },
+  "trusted": true
  },
  "Everyday(PhotosCount)": {
   "holes": [],
   "skeleton": {
    "Everyday": "PhotosCount"
-  }
+  },
+  "trusted": true
  },
  "Everyday(Ports)": {
   "holes": [],
   "skeleton": {
    "Everyday": "Ports"
-  }
+  },
+  "trusted": true
  },
  "Everyday(ShareWithUsers)": {
   "holes": [],
   "skeleton": {
    "Everyday": "ShareWithUsers"
-  }
+  },
+  "trusted": true
  },
  "Everyday(Shuffle)": {
   "holes": [],
   "skeleton": {
    "Everyday": "Shuffle"
-  }
+  },
+  "trusted": true
  },
  "Everyday(SleepBlockers)": {
   "holes": [],
   "skeleton": {
    "Everyday": "SleepBlockers"
-  }
+  },
+  "trusted": true
  },
  "Everyday(Spell)": {
   "holes": [
@@ -3352,7 +3733,8 @@
      "$": "word"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Everyday(Stopwatch(Start))": {
   "holes": [],
@@ -3360,7 +3742,8 @@
    "Everyday": {
     "Stopwatch": "Start"
    }
-  }
+  },
+  "trusted": true
  },
  "Everyday(TrashAutoEmpty(true))": {
   "holes": [],
@@ -3368,7 +3751,8 @@
    "Everyday": {
     "TrashAutoEmpty": true
    }
-  }
+  },
+  "trusted": true
  },
  "Everyday(TrashWarning(false))": {
   "holes": [],
@@ -3376,19 +3760,22 @@
    "Everyday": {
     "TrashWarning": false
    }
-  }
+  },
+  "trusted": true
  },
  "Everyday(WakeReasons)": {
   "holes": [],
   "skeleton": {
    "Everyday": "WakeReasons"
-  }
+  },
+  "trusted": true
  },
  "Everyday(WhereAmI)": {
   "holes": [],
   "skeleton": {
    "Everyday": "WhereAmI"
-  }
+  },
+  "trusted": true
  },
  "FindFiles(FileQuery(Some(Kind)))": {
   "confirm": true,
@@ -3414,37 +3801,62 @@
     "place": "Here",
     "sort": "Newest"
    }
-  }
+  },
+  "variants": [
+   {
+    "words": []
+   },
+   {
+    "words": []
+   },
+   {
+    "words": []
+   },
+   {
+    "words": []
+   },
+   {
+    "words": [
+     "modified",
+     "today"
+    ]
+   }
+  ]
  },
  "Git(Abort)": {
   "holes": [],
   "skeleton": {
    "Git": "Abort"
-  }
+  },
+  "trusted": true
  },
  "Git(Branch)": {
   "holes": [],
   "skeleton": {
    "Git": "Branch"
-  }
+  },
+  "trusted": true
  },
  "Git(Branches)": {
   "holes": [],
   "skeleton": {
    "Git": "Branches"
-  }
+  },
+  "trusted": true
  },
  "Git(Conflicts)": {
   "holes": [],
   "skeleton": {
    "Git": "Conflicts"
-  }
+  },
+  "trusted": true
  },
  "Git(Diff)": {
   "holes": [],
   "skeleton": {
    "Git": "Diff"
-  }
+  },
+  "trusted": true
  },
  "Git(Discard(None))": {
   "holes": [],
@@ -3452,25 +3864,29 @@
    "Git": {
     "Discard": null
    }
-  }
+  },
+  "trusted": true
  },
  "Git(Identity)": {
   "holes": [],
   "skeleton": {
    "Git": "Identity"
-  }
+  },
+  "trusted": true
  },
  "Git(Init)": {
   "holes": [],
   "skeleton": {
    "Git": "Init"
-  }
+  },
+  "trusted": true
  },
  "Git(Log)": {
   "holes": [],
   "skeleton": {
    "Git": "Log"
-  }
+  },
+  "trusted": true
  },
  "Git(NewBranch)": {
   "holes": [
@@ -3489,19 +3905,22 @@
      "$": "branch"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Git(Pull)": {
   "holes": [],
   "skeleton": {
    "Git": "Pull"
-  }
+  },
+  "trusted": true
  },
  "Git(Push)": {
   "holes": [],
   "skeleton": {
    "Git": "Push"
-  }
+  },
+  "trusted": true
  },
  "Git(Save(None))": {
   "holes": [],
@@ -3509,7 +3928,8 @@
    "Git": {
     "Save": null
    }
-  }
+  },
+  "trusted": true
  },
  "Git(Save(Some))": {
   "holes": [
@@ -3528,31 +3948,36 @@
      "$": "message"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Git(StashList)": {
   "holes": [],
   "skeleton": {
    "Git": "StashList"
-  }
+  },
+  "trusted": true
  },
  "Git(StashPop)": {
   "holes": [],
   "skeleton": {
    "Git": "StashPop"
-  }
+  },
+  "trusted": true
  },
  "Git(StashSave)": {
   "holes": [],
   "skeleton": {
    "Git": "StashSave"
-  }
+  },
+  "trusted": true
  },
  "Git(Status)": {
   "holes": [],
   "skeleton": {
    "Git": "Status"
-  }
+  },
+  "trusted": true
  },
  "Git(Switch)": {
   "holes": [
@@ -3571,37 +3996,44 @@
      "$": "branch"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Git(UndoCommit)": {
   "holes": [],
   "skeleton": {
    "Git": "UndoCommit"
-  }
+  },
+  "trusted": true
  },
  "Help(None)": {
   "holes": [],
   "skeleton": {
    "Help": null
-  }
+  },
+  "trusted": true
  },
  "IpLocal": {
   "holes": [],
-  "skeleton": "IpLocal"
+  "skeleton": "IpLocal",
+  "trusted": true
  },
  "IpPublic": {
   "holes": [],
-  "skeleton": "IpPublic"
+  "skeleton": "IpPublic",
+  "trusted": true
  },
  "Journal": {
   "holes": [],
-  "skeleton": "Journal"
+  "skeleton": "Journal",
+  "trusted": true
  },
  "ListFolder(Here)": {
   "holes": [],
   "skeleton": {
    "ListFolder": "Here"
-  }
+  },
+  "trusted": true
  },
  "ListFolder(Path)": {
   "holes": [
@@ -3617,23 +4049,27 @@
    "ListFolder": {
     "$": "folder"
    }
-  }
+  },
+  "trusted": true
  },
  "LowPowerGet": {
   "holes": [],
-  "skeleton": "LowPowerGet"
+  "skeleton": "LowPowerGet",
+  "trusted": true
  },
  "LowPowerSet(false)": {
   "holes": [],
   "skeleton": {
    "LowPowerSet": false
-  }
+  },
+  "trusted": true
  },
  "LowPowerSet(true)": {
   "holes": [],
   "skeleton": {
    "LowPowerSet": true
-  }
+  },
+  "trusted": true
  },
  "Media(ChangeCase(Lower, None))": {
   "holes": [],
@@ -3644,7 +4080,8 @@
      null
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(ChangeCase(Sentence, None))": {
   "holes": [],
@@ -3655,7 +4092,8 @@
      null
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(ChangeCase(Title, None))": {
   "holes": [],
@@ -3666,7 +4104,8 @@
      null
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(ChangeCase(Upper, None))": {
   "holes": [],
@@ -3677,19 +4116,22 @@
      null
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(ClipboardClear)": {
   "holes": [],
   "skeleton": {
    "Media": "ClipboardClear"
-  }
+  },
+  "trusted": true
  },
  "Media(ClipboardShow)": {
   "holes": [],
   "skeleton": {
    "Media": "ClipboardShow"
-  }
+  },
+  "trusted": true
  },
  "Media(CompressPdf(Selected))": {
   "holes": [],
@@ -3697,7 +4139,8 @@
    "Media": {
     "CompressPdf": "Selected"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(CompressVideo(Selected))": {
   "holes": [],
@@ -3705,7 +4148,8 @@
    "Media": {
     "CompressVideo": "Selected"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(ConvertAudio)": {
   "holes": [
@@ -3728,7 +4172,8 @@
      }
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(ConvertUnits)": {
   "holes": [
@@ -3774,7 +4219,8 @@
      }
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(ConvertVideo(Given))": {
   "holes": [
@@ -3814,7 +4260,8 @@
      }
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(ConvertVideo)": {
   "holes": [
@@ -3837,7 +4284,8 @@
      }
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(Currency)": {
   "holes": [
@@ -3883,7 +4331,8 @@
      }
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(DateMath(Offset))": {
   "holes": [
@@ -3921,7 +4370,8 @@
      ]
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Media(Define)": {
   "holes": [
@@ -3940,7 +4390,8 @@
      "$": "word"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Media(DocToPdf(Selected))": {
   "holes": [],
@@ -3948,7 +4399,8 @@
    "Media": {
     "DocToPdf": "Selected"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(DocToText(Selected))": {
   "holes": [],
@@ -3956,7 +4408,8 @@
    "Media": {
     "DocToText": "Selected"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(ExtractAudio(Selected))": {
   "holes": [],
@@ -3964,7 +4417,8 @@
    "Media": {
     "ExtractAudio": "Selected"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(ImageInfo(Selected))": {
   "holes": [],
@@ -3972,13 +4426,15 @@
    "Media": {
     "ImageInfo": "Selected"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(ImportIphone)": {
   "holes": [],
   "skeleton": {
    "Media": "ImportIphone"
-  }
+  },
+  "trusted": true
  },
  "Media(MediaLength(Selected))": {
   "holes": [],
@@ -3986,7 +4442,8 @@
    "Media": {
     "MediaLength": "Selected"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(MergePdfs(Given))": {
   "holes": [
@@ -4024,7 +4481,8 @@
      ]
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Media(MergePdfs(Selected))": {
   "holes": [],
@@ -4032,7 +4490,8 @@
    "Media": {
     "MergePdfs": "Selected"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(MonthCalendar(None, None))": {
   "holes": [],
@@ -4043,7 +4502,8 @@
      null
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(MonthCalendar(Some))": {
   "holes": [
@@ -4094,7 +4554,8 @@
      }
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(Ocr(Selected))": {
   "holes": [],
@@ -4102,7 +4563,8 @@
    "Media": {
     "Ocr": "Selected"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(PageCount(Selected))": {
   "holes": [],
@@ -4110,7 +4572,8 @@
    "Media": {
     "PageCount": "Selected"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(Password)": {
   "confirm": true,
@@ -4135,7 +4598,26 @@
      true
     ]
    }
-  }
+  },
+  "trusted": true,
+  "variants": [
+   {
+    "skeleton": {
+     "Media": {
+      "Password": [
+       {
+        "$": "number"
+       },
+       false
+      ]
+     }
+    },
+    "words": [
+     "symbols",
+     "without"
+    ]
+   }
+  ]
  },
  "Media(PdfText(Selected))": {
   "holes": [],
@@ -4143,13 +4625,15 @@
    "Media": {
     "PdfText": "Selected"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(PlainText)": {
   "holes": [],
   "skeleton": {
    "Media": "PlainText"
-  }
+  },
+  "trusted": true
  },
  "Media(PlayAudio(Selected))": {
   "holes": [],
@@ -4157,7 +4641,8 @@
    "Media": {
     "PlayAudio": "Selected"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(QrCode)": {
   "holes": [
@@ -4176,7 +4661,8 @@
      "$": "url"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Media(ReadAloud(Clipboard))": {
   "holes": [],
@@ -4184,7 +4670,8 @@
    "Media": {
     "ReadAloud": "Clipboard"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(ReadAloud(File(Selected)))": {
   "holes": [],
@@ -4194,7 +4681,8 @@
      "File": "Selected"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Media(RecordAudio)": {
   "holes": [
@@ -4214,7 +4702,8 @@
      "$": "duration"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Media(RecordScreen)": {
   "holes": [
@@ -4234,7 +4723,8 @@
      "$": "duration"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Media(RotateImage)": {
   "holes": [
@@ -4269,7 +4759,8 @@
      }
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(RotatePdf)": {
   "holes": [
@@ -4303,19 +4794,22 @@
      }
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(Screenshot)": {
   "holes": [],
   "skeleton": {
    "Media": "Screenshot"
-  }
+  },
+  "trusted": true
  },
  "Media(ScreenshotWindow)": {
   "holes": [],
   "skeleton": {
    "Media": "ScreenshotWindow"
-  }
+  },
+  "trusted": true
  },
  "Media(SpeechToFile(Clipboard))": {
   "holes": [],
@@ -4323,7 +4817,8 @@
    "Media": {
     "SpeechToFile": "Clipboard"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(SplitPdf(Given))": {
   "holes": [
@@ -4379,7 +4874,8 @@
      ]
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(SplitPdf(Selected, None))": {
   "holes": [],
@@ -4390,7 +4886,8 @@
      null
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(SplitPdf(Some))": {
   "holes": [
@@ -4429,13 +4926,15 @@
      ]
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(StopMedia)": {
   "holes": [],
   "skeleton": {
    "Media": "StopMedia"
-  }
+  },
+  "trusted": true
  },
  "Media(StripLocation(Selected))": {
   "holes": [],
@@ -4443,7 +4942,8 @@
    "Media": {
     "StripLocation": "Selected"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(Thumbnail(Selected))": {
   "holes": [],
@@ -4451,7 +4951,8 @@
    "Media": {
     "Thumbnail": "Selected"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(Translate(Some))": {
   "holes": [
@@ -4474,7 +4975,8 @@
      }
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Media(WordCount(Clipboard))": {
   "holes": [],
@@ -4482,7 +4984,8 @@
    "Media": {
     "WordCount": "Clipboard"
    }
-  }
+  },
+  "trusted": true
  },
  "Media(WordCount(File(Given)))": {
   "holes": [
@@ -4510,7 +5013,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Media(WordCount(File(Selected)))": {
   "holes": [],
@@ -4520,7 +5024,8 @@
      "File": "Selected"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Media(WordCount(Text))": {
   "holes": [
@@ -4542,31 +5047,36 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Mute(false)": {
   "holes": [],
   "skeleton": {
    "Mute": false
-  }
+  },
+  "trusted": true
  },
  "Mute(true)": {
   "holes": [],
   "skeleton": {
    "Mute": true
-  }
+  },
+  "trusted": true
  },
  "Network(AdapterCheck)": {
   "holes": [],
   "skeleton": {
    "Network": "AdapterCheck"
-  }
+  },
+  "trusted": true
  },
  "Network(Adapters)": {
   "holes": [],
   "skeleton": {
    "Network": "Adapters"
-  }
+  },
+  "trusted": true
  },
  "Network(AirDrop(None))": {
   "holes": [],
@@ -4574,19 +5084,22 @@
    "Network": {
     "AirDrop": null
    }
-  }
+  },
+  "trusted": true
  },
  "Network(AirDropVisibility)": {
   "holes": [],
   "skeleton": {
    "Network": "AirDropVisibility"
-  }
+  },
+  "trusted": true
  },
  "Network(AllowedApps)": {
   "holes": [],
   "skeleton": {
    "Network": "AllowedApps"
-  }
+  },
+  "trusted": true
  },
  "Network(AutoIp(None))": {
   "holes": [],
@@ -4594,7 +5107,8 @@
    "Network": {
     "AutoIp": null
    }
-  }
+  },
+  "trusted": true
  },
  "Network(Block)": {
   "holes": [
@@ -4613,7 +5127,8 @@
      "$": "site"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(BlockIncoming)": {
   "holes": [
@@ -4632,7 +5147,8 @@
      "$": "app"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(BluetoothBattery(Some))": {
   "holes": [
@@ -4661,19 +5177,22 @@
      "$": "device"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(BluetoothDevices)": {
   "holes": [],
   "skeleton": {
    "Network": "BluetoothDevices"
-  }
+  },
+  "trusted": true
  },
  "Network(BluetoothRepair)": {
   "holes": [],
   "skeleton": {
    "Network": "BluetoothRepair"
-  }
+  },
+  "trusted": true
  },
  "Network(BluetoothSet(false))": {
   "holes": [],
@@ -4681,7 +5200,8 @@
    "Network": {
     "BluetoothSet": false
    }
-  }
+  },
+  "trusted": true
  },
  "Network(BluetoothSet(true))": {
   "holes": [],
@@ -4689,31 +5209,36 @@
    "Network": {
     "BluetoothSet": true
    }
-  }
+  },
+  "trusted": true
  },
  "Network(BluetoothStatus)": {
   "holes": [],
   "skeleton": {
    "Network": "BluetoothStatus"
-  }
+  },
+  "trusted": true
  },
  "Network(CableStatus)": {
   "holes": [],
   "skeleton": {
    "Network": "CableStatus"
-  }
+  },
+  "trusted": true
  },
  "Network(CaptivePage)": {
   "holes": [],
   "skeleton": {
    "Network": "CaptivePage"
-  }
+  },
+  "trusted": true
  },
  "Network(ComputerName)": {
   "holes": [],
   "skeleton": {
    "Network": "ComputerName"
-  }
+  },
+  "trusted": true
  },
  "Network(ConnectShare(None))": {
   "holes": [],
@@ -4721,7 +5246,8 @@
    "Network": {
     "ConnectShare": null
    }
-  }
+  },
+  "trusted": true
  },
  "Network(ConnectShare(Some))": {
   "holes": [
@@ -4740,25 +5266,29 @@
      "$": "url"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(Connections)": {
   "holes": [],
   "skeleton": {
    "Network": "Connections"
-  }
+  },
+  "trusted": true
  },
  "Network(DataPerApp)": {
   "holes": [],
   "skeleton": {
    "Network": "DataPerApp"
-  }
+  },
+  "trusted": true
  },
  "Network(Diagnose)": {
   "holes": [],
   "skeleton": {
    "Network": "Diagnose"
-  }
+  },
+  "trusted": true
  },
  "Network(DisconnectDrive(None))": {
   "holes": [],
@@ -4766,49 +5296,57 @@
    "Network": {
     "DisconnectDrive": null
    }
-  }
+  },
+  "trusted": true
  },
  "Network(DnsProblem)": {
   "holes": [],
   "skeleton": {
    "Network": "DnsProblem"
-  }
+  },
+  "trusted": true
  },
  "Network(DnsReset)": {
   "holes": [],
   "skeleton": {
    "Network": "DnsReset"
-  }
+  },
+  "trusted": true
  },
  "Network(DnsShow)": {
   "holes": [],
   "skeleton": {
    "Network": "DnsShow"
-  }
+  },
+  "trusted": true
  },
  "Network(EncryptedDns)": {
   "holes": [],
   "skeleton": {
    "Network": "EncryptedDns"
-  }
+  },
+  "trusted": true
  },
  "Network(EthernetSpeed)": {
   "holes": [],
   "skeleton": {
    "Network": "EthernetSpeed"
-  }
+  },
+  "trusted": true
  },
  "Network(FindMy)": {
   "holes": [],
   "skeleton": {
    "Network": "FindMy"
-  }
+  },
+  "trusted": true
  },
  "Network(FindServices)": {
   "holes": [],
   "skeleton": {
    "Network": "FindServices"
-  }
+  },
+  "trusted": true
  },
  "Network(FirewallSet(false))": {
   "holes": [],
@@ -4816,7 +5354,8 @@
    "Network": {
     "FirewallSet": false
    }
-  }
+  },
+  "trusted": true
  },
  "Network(FirewallSet(true))": {
   "holes": [],
@@ -4824,37 +5363,43 @@
    "Network": {
     "FirewallSet": true
    }
-  }
+  },
+  "trusted": true
  },
  "Network(FirewallStatus)": {
   "holes": [],
   "skeleton": {
    "Network": "FirewallStatus"
-  }
+  },
+  "trusted": true
  },
  "Network(FlushDns)": {
   "holes": [],
   "skeleton": {
    "Network": "FlushDns"
-  }
+  },
+  "trusted": true
  },
  "Network(HostsShow)": {
   "holes": [],
   "skeleton": {
    "Network": "HostsShow"
-  }
+  },
+  "trusted": true
  },
  "Network(Hotspot)": {
   "holes": [],
   "skeleton": {
    "Network": "Hotspot"
-  }
+  },
+  "trusted": true
  },
  "Network(InternetSharing)": {
   "holes": [],
   "skeleton": {
    "Network": "InternetSharing"
-  }
+  },
+  "trusted": true
  },
  "Network(Ipv6 { on: false, service: None })": {
   "holes": [],
@@ -4865,7 +5410,8 @@
      "service": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(Ipv6 { on: true, service: None })": {
   "holes": [],
@@ -4876,25 +5422,29 @@
      "service": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(LanDevices)": {
   "holes": [],
   "skeleton": {
    "Network": "LanDevices"
-  }
+  },
+  "trusted": true
  },
  "Network(Listening)": {
   "holes": [],
   "skeleton": {
    "Network": "Listening"
-  }
+  },
+  "trusted": true
  },
  "Network(LocAuto)": {
   "holes": [],
   "skeleton": {
    "Network": "LocAuto"
-  }
+  },
+  "trusted": true
  },
  "Network(LocCreate)": {
   "holes": [
@@ -4913,19 +5463,22 @@
      "$": "name"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(LocCurrent)": {
   "holes": [],
   "skeleton": {
    "Network": "LocCurrent"
-  }
+  },
+  "trusted": true
  },
  "Network(LocList)": {
   "holes": [],
   "skeleton": {
    "Network": "LocList"
-  }
+  },
+  "trusted": true
  },
  "Network(LocSwitch)": {
   "holes": [
@@ -4944,7 +5497,8 @@
      "$": "name"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(Lookup)": {
   "holes": [
@@ -4963,31 +5517,36 @@
      "$": "site"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(MacAddress)": {
   "holes": [],
   "skeleton": {
    "Network": "MacAddress"
-  }
+  },
+  "trusted": true
  },
  "Network(NetApps)": {
   "holes": [],
   "skeleton": {
    "Network": "NetApps"
-  }
+  },
+  "trusted": true
  },
  "Network(NetDrives)": {
   "holes": [],
   "skeleton": {
    "Network": "NetDrives"
-  }
+  },
+  "trusted": true
  },
  "Network(PacketLoss)": {
   "holes": [],
   "skeleton": {
    "Network": "PacketLoss"
-  }
+  },
+  "trusted": true
  },
  "Network(Ping)": {
   "holes": [
@@ -5006,19 +5565,22 @@
      "$": "site"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(PrivateRelay)": {
   "holes": [],
   "skeleton": {
    "Network": "PrivateRelay"
-  }
+  },
+  "trusted": true
  },
  "Network(Profiles)": {
   "holes": [],
   "skeleton": {
    "Network": "Profiles"
-  }
+  },
+  "trusted": true
  },
  "Network(ProxyAutoDiscover(true))": {
   "holes": [],
@@ -5026,7 +5588,8 @@
    "Network": {
     "ProxyAutoDiscover": true
    }
-  }
+  },
+  "trusted": true
  },
  "Network(ProxyBypass)": {
   "holes": [],
@@ -5042,25 +5605,29 @@
      "192.168.0.0/16"
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Network(ProxyDetails)": {
   "holes": [],
   "skeleton": {
    "Network": "ProxyDetails"
-  }
+  },
+  "trusted": true
  },
  "Network(ProxyDev)": {
   "holes": [],
   "skeleton": {
    "Network": "ProxyDev"
-  }
+  },
+  "trusted": true
  },
  "Network(ProxyOff)": {
   "holes": [],
   "skeleton": {
    "Network": "ProxyOff"
-  }
+  },
+  "trusted": true
  },
  "Network(ProxyPac(None))": {
   "holes": [],
@@ -5068,13 +5635,15 @@
    "Network": {
     "ProxyPac": null
    }
-  }
+  },
+  "trusted": true
  },
  "Network(ProxyPerLocation)": {
   "holes": [],
   "skeleton": {
    "Network": "ProxyPerLocation"
-  }
+  },
+  "trusted": true
  },
  "Network(ProxySet(Some))": {
   "holes": [
@@ -5110,7 +5679,8 @@
      "user": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(ProxySocks)": {
   "holes": [
@@ -5144,37 +5714,43 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(ProxyStatus)": {
   "holes": [],
   "skeleton": {
    "Network": "ProxyStatus"
-  }
+  },
+  "trusted": true
  },
  "Network(ProxyTest)": {
   "holes": [],
   "skeleton": {
    "Network": "ProxyTest"
-  }
+  },
+  "trusted": true
  },
  "Network(ProxyWho)": {
   "holes": [],
   "skeleton": {
    "Network": "ProxyWho"
-  }
+  },
+  "trusted": true
  },
  "Network(PublicWifiSafe)": {
   "holes": [],
   "skeleton": {
    "Network": "PublicWifiSafe"
-  }
+  },
+  "trusted": true
  },
  "Network(ReconnectAtLogin)": {
   "holes": [],
   "skeleton": {
    "Network": "ReconnectAtLogin"
-  }
+  },
+  "trusted": true
  },
  "Network(RemoteLogin(false))": {
   "holes": [],
@@ -5182,7 +5758,8 @@
    "Network": {
     "RemoteLogin": false
    }
-  }
+  },
+  "trusted": true
  },
  "Network(RemoteLogin(true))": {
   "holes": [],
@@ -5190,7 +5767,8 @@
    "Network": {
     "RemoteLogin": true
    }
-  }
+  },
+  "trusted": true
  },
  "Network(RenameMac(None))": {
   "holes": [],
@@ -5198,7 +5776,8 @@
    "Network": {
     "RenameMac": null
    }
-  }
+  },
+  "trusted": true
  },
  "Network(RenameMac(Some))": {
   "holes": [
@@ -5217,31 +5796,36 @@
      "$": "name"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(RenewIp)": {
   "holes": [],
   "skeleton": {
    "Network": "RenewIp"
-  }
+  },
+  "trusted": true
  },
  "Network(RouterIp)": {
   "holes": [],
   "skeleton": {
    "Network": "RouterIp"
-  }
+  },
+  "trusted": true
  },
  "Network(RouterPage)": {
   "holes": [],
   "skeleton": {
    "Network": "RouterPage"
-  }
+  },
+  "trusted": true
  },
  "Network(ScreenSharing)": {
   "holes": [],
   "skeleton": {
    "Network": "ScreenSharing"
-  }
+  },
+  "trusted": true
  },
  "Network(SearchDomains([]))": {
   "holes": [],
@@ -5249,7 +5833,8 @@
    "Network": {
     "SearchDomains": []
    }
-  }
+  },
+  "trusted": true
  },
  "Network(ServiceEnable)": {
   "holes": [
@@ -5297,7 +5882,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(ServiceFirst)": {
   "holes": [
@@ -5343,7 +5929,8 @@
      "$": "other"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(ShareFolder(Here))": {
   "holes": [],
@@ -5351,19 +5938,22 @@
    "Network": {
     "ShareFolder": "Here"
    }
-  }
+  },
+  "trusted": true
  },
  "Network(SharingStatus)": {
   "holes": [],
   "skeleton": {
    "Network": "SharingStatus"
-  }
+  },
+  "trusted": true
  },
  "Network(Sidecar)": {
   "holes": [],
   "skeleton": {
    "Network": "Sidecar"
-  }
+  },
+  "trusted": true
  },
  "Network(SiteUp)": {
   "holes": [
@@ -5382,13 +5972,15 @@
      "$": "site"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(SpeedTest)": {
   "holes": [],
   "skeleton": {
    "Network": "SpeedTest"
-  }
+  },
+  "trusted": true
  },
  "Network(StaticIp)": {
   "holes": [
@@ -5411,7 +6003,8 @@
      "service": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(Stealth(true))": {
   "holes": [],
@@ -5419,7 +6012,8 @@
    "Network": {
     "Stealth": true
    }
-  }
+  },
+  "trusted": true
  },
  "Network(TraceRoute)": {
   "holes": [
@@ -5438,7 +6032,8 @@
      "$": "site"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(Unblock)": {
   "holes": [
@@ -5457,19 +6052,22 @@
      "$": "site"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(UniversalClipboard)": {
   "holes": [],
   "skeleton": {
    "Network": "UniversalClipboard"
-  }
+  },
+  "trusted": true
  },
  "Network(VpnAdd)": {
   "holes": [],
   "skeleton": {
    "Network": "VpnAdd"
-  }
+  },
+  "trusted": true
  },
  "Network(VpnApp)": {
   "holes": [
@@ -5488,7 +6086,8 @@
      "$": "app"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(VpnConnect(Some))": {
   "holes": [
@@ -5507,7 +6106,8 @@
      "$": "name"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(VpnDisconnect(None))": {
   "holes": [],
@@ -5515,43 +6115,50 @@
    "Network": {
     "VpnDisconnect": null
    }
-  }
+  },
+  "trusted": true
  },
  "Network(VpnList)": {
   "holes": [],
   "skeleton": {
    "Network": "VpnList"
-  }
+  },
+  "trusted": true
  },
  "Network(VpnStatus)": {
   "holes": [],
   "skeleton": {
    "Network": "VpnStatus"
-  }
+  },
+  "trusted": true
  },
  "Network(VpnTrouble)": {
   "holes": [],
   "skeleton": {
    "Network": "VpnTrouble"
-  }
+  },
+  "trusted": true
  },
  "Network(WifiAutoJoin)": {
   "holes": [],
   "skeleton": {
    "Network": "WifiAutoJoin"
-  }
+  },
+  "trusted": true
  },
  "Network(WifiBand)": {
   "holes": [],
   "skeleton": {
    "Network": "WifiBand"
-  }
+  },
+  "trusted": true
  },
  "Network(WifiDiagnostics)": {
   "holes": [],
   "skeleton": {
    "Network": "WifiDiagnostics"
-  }
+  },
+  "trusted": true
  },
  "Network(WifiForget)": {
   "holes": [
@@ -5570,7 +6177,8 @@
      "$": "network"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(WifiJoin)": {
   "confirm": true,
@@ -5606,25 +6214,49 @@
      }
     }
    }
-  }
+  },
+  "trusted": true,
+  "variants": [
+   {
+    "skeleton": {
+     "Network": {
+      "WifiJoin": {
+       "hidden": true,
+       "name": {
+        "$": "network"
+       },
+       "password": {
+        "$": "password"
+       }
+      }
+     }
+    },
+    "words": [
+     "hidden"
+    ]
+   }
+  ]
  },
  "Network(WifiLinkSpeed)": {
   "holes": [],
   "skeleton": {
    "Network": "WifiLinkSpeed"
-  }
+  },
+  "trusted": true
  },
  "Network(WifiLowData)": {
   "holes": [],
   "skeleton": {
    "Network": "WifiLowData"
-  }
+  },
+  "trusted": true
  },
  "Network(WifiNetwork)": {
   "holes": [],
   "skeleton": {
    "Network": "WifiNetwork"
-  }
+  },
+  "trusted": true
  },
  "Network(WifiPassword(None))": {
   "holes": [],
@@ -5632,7 +6264,8 @@
    "Network": {
     "WifiPassword": null
    }
-  }
+  },
+  "trusted": true
  },
  "Network(WifiPrefer)": {
   "holes": [
@@ -5651,13 +6284,15 @@
      "$": "network"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Network(WifiPrivateAddress)": {
   "holes": [],
   "skeleton": {
    "Network": "WifiPrivateAddress"
-  }
+  },
+  "trusted": true
  },
  "Network(WifiQr(None))": {
   "holes": [],
@@ -5665,43 +6300,50 @@
    "Network": {
     "WifiQr": null
    }
-  }
+  },
+  "trusted": true
  },
  "Network(WifiReport)": {
   "holes": [],
   "skeleton": {
    "Network": "WifiReport"
-  }
+  },
+  "trusted": true
  },
  "Network(WifiRestart)": {
   "holes": [],
   "skeleton": {
    "Network": "WifiRestart"
-  }
+  },
+  "trusted": true
  },
  "Network(WifiSaved)": {
   "holes": [],
   "skeleton": {
    "Network": "WifiSaved"
-  }
+  },
+  "trusted": true
  },
  "Network(WifiScan)": {
   "holes": [],
   "skeleton": {
    "Network": "WifiScan"
-  }
+  },
+  "trusted": true
  },
  "Network(WifiSecurity)": {
   "holes": [],
   "skeleton": {
    "Network": "WifiSecurity"
-  }
+  },
+  "trusted": true
  },
  "Network(WifiSignal)": {
   "holes": [],
   "skeleton": {
    "Network": "WifiSignal"
-  }
+  },
+  "trusted": true
  },
  "OpenApp": {
   "holes": [
@@ -5717,13 +6359,15 @@
    "OpenApp": {
     "$": "app"
    }
-  }
+  },
+  "trusted": true
  },
  "OpenFolder(Here)": {
   "holes": [],
   "skeleton": {
    "OpenFolder": "Here"
-  }
+  },
+  "trusted": true
  },
  "OpenFolder(Path)": {
   "holes": [
@@ -5739,25 +6383,29 @@
    "OpenFolder": {
     "$": "folder"
    }
-  }
+  },
+  "trusted": true
  },
  "Project(Browser)": {
   "holes": [],
   "skeleton": {
    "Project": "Browser"
-  }
+  },
+  "trusted": true
  },
  "Project(Build)": {
   "holes": [],
   "skeleton": {
    "Project": "Build"
-  }
+  },
+  "trusted": true
  },
  "Project(Claude)": {
   "holes": [],
   "skeleton": {
    "Project": "Claude"
-  }
+  },
+  "trusted": true
  },
  "Project(Editor(Some))": {
   "holes": [
@@ -5787,43 +6435,50 @@
      "$": "app"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Project(Info)": {
   "holes": [],
   "skeleton": {
    "Project": "Info"
-  }
+  },
+  "trusted": true
  },
  "Project(Install)": {
   "holes": [],
   "skeleton": {
    "Project": "Install"
-  }
+  },
+  "trusted": true
  },
  "Project(Run)": {
   "holes": [],
   "skeleton": {
    "Project": "Run"
-  }
+  },
+  "trusted": true
  },
  "Project(Running)": {
   "holes": [],
   "skeleton": {
    "Project": "Running"
-  }
+  },
+  "trusted": true
  },
  "Project(Stop)": {
   "holes": [],
   "skeleton": {
    "Project": "Stop"
-  }
+  },
+  "trusted": true
  },
  "Project(Test)": {
   "holes": [],
   "skeleton": {
    "Project": "Test"
-  }
+  },
+  "trusted": true
  },
  "Settings(AccentColor(None))": {
   "holes": [],
@@ -5831,7 +6486,8 @@
    "Settings": {
     "AccentColor": null
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(AccentColor(Some))": {
   "holes": [
@@ -5850,7 +6506,8 @@
      "$": "color"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(AlertSounds(Check))": {
   "holes": [],
@@ -5858,7 +6515,8 @@
    "Settings": {
     "AlertSounds": "Check"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(AlertSounds(Off))": {
   "holes": [],
@@ -5866,7 +6524,8 @@
    "Settings": {
     "AlertSounds": "Off"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(AlertSounds(On))": {
   "holes": [],
@@ -5874,7 +6533,8 @@
    "Settings": {
     "AlertSounds": "On"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(AutoCorrect(Check))": {
   "holes": [],
@@ -5882,7 +6542,8 @@
    "Settings": {
     "AutoCorrect": "Check"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(AutoCorrect(Off))": {
   "holes": [],
@@ -5890,7 +6551,8 @@
    "Settings": {
     "AutoCorrect": "Off"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(AutoCorrect(On))": {
   "holes": [],
@@ -5898,7 +6560,8 @@
    "Settings": {
     "AutoCorrect": "On"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(CapsLock(Control))": {
   "holes": [],
@@ -5906,7 +6569,8 @@
    "Settings": {
     "CapsLock": "Control"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(CapsLock(Escape))": {
   "holes": [],
@@ -5914,7 +6578,8 @@
    "Settings": {
     "CapsLock": "Escape"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(CapsLock(Normal))": {
   "holes": [],
@@ -5922,7 +6587,8 @@
    "Settings": {
     "CapsLock": "Normal"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(CapsLock(Nothing))": {
   "holes": [],
@@ -5930,7 +6596,8 @@
    "Settings": {
     "CapsLock": "Nothing"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(ClickDesktop(Check))": {
   "holes": [],
@@ -5938,7 +6605,8 @@
    "Settings": {
     "ClickDesktop": "Check"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(ClickDesktop(Off))": {
   "holes": [],
@@ -5946,7 +6614,8 @@
    "Settings": {
     "ClickDesktop": "Off"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(ClickDesktop(On))": {
   "holes": [],
@@ -5954,13 +6623,15 @@
    "Settings": {
     "ClickDesktop": "On"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Clock)": {
   "holes": [],
   "skeleton": {
    "Settings": "Clock"
-  }
+  },
+  "trusted": true
  },
  "Settings(ClockSeconds(Off))": {
   "holes": [],
@@ -5968,7 +6639,8 @@
    "Settings": {
     "ClockSeconds": "Off"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(ClockSeconds(On))": {
   "holes": [],
@@ -5976,7 +6648,8 @@
    "Settings": {
     "ClockSeconds": "On"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(DarkMode(Check))": {
   "holes": [],
@@ -5984,7 +6657,8 @@
    "Settings": {
     "DarkMode": "Check"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(DarkMode(Off))": {
   "holes": [],
@@ -5992,7 +6666,8 @@
    "Settings": {
     "DarkMode": "Off"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(DarkMode(On))": {
   "holes": [],
@@ -6000,7 +6675,8 @@
    "Settings": {
     "DarkMode": "On"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Dock(AutoHide(false)))": {
   "holes": [],
@@ -6010,7 +6686,8 @@
      "AutoHide": false
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Dock(AutoHide(true)))": {
   "holes": [],
@@ -6020,7 +6697,8 @@
      "AutoHide": true
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Dock(Check))": {
   "holes": [],
@@ -6028,7 +6706,8 @@
    "Settings": {
     "Dock": "Check"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Dock(Magnify(false)))": {
   "holes": [],
@@ -6038,7 +6717,8 @@
      "Magnify": false
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Dock(Magnify(true)))": {
   "holes": [],
@@ -6048,7 +6728,8 @@
      "Magnify": true
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Dock(Position))": {
   "holes": [
@@ -6070,7 +6751,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Dock(Size(Less)))": {
   "holes": [],
@@ -6080,7 +6762,8 @@
      "Size": "Less"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Dock(Size(More)))": {
   "holes": [],
@@ -6090,13 +6773,15 @@
      "Size": "More"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Emoji)": {
   "holes": [],
   "skeleton": {
    "Settings": "Emoji"
-  }
+  },
+  "trusted": true
  },
  "Settings(FindWindows(None))": {
   "holes": [],
@@ -6104,7 +6789,8 @@
    "Settings": {
     "FindWindows": null
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(FindWindows(Some))": {
   "holes": [
@@ -6123,7 +6809,8 @@
      "$": "app"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(FnKeys(Check))": {
   "holes": [],
@@ -6131,7 +6818,8 @@
    "Settings": {
     "FnKeys": "Check"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(FnKeys(Off))": {
   "holes": [],
@@ -6139,7 +6827,8 @@
    "Settings": {
     "FnKeys": "Off"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(FnKeys(On))": {
   "holes": [],
@@ -6147,7 +6836,8 @@
    "Settings": {
     "FnKeys": "On"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Guide(Contrast))": {
   "holes": [],
@@ -6155,7 +6845,8 @@
    "Settings": {
     "Guide": "Contrast"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Guide(Focus))": {
   "holes": [],
@@ -6163,7 +6854,8 @@
    "Settings": {
     "Guide": "Focus"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Guide(LanguageRegion))": {
   "holes": [],
@@ -6171,7 +6863,8 @@
    "Settings": {
     "Guide": "LanguageRegion"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Guide(LockPassword))": {
   "holes": [],
@@ -6179,7 +6872,8 @@
    "Settings": {
     "Guide": "LockPassword"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Guide(PointerSize))": {
   "holes": [],
@@ -6187,7 +6881,8 @@
    "Settings": {
     "Guide": "PointerSize"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Guide(TextReplacements))": {
   "holes": [],
@@ -6195,7 +6890,8 @@
    "Settings": {
     "Guide": "TextReplacements"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Guide(VoiceOver))": {
   "holes": [],
@@ -6203,7 +6899,8 @@
    "Settings": {
     "Guide": "VoiceOver"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Guide(Zoom))": {
   "holes": [],
@@ -6211,7 +6908,8 @@
    "Settings": {
     "Guide": "Zoom"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(HotCorners(Off))": {
   "holes": [],
@@ -6219,7 +6917,8 @@
    "Settings": {
     "HotCorners": "Off"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(HotCorners(On))": {
   "holes": [],
@@ -6227,7 +6926,8 @@
    "Settings": {
     "HotCorners": "On"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(KeyRepeat(Less))": {
   "holes": [],
@@ -6235,7 +6935,8 @@
    "Settings": {
     "KeyRepeat": "Less"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(KeyRepeat(More))": {
   "holes": [],
@@ -6243,7 +6944,8 @@
    "Settings": {
     "KeyRepeat": "More"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Keyboard(None))": {
   "holes": [],
@@ -6251,7 +6953,8 @@
    "Settings": {
     "Keyboard": null
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Keyboard(Some))": {
   "holes": [
@@ -6270,7 +6973,8 @@
      "$": "language"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(MicLevel(None))": {
   "holes": [],
@@ -6278,7 +6982,8 @@
    "Settings": {
     "MicLevel": null
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(MicLevel(Some(Down)))": {
   "holes": [
@@ -6301,7 +7006,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(MicLevel(Some(To)))": {
   "holes": [
@@ -6323,7 +7029,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(MicLevel(Some(Up)))": {
   "holes": [
@@ -6346,7 +7053,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(NaturalScroll(Check))": {
   "holes": [],
@@ -6354,7 +7062,8 @@
    "Settings": {
     "NaturalScroll": "Check"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(NaturalScroll(Off))": {
   "holes": [],
@@ -6362,7 +7071,8 @@
    "Settings": {
     "NaturalScroll": "Off"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(NaturalScroll(On))": {
   "holes": [],
@@ -6370,7 +7080,8 @@
    "Settings": {
     "NaturalScroll": "On"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(NaturalScroll(Toggle))": {
   "holes": [],
@@ -6378,7 +7089,8 @@
    "Settings": {
     "NaturalScroll": "Toggle"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(NightShift(Check))": {
   "holes": [],
@@ -6386,7 +7098,8 @@
    "Settings": {
     "NightShift": "Check"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(NightShift(Off))": {
   "holes": [],
@@ -6394,7 +7107,8 @@
    "Settings": {
     "NightShift": "Off"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(NightShift(On))": {
   "holes": [],
@@ -6402,7 +7116,8 @@
    "Settings": {
     "NightShift": "On"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Notifications(None))": {
   "holes": [],
@@ -6410,7 +7125,8 @@
    "Settings": {
     "Notifications": null
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(OpenPage)": {
   "holes": [
@@ -6429,7 +7145,8 @@
      "$": "page"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(PointerSpeed(Less))": {
   "holes": [],
@@ -6437,7 +7154,8 @@
    "Settings": {
     "PointerSpeed": "Less"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(PointerSpeed(More))": {
   "holes": [],
@@ -6445,7 +7163,8 @@
    "Settings": {
     "PointerSpeed": "More"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(PrivacyExplain)": {
   "holes": [
@@ -6464,7 +7183,8 @@
      "$": "permission"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(PrivacyPage)": {
   "confirm": true,
@@ -6476,7 +7196,15 @@
      "perm": 0
     }
    }
-  }
+  },
+  "variants": [
+   {
+    "words": [
+     "disk",
+     "full"
+    ]
+   }
+  ]
  },
  "Settings(PrivacyReset)": {
   "holes": [
@@ -6510,7 +7238,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(ScreenSaver(None))": {
   "holes": [],
@@ -6518,7 +7247,8 @@
    "Settings": {
     "ScreenSaver": null
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(ScreenSaver(Some))": {
   "holes": [
@@ -6538,7 +7268,8 @@
      "$": "number"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(ScreenScale(Less))": {
   "holes": [],
@@ -6546,7 +7277,8 @@
    "Settings": {
     "ScreenScale": "Less"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(ScreenScale(More))": {
   "holes": [],
@@ -6554,7 +7286,8 @@
    "Settings": {
     "ScreenScale": "More"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(ScreenshotFolder(None))": {
   "holes": [],
@@ -6562,7 +7295,8 @@
    "Settings": {
     "ScreenshotFolder": null
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(ScreenshotFolder(Some(Path)))": {
   "holes": [
@@ -6581,7 +7315,8 @@
      "$": "folder"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(ScreenshotFormat(None))": {
   "holes": [],
@@ -6589,7 +7324,8 @@
    "Settings": {
     "ScreenshotFormat": null
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(ScreenshotFormat(Some))": {
   "holes": [
@@ -6616,7 +7352,8 @@
      "$": "format"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(ScrollBars(Check))": {
   "holes": [],
@@ -6624,7 +7361,8 @@
    "Settings": {
     "ScrollBars": "Check"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(ScrollBars(Off))": {
   "holes": [],
@@ -6632,7 +7370,8 @@
    "Settings": {
     "ScrollBars": "Off"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(ScrollBars(On))": {
   "holes": [],
@@ -6640,13 +7379,15 @@
    "Settings": {
     "ScrollBars": "On"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(ShowDesktop)": {
   "holes": [],
   "skeleton": {
    "Settings": "ShowDesktop"
-  }
+  },
+  "trusted": true
  },
  "Settings(SmartQuotes(Check))": {
   "holes": [],
@@ -6654,7 +7395,8 @@
    "Settings": {
     "SmartQuotes": "Check"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(SmartQuotes(Off))": {
   "holes": [],
@@ -6662,7 +7404,8 @@
    "Settings": {
     "SmartQuotes": "Off"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(SmartQuotes(On))": {
   "holes": [],
@@ -6670,7 +7413,8 @@
    "Settings": {
     "SmartQuotes": "On"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(SoundOutput(None))": {
   "holes": [],
@@ -6678,7 +7422,8 @@
    "Settings": {
     "SoundOutput": null
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(SoundOutput(Some))": {
   "holes": [
@@ -6697,7 +7442,8 @@
      "$": "device"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(StageManager(Check))": {
   "holes": [],
@@ -6705,7 +7451,8 @@
    "Settings": {
     "StageManager": "Check"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(StageManager(Off))": {
   "holes": [],
@@ -6713,7 +7460,8 @@
    "Settings": {
     "StageManager": "Off"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(StageManager(On))": {
   "holes": [],
@@ -6721,7 +7469,8 @@
    "Settings": {
     "StageManager": "On"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(StartupChime(Check))": {
   "holes": [],
@@ -6729,7 +7478,8 @@
    "Settings": {
     "StartupChime": "Check"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(StartupChime(Off))": {
   "holes": [],
@@ -6737,7 +7487,8 @@
    "Settings": {
     "StartupChime": "Off"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(StartupChime(On))": {
   "holes": [],
@@ -6745,7 +7496,8 @@
    "Settings": {
     "StartupChime": "On"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(TapToClick(Check))": {
   "holes": [],
@@ -6753,7 +7505,8 @@
    "Settings": {
     "TapToClick": "Check"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(TapToClick(Off))": {
   "holes": [],
@@ -6761,7 +7514,8 @@
    "Settings": {
     "TapToClick": "Off"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(TapToClick(On))": {
   "holes": [],
@@ -6769,7 +7523,8 @@
    "Settings": {
     "TapToClick": "On"
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(TypeChar(None))": {
   "holes": [],
@@ -6777,7 +7532,8 @@
    "Settings": {
     "TypeChar": null
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(TypeChar(Some))": {
   "holes": [
@@ -6796,7 +7552,8 @@
      "$": "char"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Wallpaper(None))": {
   "holes": [],
@@ -6804,7 +7561,8 @@
    "Settings": {
     "Wallpaper": null
    }
-  }
+  },
+  "trusted": true
  },
  "Settings(Wallpaper(Some))": {
   "holes": [
@@ -6823,7 +7581,8 @@
      "$": "file"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Shell(Explain)": {
   "holes": [
@@ -6842,7 +7601,8 @@
      "$": "command"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Shell(ExplainError)": {
   "holes": [
@@ -6861,7 +7621,8 @@
      "$": "message"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Shell(FixNotFound)": {
   "holes": [
@@ -6880,7 +7641,8 @@
      "$": "command"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Shell(OpenTerminal(Here))": {
   "holes": [],
@@ -6888,7 +7650,8 @@
    "Shell": {
     "OpenTerminal": "Here"
    }
-  }
+  },
+  "trusted": true
  },
  "Shell(Run)": {
   "holes": [
@@ -6907,7 +7670,8 @@
      "$": "command"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Shell(Safety)": {
   "holes": [
@@ -6926,13 +7690,15 @@
      "$": "command"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Shell(ShowPath)": {
   "holes": [],
   "skeleton": {
    "Shell": "ShowPath"
-  }
+  },
+  "trusted": true
  },
  "Shell(Which)": {
   "holes": [
@@ -6951,7 +7717,8 @@
      "$": "command"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(Alias(Path))": {
   "holes": [
@@ -6976,25 +7743,29 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(BigVideos)": {
   "holes": [],
   "skeleton": {
    "Storage": "BigVideos"
-  }
+  },
+  "trusted": true
  },
  "Storage(BiggestFiles)": {
   "holes": [],
   "skeleton": {
    "Storage": "BiggestFiles"
-  }
+  },
+  "trusted": true
  },
  "Storage(Caches)": {
   "holes": [],
   "skeleton": {
    "Storage": "Caches"
-  }
+  },
+  "trusted": true
  },
  "Storage(Checksum { what: Selection, expected: None })": {
   "holes": [],
@@ -7005,13 +7776,15 @@
      "what": "Selection"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(CleanXcode)": {
   "holes": [],
   "skeleton": {
    "Storage": "CleanXcode"
-  }
+  },
+  "trusted": true
  },
  "Storage(CloudStatus(Selection))": {
   "holes": [],
@@ -7019,7 +7792,8 @@
    "Storage": {
     "CloudStatus": "Selection"
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(CompareFiles(Selection))": {
   "holes": [],
@@ -7027,7 +7801,8 @@
    "Storage": {
     "CompareFiles": "Selection"
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(CompareFolders(Selection))": {
   "holes": [],
@@ -7035,7 +7810,8 @@
    "Storage": {
     "CompareFolders": "Selection"
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(Copy { what: Folder(Here), to: Drive(None) })": {
   "holes": [],
@@ -7050,7 +7826,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(CopyPath(Folder(Here)))": {
   "holes": [],
@@ -7060,7 +7837,8 @@
      "Folder": "Here"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(CopyPath(Selection))": {
   "holes": [],
@@ -7068,19 +7846,22 @@
    "Storage": {
     "CopyPath": "Selection"
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(DeleteSnapshots)": {
   "holes": [],
   "skeleton": {
    "Storage": "DeleteSnapshots"
-  }
+  },
+  "trusted": true
  },
  "Storage(DesktopGone)": {
   "holes": [],
   "skeleton": {
    "Storage": "DesktopGone"
-  }
+  },
+  "trusted": true
  },
  "Storage(Duplicate(Selection))": {
   "holes": [],
@@ -7088,7 +7869,8 @@
    "Storage": {
     "Duplicate": "Selection"
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(Duplicates { place: Here, kind: None })": {
   "holes": [],
@@ -7099,7 +7881,8 @@
      "place": "Here"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(Duplicates(Some(Kind)))": {
   "holes": [
@@ -7122,7 +7905,8 @@
      "place": "Here"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(ExcludeFromSearch(Some(Folder(Here))))": {
   "holes": [],
@@ -7132,7 +7916,8 @@
      "Folder": "Here"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(FindTag)": {
   "holes": [
@@ -7151,7 +7936,8 @@
      "$": "color"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(FindText)": {
   "confirm": true,
@@ -7189,7 +7975,28 @@
      }
     }
    }
-  }
+  },
+  "variants": [
+   {
+    "words": []
+   },
+   {
+    "skeleton": {
+     "Storage": {
+      "FindText": {
+       "kind": null,
+       "place": "Here",
+       "text": {
+        "$": "text"
+       }
+      }
+     }
+    },
+    "words": [
+     "here"
+    ]
+   }
+  ]
  },
  "Storage(FinderBar { status: false, on: false })": {
   "holes": [],
@@ -7200,7 +8007,8 @@
      "status": false
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(FinderBar { status: false, on: true })": {
   "holes": [],
@@ -7211,7 +8019,8 @@
      "status": false
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(FinderBar { status: true, on: false })": {
   "holes": [],
@@ -7222,7 +8031,8 @@
      "status": true
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(FinderBar { status: true, on: true })": {
   "holes": [],
@@ -7233,7 +8043,8 @@
      "status": true
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(FinderNewWindow)": {
   "holes": [
@@ -7260,7 +8071,8 @@
      "$": "folder"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(FinderView)": {
   "holes": [
@@ -7286,7 +8098,8 @@
      "$": "view"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(FolderSize(Folder(Here)))": {
   "holes": [],
@@ -7296,7 +8109,8 @@
      "Folder": "Here"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(IndexDrive(None))": {
   "holes": [],
@@ -7304,7 +8118,8 @@
    "Storage": {
     "IndexDrive": null
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(Info(Selection))": {
   "holes": [],
@@ -7312,7 +8127,8 @@
    "Storage": {
     "Info": "Selection"
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(KeepLocal(Folder(Here)))": {
   "holes": [],
@@ -7322,7 +8138,8 @@
      "Folder": "Here"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(LockFolder(Folder(Here)))": {
   "holes": [],
@@ -7332,19 +8149,22 @@
      "Folder": "Here"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(MailSize)": {
   "holes": [],
   "skeleton": {
    "Storage": "MailSize"
-  }
+  },
+  "trusted": true
  },
  "Storage(MessagesSize)": {
   "holes": [],
   "skeleton": {
    "Storage": "MessagesSize"
-  }
+  },
+  "trusted": true
  },
  "Storage(Move(Names))": {
   "holes": [
@@ -7387,7 +8207,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(Move(Place(Path)))": {
   "holes": [
@@ -7413,7 +8234,8 @@
      "what": "Selection"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(NewFolder)": {
   "holes": [
@@ -7436,13 +8258,15 @@
      "place": "Here"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(OldInstallers)": {
   "holes": [],
   "skeleton": {
    "Storage": "OldInstallers"
-  }
+  },
+  "trusted": true
  },
  "Storage(OpenFile(Names))": {
   "holes": [
@@ -7467,13 +8291,15 @@
      ]
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(OpenLibrary)": {
   "holes": [],
   "skeleton": {
    "Storage": "OpenLibrary"
-  }
+  },
+  "trusted": true
  },
  "Storage(OpenRecent(Some(Kind)))": {
   "holes": [
@@ -7508,7 +8334,8 @@
      "selected": false
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(OpenRecent(Some(Path)))": {
   "holes": [],
@@ -7522,7 +8349,8 @@
      "selected": false
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(OpenWith)": {
   "holes": [
@@ -7545,31 +8373,36 @@
      }
     ]
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(OrganizeDownloads)": {
   "holes": [],
   "skeleton": {
    "Storage": "OrganizeDownloads"
-  }
+  },
+  "trusted": true
  },
  "Storage(Overview)": {
   "holes": [],
   "skeleton": {
    "Storage": "Overview"
-  }
+  },
+  "trusted": true
  },
  "Storage(PhoneBackups)": {
   "holes": [],
   "skeleton": {
    "Storage": "PhoneBackups"
-  }
+  },
+  "trusted": true
  },
  "Storage(PhotosLibrary)": {
   "holes": [],
   "skeleton": {
    "Storage": "PhotosLibrary"
-  }
+  },
+  "trusted": true
  },
  "Storage(Preview(Selection))": {
   "holes": [],
@@ -7577,31 +8410,36 @@
    "Storage": {
     "Preview": "Selection"
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(PutBack)": {
   "holes": [],
   "skeleton": {
    "Storage": "PutBack"
-  }
+  },
+  "trusted": true
  },
  "Storage(RebuildIndex)": {
   "holes": [],
   "skeleton": {
    "Storage": "RebuildIndex"
-  }
+  },
+  "trusted": true
  },
  "Storage(RecentDownloads)": {
   "holes": [],
   "skeleton": {
    "Storage": "RecentDownloads"
-  }
+  },
+  "trusted": true
  },
  "Storage(RecentlyUsed)": {
   "holes": [],
   "skeleton": {
    "Storage": "RecentlyUsed"
-  }
+  },
+  "trusted": true
  },
  "Storage(Rename(Names))": {
   "holes": [
@@ -7641,7 +8479,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(Rename)": {
   "holes": [
@@ -7664,7 +8503,8 @@
      "what": "Selection"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(ResizeImages)": {
   "holes": [
@@ -7688,13 +8528,15 @@
      "what": "Selection"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(RestoreFromTrash)": {
   "holes": [],
   "skeleton": {
    "Storage": "RestoreFromTrash"
-  }
+  },
+  "trusted": true
  },
  "Storage(Reveal(Names))": {
   "holes": [
@@ -7719,7 +8561,8 @@
      ]
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(Reveal(Selection))": {
   "holes": [],
@@ -7727,19 +8570,22 @@
    "Storage": {
     "Reveal": "Selection"
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(Screenshots)": {
   "holes": [],
   "skeleton": {
    "Storage": "Screenshots"
-  }
+  },
+  "trusted": true
  },
  "Storage(SharedWithMe)": {
   "holes": [],
   "skeleton": {
    "Storage": "SharedWithMe"
-  }
+  },
+  "trusted": true
  },
  "Storage(ShowExtensions(false))": {
   "holes": [],
@@ -7747,7 +8593,8 @@
    "Storage": {
     "ShowExtensions": false
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(ShowExtensions(true))": {
   "holes": [],
@@ -7755,7 +8602,8 @@
    "Storage": {
     "ShowExtensions": true
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(ShowHidden(false))": {
   "holes": [],
@@ -7763,7 +8611,8 @@
    "Storage": {
     "ShowHidden": false
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(ShowHidden(true))": {
   "holes": [],
@@ -7771,13 +8620,15 @@
    "Storage": {
     "ShowHidden": true
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(Snapshots)": {
   "holes": [],
   "skeleton": {
    "Storage": "Snapshots"
-  }
+  },
+  "trusted": true
  },
  "Storage(SortView(Path))": {
   "holes": [
@@ -7800,31 +8651,36 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(SpaceFreed)": {
   "holes": [],
   "skeleton": {
    "Storage": "SpaceFreed"
-  }
+  },
+  "trusted": true
  },
  "Storage(SpaceHogs)": {
   "holes": [],
   "skeleton": {
    "Storage": "SpaceHogs"
-  }
+  },
+  "trusted": true
  },
  "Storage(SpotlightStatus)": {
   "holes": [],
   "skeleton": {
    "Storage": "SpotlightStatus"
-  }
+  },
+  "trusted": true
  },
  "Storage(StorageSettings)": {
   "holes": [],
   "skeleton": {
    "Storage": "StorageSettings"
-  }
+  },
+  "trusted": true
  },
  "Storage(Tag { what: Selection, color: None })": {
   "holes": [],
@@ -7835,7 +8691,8 @@
      "what": "Selection"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(Tag(Some))": {
   "holes": [
@@ -7858,13 +8715,15 @@
      "what": "Selection"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(TidyDesktop)": {
   "holes": [],
   "skeleton": {
    "Storage": "TidyDesktop"
-  }
+  },
+  "trusted": true
  },
  "Storage(Trash(Names))": {
   "holes": [
@@ -7889,7 +8748,8 @@
      ]
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(Trash(Selection))": {
   "holes": [],
@@ -7897,19 +8757,22 @@
    "Storage": {
     "Trash": "Selection"
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(TrashContents)": {
   "holes": [],
   "skeleton": {
    "Storage": "TrashContents"
-  }
+  },
+  "trusted": true
  },
  "Storage(TrashSize)": {
   "holes": [],
   "skeleton": {
    "Storage": "TrashSize"
-  }
+  },
+  "trusted": true
  },
  "Storage(Unzip(Selection))": {
   "holes": [],
@@ -7917,13 +8780,15 @@
    "Storage": {
     "Unzip": "Selection"
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(XcodeJunk)": {
   "holes": [],
   "skeleton": {
    "Storage": "XcodeJunk"
-  }
+  },
+  "trusted": true
  },
  "Storage(Zip(Folder(Here)))": {
   "holes": [],
@@ -7933,7 +8798,8 @@
      "Folder": "Here"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(Zip(Names))": {
   "holes": [
@@ -7955,7 +8821,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(Zip(Selection))": {
   "holes": [],
@@ -7963,7 +8830,8 @@
    "Storage": {
     "Zip": "Selection"
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(ZipWithPassword(Folder(Here)))": {
   "holes": [],
@@ -7973,7 +8841,8 @@
      "Folder": "Here"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Storage(ZipWithPassword(Selection))": {
   "holes": [],
@@ -7981,67 +8850,78 @@
    "Storage": {
     "ZipWithPassword": "Selection"
    }
-  }
+  },
+  "trusted": true
  },
  "System(BatteryDrain)": {
   "holes": [],
   "skeleton": {
    "System": "BatteryDrain"
-  }
+  },
+  "trusted": true
  },
  "System(BatteryHealth)": {
   "holes": [],
   "skeleton": {
    "System": "BatteryHealth"
-  }
+  },
+  "trusted": true
  },
  "System(BatteryLevel)": {
   "holes": [],
   "skeleton": {
    "System": "BatteryLevel"
-  }
+  },
+  "trusted": true
  },
  "System(Camera)": {
   "holes": [],
   "skeleton": {
    "System": "Camera"
-  }
+  },
+  "trusted": true
  },
  "System(ChangePassword)": {
   "holes": [],
   "skeleton": {
    "System": "ChangePassword"
-  }
+  },
+  "trusted": true
  },
  "System(ChargeLimit)": {
   "holes": [],
   "skeleton": {
    "System": "ChargeLimit"
-  }
+  },
+  "trusted": true
  },
  "System(Charger)": {
   "holes": [],
   "skeleton": {
    "System": "Charger"
-  }
+  },
+  "trusted": true
  },
  "System(Crashes)": {
   "holes": [],
   "skeleton": {
    "System": "Crashes"
-  }
+  },
+  "trusted": true
  },
  "System(DisplayOff)": {
   "holes": [],
   "skeleton": {
    "System": "DisplayOff"
-  }
+  },
+  "trusted": true
  },
  "System(Displays)": {
   "holes": [],
   "skeleton": {
    "System": "Displays"
-  }
+  },
+  "trusted": true
  },
  "System(DockStuck(false))": {
   "holes": [],
@@ -8049,7 +8929,8 @@
    "System": {
     "DockStuck": false
    }
-  }
+  },
+  "trusted": true
  },
  "System(DockStuck(true))": {
   "holes": [],
@@ -8057,13 +8938,15 @@
    "System": {
     "DockStuck": true
    }
-  }
+  },
+  "trusted": true
  },
  "System(FinderStuck)": {
   "holes": [],
   "skeleton": {
    "System": "FinderStuck"
-  }
+  },
+  "trusted": true
  },
  "System(ForceQuit)": {
   "holes": [
@@ -8082,37 +8965,43 @@
      "$": "app"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "System(Frozen)": {
   "holes": [],
   "skeleton": {
    "System": "Frozen"
-  }
+  },
+  "trusted": true
  },
  "System(Guest)": {
   "holes": [],
   "skeleton": {
    "System": "Guest"
-  }
+  },
+  "trusted": true
  },
  "System(Heat)": {
   "holes": [],
   "skeleton": {
    "System": "Heat"
-  }
+  },
+  "trusted": true
  },
  "System(InputDevices)": {
   "holes": [],
   "skeleton": {
    "System": "InputDevices"
-  }
+  },
+  "trusted": true
  },
  "System(IsAdmin)": {
   "holes": [],
   "skeleton": {
    "System": "IsAdmin"
-  }
+  },
+  "trusted": true
  },
  "System(KeepAwake(None))": {
   "holes": [],
@@ -8120,7 +9009,8 @@
    "System": {
     "KeepAwake": null
    }
-  }
+  },
+  "trusted": true
  },
  "System(KeepAwake(Some))": {
   "holes": [
@@ -8140,49 +9030,57 @@
      "$": "duration"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "System(KeepAwakeStop)": {
   "holes": [],
   "skeleton": {
    "System": "KeepAwakeStop"
-  }
+  },
+  "trusted": true
  },
  "System(Lock)": {
   "holes": [],
   "skeleton": {
    "System": "Lock"
-  }
+  },
+  "trusted": true
  },
  "System(MacOs)": {
   "holes": [],
   "skeleton": {
    "System": "MacOs"
-  }
+  },
+  "trusted": true
  },
  "System(MemoryHistory)": {
   "holes": [],
   "skeleton": {
    "System": "MemoryHistory"
-  }
+  },
+  "trusted": true
  },
  "System(MemoryStorage)": {
   "holes": [],
   "skeleton": {
    "System": "MemoryStorage"
-  }
+  },
+  "trusted": true
  },
  "System(Model)": {
   "holes": [],
   "skeleton": {
    "System": "Model"
-  }
+  },
+  "trusted": true
  },
  "System(NoSound)": {
   "holes": [],
   "skeleton": {
    "System": "NoSound"
-  }
+  },
+  "trusted": true
  },
  "System(Power(LogOut))": {
   "holes": [],
@@ -8190,7 +9088,8 @@
    "System": {
     "Power": "LogOut"
    }
-  }
+  },
+  "trusted": true
  },
  "System(Power(Restart))": {
   "holes": [],
@@ -8198,7 +9097,8 @@
    "System": {
     "Power": "Restart"
    }
-  }
+  },
+  "trusted": true
  },
  "System(Power(ShutDown))": {
   "holes": [],
@@ -8206,7 +9106,8 @@
    "System": {
     "Power": "ShutDown"
    }
-  }
+  },
+  "trusted": true
  },
  "System(Quit)": {
   "holes": [
@@ -8225,43 +9126,50 @@
      "$": "app"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "System(QuitAll)": {
   "holes": [],
   "skeleton": {
    "System": "QuitAll"
-  }
+  },
+  "trusted": true
  },
  "System(Reinstall)": {
   "holes": [],
   "skeleton": {
    "System": "Reinstall"
-  }
+  },
+  "trusted": true
  },
  "System(Resolution)": {
   "holes": [],
   "skeleton": {
    "System": "Resolution"
-  }
+  },
+  "trusted": true
  },
  "System(RunningApps)": {
   "holes": [],
   "skeleton": {
    "System": "RunningApps"
-  }
+  },
+  "trusted": true
  },
  "System(SafeMode)": {
   "holes": [],
   "skeleton": {
    "System": "SafeMode"
-  }
+  },
+  "trusted": true
  },
  "System(SavedPasswords)": {
   "holes": [],
   "skeleton": {
    "System": "SavedPasswords"
-  }
+  },
+  "trusted": true
  },
  "System(Schedule(Sched))": {
   "confirm": true,
@@ -8298,25 +9206,70 @@
      }
     }
    }
-  }
+  },
+  "trusted": true,
+  "variants": [
+   {
+    "skeleton": {
+     "System": {
+      "Schedule": {
+       "days": "MTWRFSU",
+       "hour": {
+        "$": "when"
+       },
+       "kind": "Sleep",
+       "minute": {
+        "$": "when"
+       }
+      }
+     }
+    },
+    "words": [
+     "sleep"
+    ]
+   },
+   {
+    "skeleton": {
+     "System": {
+      "Schedule": {
+       "days": "MTWRFSU",
+       "hour": {
+        "$": "when"
+       },
+       "kind": "On",
+       "minute": {
+        "$": "when"
+       }
+      }
+     }
+    },
+    "words": [
+     "on",
+     "wake"
+    ]
+   }
+  ]
  },
  "System(ScheduleCancel)": {
   "holes": [],
   "skeleton": {
    "System": "ScheduleCancel"
-  }
+  },
+  "trusted": true
  },
  "System(ScheduleShow)": {
   "holes": [],
   "skeleton": {
    "System": "ScheduleShow"
-  }
+  },
+  "trusted": true
  },
  "System(Serial)": {
   "holes": [],
   "skeleton": {
    "System": "Serial"
-  }
+  },
+  "trusted": true
  },
  "System(SleepIn)": {
   "holes": [
@@ -8335,69 +9288,81 @@
      "$": "duration"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "System(SleepNow)": {
   "holes": [],
   "skeleton": {
    "System": "SleepNow"
-  }
+  },
+  "trusted": true
  },
  "System(SleepTimerCancel)": {
   "holes": [],
   "skeleton": {
    "System": "SleepTimerCancel"
-  }
+  },
+  "trusted": true
  },
  "System(Slow)": {
   "holes": [],
   "skeleton": {
    "System": "Slow"
-  }
+  },
+  "trusted": true
  },
  "System(SoundRestart)": {
   "holes": [],
   "skeleton": {
    "System": "SoundRestart"
-  }
+  },
+  "trusted": true
  },
  "System(StartupApps)": {
   "holes": [],
   "skeleton": {
    "System": "StartupApps"
-  }
+  },
+  "trusted": true
  },
  "System(Uptime)": {
   "holes": [],
   "skeleton": {
    "System": "Uptime"
-  }
+  },
+  "trusted": true
  },
  "System(Users)": {
   "holes": [],
   "skeleton": {
    "System": "Users"
-  }
+  },
+  "trusted": true
  },
  "System(WhoAmI)": {
   "holes": [],
   "skeleton": {
    "System": "WhoAmI"
-  }
+  },
+  "trusted": true
  },
  "System(WhyRestart)": {
   "holes": [],
   "skeleton": {
    "System": "WhyRestart"
-  }
+  },
+  "trusted": true
  },
  "Undo": {
   "holes": [],
-  "skeleton": "Undo"
+  "skeleton": "Undo",
+  "trusted": true
  },
  "VolumeGet": {
   "holes": [],
-  "skeleton": "VolumeGet"
+  "skeleton": "VolumeGet",
+  "trusted": true
  },
  "VolumeSet(Down)": {
   "holes": [
@@ -8417,7 +9382,8 @@
      "$": "number"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "VolumeSet(To)": {
   "holes": [
@@ -8436,7 +9402,8 @@
      "$": "number"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "VolumeSet(Up)": {
   "holes": [
@@ -8456,23 +9423,27 @@
      "$": "number"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "WifiGet": {
   "holes": [],
-  "skeleton": "WifiGet"
+  "skeleton": "WifiGet",
+  "trusted": true
  },
  "WifiSet(false)": {
   "holes": [],
   "skeleton": {
    "WifiSet": false
-  }
+  },
+  "trusted": true
  },
  "WifiSet(true)": {
   "holes": [],
   "skeleton": {
    "WifiSet": true
-  }
+  },
+  "trusted": true
  },
  "Work(AddContact)": {
   "holes": [
@@ -8507,7 +9478,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Work(Call)": {
   "confirm": true,
@@ -8531,7 +9503,25 @@
      }
     }
    }
-  }
+  },
+  "variants": [
+   {
+    "skeleton": {
+     "Work": {
+      "Call": {
+       "video": true,
+       "who": {
+        "$": "person"
+       }
+      }
+     }
+    },
+    "words": [
+     "liam",
+     "video"
+    ]
+   }
+  ]
  },
  "Work(Cancel(At))": {
   "holes": [
@@ -8557,7 +9547,8 @@
      ]
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Work(Compose(Some))": {
   "holes": [
@@ -8591,7 +9582,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Work(Directions)": {
   "holes": [
@@ -8610,7 +9602,8 @@
      "$": "place"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Work(EmailsFrom)": {
   "holes": [
@@ -8629,7 +9622,8 @@
      "$": "person"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Work(Explain)": {
   "holes": [],
@@ -8637,7 +9631,8 @@
    "Work": {
     "Explain": "OSBox can only see your own calendar, so it can't check when someone else is free unless their calendar is shared with you in the Calendar app. Say “when am I free tomorrow” for your free slots, then “schedule a meeting with Sam tomorrow at 3pm” to invite them; they can accept or suggest another time."
    }
-  }
+  },
+  "trusted": true
  },
  "Work(FreeTime(Tomorrow))": {
   "holes": [],
@@ -8645,25 +9640,29 @@
    "Work": {
     "FreeTime": "Tomorrow"
    }
-  }
+  },
+  "trusted": true
  },
  "Work(JoinMeeting)": {
   "holes": [],
   "skeleton": {
    "Work": "JoinMeeting"
-  }
+  },
+  "trusted": true
  },
  "Work(NextMeeting)": {
   "holes": [],
   "skeleton": {
    "Work": "NextMeeting"
-  }
+  },
+  "trusted": true
  },
  "Work(OpenLatestEmail)": {
   "holes": [],
   "skeleton": {
    "Work": "OpenLatestEmail"
-  }
+  },
+  "trusted": true
  },
  "Work(RemindEmail(When { day: Some(Today), time: None }))": {
   "holes": [],
@@ -8674,7 +9673,8 @@
      "time": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))": {
   "holes": [],
@@ -8685,7 +9685,8 @@
      "time": null
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Work(ReminderDone)": {
   "holes": [
@@ -8704,13 +9705,15 @@
      "$": "text"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Work(ReplyLatest)": {
   "holes": [],
   "skeleton": {
    "Work": "ReplyLatest"
-  }
+  },
+  "trusted": true
  },
  "Work(ReplyWith(Some))": {
   "holes": [
@@ -8744,7 +9747,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Work(ReplyWith)": {
   "holes": [
@@ -8772,7 +9776,8 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Work(SearchEmail)": {
   "holes": [
@@ -8791,13 +9796,15 @@
      "$": "query"
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Work(ShareScreen)": {
   "holes": [],
   "skeleton": {
    "Work": "ShareScreen"
-  }
+  },
+  "trusted": true
  },
  "Work(Text)": {
   "holes": [
@@ -8831,30 +9838,35 @@
      }
     }
    }
-  }
+  },
+  "trusted": true
  },
  "Work(UnreadDigest)": {
   "holes": [],
   "skeleton": {
    "Work": "UnreadDigest"
-  }
+  },
+  "trusted": true
  },
  "Work(Weather)": {
   "holes": [],
   "skeleton": {
    "Work": "Weather"
-  }
+  },
+  "trusted": true
  },
  "Work(Week)": {
   "holes": [],
   "skeleton": {
    "Work": "Week"
-  }
+  },
+  "trusted": true
  },
  "Work(Workday)": {
   "holes": [],
   "skeleton": {
    "Work": "Workday"
-  }
+  },
+  "trusted": true
  }
 }

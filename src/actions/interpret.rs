@@ -198,6 +198,15 @@ fn stretch(family: &str, name: &str, value: &str, input: &str, others: &[&str]) 
     // Only when the detail is a whole command line ("what does … do"), not one
     // program's name ("which python", "command not found: pip3").
     if name == "command" && matches!(family, "Shell(Explain)" | "Shell(Safety)") {
+        // Forward over the command's arguments: "chmod" + "755".
+        let n = value.split_whitespace().count();
+        let mut end = at + n;
+        while end < words.len() && (code_like(words[end]) || words[end].chars().all(|c| c.is_ascii_digit())) {
+            end += 1;
+        }
+        if end > at + n {
+            return stretch(family, name, &words[at..end].join(" "), input, others);
+        }
         // Back over the command and sub-command: "git rebase -i" for "-i".
         while start > 0 {
             let w = words[start - 1];
@@ -233,7 +242,13 @@ fn stretch(family: &str, name: &str, value: &str, input: &str, others: &[&str]) 
             }
         }
         let mut end = at + n;
-        if capital(last) && words.get(at + n - 1).is_some_and(|w| *w == last) {
+        // A person's name runs forward only up to a colon ("Text Morgan Lee: …");
+        // otherwise the next capitalised word starts the message ("Morgan This is…").
+        if name == "person" {
+            if let Some(w) = words.get(end).filter(|w| w.ends_with(':') && capital(w)) {
+                return format!("{} {}", words[start..end].join(" "), w.trim_end_matches(':'));
+            }
+        } else if capital(last) && words.get(at + n - 1).is_some_and(|w| *w == last) {
             while end < words.len() && capital(words[end]) && !starts_other(&words, end) {
                 end += 1;
             }
@@ -282,6 +297,18 @@ fn tidy(family: &str, slots: &[(String, String)], input: &str, needs_app: bool) 
         }
         let others: Vec<&str> = slots.iter().filter(|s| s.0 != *name).map(|s| s.1.trim()).collect();
         t = stretch(family, name, &t, input, &others);
+        // The kind of thing isn't part of its name ("the Starbucks network").
+        if name == "network" {
+            for tail in [" network", " wifi", " wi-fi", " wireless", " hotspot"] {
+                if t.to_lowercase().ends_with(tail) && t.len() > tail.len() {
+                    t.truncate(t.len() - tail.len());
+                }
+            }
+        }
+        // Git branch names have no spaces: "checkout-redesign" in "checkout-redesign work".
+        if name == "branch" && t.contains(' ') {
+            t = t.split_whitespace().find(|w| w.contains(['-', '/', '_'])).unwrap_or_else(|| t.split_whitespace().next().unwrap_or("")).to_string();
+        }
         if name == "app" {
             let lower = t.to_lowercase();
             let words: Vec<&str> = lower.split_whitespace().collect();
@@ -304,6 +331,36 @@ fn tidy(family: &str, slots: &[(String, String)], input: &str, needs_app: bool) 
             Some(s) if t.len() > s.1.len() && name != "app" => spare.push(std::mem::replace(&mut s.1, t)),
             Some(_) => spare.push(t),
             None => out.push((name.clone(), t)),
+        }
+    }
+    // A message to a person runs from after their name to the end ("Text
+    // Morgan This is the address", "text my wife that I'm stuck"), when the
+    // marked words lie in that stretch and reach its end.
+    let person = out.iter().find(|s| s.0 == "person").map(|s| s.1.clone());
+    if let (Some(person), Some(mi)) = (person, out.iter().position(|s| s.0 == "message")) {
+        if let Some(ps) = input.find(person.as_str()) {
+            let mut rest = input[ps + person.len()..].trim_start_matches(':').trim();
+            // "… on whatsapp saying running late": what follows "saying".
+            for link in [" saying ", " that says ", " to say "] {
+                if let Some(at) = format!(" {rest}").find(link) {
+                    rest = rest[at + link.len() - 1..].trim();
+                    break;
+                }
+            }
+            for link in ["that ", "say ", "and say "] {
+                if let Some(r) = rest.strip_prefix(link) {
+                    rest = r.trim();
+                    break;
+                }
+            }
+            let message = out[mi].1.trim().to_string();
+            let tail = |t: &str| t.trim_end_matches(|c: char| c.is_ascii_punctuation()).split_whitespace().last().map(str::to_string);
+            let longer = rest.len() > message.len() && rest.contains(message.as_str()) && tail(rest) == tail(&message);
+            // The marked message took the end of the name with it ("Lee: The train …").
+            let overlapped = !rest.is_empty() && message.len() > rest.len() && message.ends_with(rest);
+            if longer || overlapped {
+                out[mi].1 = rest.to_string();
+            }
         }
     }
     // The app wasn't tagged but the request names exactly one.
@@ -398,8 +455,15 @@ fn build_typed(input: &str, p: &Prediction) -> Result<(Act, Source), typed::Buil
     }
     // Pasted program output is taken whole, never as the few words marked in it.
     if p.family == "Shell(ExplainError)" {
+        // From where the marked error starts to the end ("I got this: " isn't
+        // part of it); the whole request when nothing was marked.
+        let start = p.slots.iter().filter(|s| s.0 == "message").filter_map(|s| input.find(s.1.trim())).min();
+        let message = match start {
+            Some(at) => input[at..].trim(),
+            None => input.trim(),
+        };
         slots.retain(|s| s.0 != "message");
-        slots.push(("message".into(), input.trim().to_string()));
+        slots.push(("message".into(), message.to_string()));
     }
     let attempt = |op: &str| typed::build(op, &slots, input);
     let finish = |mut act: Act| {
@@ -410,10 +474,8 @@ fn build_typed(input: &str, p: &Prediction) -> Result<(Act, Source), typed::Buil
         act
     };
     // One name, several actions (which task, mine or theirs, video or audio):
-    // only the operation's own parser may choose between them.
-    if template.is_some_and(|t| t.confirm) {
-        return Err(typed::BuildError::Untyped);
-    }
+    // the request's words pick one (typed::pick_skeleton); when they can't,
+    // only the operation's own parser may choose.
     match attempt(&p.family) {
         Ok(act) => Ok((finish(act), Source::Typed)),
         Err(typed::BuildError::Missing(slot)) | Err(typed::BuildError::Invalid(slot)) => match sibling(&p.family).map(|s| attempt(&s)) {

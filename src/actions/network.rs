@@ -768,7 +768,9 @@ fn route_bluetooth(r: &Req) -> Option<Action> {
 fn route_devices(r: &Req) -> Option<Action> {
     use Action::*;
     if r.has("airdrop") {
-        if r.any(&["visible", "visibility", "discoverable", "everyone", "contacts", "receive", "receiving", "see", "find", "hidden", "show"]) {
+        // "turn airdrop on/off": who can send to this Mac, not sending a file.
+        let switch = r.any(&["on", "off", "enable", "disable", "activate", "deactivate"]) && !r.any(&["this", "file", "photo", "these", "send", "share"]);
+        if switch || r.any(&["visible", "visibility", "discoverable", "everyone", "contacts", "receive", "receiving", "see", "find", "hidden", "show"]) {
             return Some(AirDropVisibility);
         }
         let path = super::router::quoted(&r.raw).map(|q| expand_home(&q)).or_else(|| r.raw.split_whitespace().find(|t| t.starts_with('/') || t.starts_with("~/")).map(expand_home));

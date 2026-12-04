@@ -414,3 +414,13 @@ delete Old Resume 2019.docx	Storage(Trash(Names(["Old Resume 2019.docx"])))
 rename Old Resume 2019.docx to cv.docx	Storage(Rename { what: Names(["Old Resume 2019.docx"]), to: "cv.docx" })
 zip Tax Return 2025.pdf	Storage(Zip(Names(["Tax Return 2025.pdf"])))
 zip up v1.0	DevTools(Git(Zip(Some("v1.0"))))
+# Rules fixes found while writing the fourth untouched set (2026-12-04).
+show the last 10 commits	!Squash
+set my wallpaper to beach.jpg	Settings(Wallpaper(Some("beach.jpg")))
+turn off airdrop	Network(AirDropVisibility)
+what meetings do i have on Monday	Apps(Agenda(Weekday(1)))
+send an email to dana@example.com saying the files are ready	subject: "the files are ready"
+throw Old Resume 2019.docx in the trash	Storage(Trash(Names(["Old Resume 2019.docx"])))
+open up Family Recipes.zip	Storage(OpenFile(Names(["Family Recipes.zip"])))
+join Lease Part 1.pdf and Lease Part 2.pdf together	Media(MergePdfs(Given(["Lease Part 1.pdf", "Lease Part 2.pdf"])))
+turn on airdrop	Network(AirDropVisibility)

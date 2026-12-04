@@ -996,8 +996,12 @@ fn resolve_request(input: &str, prediction: Option<&crate::intent::Prediction>) 
     }
     if let Some((phrase, score)) = wording::closest(wording) {
         if score >= WORDING_MIN && score + WORDING_EDGE >= guide_score {
-            if let Some(r) = route(&phrase) {
-                return Some((r, format!("(I took this as “{phrase}”.)\n\n")));
+            // A near wording may stand in for a lookup, never for a change
+            // ("show the last 10 commits" is not "combine my last 3 commits").
+            if let Some(Routed::Act(a)) = route(&phrase) {
+                if read_only(&a) {
+                    return Some((Routed::Act(a), format!("(I took this as “{phrase}”.)\n\n")));
+                }
             }
         }
     }

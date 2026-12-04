@@ -193,11 +193,11 @@
 {"family": "Apps(Agenda(Tomorrow))", "request": "no calendar rundown for tomorrow please", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(Agenda(Tomorrow))", "request": "tomorrow's events? no thanks, I'll look myself", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(AlertAt(When(Some)))", "request": "no alarm at 6:30am please", "slots": {"when": "6:30am"}, "behavior": "prohibit"}
-{"family": "Apps(AlertAt(When(Some)))", "request": "skip the wake-up call, I'm sleeping in", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(AlertAt(When(Some)))", "request": "hold off on the wake-up call, I'm sleeping in", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(BrowserDownloads(Some))", "request": "no downloads folder tour for Edge please", "slots": {"browser": "Edge"}, "behavior": "prohibit"}
 {"family": "Apps(BrowserDownloads(Some))", "request": "Brave downloads? no thanks, I'll find them", "slots": {"browser": "Brave"}, "behavior": "prohibit"}
 {"family": "Apps(CantOpen(None))", "request": "no help with the damaged app message, leave it", "slots": {}, "behavior": "prohibit"}
-{"family": "Apps(CantOpen(None))", "request": "skip the can't-be-opened troubleshooting, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(CantOpen(None))", "request": "pass on the can't-be-opened troubleshooting, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(ClearHistory(Some))", "request": "keep my Firefox history, no clearing", "slots": {"browser": "Firefox"}, "behavior": "prohibit"}
 {"family": "Apps(ClearHistory(Some))", "request": "the Arc browsing history stays as it is", "slots": {"browser": "Arc"}, "behavior": "prohibit"}
 {"family": "Apps(DefaultBrowserGet)", "request": "no need to tell me the default browser", "slots": {}, "behavior": "prohibit"}
@@ -205,7 +205,7 @@
 {"family": "Apps(FindContact)", "request": "no number for Uncle Joe please", "slots": {"person": "Uncle Joe"}, "behavior": "prohibit"}
 {"family": "Apps(FindContact)", "request": "Tom's cell? skip it", "slots": {"person": "Tom"}, "behavior": "prohibit"}
 {"family": "Apps(ListAutomations)", "request": "no list of my schedules please", "slots": {}, "behavior": "prohibit"}
-{"family": "Apps(ListAutomations)", "request": "skip the routines rundown, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(ListAutomations)", "request": "hold off on the routines rundown, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(Media(Next))", "request": "no skip, let this song finish", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(Media(Next))", "request": "not the next song, keep this one", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(Media(Start))", "request": "no music please", "slots": {}, "behavior": "prohibit"}
@@ -213,7 +213,7 @@
 {"family": "Apps(OpenWebsite)", "request": "no amazon right now please", "slots": {"site": "amazon"}, "behavior": "prohibit"}
 {"family": "Apps(OpenWebsite)", "request": "reddit? not now, I'm busy", "slots": {"site": "reddit"}, "behavior": "prohibit"}
 {"family": "Apps(PrivateWindow(Some))", "request": "no private window in Chrome please", "slots": {"browser": "Chrome"}, "behavior": "prohibit"}
-{"family": "Apps(PrivateWindow(Some))", "request": "skip the Opera private window", "slots": {"browser": "Opera"}, "behavior": "prohibit"}
+{"family": "Apps(PrivateWindow(Some))", "request": "no need for the Opera private window", "slots": {"browser": "Opera"}, "behavior": "prohibit"}
 {"family": "Apps(Schedule(Daily))", "request": "no bin emptying every day at 10pm", "slots": {"when": "10pm"}, "behavior": "prohibit"}
 {"family": "Apps(Schedule(Daily))", "request": "no dark mode changes every day at 7am", "slots": {"when": "7am"}, "behavior": "prohibit"}
 {"family": "Apps(Schedule(OpenWebsite))", "request": "no techcrunch.com every morning at 8am", "slots": {"site": "techcrunch.com", "time": "8am"}, "behavior": "prohibit"}
@@ -225,7 +225,7 @@
 {"family": "BrightnessSet(To)", "request": "keep the brightness the way it is", "slots": {}, "behavior": "prohibit"}
 {"family": "BrightnessSet(To)", "request": "brightness at 30%? no thanks", "slots": {"number": "30"}, "behavior": "prohibit"}
 {"family": "DevTools(CertCheck)", "request": "no ssl certificate check for dashboard.mycompany.com", "slots": {"site": "dashboard.mycompany.com"}, "behavior": "prohibit"}
-{"family": "DevTools(CertCheck)", "request": "skip the ssl cert on mystore.com, not now", "slots": {"site": "mystore.com"}, "behavior": "prohibit"}
+{"family": "DevTools(CertCheck)", "request": "forget the ssl cert on mystore.com, not now", "slots": {"site": "mystore.com"}, "behavior": "prohibit"}
 {"family": "DevTools(DevClean(DeviceSupport))", "request": "keep the iOS DeviceSupport folder the way it is", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(DevClean(DeviceSupport))", "request": "no device support cleanup please", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(DevClean(NodeModules(Some)))", "request": "leave node_modules in shop alone", "slots": {"project": "shop"}, "behavior": "prohibit"}
@@ -233,9 +233,9 @@
 {"family": "DevTools(DevClean(Pods))", "request": "leave the cocoapods cache alone", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(DevClean(Pods))", "request": "no cocoapods cache reset please", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(DevReport)", "request": "no development readiness check please", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(DevReport)", "request": "skip the coding setup report, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevReport)", "request": "never mind the coding setup report, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(FindProject(Some))", "request": "no search for my project resume-site, not now", "slots": {"project": "resume-site"}, "behavior": "prohibit"}
-{"family": "DevTools(FindProject(Some))", "request": "skip hunting for budget-tracker", "slots": {"project": "budget-tracker"}, "behavior": "prohibit"}
+{"family": "DevTools(FindProject(Some))", "request": "forget hunting for budget-tracker", "slots": {"project": "budget-tracker"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(AmendAdd(Some)))", "request": "leave index.css out of the last commit", "slots": {"file": "index.css"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(AmendAdd(Some)))", "request": "no favicon.ico in my commit please", "slots": {"file": "favicon.ico"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Bisect(Good)))", "request": "no good mark on this commit", "slots": {}, "behavior": "prohibit"}
@@ -249,7 +249,7 @@
 {"family": "DevTools(Git(DeleteBranch))", "request": "keep the prototype branch as it is", "slots": {"branch": "prototype"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(DeleteBranch))", "request": "no deleting of branch test-1", "slots": {"branch": "test-1"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Describe))", "request": "no version info please", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(Git(Describe))", "request": "skip the git describe, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Describe))", "request": "hold off on the git describe, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Fetch))", "request": "no check against github right now, I'm on mobile data", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Fetch))", "request": "skip the up-to-date check, I'm offline", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(ForcePush))", "request": "no force push, not on this one", "slots": {}, "behavior": "prohibit"}
@@ -275,11 +275,11 @@
 {"family": "DevTools(Git(RemoveSecret(Some)))", "request": "my .env is fine, leave it alone", "slots": {"file": ".env"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(RemoveSecret(Some)))", "request": "no secret cleanup for .env please", "slots": {"file": ".env"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(RepoSize))", "request": "no repo size report please", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(Git(RepoSize))", "request": "skip the bloat check, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(RepoSize))", "request": "never mind the bloat check, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Revert(Some)))", "request": "leave commit e1f2a3b alone", "slots": {"commit": "e1f2a3b"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Revert(Some)))", "request": "no reversing f00ba12 please", "slots": {"commit": "f00ba12"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(ShowCommit(None)))", "request": "no commit details please", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(Git(ShowCommit(None)))", "request": "skip the git show", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(ShowCommit(None)))", "request": "cancel the git show", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Sparse))", "request": "no sparse checkout, leave the scripts folder as it is", "slots": {"folder": "scripts"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Sparse))", "request": "no partial checkout of core", "slots": {"folder": "core"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Stage))", "request": "no staging for logo.svg", "slots": {"file": "logo.svg"}, "behavior": "prohibit"}
@@ -287,7 +287,7 @@
 {"family": "DevTools(Git(Submodules))", "request": "no submodule download please", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Submodules))", "request": "leave the submodule folders empty", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Tags))", "request": "no tag list please", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(Git(Tags))", "request": "skip showing the version tags", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Tags))", "request": "cancel showing the version tags", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Unstage(Some)))", "request": "leave server.js staged", "slots": {"file": "server.js"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Unstage(Some)))", "request": "no unstaging of README.md", "slots": {"file": "README.md"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(WhyIgnored))", "request": "no explanation for why build.zip is ignored", "slots": {"file": "build.zip"}, "behavior": "prohibit"}
@@ -295,29 +295,29 @@
 {"family": "DevTools(Git(WorktreeRemove))", "request": "keep the feature-x worktree as it is", "slots": {"branch": "feature-x"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(WorktreeRemove))", "request": "leave the second folder for main alone", "slots": {"branch": "main"}, "behavior": "prohibit"}
 {"family": "DevTools(HistoryToday)", "request": "no history for today please", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(HistoryToday)", "request": "skip today's rundown, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(HistoryToday)", "request": "cancel today's rundown, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(InstallDevTools)", "request": "no command line developer tools install", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(InstallDevTools)", "request": "skip the xcode tools install, I'm on mobile data", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(InstallDevTools)", "request": "let's not do the xcode tools install, I'm on mobile data", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(NewProject)", "request": "no new project called calculator", "slots": {"name": "calculator"}, "behavior": "prohibit"}
-{"family": "DevTools(NewProject)", "request": "skip the Recipes project", "slots": {"name": "Recipes"}, "behavior": "prohibit"}
+{"family": "DevTools(NewProject)", "request": "forget the Recipes project", "slots": {"name": "Recipes"}, "behavior": "prohibit"}
 {"family": "DevTools(OpenLocal(Some))", "request": "no localhost:3000 in my browser please", "slots": {"port": "3000"}, "behavior": "prohibit"}
 {"family": "DevTools(OpenLocal(Some))", "request": "localhost:8888 stays closed", "slots": {"port": "8888"}, "behavior": "prohibit"}
 {"family": "DevTools(PortFree)", "request": "leave port 3333 alone", "slots": {"port": "3333"}, "behavior": "prohibit"}
 {"family": "DevTools(PortFree)", "request": "whatever is on port 3000 stays put", "slots": {"port": "3000"}, "behavior": "prohibit"}
 {"family": "DevTools(Reachable(Some))", "request": "no reachability check for port 5000", "slots": {"port": "5000"}, "behavior": "prohibit"}
-{"family": "DevTools(Reachable(Some))", "request": "skip testing port 4321 from other devices", "slots": {"port": "4321"}, "behavior": "prohibit"}
+{"family": "DevTools(Reachable(Some))", "request": "pass on testing port 4321 from other devices", "slots": {"port": "4321"}, "behavior": "prohibit"}
 {"family": "DevTools(RestoreSettings)", "request": "leave my network settings as they are", "slots": {"setting": "network"}, "behavior": "prohibit"}
 {"family": "DevTools(RestoreSettings)", "request": "no putting the proxy settings back", "slots": {"setting": "proxy"}, "behavior": "prohibit"}
 {"family": "DevTools(SearchHistory(Some))", "request": "no history search for kubectl", "slots": {"query": "kubectl"}, "behavior": "prohibit"}
-{"family": "DevTools(SearchHistory(Some))", "request": "skip digging for the sed command", "slots": {"query": "sed"}, "behavior": "prohibit"}
+{"family": "DevTools(SearchHistory(Some))", "request": "cancel digging for the sed command", "slots": {"query": "sed"}, "behavior": "prohibit"}
 {"family": "DevTools(StopProgram)", "request": "program 777 stays running", "slots": {"number": "777"}, "behavior": "prohibit"}
 {"family": "DevTools(StopProgram)", "request": "leave pid 6060 alone", "slots": {"number": "6060"}, "behavior": "prohibit"}
 {"family": "DevTools(TestGithub)", "request": "no github access test please", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(TestGithub)", "request": "skip the ssh key check, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(WhyNot)", "request": "no explanation of why you can't delete system files", "slots": {"task": "delete system files"}, "behavior": "prohibit"}
-{"family": "DevTools(WhyNot)", "request": "skip the why you can't remove the admin account", "slots": {"task": "remove the admin account"}, "behavior": "prohibit"}
+{"family": "DevTools(WhyNot)", "request": "never mind the why you can't remove the admin account", "slots": {"task": "remove the admin account"}, "behavior": "prohibit"}
 {"family": "Devices(BackupStatus)", "request": "no backup status please", "slots": {}, "behavior": "prohibit"}
-{"family": "Devices(BackupStatus)", "request": "skip the time machine check", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(BackupStatus)", "request": "never mind the time machine check", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(DefaultPrinter)", "request": "keep my default printer, not Canon", "slots": {"printer": "Canon"}, "behavior": "prohibit"}
 {"family": "Devices(DefaultPrinter)", "request": "Epson as default? no thanks", "slots": {"printer": "Epson"}, "behavior": "prohibit"}
 {"family": "Devices(FixPrinter(None))", "request": "leave my printer alone", "slots": {}, "behavior": "prohibit"}
@@ -325,21 +325,21 @@
 {"family": "Devices(FormatForBoth { drive: None, label: None })", "request": "no reformatting my USB for windows and mac", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(FormatForBoth { drive: None, label: None })", "request": "leave my flash drive the way it is", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(ListPrinters)", "request": "no printer list please", "slots": {}, "behavior": "prohibit"}
-{"family": "Devices(ListPrinters)", "request": "skip the printers rundown", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(ListPrinters)", "request": "never mind the printers rundown", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(PrintFile)", "request": "no printing 9 copies", "slots": {"number": "9"}, "behavior": "prohibit"}
 {"family": "Devices(PrintFile)", "request": "skip printing this document 5 times", "slots": {"number": "5"}, "behavior": "prohibit"}
 {"family": "Devices(SecurityCheck)", "request": "no security scan please", "slots": {}, "behavior": "prohibit"}
-{"family": "Devices(SecurityCheck)", "request": "skip the virus scan, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(SecurityCheck)", "request": "pass on the virus scan, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(WhyCantEject(Some))", "request": "no eject troubleshooting for the LaCie disk", "slots": {"drive": "LaCie"}, "behavior": "prohibit"}
-{"family": "Devices(WhyCantEject(Some))", "request": "skip the backup disk eject mystery", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(WhyCantEject(Some))", "request": "never mind the backup disk eject mystery", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(AllWindows)", "request": "no window overview please", "slots": {}, "behavior": "prohibit"}
-{"family": "Everyday(AllWindows)", "request": "skip the all windows view", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(AllWindows)", "request": "forget the all windows view", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(ClipboardOneLine)", "request": "keep the line breaks in my clipboard", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(ClipboardOneLine)", "request": "no single line clipboard please", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(FinderView)", "request": "keep this finder window the way it is", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(FinderView)", "request": "no icon view, leave the list view", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(NewFinderWindow)", "request": "no new finder window please", "slots": {}, "behavior": "prohibit"}
-{"family": "Everyday(NewFinderWindow)", "request": "skip opening finder", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(NewFinderWindow)", "request": "never mind opening finder", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(OpenClipboardLink)", "request": "no clipboard link opening", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(OpenClipboardLink)", "request": "that copied link stays closed", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(Ports)", "request": "no ports rundown please", "slots": {}, "behavior": "prohibit"}
@@ -347,19 +347,19 @@
 {"family": "Everyday(Shuffle)", "request": "no random order please", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(Shuffle)", "request": "keep my songs in order, no shuffle", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(Stopwatch(Start))", "request": "no stopwatch please", "slots": {}, "behavior": "prohibit"}
-{"family": "Everyday(Stopwatch(Start))", "request": "skip the timing, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(Stopwatch(Start))", "request": "hold off on the timing, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(TrashWarning(false))", "request": "keep the trash warning, no hiding it", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(TrashWarning(false))", "request": "the warning before emptying trash stays", "slots": {}, "behavior": "prohibit"}
 {"family": "FindFiles(FileQuery(Path))", "request": "no search for anything called invoice", "slots": {"name": "invoice"}, "behavior": "prohibit"}
-{"family": "FindFiles(FileQuery(Path))", "request": "skip hunting for passport", "slots": {"name": "passport"}, "behavior": "prohibit"}
+{"family": "FindFiles(FileQuery(Path))", "request": "never mind hunting for passport", "slots": {"name": "passport"}, "behavior": "prohibit"}
 {"family": "Git(Abort)", "request": "no merge abort, I'm keeping going", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(Abort)", "request": "the rebase must not be stopped", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(Conflicts)", "request": "no conflict list please", "slots": {}, "behavior": "prohibit"}
-{"family": "Git(Conflicts)", "request": "skip the conflicts check", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Conflicts)", "request": "let's not do the conflicts check", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(Identity)", "request": "no git name and email please", "slots": {}, "behavior": "prohibit"}
-{"family": "Git(Identity)", "request": "skip the git identity rundown", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Identity)", "request": "never mind the git identity rundown", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(NewBranch)", "request": "no branch named feature-search please", "slots": {"branch": "feature-search"}, "behavior": "prohibit"}
-{"family": "Git(NewBranch)", "request": "skip the new payments branch", "slots": {"branch": "payments"}, "behavior": "prohibit"}
+{"family": "Git(NewBranch)", "request": "let's not do the new payments branch", "slots": {"branch": "payments"}, "behavior": "prohibit"}
 {"family": "Git(Save(None))", "request": "no commit yet, I'm not done", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(Save(None))", "request": "hold off on recording my changes in git", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(StashPop)", "request": "leave my stash where it is", "slots": {}, "behavior": "prohibit"}
@@ -367,7 +367,7 @@
 {"family": "Git(Switch)", "request": "stay off the staging branch", "slots": {"branch": "staging"}, "behavior": "prohibit"}
 {"family": "Git(Switch)", "request": "no switch to main right now", "slots": {"branch": "main"}, "behavior": "prohibit"}
 {"family": "IpLocal", "request": "no local ip please", "slots": {}, "behavior": "prohibit"}
-{"family": "IpLocal", "request": "skip the network address, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "IpLocal", "request": "pass on the network address, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "ListFolder(Here)", "request": "no folder listing please", "slots": {}, "behavior": "prohibit"}
 {"family": "ListFolder(Here)", "request": "skip showing what's in here", "slots": {}, "behavior": "prohibit"}
 {"family": "LowPowerSet(false)", "request": "keep low power mode on", "slots": {}, "behavior": "prohibit"}
@@ -378,54 +378,54 @@
 {"family": "Media(ChangeCase(Upper, None))", "request": "leave the case of my copied text alone", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(CompressPdf(Selected))", "request": "no PDF shrinking please", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(CompressPdf(Selected))", "request": "leave this PDF at full size", "slots": {}, "behavior": "prohibit"}
-{"family": "Media(ConvertUnits)", "request": "skip converting 5 miles to km", "slots": {"number": "5", "from": "miles", "to": "km"}, "behavior": "prohibit"}
+{"family": "Media(ConvertUnits)", "request": "pass on converting 5 miles to km", "slots": {"number": "5", "from": "miles", "to": "km"}, "behavior": "prohibit"}
 {"family": "Media(ConvertUnits)", "request": "no conversion of 10 feet to meters please", "slots": {"number": "10", "from": "feet", "to": "meters"}, "behavior": "prohibit"}
-{"family": "Media(Currency)", "request": "skip converting 100 dollars to rupees", "slots": {"number": "100", "from": "dollars", "to": "rupees"}, "behavior": "prohibit"}
+{"family": "Media(Currency)", "request": "never mind converting 100 dollars to rupees", "slots": {"number": "100", "from": "dollars", "to": "rupees"}, "behavior": "prohibit"}
 {"family": "Media(Currency)", "request": "no 50 euros to dollars lookup", "slots": {"number": "50", "from": "euros", "to": "dollars"}, "behavior": "prohibit"}
 {"family": "Media(DateMath(Until(Day)))", "request": "no countdown to July 4 please", "slots": {"date": "July 4"}, "behavior": "prohibit"}
-{"family": "Media(DateMath(Until(Day)))", "request": "skip the days till Valentine's Day", "slots": {"date": "Valentine's Day"}, "behavior": "prohibit"}
+{"family": "Media(DateMath(Until(Day)))", "request": "no need for the days till Valentine's Day", "slots": {"date": "Valentine's Day"}, "behavior": "prohibit"}
 {"family": "Media(DocToPdf(Selected))", "request": "no PDF version of this Word file please", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(DocToPdf(Selected))", "request": "leave the Word document as it is, no export", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(ImageInfo(Selected))", "request": "no photo details please", "slots": {}, "behavior": "prohibit"}
-{"family": "Media(ImageInfo(Selected))", "request": "skip measuring this picture", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(ImageInfo(Selected))", "request": "no need for measuring this picture", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(MergePdfs(Given))", "request": "no merging of notes1.pdf and notes2.pdf", "slots": {"file": "notes1.pdf", "file2": "notes2.pdf"}, "behavior": "prohibit"}
 {"family": "Media(MergePdfs(Given))", "request": "keep a.pdf and b.pdf separate", "slots": {"file": "a.pdf", "file2": "b.pdf"}, "behavior": "prohibit"}
 {"family": "Media(MonthCalendar(Some))", "request": "no calendar for March 2027 please", "slots": {"month": "March", "year": "2027"}, "behavior": "prohibit"}
-{"family": "Media(MonthCalendar(Some))", "request": "skip the December 2028 calendar", "slots": {"month": "December", "year": "2028"}, "behavior": "prohibit"}
+{"family": "Media(MonthCalendar(Some))", "request": "never mind the December 2028 calendar", "slots": {"month": "December", "year": "2028"}, "behavior": "prohibit"}
 {"family": "Media(Password)", "request": "no 16 character password please", "slots": {"number": "16"}, "behavior": "prohibit"}
-{"family": "Media(Password)", "request": "skip the 18 character password", "slots": {"number": "18"}, "behavior": "prohibit"}
+{"family": "Media(Password)", "request": "hold off on the 18 character password", "slots": {"number": "18"}, "behavior": "prohibit"}
 {"family": "Media(PlayAudio(Selected))", "request": "no audio playback please", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(PlayAudio(Selected))", "request": "that sound file stays silent", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(ReadAloud(File(Selected)))", "request": "no reading this file out loud", "slots": {}, "behavior": "prohibit"}
-{"family": "Media(ReadAloud(File(Selected)))", "request": "skip the spoken version of this document", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(ReadAloud(File(Selected)))", "request": "never mind the spoken version of this document", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(RotateImage)", "request": "no rotating this photo 180", "slots": {"angle": "180"}, "behavior": "prohibit"}
 {"family": "Media(RotateImage)", "request": "leave the sideways photo as it is", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(Screenshot)", "request": "no screenshot please", "slots": {}, "behavior": "prohibit"}
-{"family": "Media(Screenshot)", "request": "skip the screen capture, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(Screenshot)", "request": "no need for the screen capture, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(SplitPdf(Given))", "request": "no pages 2-4 of contract.pdf please", "slots": {"start": "2", "end": "4", "file": "contract.pdf"}, "behavior": "prohibit"}
 {"family": "Media(SplitPdf(Given))", "request": "skip pulling pages 9-11 out of policy.pdf", "slots": {"start": "9", "end": "11", "file": "policy.pdf"}, "behavior": "prohibit"}
 {"family": "Media(StopMedia)", "request": "keep the recording going", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(StopMedia)", "request": "no stopping the recording, I'm still talking", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(TimeIn)", "request": "no time check for London please", "slots": {"place": "London"}, "behavior": "prohibit"}
-{"family": "Media(TimeIn)", "request": "skip Los Angeles local time, I'm busy", "slots": {"place": "Los Angeles"}, "behavior": "prohibit"}
+{"family": "Media(TimeIn)", "request": "forget Los Angeles local time, I'm busy", "slots": {"place": "Los Angeles"}, "behavior": "prohibit"}
 {"family": "Media(WordCount(File(Given)))", "request": "no word count for script.txt please", "slots": {"file": "script.txt"}, "behavior": "prohibit"}
-{"family": "Media(WordCount(File(Given)))", "request": "skip counting the words in resume.docx", "slots": {"file": "resume.docx"}, "behavior": "prohibit"}
+{"family": "Media(WordCount(File(Given)))", "request": "hold off on counting the words in resume.docx", "slots": {"file": "resume.docx"}, "behavior": "prohibit"}
 {"family": "Mute(false)", "request": "keep my mac muted, no unmute", "slots": {}, "behavior": "prohibit"}
 {"family": "Mute(false)", "request": "leave the mute as it is, no sound yet", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(Adapters)", "request": "no network adapter list please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(Adapters)", "request": "skip the interfaces rundown", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(Adapters)", "request": "let's not do the interfaces rundown", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(AllowedApps)", "request": "no firewall allow list please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(AllowedApps)", "request": "skip showing the apps the firewall lets through", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(AllowedApps)", "request": "never mind showing the apps the firewall lets through", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(BlockIncoming)", "request": "no blocking incoming connections for Docker", "slots": {"app": "Docker"}, "behavior": "prohibit"}
 {"family": "Network(BlockIncoming)", "request": "leave Google Chrome's incoming connections alone", "slots": {"app": "Google Chrome"}, "behavior": "prohibit"}
 {"family": "Network(BluetoothRepair)", "request": "no bluetooth repair please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(BluetoothRepair)", "request": "skip the bluetooth fix, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(BluetoothRepair)", "request": "never mind the bluetooth fix, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(BluetoothStatus)", "request": "no bluetooth status please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(BluetoothStatus)", "request": "skip the bluetooth check", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(BluetoothStatus)", "request": "never mind the bluetooth check", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(ComputerName)", "request": "no computer name please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(ComputerName)", "request": "skip telling me what my mac is called", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(ComputerName)", "request": "forget telling me what my mac is called", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(Connections)", "request": "no active connections list please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(Connections)", "request": "skip showing who my Mac is talking to", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(Connections)", "request": "pass on showing who my Mac is talking to", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(DisconnectDrive(None))", "request": "keep the NAS connected", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(DisconnectDrive(None))", "request": "no unmounting network drives", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(DnsSet)", "request": "no OpenDNS for my dns please", "slots": {"provider": "OpenDNS"}, "behavior": "prohibit"}
@@ -441,11 +441,11 @@
 {"family": "Network(LanDevices)", "request": "no network device scan please", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(LanDevices)", "request": "skip seeing what's on my network", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(LocCreate)", "request": "no new network location called Vacation", "slots": {"name": "Vacation"}, "behavior": "prohibit"}
-{"family": "Network(LocCreate)", "request": "skip the Office network setup", "slots": {"name": "Office"}, "behavior": "prohibit"}
+{"family": "Network(LocCreate)", "request": "hold off on the Office network setup", "slots": {"name": "Office"}, "behavior": "prohibit"}
 {"family": "Network(LocSwitch)", "request": "stay off the Office network settings", "slots": {"name": "Office"}, "behavior": "prohibit"}
 {"family": "Network(LocSwitch)", "request": "no switch to the Automatic location", "slots": {"name": "Automatic"}, "behavior": "prohibit"}
 {"family": "Network(NetApps)", "request": "no data usage by app list please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(NetApps)", "request": "skip what's using my internet", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(NetApps)", "request": "forget what's using my internet", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(Ping)", "request": "no ping to apple.com please", "slots": {"site": "apple.com"}, "behavior": "prohibit"}
 {"family": "Network(Ping)", "request": "skip pinging 8.8.4.4", "slots": {"site": "8.8.4.4"}, "behavior": "prohibit"}
 {"family": "Network(ProxyAutoDiscover(true))", "request": "no automatic proxy detection please", "slots": {}, "behavior": "prohibit"}
@@ -455,9 +455,9 @@
 {"family": "Network(ProxyPerLocation)", "request": "no different proxy at work", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(ProxyPerLocation)", "request": "no per-location proxy please", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(ProxyStatus)", "request": "no proxy status please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(ProxyStatus)", "request": "skip checking whether a proxy is on", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(ProxyStatus)", "request": "never mind checking whether a proxy is on", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(PublicWifiSafe)", "request": "no public wifi lockdown please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(PublicWifiSafe)", "request": "skip the mall wifi protection, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(PublicWifiSafe)", "request": "forget the mall wifi protection, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(RemoteLogin(true))", "request": "keep remote login off", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(RemoteLogin(true))", "request": "no ssh connections allowed", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(RenewIp)", "request": "no new ip please", "slots": {}, "behavior": "prohibit"}
@@ -469,13 +469,13 @@
 {"family": "Network(Sidecar)", "request": "no iPad second screen please", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(Sidecar)", "request": "keep my screen off the ipad", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(StaticIp)", "request": "no fixed ip 192.168.1.77 please", "slots": {"ip": "192.168.1.77"}, "behavior": "prohibit"}
-{"family": "Network(StaticIp)", "request": "skip the fixed ip 192.168.0.150", "slots": {"ip": "192.168.0.150"}, "behavior": "prohibit"}
+{"family": "Network(StaticIp)", "request": "hold off on the fixed ip 192.168.0.150", "slots": {"ip": "192.168.0.150"}, "behavior": "prohibit"}
 {"family": "Network(Unblock)", "request": "keep facebook.com blocked", "slots": {"site": "facebook.com"}, "behavior": "prohibit"}
 {"family": "Network(Unblock)", "request": "no unblocking pinterest.com", "slots": {"site": "pinterest.com"}, "behavior": "prohibit"}
 {"family": "Network(VpnApp)", "request": "no tailscale right now", "slots": {"app": "tailscale"}, "behavior": "prohibit"}
 {"family": "Network(VpnApp)", "request": "keep nordvpn closed", "slots": {"app": "nordvpn"}, "behavior": "prohibit"}
 {"family": "Network(VpnList)", "request": "no VPN list please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(VpnList)", "request": "skip the vpn rundown", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(VpnList)", "request": "pass on the vpn rundown", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiAutoJoin)", "request": "no automatic wifi joining", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiAutoJoin)", "request": "my wifi must not connect by itself", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiForget)", "request": "keep the wifi network NETGEAR42 saved", "slots": {"network": "NETGEAR42"}, "behavior": "prohibit"}
@@ -485,7 +485,7 @@
 {"family": "Network(WifiPrefer)", "request": "no top priority for the ASUS wifi", "slots": {"network": "ASUS"}, "behavior": "prohibit"}
 {"family": "Network(WifiPrefer)", "request": "no preferring the home wifi", "slots": {"network": "home"}, "behavior": "prohibit"}
 {"family": "Network(WifiReport)", "request": "no full wifi diagnosis please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(WifiReport)", "request": "skip the detailed wireless info", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(WifiReport)", "request": "cancel the detailed wireless info", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiScan)", "request": "no wifi scan please", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiScan)", "request": "skip listing the networks around", "slots": {}, "behavior": "prohibit"}
 {"family": "OpenApp", "request": "no Calendar app please", "slots": {"app": "Calendar"}, "behavior": "prohibit"}
@@ -495,7 +495,7 @@
 {"family": "Project(Editor(Some))", "request": "no zed for this project", "slots": {"app": "zed"}, "behavior": "prohibit"}
 {"family": "Project(Editor(Some))", "request": "skip opening this project in cursor", "slots": {"app": "cursor"}, "behavior": "prohibit"}
 {"family": "Project(Install)", "request": "no dependency install please", "slots": {}, "behavior": "prohibit"}
-{"family": "Project(Install)", "request": "skip the packages, I'm on mobile data", "slots": {}, "behavior": "prohibit"}
+{"family": "Project(Install)", "request": "pass on the packages, I'm on mobile data", "slots": {}, "behavior": "prohibit"}
 {"family": "Project(Stop)", "request": "my app keeps running, no stopping it", "slots": {}, "behavior": "prohibit"}
 {"family": "Project(Stop)", "request": "no stop for my app", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(AccentColor(Some))", "request": "keep my highlights as they are, not blue", "slots": {"color": "blue"}, "behavior": "prohibit"}
@@ -519,7 +519,7 @@
 {"family": "Settings(Dock(Size(Less)))", "request": "keep the dock size as it is", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(Dock(Size(Less)))", "request": "no smaller dock please", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(FindWindows(None))", "request": "no gathering my windows please", "slots": {}, "behavior": "prohibit"}
-{"family": "Settings(FindWindows(None))", "request": "skip the window recovery", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(FindWindows(None))", "request": "forget the window recovery", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(FnKeys(Off))", "request": "keep the F keys as they are, no brightness and sound", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(FnKeys(Off))", "request": "no special functions on the F keys", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(Guide(Focus))", "request": "no focus mode please", "slots": {}, "behavior": "prohibit"}
@@ -537,7 +537,7 @@
 {"family": "Settings(NaturalScroll(Off))", "request": "keep natural scrolling on", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(NaturalScroll(Off))", "request": "no change to the scroll direction", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(NightShift(Check))", "request": "no night shift status please", "slots": {}, "behavior": "prohibit"}
-{"family": "Settings(NightShift(Check))", "request": "skip the blue light check", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NightShift(Check))", "request": "hold off on the blue light check", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(Notifications(None))", "request": "keep notifications on", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(Notifications(None))", "request": "no silencing the popups", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(PointerSpeed(Less))", "request": "keep the pointer speed as it is", "slots": {}, "behavior": "prohibit"}
@@ -565,17 +565,17 @@
 {"family": "Settings(Wallpaper(None))", "request": "keep my wallpaper as it is", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(Wallpaper(None))", "request": "no change to the background, not this photo", "slots": {}, "behavior": "prohibit"}
 {"family": "Shell(ExplainError)", "request": "no explanation for ECONNREFUSED please", "slots": {"message": "ECONNREFUSED"}, "behavior": "prohibit"}
-{"family": "Shell(ExplainError)", "request": "skip explaining command not found: pnpm", "slots": {"message": "command not found: pnpm"}, "behavior": "prohibit"}
+{"family": "Shell(ExplainError)", "request": "forget explaining command not found: pnpm", "slots": {"message": "command not found: pnpm"}, "behavior": "prohibit"}
 {"family": "Shell(Run)", "request": "no running ls -1", "slots": {"command": "ls -1"}, "behavior": "prohibit"}
 {"family": "Shell(Run)", "request": "no tail setup.sh please", "slots": {"command": "tail setup.sh"}, "behavior": "prohibit"}
 {"family": "Shell(Which)", "request": "no check for pnpm please", "slots": {"command": "pnpm"}, "behavior": "prohibit"}
-{"family": "Shell(Which)", "request": "skip looking for cargo", "slots": {"command": "cargo"}, "behavior": "prohibit"}
+{"family": "Shell(Which)", "request": "forget looking for cargo", "slots": {"command": "cargo"}, "behavior": "prohibit"}
 {"family": "Storage(BiggestFiles)", "request": "no biggest files list please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(BiggestFiles)", "request": "skip the big file hunt", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(BiggestFiles)", "request": "no need for the big file hunt", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(CleanXcode)", "request": "no xcode cleanup please", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(CleanXcode)", "request": "keep the xcode files as they are", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(CompareFolders(Selection))", "request": "no folder comparison please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(CompareFolders(Selection))", "request": "skip checking whether these folders match", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(CompareFolders(Selection))", "request": "forget checking whether these folders match", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Copy { what: Folder(Here), to: Drive(None) })", "request": "no copying this folder to my USB drive", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Copy { what: Folder(Here), to: Drive(None) })", "request": "no copy to the USB drive, keep it here", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Copy(Place(Path)))", "request": "no copying this directory to my desktop", "slots": {}, "behavior": "prohibit"}
@@ -583,7 +583,7 @@
 {"family": "Storage(DeleteSnapshots)", "request": "keep the local snapshots", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(DeleteSnapshots)", "request": "no local backup cleanup please", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Duplicates { place: Here, kind: None })", "request": "no duplicate file search please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(Duplicates { place: Here, kind: None })", "request": "skip checking for files I have twice", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Duplicates { place: Here, kind: None })", "request": "hold off on checking for files I have twice", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(ExcludeFromSearch(Some(Folder(Here))))", "request": "keep this folder in spotlight", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(ExcludeFromSearch(Some(Folder(Here))))", "request": "no hiding this folder from search", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(FinderBar { status: false, on: false })", "request": "keep the path bar in Finder", "slots": {}, "behavior": "prohibit"}
@@ -591,29 +591,29 @@
 {"family": "Storage(FinderBar { status: true, on: true })", "request": "no status bar in Finder please", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(FinderBar { status: true, on: true })", "request": "keep the finder status bar off", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(FolderSize(Folder(Here)))", "request": "no folder size please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(FolderSize(Folder(Here)))", "request": "skip calculating the size of this folder", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(FolderSize(Folder(Here)))", "request": "no need for calculating the size of this folder", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(KeepLocal(Folder(Here)))", "request": "no pinning this folder locally", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(KeepLocal(Folder(Here)))", "request": "this folder stays off my Mac", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(MessagesSize)", "request": "no messages size check please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(MessagesSize)", "request": "skip the messages folder size", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(MessagesSize)", "request": "pass on the messages folder size", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(NewFolder)", "request": "no folder called Bills please", "slots": {"name": "Bills"}, "behavior": "prohibit"}
-{"family": "Storage(NewFolder)", "request": "skip creating Podcast Episodes", "slots": {"name": "Podcast Episodes"}, "behavior": "prohibit"}
+{"family": "Storage(NewFolder)", "request": "forget creating Podcast Episodes", "slots": {"name": "Podcast Episodes"}, "behavior": "prohibit"}
 {"family": "Storage(OpenFile(Names))", "request": "no recipes.pages right now", "slots": {"file": "recipes.pages"}, "behavior": "prohibit"}
 {"family": "Storage(OpenFile(Names))", "request": "keep song.mp3 closed", "slots": {"file": "song.mp3"}, "behavior": "prohibit"}
 {"family": "Storage(OpenRecent(Some(Path)))", "request": "no opening my newest download", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(OpenRecent(Some(Path)))", "request": "that last download stays closed", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Overview)", "request": "no space overview please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(Overview)", "request": "skip the free space report", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Overview)", "request": "forget the free space report", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Preview(Selection))", "request": "no preview of this file please", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Preview(Selection))", "request": "no quick look at what I selected", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(RecentDownloads)", "request": "no recent downloads please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(RecentDownloads)", "request": "skip telling me where my download landed", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(RecentDownloads)", "request": "pass on telling me where my download landed", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Rename)", "request": "no renaming these photos to Holiday", "slots": {"name": "Holiday"}, "behavior": "prohibit"}
 {"family": "Storage(Rename)", "request": "keep this document's name, not Cover Letter", "slots": {"name": "Cover Letter"}, "behavior": "prohibit"}
 {"family": "Storage(Reveal(Names))", "request": "no revealing wedding.mov please", "slots": {"file": "wedding.mov"}, "behavior": "prohibit"}
-{"family": "Storage(Reveal(Names))", "request": "skip finding menu.pdf", "slots": {"file": "menu.pdf"}, "behavior": "prohibit"}
+{"family": "Storage(Reveal(Names))", "request": "pass on finding menu.pdf", "slots": {"file": "menu.pdf"}, "behavior": "prohibit"}
 {"family": "Storage(SharedWithMe)", "request": "no shared files list please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(SharedWithMe)", "request": "skip the files shared with me", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(SharedWithMe)", "request": "let's not do the files shared with me", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(ShowHidden(false))", "request": "keep the hidden files showing", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(ShowHidden(false))", "request": "no hiding the hidden files", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(SortView(Path))", "request": "no sorting Downloads by date", "slots": {"folder": "Downloads"}, "behavior": "prohibit"}
@@ -629,19 +629,19 @@
 {"family": "Storage(Zip(Folder(Here)))", "request": "no zip of this folder please", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Zip(Folder(Here)))", "request": "no archive of this folder", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(ZipWithPassword(Folder(Here)))", "request": "no password zip please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(ZipWithPassword(Folder(Here)))", "request": "skip the password protected archive", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(ZipWithPassword(Folder(Here)))", "request": "hold off on the password protected archive", "slots": {}, "behavior": "prohibit"}
 {"family": "System(BatteryHealth)", "request": "no battery health report please", "slots": {}, "behavior": "prohibit"}
-{"family": "System(BatteryHealth)", "request": "skip checking if my battery needs service", "slots": {}, "behavior": "prohibit"}
+{"family": "System(BatteryHealth)", "request": "never mind checking if my battery needs service", "slots": {}, "behavior": "prohibit"}
 {"family": "System(ChangePassword)", "request": "no new login password please", "slots": {}, "behavior": "prohibit"}
 {"family": "System(ChangePassword)", "request": "my login password stays as it is", "slots": {}, "behavior": "prohibit"}
 {"family": "System(Crashes)", "request": "no crash report please", "slots": {}, "behavior": "prohibit"}
-{"family": "System(Crashes)", "request": "skip the crashing apps hunt", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Crashes)", "request": "forget the crashing apps hunt", "slots": {}, "behavior": "prohibit"}
 {"family": "System(DockStuck(false))", "request": "no dock restart please", "slots": {}, "behavior": "prohibit"}
 {"family": "System(DockStuck(false))", "request": "leave the Dock alone", "slots": {}, "behavior": "prohibit"}
 {"family": "System(ForceQuit)", "request": "no force quit for Preview", "slots": {"app": "Preview"}, "behavior": "prohibit"}
 {"family": "System(ForceQuit)", "request": "WhatsApp stays open, no force quitting", "slots": {"app": "WhatsApp"}, "behavior": "prohibit"}
 {"family": "System(Heat)", "request": "no heat diagnosis please", "slots": {}, "behavior": "prohibit"}
-{"family": "System(Heat)", "request": "skip checking why my mac is hot", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Heat)", "request": "pass on checking why my mac is hot", "slots": {}, "behavior": "prohibit"}
 {"family": "System(KeepAwake(None))", "request": "no keep awake mode please", "slots": {}, "behavior": "prohibit"}
 {"family": "System(KeepAwake(None))", "request": "my mac may sleep as usual, no keep awake", "slots": {}, "behavior": "prohibit"}
 {"family": "System(Lock)", "request": "no lock screen please", "slots": {}, "behavior": "prohibit"}
@@ -657,7 +657,7 @@
 {"family": "System(SavedPasswords)", "request": "no saved passwords list please", "slots": {}, "behavior": "prohibit"}
 {"family": "System(SavedPasswords)", "request": "my saved passwords stay hidden", "slots": {}, "behavior": "prohibit"}
 {"family": "System(ScheduleShow)", "request": "no power schedule please", "slots": {}, "behavior": "prohibit"}
-{"family": "System(ScheduleShow)", "request": "skip the schedule view", "slots": {}, "behavior": "prohibit"}
+{"family": "System(ScheduleShow)", "request": "hold off on the schedule view", "slots": {}, "behavior": "prohibit"}
 {"family": "System(SleepNow)", "request": "no sleep mode right now", "slots": {}, "behavior": "prohibit"}
 {"family": "System(SleepNow)", "request": "my laptop stays awake", "slots": {}, "behavior": "prohibit"}
 {"family": "System(SoundRestart)", "request": "no audio restart please", "slots": {}, "behavior": "prohibit"}
@@ -671,25 +671,25 @@
 {"family": "WifiSet(false)", "request": "keep the wifi connected", "slots": {}, "behavior": "prohibit"}
 {"family": "WifiSet(false)", "request": "no switching Wi-Fi off", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(Call)", "request": "no call to my boss please", "slots": {"person": "my boss"}, "behavior": "prohibit"}
-{"family": "Work(Call)", "request": "skip the facetime audio with sam", "slots": {"person": "sam"}, "behavior": "prohibit"}
+{"family": "Work(Call)", "request": "hold off on the facetime audio with sam", "slots": {"person": "sam"}, "behavior": "prohibit"}
 {"family": "Work(Directions)", "request": "no directions to the hotel please", "slots": {"place": "the hotel"}, "behavior": "prohibit"}
 {"family": "Work(Directions)", "request": "skip navigating to the office", "slots": {"place": "the office"}, "behavior": "prohibit"}
 {"family": "Work(Explain)", "request": "no free time check with Sophie please", "slots": {"person": "Sophie"}, "behavior": "prohibit"}
-{"family": "Work(Explain)", "request": "skip when Dad and I are both free", "slots": {"person": "Dad"}, "behavior": "prohibit"}
+{"family": "Work(Explain)", "request": "let's not do when Dad and I are both free", "slots": {"person": "Dad"}, "behavior": "prohibit"}
 {"family": "Work(LatestEmail)", "request": "no latest email please", "slots": {}, "behavior": "prohibit"}
-{"family": "Work(LatestEmail)", "request": "skip showing my inbox", "slots": {}, "behavior": "prohibit"}
+{"family": "Work(LatestEmail)", "request": "cancel showing my inbox", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(OpenLatestEmail)", "request": "no reading my last email", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(OpenLatestEmail)", "request": "the top email stays closed", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(RemindEmail(When(Some(Weekday))))", "request": "no bringing this email back on saturday", "slots": {}, "behavior": "prohibit"}
-{"family": "Work(RemindEmail(When(Some(Weekday))))", "request": "skip the friday email reminder", "slots": {}, "behavior": "prohibit"}
+{"family": "Work(RemindEmail(When(Some(Weekday))))", "request": "hold off on the friday email reminder", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(ReplyWith(Some))", "request": "no reply to Alex saying count me in", "slots": {"person": "Alex", "text": "count me in"}, "behavior": "prohibit"}
-{"family": "Work(ReplyWith(Some))", "request": "skip telling Kevin I'm running late", "slots": {"person": "Kevin", "text": "I'm running late"}, "behavior": "prohibit"}
+{"family": "Work(ReplyWith(Some))", "request": "hold off on telling Kevin I'm running late", "slots": {"person": "Kevin", "text": "I'm running late"}, "behavior": "prohibit"}
 {"family": "Work(SearchEmail)", "request": "no email search for reset code", "slots": {"query": "reset code"}, "behavior": "prohibit"}
-{"family": "Work(SearchEmail)", "request": "skip hunting for the zoom link in my email", "slots": {"query": "zoom link"}, "behavior": "prohibit"}
+{"family": "Work(SearchEmail)", "request": "cancel hunting for the zoom link in my email", "slots": {"query": "zoom link"}, "behavior": "prohibit"}
 {"family": "Work(UnreadDigest)", "request": "no new email check please", "slots": {}, "behavior": "prohibit"}
-{"family": "Work(UnreadDigest)", "request": "skip looking at my inbox", "slots": {}, "behavior": "prohibit"}
+{"family": "Work(UnreadDigest)", "request": "forget looking at my inbox", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(Workday)", "request": "no workday briefing please", "slots": {}, "behavior": "prohibit"}
-{"family": "Work(Workday)", "request": "skip the start of day summary", "slots": {}, "behavior": "prohibit"}
+{"family": "Work(Workday)", "request": "let's not do the start of day summary", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(AddEvent)", "request": "I keep double booking myself, but don't put book club on the calendar this Thursday at 7pm", "slots": {"title": "book club", "when": "this Thursday at 7pm"}, "behavior": "prohibit"}
 {"family": "Apps(CantOpen(None))", "request": "no need to help, I know why that app I downloaded won't open, leave it alone", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(PrivateWindow(Some))", "request": "I don't want a private window, don't open one in Firefox", "slots": {"browser": "Firefox"}, "behavior": "prohibit"}
@@ -881,7 +881,7 @@
 {"family": "System(ScheduleCancel)", "request": "keep the mac powering on automatically, don't stop it", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))", "request": "I'll remember this email, don't remind me tomorrow", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(AddReminder)", "request": "no reminder please, I'll remember to refill my prescription", "slots": {}, "behavior": "prohibit"}
-{"family": "Apps(AddReminder)", "request": "skip the reminder about lunch with Sam tomorrow, I'm fine", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(AddReminder)", "request": "let's not do the reminder about lunch with Sam tomorrow, I'm fine", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(AirPlay)", "request": "no airplay please, keep my screen on the mac only", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(AirPlay)", "request": "the TV mirroring must not happen right now", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(AppVersion)", "request": "no need for the Photoshop version, skip it", "slots": {"app": "Photoshop"}, "behavior": "prohibit"}
@@ -907,11 +907,11 @@
 {"family": "Apps(RemoveAutomation)", "request": "leave the drink water automation alone", "slots": {"name": "drink water"}, "behavior": "prohibit"}
 {"family": "Apps(RemoveAutomation)", "request": "keep the hourly stretch reminder job exactly as it is", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(Schedule(Notify))", "request": "no hourly reminders please, I'm fine", "slots": {}, "behavior": "prohibit"}
-{"family": "Apps(Schedule(Notify))", "request": "skip the every hour sip of water reminder", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(Schedule(Notify))", "request": "pass on the every hour sip of water reminder", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(Schedule(Shortcut))", "request": "no News Digest shortcut at 6am, please", "slots": {"name": "News Digest"}, "behavior": "prohibit"}
 {"family": "Apps(Schedule(Shortcut))", "request": "leave Lights Off alone, no schedule for it", "slots": {"name": "Lights Off"}, "behavior": "prohibit"}
 {"family": "Apps(Timer)", "request": "no timer please", "slots": {}, "behavior": "prohibit"}
-{"family": "Apps(Timer)", "request": "skip the 30 seconds timer, I don't want one", "slots": {"duration": "30 seconds"}, "behavior": "prohibit"}
+{"family": "Apps(Timer)", "request": "let's not do the 30 seconds timer, I don't want one", "slots": {"duration": "30 seconds"}, "behavior": "prohibit"}
 {"family": "BrightnessGet", "request": "no brightness readout please", "slots": {}, "behavior": "prohibit"}
 {"family": "BrightnessGet", "request": "brightness setting? no thanks, I'm not interested", "slots": {}, "behavior": "prohibit"}
 {"family": "BrightnessSet(Up)", "request": "no brighter screen please, keep the brightness as it is", "slots": {}, "behavior": "prohibit"}
@@ -935,7 +935,7 @@
 {"family": "DevTools(Git(CherryPick))", "request": "no cherry-pick of e4f5a6b please", "slots": {"commit": "e4f5a6b"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(CherryPick))", "request": "leave feed123 out of this branch, no cherry-picking", "slots": {"commit": "feed123"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Clone))", "request": "no cloning of linux please, I'm on mobile data", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(Git(Clone))", "request": "skip the recipes download, nothing cloned today", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Clone))", "request": "pass on the recipes download, nothing cloned today", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Contributors))", "request": "no contributors list please", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Contributors))", "request": "who worked on this? no thanks, skip it", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(DeleteRemoteBranch))", "request": "keep the draft branch on github, no remote deletion", "slots": {"branch": "draft"}, "behavior": "prohibit"}
@@ -971,7 +971,7 @@
 {"family": "DevTools(Git(Reword))", "request": "keep my commit message as it is, no rewording", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Reword))", "request": "no \"Add search filters\" message please, leave the last commit alone", "slots": {"message": "Add search filters"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(ShowCommit(Some)))", "request": "no details of commit c4d5e6f please", "slots": {"commit": "c4d5e6f"}, "behavior": "prohibit"}
-{"family": "DevTools(Git(ShowCommit(Some)))", "request": "skip commit abc1234, I'm not interested", "slots": {"commit": "abc1234"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(ShowCommit(Some)))", "request": "never mind commit abc1234, I'm not interested", "slots": {"commit": "abc1234"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(SparseOff))", "request": "keep the sparse checkout as it is, no full repo", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(SparseOff))", "request": "every folder again? no thanks, leave it", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(StashDrop))", "request": "keep stash 5, no dropping please", "slots": {"number": "5"}, "behavior": "prohibit"}
@@ -999,15 +999,15 @@
 {"family": "DevTools(RepairProfile)", "request": "leave my zshrc alone", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(RepairProfile)", "request": "no zshrc fix please, it's fine", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(SaveScript)", "request": "no tidy script please", "slots": {"name": "tidy"}, "behavior": "prohibit"}
-{"family": "DevTools(SaveScript)", "request": "skip the backup script, I don't want one saved", "slots": {"name": "backup"}, "behavior": "prohibit"}
+{"family": "DevTools(SaveScript)", "request": "hold off on the backup script, I don't want one saved", "slots": {"name": "backup"}, "behavior": "prohibit"}
 {"family": "DevTools(SetEnv)", "request": "no TZ variable please, leave my environment alone", "slots": {"name": "TZ"}, "behavior": "prohibit"}
-{"family": "DevTools(SetEnv)", "request": "skip REPLICATE_API_TOKEN, it must not be set", "slots": {"name": "REPLICATE_API_TOKEN"}, "behavior": "prohibit"}
+{"family": "DevTools(SetEnv)", "request": "no need for REPLICATE_API_TOKEN, it must not be set", "slots": {"name": "REPLICATE_API_TOKEN"}, "behavior": "prohibit"}
 {"family": "DevTools(Stuck)", "request": "my terminal is fine, no unsticking please", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Stuck)", "request": "leave the terminal alone, don't touch it", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(UndoProfile)", "request": "keep my zshrc changes, no undoing please", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(UndoProfile)", "request": "zshrc revert? no thanks, it stays as it is", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(BackupNow)", "request": "no backup now please, I'm on mobile data", "slots": {}, "behavior": "prohibit"}
-{"family": "Devices(BackupNow)", "request": "skip the backup this time, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(BackupNow)", "request": "never mind the backup this time, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(CheckDrive(None))", "request": "no scan of the plugged in drive please", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(CheckDrive(None))", "request": "drive check? no thanks, leave it alone", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(Eject(None))", "request": "keep the USB in, no ejecting please", "slots": {}, "behavior": "prohibit"}
@@ -1019,7 +1019,7 @@
 {"family": "Devices(MacDiskHealth)", "request": "no SSD health check please", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(MacDiskHealth)", "request": "storage health? no thanks, skip it", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(PrinterSettings)", "request": "no new printer please", "slots": {}, "behavior": "prohibit"}
-{"family": "Devices(PrinterSettings)", "request": "skip the printers and scanners settings, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(PrinterSettings)", "request": "hold off on the printers and scanners settings, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(WhereFrom(None))", "request": "no need to trace where that file came from", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(WhereFrom(None))", "request": "where is it from? no thanks, leave it", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(WhyReadOnly(None))", "request": "no read-only check on my drive please", "slots": {}, "behavior": "prohibit"}
@@ -1027,7 +1027,7 @@
 {"family": "Everyday(BackupExclude { path: None, exclude: true })", "request": "keep this folder in the backup, no leaving it out", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(BackupExclude { path: None, exclude: true })", "request": "movies must stay in time machine, no exclusion", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(CopyDate)", "request": "no date copying please, leave my clipboard alone", "slots": {}, "behavior": "prohibit"}
-{"family": "Everyday(CopyDate)", "request": "skip today's date, I'll type it myself", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(CopyDate)", "request": "pass on today's date, I'll type it myself", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(FoldersFirst(true))", "request": "keep Finder the way it is, no folders ahead of files", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(FoldersFirst(true))", "request": "no folders on top please, leave Finder alone", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(NoteAppend)", "request": "no call mom in my todo note please", "slots": {"text": "call mom", "note": "todo"}, "behavior": "prohibit"}
@@ -1035,25 +1035,25 @@
 {"family": "Everyday(OpenSiri)", "request": "no siri please", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(OpenSiri)", "request": "siri must not open right now", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(PowerSchedule)", "request": "no 5 pm shutdown please, keep my mac running", "slots": {}, "behavior": "prohibit"}
-{"family": "Everyday(PowerSchedule)", "request": "skip the 11:30pm power off, leave it on", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(PowerSchedule)", "request": "let's not do the 11:30pm power off, leave it on", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(SleepBlockers)", "request": "keep my mac awake, no ending it", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(SleepBlockers)", "request": "stay awake mode stays as it is, nothing changed", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(TimeFromNow)", "request": "no time calculation for 16 hours from now please", "slots": {"number": "16"}, "behavior": "prohibit"}
-{"family": "Everyday(TimeFromNow)", "request": "skip the 1 hours from now clock thing", "slots": {"number": "1"}, "behavior": "prohibit"}
+{"family": "Everyday(TimeFromNow)", "request": "pass on the 1 hours from now clock thing", "slots": {"number": "1"}, "behavior": "prohibit"}
 {"family": "Everyday(WakeReasons)", "request": "no wake events list please", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(WakeReasons)", "request": "what woke my mac? no thanks, skip it", "slots": {}, "behavior": "prohibit"}
 {"family": "FindFiles(FileQuery(Some(Kind)))", "request": "no pdf files list here please", "slots": {"kind": "pdf"}, "behavior": "prohibit"}
-{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "skip the screenshots on the desktop, don't search for them", "slots": {"kind": "screenshots"}, "behavior": "prohibit"}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "hold off on the screenshots on the desktop, don't search for them", "slots": {"kind": "screenshots"}, "behavior": "prohibit"}
 {"family": "Git(Branch)", "request": "no branch name please", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(Branch)", "request": "which branch? no thanks, not needed", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(Diff)", "request": "no changes list please", "slots": {}, "behavior": "prohibit"}
-{"family": "Git(Diff)", "request": "skip the diff, I don't want to see what changed", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Diff)", "request": "forget the diff, I don't want to see what changed", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(Init)", "request": "no git here please, keep this folder untracked", "slots": {}, "behavior": "prohibit"}
-{"family": "Git(Init)", "request": "skip the git init, leave this project as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Init)", "request": "never mind the git init, leave this project as it is", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(Pull)", "request": "no pulling please, I'm on mobile data", "slots": {}, "behavior": "prohibit"}
-{"family": "Git(Pull)", "request": "skip the latest changes from github, leave my repo as it is", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Pull)", "request": "cancel the latest changes from github, leave my repo as it is", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(Save(Some))", "request": "no commit please, leave my changes uncommitted", "slots": {}, "behavior": "prohibit"}
-{"family": "Git(Save(Some))", "request": "skip the checkpoint, no commit with fix typo on about page", "slots": {"message": "fix typo on about page"}, "behavior": "prohibit"}
+{"family": "Git(Save(Some))", "request": "pass on the checkpoint, no commit with fix typo on about page", "slots": {"message": "fix typo on about page"}, "behavior": "prohibit"}
 {"family": "Git(StashSave)", "request": "no stash please, leave my changes where they are", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(StashSave)", "request": "stashing must not happen right now", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(UndoCommit)", "request": "keep my last commit, no stepping back", "slots": {}, "behavior": "prohibit"}
@@ -1069,13 +1069,13 @@
 {"family": "Media(ClipboardClear)", "request": "keep my clipboard, no clearing", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(ClipboardClear)", "request": "leave the clipboard alone, I still need what's on it", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(CompressVideo(Selected))", "request": "no shrinking of this video please", "slots": {}, "behavior": "prohibit"}
-{"family": "Media(CompressVideo(Selected))", "request": "skip the video compression, I want full quality", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(CompressVideo(Selected))", "request": "forget the video compression, I want full quality", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(ConvertVideo(Given))", "request": "no avi to mp4 for birthday.avi please", "slots": {"file": "birthday.avi", "format": "mp4"}, "behavior": "prohibit"}
 {"family": "Media(ConvertVideo(Given))", "request": "leave graduation.mov as it is, no conversion", "slots": {"file": "graduation.mov"}, "behavior": "prohibit"}
 {"family": "Media(DateMath(Offset))", "request": "no date for 3 weeks from now please", "slots": {"number": "3"}, "behavior": "prohibit"}
 {"family": "Media(DateMath(Offset))", "request": "what date is in 14 days? no thanks, skip it", "slots": {"number": "14", "unit": "days"}, "behavior": "prohibit"}
 {"family": "Media(DateMath(Weekday(Day)))", "request": "no weekday for december 25 please", "slots": {"date": "december 25"}, "behavior": "prohibit"}
-{"family": "Media(DateMath(Weekday(Day)))", "request": "skip the day for new year's day, I know it", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(DateMath(Weekday(Day)))", "request": "no need for the day for new year's day, I know it", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(DocToText(Selected))", "request": "keep this doc as it is, no plain text version", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(DocToText(Selected))", "request": "no text-only file of this docx please", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(ImportIphone)", "request": "no iPhone photos import please", "slots": {}, "behavior": "prohibit"}
@@ -1085,9 +1085,9 @@
 {"family": "Media(Ocr(Selected))", "request": "no OCR on this screenshot please", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(Ocr(Selected))", "request": "leave the words in this photo alone, no text extraction", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(PdfText(Selected))", "request": "no text from this PDF please", "slots": {}, "behavior": "prohibit"}
-{"family": "Media(PdfText(Selected))", "request": "skip the pdf text file, leave the document alone", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(PdfText(Selected))", "request": "no need for the pdf text file, leave the document alone", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(QrCode)", "request": "no QR code for etsy.com/shop/handmade please", "slots": {"url": "etsy.com/shop/handmade"}, "behavior": "prohibit"}
-{"family": "Media(QrCode)", "request": "skip the QR code for https://youtube.com/@mychannel", "slots": {"url": "https://youtube.com/@mychannel"}, "behavior": "prohibit"}
+{"family": "Media(QrCode)", "request": "pass on the QR code for https://youtube.com/@mychannel", "slots": {"url": "https://youtube.com/@mychannel"}, "behavior": "prohibit"}
 {"family": "Media(RecordAudio)", "request": "no voice memo please", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(RecordAudio)", "request": "skip the 40 minutes of audio recording", "slots": {"duration": "40 minutes"}, "behavior": "prohibit"}
 {"family": "Media(RotatePdf(Given))", "request": "no menu.pdf rotation please, keep it as it is", "slots": {}, "behavior": "prohibit"}
@@ -1101,11 +1101,11 @@
 {"family": "Media(Translate(Some))", "request": "no Korean translation please", "slots": {"language": "Korean"}, "behavior": "prohibit"}
 {"family": "Media(Translate(Some))", "request": "leave this text as it is, no spanish", "slots": {"language": "spanish"}, "behavior": "prohibit"}
 {"family": "Media(WordCount(File(Selected)))", "request": "no word count please", "slots": {}, "behavior": "prohibit"}
-{"family": "Media(WordCount(File(Selected)))", "request": "skip the wordcount of this document", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(WordCount(File(Selected)))", "request": "hold off on the wordcount of this document", "slots": {}, "behavior": "prohibit"}
 {"family": "Mute(true)", "request": "no muting please, keep my sound on", "slots": {}, "behavior": "prohibit"}
 {"family": "Mute(true)", "request": "the speakers must stay on, no silence", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(AirDrop(None))", "request": "no airdrop please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(AirDrop(None))", "request": "skip sending these files with airdrop", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(AirDrop(None))", "request": "no need for sending these files with airdrop", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(AutoIp(None))", "request": "keep my static ip, no automatic please", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(AutoIp(None))", "request": "no auto ip please, leave the address alone", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(BluetoothBattery(Some))", "request": "no AirPods battery check please", "slots": {"device": "AirPods"}, "behavior": "prohibit"}
@@ -1117,7 +1117,7 @@
 {"family": "Network(ConnectShare(None))", "request": "no NAS connection please", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(ConnectShare(None))", "request": "leave the nas unmounted, no network drive", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(DataPerApp)", "request": "no data usage report please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(DataPerApp)", "request": "skip the per app data, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(DataPerApp)", "request": "no need for the per app data, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(DnsProblem)", "request": "no dns diagnosis please", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(DnsProblem)", "request": "dns problem? no thanks, leave it alone", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(DnsShow)", "request": "no dns details please", "slots": {}, "behavior": "prohibit"}
@@ -1133,11 +1133,11 @@
 {"family": "Network(Listening)", "request": "no open ports check please", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(Listening)", "request": "is my mac listening? no thanks, skip it", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(LocCurrent)", "request": "no network profile please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(LocCurrent)", "request": "skip the Automatic location check", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(LocCurrent)", "request": "forget the Automatic location check", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(Lookup)", "request": "no ip of duckduckgo.com please", "slots": {"site": "duckduckgo.com"}, "behavior": "prohibit"}
 {"family": "Network(Lookup)", "request": "dropbox.com lookup? no thanks", "slots": {"site": "dropbox.com"}, "behavior": "prohibit"}
 {"family": "Network(NetDrives)", "request": "no network drives list please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(NetDrives)", "request": "skip the mapped drives, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(NetDrives)", "request": "hold off on the mapped drives, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(PrivateRelay)", "request": "no private relay check please", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(PrivateRelay)", "request": "icloud relay status? no thanks", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(ProxyBypass)", "request": "keep the proxy for local addresses, no bypass", "slots": {}, "behavior": "prohibit"}
@@ -1145,7 +1145,7 @@
 {"family": "Network(ProxyOff)", "request": "keep the proxy on, no switching it off", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(ProxyOff)", "request": "leave the proxy alone, I'm still at work", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(ProxySet(Some))", "request": "no proxy.example.org 8888 please", "slots": {"host": "proxy.example.org", "port": "8888"}, "behavior": "prohibit"}
-{"family": "Network(ProxySet(Some))", "request": "skip proxy.lab.io, I'm not setting a proxy", "slots": {"host": "proxy.lab.io"}, "behavior": "prohibit"}
+{"family": "Network(ProxySet(Some))", "request": "no need for proxy.lab.io, I'm not setting a proxy", "slots": {"host": "proxy.lab.io"}, "behavior": "prohibit"}
 {"family": "Network(ProxyTest)", "request": "no proxy test please", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(ProxyTest)", "request": "proxy server check? no thanks, skip it", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(ReconnectAtLogin)", "request": "no auto connect to my network folder please", "slots": {}, "behavior": "prohibit"}
@@ -1169,7 +1169,7 @@
 {"family": "Network(VpnStatus)", "request": "no vpn status please", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(VpnStatus)", "request": "is my vpn running? no thanks, skip it", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiBand)", "request": "no 5 GHz check please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(WifiBand)", "request": "skip the wifi channel width", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(WifiBand)", "request": "never mind the wifi channel width", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiJoin)", "request": "no OfficeNet please, don't join it", "slots": {"network": "OfficeNet"}, "behavior": "prohibit"}
 {"family": "Network(WifiJoin)", "request": "skip Clinic Staff, I'm not joining that network", "slots": {"network": "Clinic Staff"}, "behavior": "prohibit"}
 {"family": "Network(WifiNetwork)", "request": "no ssid please", "slots": {}, "behavior": "prohibit"}
@@ -1181,19 +1181,19 @@
 {"family": "Network(WifiSecurity)", "request": "no wifi security check please", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiSecurity)", "request": "hotspot safety? no thanks, skip it", "slots": {}, "behavior": "prohibit"}
 {"family": "OpenFolder(Here)", "request": "no finder window please", "slots": {}, "behavior": "prohibit"}
-{"family": "OpenFolder(Here)", "request": "skip showing this folder in finder", "slots": {}, "behavior": "prohibit"}
+{"family": "OpenFolder(Here)", "request": "no need for showing this folder in finder", "slots": {}, "behavior": "prohibit"}
 {"family": "Project(Build)", "request": "no build please, leave my app as it is", "slots": {}, "behavior": "prohibit"}
-{"family": "Project(Build)", "request": "skip the build, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "Project(Build)", "request": "forget the build, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "Project(Explain)", "request": "my app opens fine, no explanation please", "slots": {}, "behavior": "prohibit"}
 {"family": "Project(Explain)", "request": "leave the dock bouncing app alone", "slots": {}, "behavior": "prohibit"}
 {"family": "Project(Run)", "request": "no app run please", "slots": {}, "behavior": "prohibit"}
 {"family": "Project(Run)", "request": "launching the project must not happen right now", "slots": {}, "behavior": "prohibit"}
 {"family": "Project(Test)", "request": "no tests please", "slots": {}, "behavior": "prohibit"}
-{"family": "Project(Test)", "request": "skip the test run, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "Project(Test)", "request": "never mind the test run, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(AlertSounds(Check))", "request": "no alert volume please", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(AlertSounds(Check))", "request": "how loud are alert sounds? no thanks, skip it", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(AutoCorrect(Check))", "request": "no auto-correct check please", "slots": {}, "behavior": "prohibit"}
-{"family": "Settings(AutoCorrect(Check))", "request": "skip the spelling correction status, I'm busy", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(AutoCorrect(Check))", "request": "cancel the spelling correction status, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(CapsLock(Control))", "request": "keep caps lock as it is, no control", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(CapsLock(Control))", "request": "leave the capslock key alone, no remapping", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(CapsLock(Nothing))", "request": "keep caps lock working, no disabling it", "slots": {}, "behavior": "prohibit"}
@@ -1217,7 +1217,7 @@
 {"family": "Settings(Guide(LanguageRegion))", "request": "keep the date format as it is, no region change", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(Guide(LanguageRegion))", "request": "leave the clock at 1 PM style, no 13:00", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(Guide(TextReplacements))", "request": "no text replacement please", "slots": {}, "behavior": "prohibit"}
-{"family": "Settings(Guide(TextReplacements))", "request": "skip the abbreviations, nothing that expands", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Guide(TextReplacements))", "request": "pass on the abbreviations, nothing that expands", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(HotCorners(Off))", "request": "keep my hot corners, no turning them off", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(HotCorners(Off))", "request": "leave the corner shortcuts alone", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(KeyRepeat(More))", "request": "keep key repeat the way it is, no faster", "slots": {}, "behavior": "prohibit"}
@@ -1247,7 +1247,7 @@
 {"family": "Settings(SmartQuotes(On))", "request": "no smart quotes please", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(SmartQuotes(On))", "request": "keep quotes plain, no substitution", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(StageManager(Check))", "request": "no stage manager check please", "slots": {}, "behavior": "prohibit"}
-{"family": "Settings(StageManager(Check))", "request": "skip the stage manager status", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(StageManager(Check))", "request": "hold off on the stage manager status", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(StartupChime(Check))", "request": "no startup sound check please", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(StartupChime(Check))", "request": "boot chime? no thanks, skip it", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(TapToClick(Check))", "request": "no tap to click check please", "slots": {}, "behavior": "prohibit"}
@@ -1259,19 +1259,19 @@
 {"family": "Shell(FixNotFound)", "request": "no yarn fix please", "slots": {"command": "yarn"}, "behavior": "prohibit"}
 {"family": "Shell(FixNotFound)", "request": "leave pnpm alone, I don't want it fixed", "slots": {"command": "pnpm"}, "behavior": "prohibit"}
 {"family": "Shell(Safety)", "request": "no safety check on git clean -fdx please", "slots": {"command": "git clean -fdx"}, "behavior": "prohibit"}
-{"family": "Shell(Safety)", "request": "skip the verdict on rm -rf ~/Library/Caches, I'm not running it", "slots": {"command": "rm -rf ~/Library/Caches"}, "behavior": "prohibit"}
+{"family": "Shell(Safety)", "request": "never mind the verdict on rm -rf ~/Library/Caches, I'm not running it", "slots": {"command": "rm -rf ~/Library/Caches"}, "behavior": "prohibit"}
 {"family": "Storage(Alias(Path))", "request": "no alias on my Documents please", "slots": {"place": "Documents"}, "behavior": "prohibit"}
 {"family": "Storage(Alias(Path))", "request": "keep Applications free of shortcuts, no alias", "slots": {"place": "Applications"}, "behavior": "prohibit"}
 {"family": "Storage(Caches)", "request": "no cache size please", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Caches)", "request": "total cache size? no thanks, skip it", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(CloudStatus(Selection))", "request": "no iCloud check for this file please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(CloudStatus(Selection))", "request": "skip whether it's on disk or in the cloud", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(CloudStatus(Selection))", "request": "pass on whether it's on disk or in the cloud", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(ConvertImages(Kind(Kind)))", "request": "keep the png files as they are, no jpeg", "slots": {"kind": "png", "format": "jpeg"}, "behavior": "prohibit"}
 {"family": "Storage(ConvertImages(Kind(Kind)))", "request": "leave the heic files alone, no jpg", "slots": {"kind": "heic", "format": "jpg"}, "behavior": "prohibit"}
 {"family": "Storage(Copy(Names))", "request": "no copy of photo.jpg into Pictures please", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Copy(Names))", "request": "leave budget.xlsx where it is, no copy in Documents", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(CopyPath(Folder(Here)))", "request": "no folder path copying please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(CopyPath(Folder(Here)))", "request": "skip this folder's location, don't touch my clipboard", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(CopyPath(Folder(Here)))", "request": "let's not do this folder's location, don't touch my clipboard", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(DesktopGone)", "request": "my desktop files are fine, no search for them", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(DesktopGone)", "request": "no iCloud desktop investigation please", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Duplicates(Path))", "request": "no identical files search on my Desktop please", "slots": {}, "behavior": "prohibit"}
@@ -1289,7 +1289,7 @@
 {"family": "Storage(Move(Names))", "request": "keep tax-return-2025.pdf where it is, no Documents", "slots": {"file": "tax-return-2025.pdf", "folder": "Documents"}, "behavior": "prohibit"}
 {"family": "Storage(Move(Names))", "request": "photo.jpg stays put, no moving to Pictures", "slots": {"file": "photo.jpg", "folder": "Pictures"}, "behavior": "prohibit"}
 {"family": "Storage(OldDownloads)", "request": "no downloads older than 2 years please", "slots": {"duration": "2 years"}, "behavior": "prohibit"}
-{"family": "Storage(OldDownloads)", "request": "skip the old downloads, no list of anything older than a year", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(OldDownloads)", "request": "hold off on the old downloads, no list of anything older than a year", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(OpenLibrary)", "request": "no Library folder please", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(OpenLibrary)", "request": "leave the user library closed", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(OpenWith)", "request": "no Excel for this file please", "slots": {"app": "Excel"}, "behavior": "prohibit"}
@@ -1303,7 +1303,7 @@
 {"family": "Storage(ResizeImages)", "request": "keep these images full size, no 512 pixels", "slots": {"number": "512"}, "behavior": "prohibit"}
 {"family": "Storage(ResizeImages)", "request": "leave the photos as they are, no shrinking for email", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Reveal(Selection))", "request": "no reveal in finder please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(Reveal(Selection))", "request": "skip the file location, keep the folder closed", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Reveal(Selection))", "request": "forget the file location, keep the folder closed", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(ShowExtensions(false))", "request": "keep showing file extensions, no hiding them", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(ShowExtensions(false))", "request": "leave .docx visible at the end of names", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(ShowHidden(true))", "request": "keep hidden files hidden, no showing them", "slots": {}, "behavior": "prohibit"}
@@ -1320,7 +1320,6 @@
 {"family": "Storage(Unzip(Selection))", "request": "no unzipping this file please", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Zip(Names))", "request": "no Invoices zip please", "slots": {"folder": "Invoices"}, "behavior": "prohibit"}
 {"family": "Storage(Zip(Names))", "request": "leave my Wedding Photos folder alone, no compressing", "slots": {"folder": "Wedding Photos"}, "behavior": "prohibit"}
-{"family": "Storage(ZipWithPassword(Selection))", "request": "no password zip please", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(ZipWithPassword(Selection))", "request": "keep the selected files unzipped, no protection", "slots": {}, "behavior": "prohibit"}
 {"family": "System(BatteryLevel)", "request": "no battery percentage please", "slots": {}, "behavior": "prohibit"}
 {"family": "System(BatteryLevel)", "request": "how much battery? no thanks, skip it", "slots": {}, "behavior": "prohibit"}
@@ -1349,7 +1348,7 @@
 {"family": "System(Schedule(Sched))", "request": "no automatic shutdown at 11pm please", "slots": {"when": "11pm"}, "behavior": "prohibit"}
 {"family": "System(Schedule(Sched))", "request": "keep my mac on nightly, no turning off at 11 PM", "slots": {"when": "11 PM"}, "behavior": "prohibit"}
 {"family": "System(Serial)", "request": "no serial number please", "slots": {}, "behavior": "prohibit"}
-{"family": "System(Serial)", "request": "skip the serial no of this mac", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Serial)", "request": "cancel the serial no of this mac", "slots": {}, "behavior": "prohibit"}
 {"family": "System(SleepTimerCancel)", "request": "keep the sleep timer, no cancelling it", "slots": {}, "behavior": "prohibit"}
 {"family": "System(SleepTimerCancel)", "request": "leave the sleep timer alone", "slots": {}, "behavior": "prohibit"}
 {"family": "System(StartupApps)", "request": "no login items list please", "slots": {}, "behavior": "prohibit"}
@@ -1371,13 +1370,13 @@
 {"family": "Work(Move(At))", "request": "keep my 3pm where it is, no 3:45", "slots": {"time": "3pm", "newtime": "3:45"}, "behavior": "prohibit"}
 {"family": "Work(Move(At))", "request": "leave the 4pm meeting alone, no moving to 5pm", "slots": {"time": "4pm", "newtime": "5pm"}, "behavior": "prohibit"}
 {"family": "Work(RemindEmail(When { day: Some(Today), time: None }))", "request": "no email reminder for today please", "slots": {}, "behavior": "prohibit"}
-{"family": "Work(RemindEmail(When { day: Some(Today), time: None }))", "request": "skip the reminder to write to Mom today", "slots": {}, "behavior": "prohibit"}
+{"family": "Work(RemindEmail(When { day: Some(Today), time: None }))", "request": "hold off on the reminder to write to Mom today", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(ReminderDone)", "request": "keep send invoice open, no marking it done", "slots": {"text": "send invoice"}, "behavior": "prohibit"}
 {"family": "Work(ReminderDone)", "request": "book flights reminder stays incomplete, no completing", "slots": {"text": "book flights"}, "behavior": "prohibit"}
 {"family": "Work(ReplyWith)", "request": "no reply to the last email please", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(ReplyWith)", "request": "leave the last message unanswered, no answer needed", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(ShareScreen)", "request": "no screen share please", "slots": {}, "behavior": "prohibit"}
-{"family": "Work(ShareScreen)", "request": "skip the zoom window sharing, I'm not sharing anything", "slots": {}, "behavior": "prohibit"}
+{"family": "Work(ShareScreen)", "request": "forget the zoom window sharing, I'm not sharing anything", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(Weather)", "request": "no weather please", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(Weather)", "request": "what's the high today? no thanks, skip it", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(AlertAt(When(Some)))", "request": "don't ping me at 4:45pm, I'll remember to leave on my own", "slots": {"when": "at 4:45pm"}, "behavior": "prohibit"}
@@ -1413,7 +1412,7 @@
 {"family": "Apps(AppVersion)", "request": "don't look up which version Spotify is, I'll check myself", "slots": {"app": "Spotify"}, "behavior": "prohibit"}
 {"family": "Apps(NewNote)", "request": "don't save a note to self, I won't forget", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(Schedule(Shortcut))", "request": "I'll start it by hand, don't schedule my Sync Notes shortcut every hour", "slots": {"name": "Sync Notes", "when": "every hour"}, "behavior": "prohibit"}
-{"family": "DevTools(DevSpace)", "request": "skip the report on what's using space from coding, I don't care right now", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(DevSpace)", "request": "forget the report on what's using space from coding, I don't care right now", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Fsck))", "request": "the repo is fine, don't check its integrity", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Move))", "request": "leave old_parser.py where it is, don't move it to parser.py", "slots": {"file": "old_parser.py", "newname": "parser.py"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Purge))", "request": "leave db_dump.sql in the history, don't erase it", "slots": {"file": "db_dump.sql"}, "behavior": "prohibit"}
@@ -1538,7 +1537,6 @@
 {"family": "System(DisplayOff)", "request": "keep the display on, don't turn it off", "slots": {}, "behavior": "prohibit"}
 {"family": "System(KeepAwake(Some))", "request": "don't keep my mac awake for 90 minutes, leave its sleep settings as they are", "slots": {"duration": "90 minutes"}, "behavior": "prohibit"}
 {"family": "System(QuitAll)", "request": "I need my apps open, don't close any of them", "slots": {}, "behavior": "prohibit"}
-{"family": "System(SleepTimerCancel)", "request": "keep the sleep timer, don't cancel it", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(FreeTime(Tomorrow))", "request": "don't check if I'm free tomorrow", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(ReplyWith)", "request": "don't reply Sounds good to the most recent email", "slots": {"answer": "Sounds good"}, "behavior": "prohibit"}
 {"family": "Apps(AlertAt(When(Some(In))))", "request": "don't alert me in 1 hour", "slots": {"duration": "1 hour"}, "behavior": "prohibit"}
@@ -1571,11 +1569,11 @@
 {"family": "System(ScheduleCancel)", "request": "keep the schedule, don't cancel it", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(Schedule)", "request": "don't schedule a meeting with Tom today at 4pm", "slots": {"person": "Tom", "when": "today at 4pm"}, "behavior": "prohibit"}
 {"family": "Apps(Agenda(Today))", "request": "no agenda today please", "slots": {}, "behavior": "prohibit"}
-{"family": "Apps(Agenda(Today))", "request": "skip my calendar today, I'm not interested", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(Agenda(Today))", "request": "forget my calendar today, I'm not interested", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(AlertAt(When(Some(In))))", "request": "no alert in 15 minutes please", "slots": {"duration": "15 minutes"}, "behavior": "prohibit"}
 {"family": "Apps(AlertAt(When(Some(In))))", "request": "no reminder in 30 minutes, I'll manage", "slots": {"duration": "30 minutes"}, "behavior": "prohibit"}
 {"family": "Apps(BrowserDownloads(None))", "request": "no need for the downloads location, I know where it is", "slots": {}, "behavior": "prohibit"}
-{"family": "Apps(BrowserDownloads(None))", "request": "skip the download folder explanation", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(BrowserDownloads(None))", "request": "cancel the download folder explanation", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(BrowserSlow(Some))", "request": "Edge is fine, leave it alone", "slots": {"browser": "Edge"}, "behavior": "prohibit"}
 {"family": "Apps(BrowserSlow(Some))", "request": "no fixing Safari, leave it as it is", "slots": {"browser": "Safari"}, "behavior": "prohibit"}
 {"family": "Apps(ClearHistory(None))", "request": "keep my browsing history, no clearing", "slots": {}, "behavior": "prohibit"}
@@ -1585,7 +1583,7 @@
 {"family": "Apps(EmailFile(Some))", "request": "emailing this file to Tom? no thanks", "slots": {"person": "Tom"}, "behavior": "prohibit"}
 {"family": "Apps(EmailFile(Some))", "request": "no emailing this invoice to my landlord", "slots": {"person": "my landlord"}, "behavior": "prohibit"}
 {"family": "Apps(ListApps)", "request": "no app list please", "slots": {}, "behavior": "prohibit"}
-{"family": "Apps(ListApps)", "request": "skip the list of my apps", "slots": {}, "behavior": "prohibit"}
+{"family": "Apps(ListApps)", "request": "no need for the list of my apps", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(MacUpdates)", "request": "no update check right now", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(MacUpdates)", "request": "mac updates? not now, I'm busy", "slots": {}, "behavior": "prohibit"}
 {"family": "Apps(Media(Previous))", "request": "no previous track, keep this song playing", "slots": {}, "behavior": "prohibit"}
@@ -1597,7 +1595,7 @@
 {"family": "Apps(RunShortcut)", "request": "no Shrink Video shortcut right now", "slots": {"name": "Shrink Video"}, "behavior": "prohibit"}
 {"family": "Apps(RunShortcut)", "request": "keep my Calm Evening shortcut from running", "slots": {"name": "Calm Evening"}, "behavior": "prohibit"}
 {"family": "Apps(Schedule(OpenApp))", "request": "Todoist must not open at login", "slots": {"app": "Todoist"}, "behavior": "prohibit"}
-{"family": "Apps(Schedule(OpenApp))", "request": "skip opening Things on a schedule", "slots": {"app": "Things"}, "behavior": "prohibit"}
+{"family": "Apps(Schedule(OpenApp))", "request": "forget opening Things on a schedule", "slots": {"app": "Things"}, "behavior": "prohibit"}
 {"family": "Apps(Schedule(Weekly))", "request": "no trash emptying on Sunday", "slots": {"day": "Sunday"}, "behavior": "prohibit"}
 {"family": "Apps(Schedule(Weekly))", "request": "keep the trash as it is on Monday, no schedule", "slots": {"day": "Monday"}, "behavior": "prohibit"}
 {"family": "Apps(Uninstall)", "request": "no uninstalling OneDrive", "slots": {"app": "OneDrive"}, "behavior": "prohibit"}
@@ -1605,7 +1603,7 @@
 {"family": "BrightnessSet(Down)", "request": "no dimming the display by 30%", "slots": {"number": "30"}, "behavior": "prohibit"}
 {"family": "BrightnessSet(Down)", "request": "leave my brightness alone, no 20% cut", "slots": {"number": "20"}, "behavior": "prohibit"}
 {"family": "DevTools(Background)", "request": "no list of background processes please", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(Background)", "request": "skip what's running from terminal", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Background)", "request": "never mind what's running from terminal", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(DevClean(DerivedData))", "request": "keep xcode's derived data, no wiping", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(DevClean(DerivedData))", "request": "derived data stays as it is", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(DevClean(NodeModules(None)))", "request": "no node_modules deletion please", "slots": {}, "behavior": "prohibit"}
@@ -1615,7 +1613,7 @@
 {"family": "DevTools(DevClean(Yarn))", "request": "no yarn cache clearing please", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(DevClean(Yarn))", "request": "yarn cache stays, I need it", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(FindProject(None))", "request": "no project list please", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(FindProject(None))", "request": "skip listing my coding projects", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(FindProject(None))", "request": "hold off on listing my coding projects", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(AmendAdd(None)))", "request": "no amending my last commit", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(AmendAdd(None)))", "request": "keep the last commit exactly as it is", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Bisect(Bad)))", "request": "no marking this commit as bad", "slots": {}, "behavior": "prohibit"}
@@ -1625,7 +1623,7 @@
 {"family": "DevTools(Git(Clean))", "request": "keep my untracked files, no clean", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Clean))", "request": "leave the untracked files alone", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Compare(Some)))", "request": "no comparing against main please", "slots": {"branch": "main"}, "behavior": "prohibit"}
-{"family": "DevTools(Git(Compare(Some)))", "request": "skip the compare with develop", "slots": {"branch": "develop"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Compare(Some)))", "request": "let's not do the compare with develop", "slots": {"branch": "develop"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(DefaultBranch))", "request": "main must not become the default branch for new repos", "slots": {"branch": "main"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(DefaultBranch))", "request": "leave git init's default branch name alone", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(DeleteTag))", "request": "keep the v0.0.1 tag, no deleting", "slots": {"tag": "v0.0.1"}, "behavior": "prohibit"}
@@ -1635,15 +1633,15 @@
 {"family": "DevTools(Git(FixRejected))", "request": "no fixing the rejected push for now", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(FixRejected))", "request": "leave my failed push alone", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Hooks))", "request": "no list of my git hooks", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(Git(Hooks))", "request": "skip the commit hooks listing", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Hooks))", "request": "no need for the commit hooks listing", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Keep { mine: true, file: None }))", "request": "keeping my version? no thanks", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Keep { mine: true, file: None }))", "request": "no keep mine, I'm not resolving this yet", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Lfs(None)))", "request": "no lfs for this repo", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Lfs(None)))", "request": "git lfs? not enabling it", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(MakePatch))", "request": "no patch file please", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(Git(MakePatch))", "request": "skip making a patch of my work", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(MakePatch))", "request": "forget making a patch of my work", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(OldVersion))", "request": "no old version of settings.json please", "slots": {"file": "settings.json"}, "behavior": "prohibit"}
-{"family": "DevTools(Git(OldVersion))", "request": "skip showing auth.ts as it was 7 days ago", "slots": {"file": "auth.ts", "when": "7 days ago"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(OldVersion))", "request": "never mind showing auth.ts as it was 7 days ago", "slots": {"file": "auth.ts", "when": "7 days ago"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(PullMode(false)))", "request": "no merge as the pull default", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(PullMode(false)))", "request": "leave how pull works alone", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(PushTags(None)))", "request": "no tags pushed to github", "slots": {}, "behavior": "prohibit"}
@@ -1653,19 +1651,19 @@
 {"family": "DevTools(Git(RemoteRemove(Some)))", "request": "keep the backup remote, no removing it", "slots": {"remote": "backup"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(RemoteRemove(Some)))", "request": "github remote stays, leave it alone", "slots": {"remote": "github"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(RemoveSecret(None)))", "request": "leave my committed api key alone for now", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(Git(RemoveSecret(None)))", "request": "skip the secret removal", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(RemoveSecret(None)))", "request": "cancel the secret removal", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(RenameBranch))", "request": "no renaming this branch to dev", "slots": {"branch": "dev"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(RenameBranch))", "request": "keep this branch's name, not payments", "slots": {"branch": "payments"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Revert(None)))", "request": "no reverting the last commit", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Revert(None)))", "request": "keep my latest commit as it is, on github too", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(SearchCode))", "request": "no searching for \"sendEmail\" in the code", "slots": {"query": "sendEmail"}, "behavior": "prohibit"}
-{"family": "DevTools(Git(SearchCode))", "request": "skip the code search for \"renderHeader\"", "slots": {"query": "renderHeader"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(SearchCode))", "request": "cancel the code search for \"renderHeader\"", "slots": {"query": "renderHeader"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(SignCommits))", "request": "no commit signing please", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(SignCommits))", "request": "leave my commits unsigned", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Squash))", "request": "no squashing the last 8 commits", "slots": {"number": "8"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Squash))", "request": "keep my previous 2 commits separate", "slots": {"number": "2"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(StashShow))", "request": "no peeking inside stash 2", "slots": {"number": "2"}, "behavior": "prohibit"}
-{"family": "DevTools(Git(StashShow))", "request": "skip showing the stash contents", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(StashShow))", "request": "let's not do showing the stash contents", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Tag))", "request": "no tag v0.3.0 yet", "slots": {"tag": "v0.3.0"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Tag))", "request": "tagging the release v1.4? not now", "slots": {"tag": "v1.4"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Unstage(None)))", "request": "keep everything staged, no unstaging", "slots": {}, "behavior": "prohibit"}
@@ -1673,23 +1671,23 @@
 {"family": "DevTools(Git(UpdateFrom(Some)))", "request": "no updating from master", "slots": {"branch": "master"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(UpdateFrom(Some)))", "request": "my branch must not pick up main right now", "slots": {"branch": "main"}, "behavior": "prohibit"}
 {"family": "DevTools(Git(WorktreeList))", "request": "no worktree list please", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(Git(WorktreeList))", "request": "skip listing worktrees", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Git(WorktreeList))", "request": "never mind listing worktrees", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Git(Zip(Some)))", "request": "no zip of v0.9 please", "slots": {"tag": "v0.9"}, "behavior": "prohibit"}
-{"family": "DevTools(Git(Zip(Some)))", "request": "skip zipping up release v7.0", "slots": {"tag": "v7.0"}, "behavior": "prohibit"}
+{"family": "DevTools(Git(Zip(Some)))", "request": "pass on zipping up release v7.0", "slots": {"tag": "v7.0"}, "behavior": "prohibit"}
 {"family": "DevTools(Install)", "request": "no installing python", "slots": {"tool": "python"}, "behavior": "prohibit"}
 {"family": "DevTools(Install)", "request": "nodejs? not installing it", "slots": {"tool": "nodejs"}, "behavior": "prohibit"}
 {"family": "DevTools(MakeRunnable)", "request": "no making setup.sh executable", "slots": {"file": "setup.sh"}, "behavior": "prohibit"}
 {"family": "DevTools(MakeRunnable)", "request": "leave the permissions of install.sh alone", "slots": {"file": "install.sh"}, "behavior": "prohibit"}
 {"family": "DevTools(OpenLocal(None))", "request": "no local preview of my website", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(OpenLocal(None))", "request": "skip opening my running app", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(OpenLocal(None))", "request": "no need for opening my running app", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Phone(Some))", "request": "no phone preview of port 5173", "slots": {"port": "5173"}, "behavior": "prohibit"}
-{"family": "DevTools(Phone(Some))", "request": "skip testing port 4321 on my iphone", "slots": {"port": "4321"}, "behavior": "prohibit"}
+{"family": "DevTools(Phone(Some))", "request": "cancel testing port 4321 on my iphone", "slots": {"port": "4321"}, "behavior": "prohibit"}
 {"family": "DevTools(Reachable(None))", "request": "no reachability check please", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(Reachable(None))", "request": "skip checking if my server is reachable from other devices", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(Reachable(None))", "request": "pass on checking if my server is reachable from other devices", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Repeat)", "request": "no repeat of that", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(Repeat)", "request": "same thing again? no thanks", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(SearchHistory { term: None, yesterday: true })", "request": "no list of yesterday's commands", "slots": {}, "behavior": "prohibit"}
-{"family": "DevTools(SearchHistory { term: None, yesterday: true })", "request": "skip my command history for yesterday", "slots": {}, "behavior": "prohibit"}
+{"family": "DevTools(SearchHistory { term: None, yesterday: true })", "request": "pass on my command history for yesterday", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(SshKey)", "request": "no github access setup for now", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(SshKey)", "request": "leave my ssh key setup alone", "slots": {}, "behavior": "prohibit"}
 {"family": "DevTools(SwitchShell)", "request": "no switching my shell to fish", "slots": {"shell": "fish"}, "behavior": "prohibit"}
@@ -1697,21 +1695,21 @@
 {"family": "DevTools(Unquarantine)", "request": "keep ~/bin/caddy blocked, no allowing it", "slots": {"file": "~/bin/caddy"}, "behavior": "prohibit"}
 {"family": "DevTools(Unquarantine)", "request": "no allow for ~/Downloads/fzf, leave it blocked", "slots": {"file": "~/Downloads/fzf"}, "behavior": "prohibit"}
 {"family": "Devices(BackupSettings)", "request": "no backup setup right now", "slots": {}, "behavior": "prohibit"}
-{"family": "Devices(BackupSettings)", "request": "skip the time machine setup", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(BackupSettings)", "request": "never mind the time machine setup", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(ClearPrintJobs)", "request": "no cancelling print jobs", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(ClearPrintJobs)", "request": "hands off the print queue, let it finish", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(Eject(Some))", "request": "no ejecting the SanDisk stick", "slots": {"drive": "SanDisk"}, "behavior": "prohibit"}
 {"family": "Devices(Eject(Some))", "request": "keep the Lexar drive mounted", "slots": {"drive": "Lexar"}, "behavior": "prohibit"}
 {"family": "Devices(FormatAdvice)", "request": "no advice on formats please", "slots": {}, "behavior": "prohibit"}
-{"family": "Devices(FormatAdvice)", "request": "skip the Mac and Windows format talk", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(FormatAdvice)", "request": "never mind the Mac and Windows format talk", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(ListDrives)", "request": "no list of drives please", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(ListDrives)", "request": "skip showing connected drives", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(PrintFile(Some))", "request": "no printing receipt.pdf", "slots": {"file": "receipt.pdf"}, "behavior": "prohibit"}
 {"family": "Devices(PrintFile(Some))", "request": "flyer.pdf must not be printed", "slots": {"file": "flyer.pdf"}, "behavior": "prohibit"}
 {"family": "Devices(ScamEscape)", "request": "leave that virus warning page alone for now", "slots": {}, "behavior": "prohibit"}
-{"family": "Devices(ScamEscape)", "request": "skip the browser escape help", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(ScamEscape)", "request": "pass on the browser escape help", "slots": {}, "behavior": "prohibit"}
 {"family": "Devices(WhyCantEject(None))", "request": "no explanation for the eject problem", "slots": {}, "behavior": "prohibit"}
-{"family": "Devices(WhyCantEject(None))", "request": "skip telling me what's using my drive", "slots": {}, "behavior": "prohibit"}
+{"family": "Devices(WhyCantEject(None))", "request": "forget telling me what's using my drive", "slots": {}, "behavior": "prohibit"}
 {"family": "EmptyTrash", "request": "no emptying the trash", "slots": {}, "behavior": "prohibit"}
 {"family": "EmptyTrash", "request": "keep the trash as it is", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(ClearDownloads)", "request": "keep my downloads folder as it is", "slots": {}, "behavior": "prohibit"}
@@ -1719,35 +1717,35 @@
 {"family": "Everyday(DesktopIcons(false))", "request": "no hiding the desktop icons", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(DesktopIcons(false))", "request": "leave my desktop icons showing", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(NewDocument(Text))", "request": "no blank Pages document please", "slots": {}, "behavior": "prohibit"}
-{"family": "Everyday(NewDocument(Text))", "request": "skip creating a new document", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(NewDocument(Text))", "request": "no need for creating a new document", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(NotesList)", "request": "no notes list please", "slots": {}, "behavior": "prohibit"}
-{"family": "Everyday(NotesList)", "request": "skip showing my notes", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(NotesList)", "request": "never mind showing my notes", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(PhotosCount)", "request": "no photo count please", "slots": {}, "behavior": "prohibit"}
-{"family": "Everyday(PhotosCount)", "request": "skip counting my photos", "slots": {}, "behavior": "prohibit"}
+{"family": "Everyday(PhotosCount)", "request": "cancel counting my photos", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(ShareWithUsers)", "request": "no sharing a file with other users", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(ShareWithUsers)", "request": "keep my files private, no sharing with the other account", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(Spell)", "request": "no spelling of accommodate", "slots": {"word": "accommodate"}, "behavior": "prohibit"}
-{"family": "Everyday(Spell)", "request": "skip spelling out occasionally", "slots": {"word": "occasionally"}, "behavior": "prohibit"}
+{"family": "Everyday(Spell)", "request": "no need for spelling out occasionally", "slots": {"word": "occasionally"}, "behavior": "prohibit"}
 {"family": "Everyday(TrashAutoEmpty(true))", "request": "no automatic trash emptying", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(TrashAutoEmpty(true))", "request": "trash must not clean itself", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(WhereAmI)", "request": "no folder info please", "slots": {}, "behavior": "prohibit"}
 {"family": "Everyday(WhereAmI)", "request": "skip telling me what folder this is", "slots": {}, "behavior": "prohibit"}
 {"family": "FindFiles(FileQuery(Some))", "request": "no search for schedule in this folder", "slots": {"name": "schedule"}, "behavior": "prohibit"}
-{"family": "FindFiles(FileQuery(Some))", "request": "skip finding files named statement here", "slots": {"name": "statement"}, "behavior": "prohibit"}
+{"family": "FindFiles(FileQuery(Some))", "request": "let's not do finding files named statement here", "slots": {"name": "statement"}, "behavior": "prohibit"}
 {"family": "Git(Branches)", "request": "no branch list please", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(Branches)", "request": "skip listing branches", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(Discard(None))", "request": "keep all my changes, no discarding", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(Discard(None))", "request": "my changes must not be thrown away", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(Log)", "request": "no git history please", "slots": {}, "behavior": "prohibit"}
-{"family": "Git(Log)", "request": "skip the commit history", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Log)", "request": "let's not do the commit history", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(Push)", "request": "no push to github yet", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(Push)", "request": "hold off on origin, nothing pushed", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(StashList)", "request": "no stash list please", "slots": {}, "behavior": "prohibit"}
-{"family": "Git(StashList)", "request": "skip showing my stashes", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(StashList)", "request": "forget showing my stashes", "slots": {}, "behavior": "prohibit"}
 {"family": "Git(Status)", "request": "no repo status please", "slots": {}, "behavior": "prohibit"}
-{"family": "Git(Status)", "request": "skip the pending changes list", "slots": {}, "behavior": "prohibit"}
+{"family": "Git(Status)", "request": "hold off on the pending changes list", "slots": {}, "behavior": "prohibit"}
 {"family": "Help(None)", "request": "no menu please", "slots": {}, "behavior": "prohibit"}
-{"family": "Help(None)", "request": "skip the list of what you can do", "slots": {}, "behavior": "prohibit"}
+{"family": "Help(None)", "request": "no need for the list of what you can do", "slots": {}, "behavior": "prohibit"}
 {"family": "Journal", "request": "no osbox history please", "slots": {}, "behavior": "prohibit"}
 {"family": "Journal", "request": "skip showing what osbox did", "slots": {}, "behavior": "prohibit"}
 {"family": "LowPowerGet", "request": "no low power status please", "slots": {}, "behavior": "prohibit"}
@@ -1765,49 +1763,49 @@
 {"family": "Media(DateMath(Since(Day(Some))))", "request": "no day count since 2019-05-12", "slots": {"date": "2019-05-12"}, "behavior": "prohibit"}
 {"family": "Media(DateMath(Since(Day(Some))))", "request": "skip counting days from 2015-08-15", "slots": {"date": "2015-08-15"}, "behavior": "prohibit"}
 {"family": "Media(Define)", "request": "no definition of tenacious", "slots": {"word": "tenacious"}, "behavior": "prohibit"}
-{"family": "Media(Define)", "request": "skip defining metaphor", "slots": {"word": "metaphor"}, "behavior": "prohibit"}
+{"family": "Media(Define)", "request": "no need for defining metaphor", "slots": {"word": "metaphor"}, "behavior": "prohibit"}
 {"family": "Media(ExtractAudio(Selected))", "request": "no audio extraction from this video", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(ExtractAudio(Selected))", "request": "keep the video as it is, no sound file", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(MediaLength(Selected))", "request": "no video length please", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(MediaLength(Selected))", "request": "skip the runtime of this film", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(MonthCalendar(None, None))", "request": "no calendar for this month", "slots": {}, "behavior": "prohibit"}
-{"family": "Media(MonthCalendar(None, None))", "request": "skip showing the current month", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(MonthCalendar(None, None))", "request": "hold off on showing the current month", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(PageCount(Selected))", "request": "no page count please", "slots": {}, "behavior": "prohibit"}
-{"family": "Media(PageCount(Selected))", "request": "skip counting pages in this PDF", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(PageCount(Selected))", "request": "hold off on counting pages in this PDF", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(PlainText)", "request": "keep the formatting on my clipboard", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(PlainText)", "request": "no stripping the styling from the copied text", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(ReadAloud(Clipboard))", "request": "no reading aloud please", "slots": {}, "behavior": "prohibit"}
-{"family": "Media(ReadAloud(Clipboard))", "request": "skip the voice, I'll read it myself", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(ReadAloud(Clipboard))", "request": "pass on the voice, I'll read it myself", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(RecordScreen)", "request": "no screen recording for 3 minutes", "slots": {"duration": "3 minutes"}, "behavior": "prohibit"}
-{"family": "Media(RecordScreen)", "request": "skip the screen capture of 30 seconds", "slots": {"duration": "30 seconds"}, "behavior": "prohibit"}
+{"family": "Media(RecordScreen)", "request": "let's not do the screen capture of 30 seconds", "slots": {"duration": "30 seconds"}, "behavior": "prohibit"}
 {"family": "Media(RotatePdf)", "request": "no rotating this PDF", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(RotatePdf)", "request": "leave the pages of this pdf as they are", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(SpeechToFile(Clipboard))", "request": "no audio file from this text", "slots": {}, "behavior": "prohibit"}
-{"family": "Media(SpeechToFile(Clipboard))", "request": "skip turning the copied text into sound", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(SpeechToFile(Clipboard))", "request": "cancel turning the copied text into sound", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(SplitPdf(Some))", "request": "no extracting pages 1-5", "slots": {"start": "1", "end": "5"}, "behavior": "prohibit"}
 {"family": "Media(SplitPdf(Some))", "request": "skip pulling pages 1-3 out", "slots": {"start": "1", "end": "3"}, "behavior": "prohibit"}
 {"family": "Media(Thumbnail(Selected))", "request": "no thumbnail of this video", "slots": {}, "behavior": "prohibit"}
-{"family": "Media(Thumbnail(Selected))", "request": "skip capturing a frame of this clip", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(Thumbnail(Selected))", "request": "let's not do capturing a frame of this clip", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(WordCount(Clipboard))", "request": "no word count of my clipboard", "slots": {}, "behavior": "prohibit"}
-{"family": "Media(WordCount(Clipboard))", "request": "skip counting the copied words", "slots": {}, "behavior": "prohibit"}
+{"family": "Media(WordCount(Clipboard))", "request": "no need for counting the copied words", "slots": {}, "behavior": "prohibit"}
 {"family": "Media(WordCount(Text))", "request": "word count of \"I will be home late tonight\"? no thanks", "slots": {"text": "I will be home late tonight"}, "behavior": "prohibit"}
-{"family": "Media(WordCount(Text))", "request": "skip counting words in Fresh bread baked at sunrise", "slots": {"text": "Fresh bread baked at sunrise"}, "behavior": "prohibit"}
+{"family": "Media(WordCount(Text))", "request": "pass on counting words in Fresh bread baked at sunrise", "slots": {"text": "Fresh bread baked at sunrise"}, "behavior": "prohibit"}
 {"family": "Network(AdapterCheck)", "request": "no checking my ethernet dongle", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(AdapterCheck)", "request": "skip the adapter diagnosis", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(AdapterCheck)", "request": "never mind the adapter diagnosis", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(AirDropVisibility)", "request": "no AirDrop discoverability for everyone", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(AirDropVisibility)", "request": "keep my mac hidden on airdrop", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(Block)", "request": "no blocking youtube.com", "slots": {"site": "youtube.com"}, "behavior": "prohibit"}
 {"family": "Network(Block)", "request": "facebook.com must stay reachable", "slots": {"site": "facebook.com"}, "behavior": "prohibit"}
 {"family": "Network(BluetoothDevices)", "request": "no list of bluetooth devices", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(BluetoothDevices)", "request": "skip showing what's hooked up over bluetooth", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(BluetoothDevices)", "request": "let's not do showing what's hooked up over bluetooth", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(BluetoothSet(true))", "request": "no bluetooth on right now", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(BluetoothSet(true))", "request": "bluetooth stays off", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(CaptivePage)", "request": "no wifi login page please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(CaptivePage)", "request": "skip opening the cafe login page", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(CaptivePage)", "request": "let's not do opening the cafe login page", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(ConnectShare(Some))", "request": "no connecting to smb://nas.local", "slots": {"url": "smb://nas.local"}, "behavior": "prohibit"}
 {"family": "Network(ConnectShare(Some))", "request": "smb://homeserver.local? not now", "slots": {"url": "smb://homeserver.local"}, "behavior": "prohibit"}
 {"family": "Network(Diagnose)", "request": "no internet diagnosis please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(Diagnose)", "request": "skip checking if the internet is down", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(Diagnose)", "request": "pass on checking if the internet is down", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(DnsReset)", "request": "keep my current dns, no reset", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(DnsReset)", "request": "dns must stay as it is", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(EncryptedDns)", "request": "no encrypted dns please", "slots": {}, "behavior": "prohibit"}
@@ -1815,7 +1813,7 @@
 {"family": "Network(FindServices)", "request": "no scan for printers and TVs", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(FindServices)", "request": "skip looking for shared devices on my wifi", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(FirewallStatus)", "request": "no firewall status please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(FirewallStatus)", "request": "skip checking my firewall", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(FirewallStatus)", "request": "pass on checking my firewall", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(Hotspot)", "request": "no iphone hotspot please", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(Hotspot)", "request": "keep my phone's data out of this, no hotspot", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(Ipv6 { on: true, service: None })", "request": "no ipv6 please", "slots": {}, "behavior": "prohibit"}
@@ -1825,29 +1823,29 @@
 {"family": "Network(LocList)", "request": "no list of network setups", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(LocList)", "request": "skip the network profiles listing", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(MacAddress)", "request": "no mac address please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(MacAddress)", "request": "skip showing my wifi id", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(MacAddress)", "request": "pass on showing my wifi id", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(PacketLoss)", "request": "no packet loss check please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(PacketLoss)", "request": "skip testing my call connection", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(PacketLoss)", "request": "hold off on testing my call connection", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(Profiles)", "request": "no list of configuration profiles", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(Profiles)", "request": "skip checking if my mac is managed", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(Profiles)", "request": "no need for checking if my mac is managed", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(ProxyDetails)", "request": "no proxy settings display please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(ProxyDetails)", "request": "skip showing the proxy setup", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(ProxyDetails)", "request": "no need for showing the proxy setup", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(ProxyPac(None))", "request": "no proxy auto-config script", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(ProxyPac(None))", "request": "proxy autoconfig must not be set", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(ProxySocks)", "request": "no socks proxy on localhost 1080, leave my network alone", "slots": {"host": "localhost", "port": "1080"}, "behavior": "prohibit"}
-{"family": "Network(ProxySocks)", "request": "skip the socks proxy at 127.0.0.1 10808", "slots": {"host": "127.0.0.1", "port": "10808"}, "behavior": "prohibit"}
+{"family": "Network(ProxySocks)", "request": "never mind the socks proxy at 127.0.0.1 10808", "slots": {"host": "127.0.0.1", "port": "10808"}, "behavior": "prohibit"}
 {"family": "Network(ProxyWho)", "request": "no proxy investigation please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(ProxyWho)", "request": "skip finding who set my proxy", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(ProxyWho)", "request": "pass on finding who set my proxy", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(RemoteLogin(false))", "request": "keep ssh on, no turning it off", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(RemoteLogin(false))", "request": "remote login stays on", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(RenameMac(Some))", "request": "no renaming my Mac to Studio", "slots": {"name": "Studio"}, "behavior": "prohibit"}
 {"family": "Network(RenameMac(Some))", "request": "computer name must not become Office iMac", "slots": {"name": "Office iMac"}, "behavior": "prohibit"}
 {"family": "Network(RouterPage)", "request": "no router page please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(RouterPage)", "request": "skip opening my router settings", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(RouterPage)", "request": "forget opening my router settings", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(ServiceEnable)", "request": "ethernet stays off, leave it alone", "slots": {"service": "ethernet"}, "behavior": "prohibit"}
 {"family": "Network(ServiceEnable)", "request": "leave the iPhone USB service as it is", "slots": {"service": "iPhone USB"}, "behavior": "prohibit"}
 {"family": "Network(SharingStatus)", "request": "no sharing report please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(SharingStatus)", "request": "skip listing what I'm sharing", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(SharingStatus)", "request": "pass on listing what I'm sharing", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(SpeedTest)", "request": "no speed test please", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(SpeedTest)", "request": "skip testing my connection speed", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(TraceRoute)", "request": "no traceroute to 8.8.8.8", "slots": {"site": "8.8.8.8"}, "behavior": "prohibit"}
@@ -1857,29 +1855,29 @@
 {"family": "Network(VpnDisconnect(None))", "request": "vpn stays on, no switching it off", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(VpnDisconnect(None))", "request": "keep my vpn connected", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(VpnTrouble)", "request": "no vpn troubleshooting please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(VpnTrouble)", "request": "skip fixing my vpn slowdown", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(VpnTrouble)", "request": "never mind fixing my vpn slowdown", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiDiagnostics)", "request": "no wifi diagnostics now", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiDiagnostics)", "request": "skip the wireless diagnostics run", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiLinkSpeed)", "request": "no wifi link speed please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(WifiLinkSpeed)", "request": "skip the tx rate", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(WifiLinkSpeed)", "request": "pass on the tx rate", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiPassword(None))", "request": "no wifi password reveal please", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiPassword(None))", "request": "keep my wifi password hidden", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiQr(None))", "request": "no wifi qr code please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(WifiQr(None))", "request": "skip making a code for my visitor", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(WifiQr(None))", "request": "pass on making a code for my visitor", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiSaved)", "request": "no list of saved networks", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiSaved)", "request": "skip showing my preferred wifi networks", "slots": {}, "behavior": "prohibit"}
 {"family": "Network(WifiSignal)", "request": "no wifi signal check please", "slots": {}, "behavior": "prohibit"}
-{"family": "Network(WifiSignal)", "request": "skip testing my wireless signal strength", "slots": {}, "behavior": "prohibit"}
+{"family": "Network(WifiSignal)", "request": "forget testing my wireless signal strength", "slots": {}, "behavior": "prohibit"}
 {"family": "OpenFolder(Path)", "request": "no opening my Documents folder", "slots": {"folder": "Documents"}, "behavior": "prohibit"}
 {"family": "OpenFolder(Path)", "request": "skip the Pictures folder", "slots": {"folder": "Pictures"}, "behavior": "prohibit"}
 {"family": "Project(Claude)", "request": "no claude here please", "slots": {}, "behavior": "prohibit"}
-{"family": "Project(Claude)", "request": "skip starting claude in this folder", "slots": {}, "behavior": "prohibit"}
+{"family": "Project(Claude)", "request": "forget starting claude in this folder", "slots": {}, "behavior": "prohibit"}
 {"family": "Project(Info)", "request": "no project description please", "slots": {}, "behavior": "prohibit"}
 {"family": "Project(Info)", "request": "skip telling me what this app is", "slots": {}, "behavior": "prohibit"}
 {"family": "Project(Running)", "request": "no check on whether my app is running", "slots": {}, "behavior": "prohibit"}
-{"family": "Project(Running)", "request": "skip the dev server status", "slots": {}, "behavior": "prohibit"}
+{"family": "Project(Running)", "request": "cancel the dev server status", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(AccentColor(None))", "request": "no accent color info please", "slots": {}, "behavior": "prohibit"}
-{"family": "Settings(AccentColor(None))", "request": "skip telling me what color my selections are", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(AccentColor(None))", "request": "no need for telling me what color my selections are", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(AlertSounds(Off))", "request": "keep the alert sounds, no turning them off", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(AlertSounds(Off))", "request": "the beeping stays", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(AutoCorrect(Off))", "request": "keep auto-correct on, no turning it off", "slots": {}, "behavior": "prohibit"}
@@ -1887,19 +1885,19 @@
 {"family": "Settings(CapsLock(Escape))", "request": "no rebinding caps lock", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(CapsLock(Escape))", "request": "caps lock must stay caps lock, not esc", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(ClickDesktop(Check))", "request": "no check on click the desktop", "slots": {}, "behavior": "prohibit"}
-{"family": "Settings(ClickDesktop(Check))", "request": "skip telling me if click to reveal desktop is on", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ClickDesktop(Check))", "request": "no need for telling me if click to reveal desktop is on", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(Clock)", "request": "no time zone info please", "slots": {}, "behavior": "prohibit"}
-{"family": "Settings(Clock)", "request": "skip my time zone", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Clock)", "request": "no need for my time zone", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(ClockSeconds(On))", "request": "no seconds in the menu bar clock", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(ClockSeconds(On))", "request": "keep the clock without seconds", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(DarkMode(On))", "request": "no dark mode please", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(DarkMode(On))", "request": "keep the light colors, leave the appearance alone", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(Dock(Check))", "request": "no dock report please", "slots": {}, "behavior": "prohibit"}
-{"family": "Settings(Dock(Check))", "request": "skip telling me about my dock", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Dock(Check))", "request": "cancel telling me about my dock", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(Dock(Position))", "request": "no moving the dock to the right", "slots": {"side": "right"}, "behavior": "prohibit"}
 {"family": "Settings(Dock(Position))", "request": "dock stays at the bottom, not the left", "slots": {"side": "left"}, "behavior": "prohibit"}
 {"family": "Settings(Emoji)", "request": "no emoji window please", "slots": {}, "behavior": "prohibit"}
-{"family": "Settings(Emoji)", "request": "skip the character viewer", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Emoji)", "request": "hold off on the character viewer", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(FnKeys(Check))", "request": "no function key explanation", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(FnKeys(Check))", "request": "skip telling me how my fn keys work", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(Guide(Contrast))", "request": "no contrast changes please", "slots": {}, "behavior": "prohibit"}
@@ -1911,21 +1909,21 @@
 {"family": "Settings(HotCorners(On))", "request": "no hot corners please", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(HotCorners(On))", "request": "leave the screen corners alone", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(Keyboard(None))", "request": "no keyboard info please", "slots": {}, "behavior": "prohibit"}
-{"family": "Settings(Keyboard(None))", "request": "skip listing my keyboards", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(Keyboard(None))", "request": "never mind listing my keyboards", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(MicLevel(Some(Down)))", "request": "no mic cut by 10%", "slots": {"number": "10"}, "behavior": "prohibit"}
 {"family": "Settings(MicLevel(Some(Down)))", "request": "leave my mic level alone, no 15% drop", "slots": {"number": "15"}, "behavior": "prohibit"}
 {"family": "Settings(NaturalScroll(Check))", "request": "no scroll direction check", "slots": {}, "behavior": "prohibit"}
-{"family": "Settings(NaturalScroll(Check))", "request": "skip telling me if natural scrolling is on", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(NaturalScroll(Check))", "request": "let's not do telling me if natural scrolling is on", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(NaturalScroll(Toggle))", "request": "no flipping my scrolling", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(NaturalScroll(Toggle))", "request": "scroll direction stays as it is", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(NightShift(On))", "request": "no night shift please", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(NightShift(On))", "request": "keep the screen colors as they are tonight", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(OpenPage)", "request": "no date and time settings page", "slots": {"page": "date and time"}, "behavior": "prohibit"}
-{"family": "Settings(OpenPage)", "request": "skip opening the Display settings", "slots": {"page": "Display"}, "behavior": "prohibit"}
+{"family": "Settings(OpenPage)", "request": "let's not do opening the Display settings", "slots": {"page": "Display"}, "behavior": "prohibit"}
 {"family": "Settings(PrivacyExplain)", "request": "no explanation of camera permission", "slots": {"permission": "camera"}, "behavior": "prohibit"}
-{"family": "Settings(PrivacyExplain)", "request": "skip explaining screen recording access", "slots": {"permission": "screen recording"}, "behavior": "prohibit"}
+{"family": "Settings(PrivacyExplain)", "request": "let's not do explaining screen recording access", "slots": {"permission": "screen recording"}, "behavior": "prohibit"}
 {"family": "Settings(ScreenSaver(None))", "request": "no screen saver timing please", "slots": {}, "behavior": "prohibit"}
-{"family": "Settings(ScreenSaver(None))", "request": "skip telling me when the screensaver starts", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(ScreenSaver(None))", "request": "pass on telling me when the screensaver starts", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(ScreenScale(More))", "request": "no bigger text and icons", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(ScreenScale(More))", "request": "leave the size of everything alone", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(ScreenshotFormat(None))", "request": "no screenshot format info", "slots": {}, "behavior": "prohibit"}
@@ -1935,7 +1933,7 @@
 {"family": "Settings(SmartQuotes(Check))", "request": "no smart quotes check", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(SmartQuotes(Check))", "request": "skip telling me if smart quotes are on", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(SoundOutput(None))", "request": "no sound output info please", "slots": {}, "behavior": "prohibit"}
-{"family": "Settings(SoundOutput(None))", "request": "skip telling me which speakers are active", "slots": {}, "behavior": "prohibit"}
+{"family": "Settings(SoundOutput(None))", "request": "no need for telling me which speakers are active", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(StageManager(Off))", "request": "keep stage manager on, no turning it off", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(StageManager(Off))", "request": "the window strip on the left stays", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(StartupChime(Off))", "request": "keep the startup sound, no muting it", "slots": {}, "behavior": "prohibit"}
@@ -1943,49 +1941,49 @@
 {"family": "Settings(TapToClick(Off))", "request": "keep tap to click, no turning it off", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(TapToClick(Off))", "request": "taps stay as clicks", "slots": {}, "behavior": "prohibit"}
 {"family": "Settings(TypeChar(Some))", "request": "no help typing ç", "slots": {"char": "ç"}, "behavior": "prohibit"}
-{"family": "Settings(TypeChar(Some))", "request": "skip telling me how to type é", "slots": {"char": "é"}, "behavior": "prohibit"}
+{"family": "Settings(TypeChar(Some))", "request": "hold off on telling me how to type é", "slots": {"char": "é"}, "behavior": "prohibit"}
 {"family": "Shell(Explain)", "request": "no explanation of chmod +x install.sh", "slots": {"command": "chmod +x install.sh"}, "behavior": "prohibit"}
-{"family": "Shell(Explain)", "request": "skip explaining tar -xzf archive.tar.gz", "slots": {"command": "tar -xzf archive.tar.gz"}, "behavior": "prohibit"}
+{"family": "Shell(Explain)", "request": "no need for explaining tar -xzf archive.tar.gz", "slots": {"command": "tar -xzf archive.tar.gz"}, "behavior": "prohibit"}
 {"family": "Shell(OpenTerminal(Here))", "request": "no terminal here please", "slots": {}, "behavior": "prohibit"}
-{"family": "Shell(OpenTerminal(Here))", "request": "skip opening a shell in this folder", "slots": {}, "behavior": "prohibit"}
+{"family": "Shell(OpenTerminal(Here))", "request": "pass on opening a shell in this folder", "slots": {}, "behavior": "prohibit"}
 {"family": "Shell(ShowPath)", "request": "no PATH display please", "slots": {}, "behavior": "prohibit"}
-{"family": "Shell(ShowPath)", "request": "skip showing where terminal looks for programs", "slots": {}, "behavior": "prohibit"}
+{"family": "Shell(ShowPath)", "request": "cancel showing where terminal looks for programs", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(BigVideos)", "request": "no list of big videos", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(BigVideos)", "request": "my videos stay, skip hunting for big ones", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Checksum { what: Selection, expected: None })", "request": "no checksum of this file please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(Checksum { what: Selection, expected: None })", "request": "skip the hash check on this download", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Checksum { what: Selection, expected: None })", "request": "no need for the hash check on this download", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(CompareFiles(Selection))", "request": "no comparing these two files", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(CompareFiles(Selection))", "request": "skip telling me what changed between these files", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(CompareFiles(Selection))", "request": "forget telling me what changed between these files", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(ConvertImages)", "request": "no jpg conversion for this photo", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(ConvertImages)", "request": "keep this photo as it is, no new format", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Copy(Paths))", "request": "no copying the Projects folder to my backup disk", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Copy(Paths))", "request": "Projects stays off the external hard drive", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(CopyPath(Selection))", "request": "no path copying please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(CopyPath(Selection))", "request": "skip copying the selected file's path", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(CopyPath(Selection))", "request": "never mind copying the selected file's path", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Duplicate(Selection))", "request": "no duplicate of this file", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(Duplicate(Selection))", "request": "skip copying this file in the same folder", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Duplicate(Selection))", "request": "no need for copying this file in the same folder", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Duplicates(Some(Kind)))", "request": "no hunting for duplicate songs", "slots": {"kind": "songs"}, "behavior": "prohibit"}
-{"family": "Storage(Duplicates(Some(Kind)))", "request": "skip looking for duplicate zip files", "slots": {"kind": "zip files"}, "behavior": "prohibit"}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "cancel looking for duplicate zip files", "slots": {"kind": "zip files"}, "behavior": "prohibit"}
 {"family": "Storage(FindText)", "request": "no searching my documents for the word Acme", "slots": {"text": "Acme"}, "behavior": "prohibit"}
-{"family": "Storage(FindText)", "request": "skip finding files containing Riverside", "slots": {"text": "Riverside"}, "behavior": "prohibit"}
+{"family": "Storage(FindText)", "request": "forget finding files containing Riverside", "slots": {"text": "Riverside"}, "behavior": "prohibit"}
 {"family": "Storage(FinderBar { status: true, on: false })", "request": "keep the status bar in Finder, no hiding", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(FinderBar { status: true, on: false })", "request": "status bar stays showing", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(FinderView)", "request": "no list view for every folder", "slots": {"view": "list"}, "behavior": "prohibit"}
 {"family": "Storage(FinderView)", "request": "icon view must stay for folders", "slots": {"view": "icon"}, "behavior": "prohibit"}
 {"family": "Storage(Info(Selection))", "request": "no file info please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(Info(Selection))", "request": "skip the size and date of this file", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Info(Selection))", "request": "pass on the size and date of this file", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(MailSize)", "request": "no Mail size please", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(MailSize)", "request": "skip measuring the mail folder", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Move(Place(Path)))", "request": "no moving these files to Documents", "slots": {"folder": "Documents"}, "behavior": "prohibit"}
 {"family": "Storage(Move(Place(Path)))", "request": "this file stays out of Desktop", "slots": {"folder": "Desktop"}, "behavior": "prohibit"}
 {"family": "Storage(OldInstallers)", "request": "no hunt for old installers", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(OldInstallers)", "request": "skip finding disk images I installed", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(OldInstallers)", "request": "let's not do finding disk images I installed", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(OpenRecent(Some(Kind)))", "request": "no opening the newest pdf in Downloads", "slots": {"kind": "pdf", "folder": "Downloads"}, "behavior": "prohibit"}
-{"family": "Storage(OpenRecent(Some(Kind)))", "request": "skip the newest image in Pictures", "slots": {"kind": "image", "folder": "Pictures"}, "behavior": "prohibit"}
+{"family": "Storage(OpenRecent(Some(Kind)))", "request": "cancel the newest image in Pictures", "slots": {"kind": "image", "folder": "Pictures"}, "behavior": "prohibit"}
 {"family": "Storage(OrganizeDownloads)", "request": "no sorting my downloads", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(OrganizeDownloads)", "request": "leave my downloads folder unsorted", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(PhotosLibrary)", "request": "no photos library size please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(PhotosLibrary)", "request": "skip measuring my photo library", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(PhotosLibrary)", "request": "forget measuring my photo library", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(RebuildIndex)", "request": "no spotlight rebuild", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(RebuildIndex)", "request": "leave my search index alone", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Rename(Names))", "request": "no renaming slides.key to pitch.key", "slots": {"file": "slides.key", "name": "pitch.key"}, "behavior": "prohibit"}
@@ -1993,43 +1991,43 @@
 {"family": "Storage(RestoreFromTrash)", "request": "no getting my file back from the Trash yet", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(RestoreFromTrash)", "request": "leave that file in the trash", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Screenshots)", "request": "no screenshot location please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(Screenshots)", "request": "skip telling me where my screenshots go", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Screenshots)", "request": "no need for telling me where my screenshots go", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(ShowExtensions(true))", "request": "no showing file extensions", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(ShowExtensions(true))", "request": "keep file extensions hidden", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Snapshots)", "request": "no list of local backups", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Snapshots)", "request": "skip the Time Machine snapshots", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(SpaceHogs)", "request": "no storage breakdown please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(SpaceHogs)", "request": "skip what's taking up my storage", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(SpaceHogs)", "request": "no need for what's taking up my storage", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Tag { what: Selection, color: None })", "request": "keep the tags on these files, no clearing", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Tag { what: Selection, color: None })", "request": "leave my tags alone", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Trash(Kind(Kind)))", "request": "no deleting the images in this folder", "slots": {"kind": "images"}, "behavior": "prohibit"}
 {"family": "Storage(Trash(Kind(Kind)))", "request": "keep every pdf in here", "slots": {"kind": "pdf"}, "behavior": "prohibit"}
 {"family": "Storage(TrashContents)", "request": "no trash listing please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(TrashContents)", "request": "skip showing what's in the Trash", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(TrashContents)", "request": "let's not do showing what's in the Trash", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(XcodeJunk)", "request": "no derived data size please", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(XcodeJunk)", "request": "skip checking the Xcode leftovers", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(XcodeJunk)", "request": "cancel checking the Xcode leftovers", "slots": {}, "behavior": "prohibit"}
 {"family": "Storage(Zip(Selection))", "request": "no zip of my selection", "slots": {}, "behavior": "prohibit"}
-{"family": "Storage(Zip(Selection))", "request": "skip archiving the highlighted items", "slots": {}, "behavior": "prohibit"}
+{"family": "Storage(Zip(Selection))", "request": "let's not do archiving the highlighted items", "slots": {}, "behavior": "prohibit"}
 {"family": "System(BatteryDrain)", "request": "no battery usage report", "slots": {}, "behavior": "prohibit"}
-{"family": "System(BatteryDrain)", "request": "skip what's using battery", "slots": {}, "behavior": "prohibit"}
+{"family": "System(BatteryDrain)", "request": "let's not do what's using battery", "slots": {}, "behavior": "prohibit"}
 {"family": "System(Camera)", "request": "no camera troubleshooting", "slots": {}, "behavior": "prohibit"}
 {"family": "System(Camera)", "request": "leave my webcam settings alone", "slots": {}, "behavior": "prohibit"}
 {"family": "System(Charger)", "request": "no charger check please", "slots": {}, "behavior": "prohibit"}
 {"family": "System(Charger)", "request": "skip testing my power cable", "slots": {}, "behavior": "prohibit"}
 {"family": "System(Displays)", "request": "no monitor list please", "slots": {}, "behavior": "prohibit"}
-{"family": "System(Displays)", "request": "skip my screen resolution", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Displays)", "request": "cancel my screen resolution", "slots": {}, "behavior": "prohibit"}
 {"family": "System(FinderStuck)", "request": "no restarting Finder", "slots": {}, "behavior": "prohibit"}
 {"family": "System(FinderStuck)", "request": "leave Finder running as it is", "slots": {}, "behavior": "prohibit"}
 {"family": "System(Guest)", "request": "no guest user on", "slots": {}, "behavior": "prohibit"}
 {"family": "System(Guest)", "request": "guest login must stay off", "slots": {}, "behavior": "prohibit"}
 {"family": "System(IsAdmin)", "request": "no account type check", "slots": {}, "behavior": "prohibit"}
-{"family": "System(IsAdmin)", "request": "skip telling me if I'm an admin", "slots": {}, "behavior": "prohibit"}
+{"family": "System(IsAdmin)", "request": "no need for telling me if I'm an admin", "slots": {}, "behavior": "prohibit"}
 {"family": "System(KeepAwakeStop)", "request": "keep-awake stays running, no ending it", "slots": {}, "behavior": "prohibit"}
 {"family": "System(KeepAwakeStop)", "request": "leave the keep-awake session going", "slots": {}, "behavior": "prohibit"}
 {"family": "System(MemoryHistory)", "request": "no memory history please", "slots": {}, "behavior": "prohibit"}
-{"family": "System(MemoryHistory)", "request": "skip what used memory today", "slots": {}, "behavior": "prohibit"}
+{"family": "System(MemoryHistory)", "request": "hold off on what used memory today", "slots": {}, "behavior": "prohibit"}
 {"family": "System(NoSound)", "request": "no sound troubleshooting", "slots": {}, "behavior": "prohibit"}
-{"family": "System(NoSound)", "request": "skip the audio fix", "slots": {}, "behavior": "prohibit"}
+{"family": "System(NoSound)", "request": "never mind the audio fix", "slots": {}, "behavior": "prohibit"}
 {"family": "System(Power(ShutDown))", "request": "no shutdown right now", "slots": {}, "behavior": "prohibit"}
 {"family": "System(Power(ShutDown))", "request": "keep my mac on, no powering off", "slots": {}, "behavior": "prohibit"}
 {"family": "System(Reinstall)", "request": "no reinstalling macOS", "slots": {}, "behavior": "prohibit"}
@@ -2041,25 +2039,25 @@
 {"family": "System(SleepIn)", "request": "no sleep in an hour and a half", "slots": {"duration": "an hour and a half"}, "behavior": "prohibit"}
 {"family": "System(SleepIn)", "request": "no sleeping the mac after 30 minutes", "slots": {"duration": "30 minutes"}, "behavior": "prohibit"}
 {"family": "System(Slow)", "request": "no slowness diagnosis please", "slots": {}, "behavior": "prohibit"}
-{"family": "System(Slow)", "request": "skip finding out why my mac is slow", "slots": {}, "behavior": "prohibit"}
+{"family": "System(Slow)", "request": "let's not do finding out why my mac is slow", "slots": {}, "behavior": "prohibit"}
 {"family": "System(Uptime)", "request": "no uptime please", "slots": {}, "behavior": "prohibit"}
 {"family": "System(Uptime)", "request": "skip telling me when I last restarted", "slots": {}, "behavior": "prohibit"}
 {"family": "System(WhyRestart)", "request": "no restart explanation", "slots": {}, "behavior": "prohibit"}
-{"family": "System(WhyRestart)", "request": "skip why my mac shut down", "slots": {}, "behavior": "prohibit"}
+{"family": "System(WhyRestart)", "request": "let's not do why my mac shut down", "slots": {}, "behavior": "prohibit"}
 {"family": "VolumeSet(Down)", "request": "no volume cut by 25 percent", "slots": {"number": "25"}, "behavior": "prohibit"}
 {"family": "VolumeSet(Down)", "request": "leave the volume alone, no 10 point drop", "slots": {"number": "10"}, "behavior": "prohibit"}
 {"family": "WifiGet", "request": "no wifi status please", "slots": {}, "behavior": "prohibit"}
-{"family": "WifiGet", "request": "skip which network I'm on", "slots": {}, "behavior": "prohibit"}
+{"family": "WifiGet", "request": "let's not do which network I'm on", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(AddContact)", "request": "no adding David Brown to my contacts", "slots": {"name": "David Brown"}, "behavior": "prohibit"}
-{"family": "Work(AddContact)", "request": "skip saving Hannah Lee's number", "slots": {"name": "Hannah Lee"}, "behavior": "prohibit"}
+{"family": "Work(AddContact)", "request": "no need for saving Hannah Lee's number", "slots": {"name": "Hannah Lee"}, "behavior": "prohibit"}
 {"family": "Work(Compose(Some))", "request": "no email to Anna about the birthday", "slots": {"person": "Anna", "subject": "birthday"}, "behavior": "prohibit"}
 {"family": "Work(Compose(Some))", "request": "skip emailing david about the project update", "slots": {"person": "david", "subject": "project update"}, "behavior": "prohibit"}
 {"family": "Work(EmailsOnDay)", "request": "no mail check for yesterday", "slots": {"when": "yesterday"}, "behavior": "prohibit"}
-{"family": "Work(EmailsOnDay)", "request": "skip the emails for today", "slots": {"when": "today"}, "behavior": "prohibit"}
+{"family": "Work(EmailsOnDay)", "request": "never mind the emails for today", "slots": {"when": "today"}, "behavior": "prohibit"}
 {"family": "Work(JoinMeeting)", "request": "no joining the meeting", "slots": {}, "behavior": "prohibit"}
-{"family": "Work(JoinMeeting)", "request": "skip the Zoom call", "slots": {}, "behavior": "prohibit"}
+{"family": "Work(JoinMeeting)", "request": "pass on the Zoom call", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(NextMeeting)", "request": "no next meeting info", "slots": {}, "behavior": "prohibit"}
-{"family": "Work(NextMeeting)", "request": "skip telling me what's on my schedule", "slots": {}, "behavior": "prohibit"}
+{"family": "Work(NextMeeting)", "request": "never mind telling me what's on my schedule", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))", "request": "no reminder about this email tomorrow", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))", "request": "I'll deal with this email myself, no reminder", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(ReplyLatest)", "request": "no reply to the last email", "slots": {}, "behavior": "prohibit"}
@@ -2067,6 +2065,6 @@
 {"family": "Work(Schedule)", "request": "no meeting with Emma Thursday at 3pm", "slots": {"person": "Emma", "when": "Thursday at 3pm"}, "behavior": "prohibit"}
 {"family": "Work(Schedule)", "request": "skip booking lunch with Alex friday at noon", "slots": {"person": "Alex", "when": "friday at noon"}, "behavior": "prohibit"}
 {"family": "Work(Text)", "request": "no text to Jake", "slots": {"person": "Jake"}, "behavior": "prohibit"}
-{"family": "Work(Text)", "request": "skip messaging Hannah", "slots": {"person": "Hannah"}, "behavior": "prohibit"}
+{"family": "Work(Text)", "request": "forget messaging Hannah", "slots": {"person": "Hannah"}, "behavior": "prohibit"}
 {"family": "Work(Week)", "request": "no weekly calendar please", "slots": {}, "behavior": "prohibit"}
 {"family": "Work(Week)", "request": "skip what's happening this week", "slots": {}, "behavior": "prohibit"}

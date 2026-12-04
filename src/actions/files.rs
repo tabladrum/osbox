@@ -179,6 +179,10 @@ pub fn spaced_names(raw: &str, is_name: &dyn Fn(&str) -> bool) -> Vec<String> {
             continue;
         }
         let mut start = k;
+        // A title-cased name ("Lease Part 1.pdf") ends at the first lowercase
+        // word before it ("join", "throw", "bring up").
+        let titled = |w: &str| w.chars().next().is_some_and(|c| c.is_uppercase() || c.is_ascii_digit());
+        let mut in_title = titled(&last);
         while start > 0 {
             let prev = clean(words[start - 1]);
             let lower = prev.to_lowercase();
@@ -187,6 +191,10 @@ pub fn spaced_names(raw: &str, is_name: &dyn Fn(&str) -> bool) -> Vec<String> {
             if prev.is_empty() || (NAME_STOPS.contains(&lower.as_str()) && !capital) || words[start - 1].ends_with(',') || words[start - 1].ends_with(':') || is_name(&prev) || prev.contains('/') {
                 break;
             }
+            if in_title && !titled(&prev) {
+                break;
+            }
+            in_title |= capital;
             start -= 1;
         }
         let name = words[start..k].iter().map(|w| clean(w)).chain(std::iter::once(last)).collect::<Vec<_>>().join(" ");

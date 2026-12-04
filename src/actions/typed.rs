@@ -39,6 +39,52 @@ pub struct Template {
     /// the same way.
     #[serde(default, skip_serializing_if = "std::ops::Not::not")]
     pub confirm: bool,
+    /// For such an operation: its other actions, each recognised by words that
+    /// only its own wording has ("facetime" for a video call).
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub variants: Vec<Variant>,
+    /// The variant words were checked against the examples the rules can read
+    /// (tools/build-typed.py); untrusted: only the rules may build it.
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub trusted: bool,
+}
+
+#[derive(Debug, Clone, serde::Serialize, serde::Deserialize)]
+pub struct Variant {
+    /// Words that pick this variant (any one of them in the request): seen in
+    /// its examples and never in the other actions' examples.
+    pub words: Vec<String>,
+    /// The variant's action with the same holes; None when it differs by
+    /// details the template doesn't hold (a printer, a line number): then
+    /// only the operation's own parser can read the request.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub skeleton: Option<Value>,
+}
+
+/// Filler that never tells two variants apart.
+const FILLER: &[&str] = &["the", "a", "an", "in", "of", "to", "for", "my", "me", "this", "that", "with", "and", "at", "it", "is", "be", "please", "file", "files", "i", "you", "can", "make"];
+
+/// A wording's words, lowercased, without punctuation.
+fn word_set(t: &str) -> Vec<String> {
+    t.to_lowercase().split(|c: char| !(c.is_alphanumeric() || c == '\'')).filter(|w| !w.is_empty()).map(str::to_string).collect()
+}
+
+/// Which skeleton the request asks for among an operation's variants: the
+/// main one, a variant's, or none (a variant that needs the operation's own
+/// parser, or two variants at once).
+pub fn pick_skeleton<'a>(t: &'a Template, input: &str) -> Option<&'a Value> {
+    // Not checked against the examples, or a variant no word tells apart:
+    // the main action can't be trusted either.
+    if !t.trusted || t.variants.iter().any(|v| v.words.is_empty()) {
+        return None;
+    }
+    let have = word_set(input);
+    let matched: Vec<&Variant> = t.variants.iter().filter(|v| v.words.iter().any(|w| have.contains(w))).collect();
+    match matched.as_slice() {
+        [] => Some(&t.skeleton),
+        [one] => one.skeleton.as_ref(),
+        _ => None,
+    }
 }
 
 #[derive(Debug, Clone, PartialEq, serde::Serialize, serde::Deserialize)]
@@ -108,6 +154,11 @@ fn registry() -> &'static HashMap<String, Template> {
         let mut all: HashMap<String, Template> = serde_json::from_str(include_str!("typed.json")).unwrap_or_default();
         for t in all.values_mut() {
             rehome(&mut t.skeleton, false);
+            for v in t.variants.iter_mut() {
+                if let Some(sk) = v.skeleton.as_mut() {
+                    rehome(sk, false);
+                }
+            }
         }
         all
     })
@@ -364,13 +415,20 @@ pub fn resolve_sources(act: &mut Act, input: &str) {
                     let text = v.to_string();
                     !paths.iter().any(|p| text.contains(&serde_json::to_string(&p.to_string_lossy()).unwrap_or_default()))
                 }
-                T::Names(names) => {
-                    let text = v.to_string();
-                    !names.iter().any(|n| text.contains(&serde_json::to_string(n).unwrap_or_default()))
-                }
+                T::Names(_) => true,
                 _ => false,
             };
-            if explicit { serde_json::to_value(t).ok() } else { None }
+            // A name that is already another detail ("rename this to
+            // final.docx") is not a file being acted on.
+            let t = match t {
+                T::Names(names) => {
+                    let text = v.to_string();
+                    let kept: Vec<String> = names.into_iter().filter(|n| !text.contains(&serde_json::to_string(n).unwrap_or_default())).collect();
+                    if kept.is_empty() { None } else { Some(T::Names(kept)) }
+                }
+                other => Some(other),
+            };
+            if explicit { t.and_then(|t| serde_json::to_value(t).ok()) } else { None }
         }),
         "Media" if !super::media::file_refs(input).is_empty() => serde_json::to_value(super::media::src(&r)).ok(),
         _ => None,
@@ -426,8 +484,12 @@ const WHOLE_FALLBACK: &[&str] = &["kind", "permission", "unit", "currency", "pla
 /// generated or parsed: the details go straight into the action's fields, and the
 /// result must be a valid action or nothing is built.
 pub fn build(op: &str, slots: &[(String, String)], input: &str) -> Result<Act, BuildError> {
-    let t = template(op).ok_or(BuildError::Untyped)?;
-    let mut v = t.skeleton.clone();
+    build_with(template(op).ok_or(BuildError::Untyped)?, slots, input)
+}
+
+fn build_with(t: &Template, slots: &[(String, String)], input: &str) -> Result<Act, BuildError> {
+    // One name, several actions: the request's words pick which.
+    let mut v = if t.confirm { pick_skeleton(t, input).ok_or(BuildError::Untyped)?.clone() } else { t.skeleton.clone() };
     for h in &t.holes {
         let conv = h.conv.as_str();
         let tagged = slots.iter().find(|s| s.0 == h.slot).map(|s| s.1.as_str());
@@ -678,15 +740,50 @@ pub fn derive(row: &Value) -> Value {
     // Other actions under the same name (its other canonical wordings): if any
     // differs outside the holes, one template can't stand for the operation.
     let mut differs: Vec<String> = vec![];
+    let mut variants: Vec<Variant> = vec![];
+    let mut variant_shape: Vec<Value> = vec![];
+    let main_words = word_set(english);
     for phrase in row["variants"].as_array().into_iter().flatten().filter_map(|p| p.as_str()) {
         if let Some(Routed::Act(a)) = super::router::route(phrase) {
             if crate::intent::family_of(&format!("{a:?}")) == family {
-                let mut b = blank(&serde_json::to_value(&a).unwrap_or(Value::Null));
+                let raw = blank(&serde_json::to_value(&a).unwrap_or(Value::Null));
+                let mut b = raw.clone();
                 let mut k = skeleton.clone();
                 erase_sources(&mut b);
                 erase_sources(&mut k);
                 if b != k {
                     differs.push(phrase.to_string());
+                    // Words of the variant's own details ("sam", "3", "canon")
+                    // don't pick it; nor do the main wording's words or filler.
+                    let mut leaves = vec![];
+                    walk(&serde_json::to_value(&a).unwrap_or(Value::Null), &mut vec![], &mut leaves);
+                    let detail_words: Vec<String> = leaves.iter().filter_map(|(_, v)| match v {
+                        // An enum's name ("Sleep") is the choice itself, not a detail.
+                        Value::String(s) if s.chars().next().is_some_and(char::is_uppercase) && s.chars().all(|c| c.is_ascii_alphanumeric()) && !phrase.contains(s.as_str()) => None,
+                        Value::String(s) => Some(word_set(s)),
+                        Value::Number(n) => Some(vec![n.to_string()]),
+                        _ => None,
+                    }).flatten().collect();
+                    let words: Vec<String> = word_set(phrase).into_iter().filter(|w| !main_words.contains(w) && !FILLER.contains(&w.as_str()) && !detail_words.contains(w) && !w.chars().any(|c| c.is_ascii_digit()) && !matches!(w.as_str(), "am" | "pm")).collect();
+                    // Fixed choices only, or also details the template lacks?
+                    let (mut kb, mut bb) = (vec![], vec![]);
+                    walk(&k, &mut vec![], &mut kb);
+                    walk(&b, &mut vec![], &mut bb);
+                    let phrase_words = word_set(phrase);
+                    let carries_detail = bb.iter().filter(|(path, v)| !v.is_object() && !v.is_array() && kb.iter().find(|(p2, _)| p2 == path).map(|(_, kv)| kv) != Some(v)).any(|(_, v)| match v {
+                        // An enum's name echoing a word ("Sleep" for "sleep") is a
+                        // fixed choice; the wording's own text ("Canon") is a detail.
+                        Value::String(s) => {
+                            let identifier = s.chars().next().is_some_and(char::is_uppercase) && s.chars().all(|c| c.is_ascii_alphanumeric());
+                            (!identifier || phrase.contains(s.as_str())) && word_set(s).iter().any(|w| w.len() > 1 && phrase_words.contains(w))
+                        }
+                        Value::Number(n) => phrase_words.contains(&n.to_string()),
+                        _ => false,
+                    });
+                    let mut stored_v = raw.clone();
+                    rehome(&mut stored_v, true);
+                    variants.push(Variant { words, skeleton: if carries_detail { None } else { Some(stored_v) } });
+                    variant_shape.push(b.clone());
                 }
             }
         }
@@ -697,7 +794,81 @@ pub fn derive(row: &Value) -> Value {
     for (hi, v) in defaults {
         final_holes[hi].default = Some(v);
     }
-    let typed = Template { skeleton: stored, holes: final_holes, confirm: !differs.is_empty() };
+    for v in variants.iter_mut() {
+        v.words.sort();
+        v.words.dedup();
+    }
+    // Learn each variant's words from the examples the rules read: words in
+    // that variant's examples (at least twice, or in its own wording) and
+    // never in another action's examples.
+    if !variants.is_empty() {
+        let mut main_shape = skeleton.clone();
+        erase_sources(&mut main_shape);
+        let mut counts: Vec<BTreeMap<String, usize>> = vec![BTreeMap::new(); variants.len() + 2];
+        let mut seen: Vec<(usize, Vec<String>)> = vec![];
+        for e in &examples {
+            let Some(req) = e["request"].as_str() else { continue };
+            let Some(Routed::Act(a)) = super::router::route(req) else { continue };
+            if crate::intent::family_of(&format!("{a:?}")) != family {
+                continue;
+            }
+            let mut c = blank(&serde_json::to_value(&a).unwrap_or(Value::Null));
+            erase_sources(&mut c);
+            let class = if c == main_shape { 0 } else { variant_shape.iter().position(|v| *v == c).map(|i| i + 1).unwrap_or(variants.len() + 1) };
+            let mut ws = word_set(req);
+            ws.sort();
+            ws.dedup();
+            for w in &ws {
+                *counts[class].entry(w.clone()).or_default() += 1;
+            }
+            seen.push((class, ws));
+        }
+        // The main action's own words: in its examples, never in another's.
+
+        for (i, v) in variants.iter_mut().enumerate() {
+            let own = &counts[i + 1];
+            // In any other action's example: not a telling word. (Explaining
+            // such conflicts away with the main action's words, like "audio" in
+            // "facetime audio call", was tried: from a few dozen examples it
+            // learned incidental words like "on" and "computer".)
+            let elsewhere = |w: &str| seen.iter().any(|(class, ws)| *class != i + 1 && ws.iter().any(|x| x == w));
+            let mut words: Vec<String> = v.words.iter().filter(|w| !elsewhere(w)).cloned().collect();
+            // Short words ("on", "to") are too common to tell actions apart.
+            words.extend(own.iter().filter(|(w, n)| **n >= 2 && w.len() > 2 && !elsewhere(w) && !FILLER.contains(&w.as_str()) && !w.chars().any(|c| c.is_ascii_digit()) && !matches!(w.as_str(), "am" | "pm")).map(|(w, _)| w.clone()));
+            words.sort();
+            words.dedup();
+            v.words = words;
+        }
+    }
+    let mut typed = Template { skeleton: stored, holes: final_holes, confirm: !differs.is_empty(), variants, trusted: true };
+    if typed.confirm {
+        // Check the variant choice on every example the rules read as this
+        // operation: the fixed parts of the action must match theirs.
+        let mut live = typed.clone();
+        rehome(&mut live.skeleton, false);
+        for v in live.variants.iter_mut() {
+            if let Some(sk) = v.skeleton.as_mut() {
+                rehome(sk, false);
+            }
+        }
+        let (mut n, mut agree) = (0, 0);
+        for e in &examples {
+            let Some(req) = e["request"].as_str() else { continue };
+            let Some(Routed::Act(a)) = super::router::route(req) else { continue };
+            if crate::intent::family_of(&format!("{a:?}")) != family {
+                continue;
+            }
+            n += 1;
+            let slots: Vec<(String, String)> = e["slots"].as_object().map(|o| o.iter().map(|(k, v)| (k.clone(), v.as_str().unwrap_or("").to_string())).collect()).unwrap_or_default();
+            if let Ok(built) = build_with(&live, &slots, req) {
+                let (mut x, mut y) = (blank(&serde_json::to_value(&built).unwrap_or(Value::Null)), blank(&serde_json::to_value(&a).unwrap_or(Value::Null)));
+                erase_sources(&mut x);
+                erase_sources(&mut y);
+                agree += (x == y) as usize;
+            }
+        }
+        typed.trusted = n >= 5 && agree * 10 >= n * 9;
+    }
     // Verify: building from each example's details gives exactly its action.
     let mut verified = 0;
     for (slots, act, routed) in &cases {
@@ -735,7 +906,8 @@ mod tests {
             match build(op, &[], "") {
                 Ok(_) => {}
                 Err(BuildError::Missing(_)) | Err(BuildError::Invalid(_)) => assert!(!t.holes.is_empty(), "{op}"),
-                Err(BuildError::Untyped) => panic!("{op} is in the registry but reported untyped"),
+                // Several actions under one name, not told apart by words: the rules build it.
+                Err(BuildError::Untyped) => assert!(t.confirm, "{op} is in the registry but reported untyped"),
             }
         }
     }

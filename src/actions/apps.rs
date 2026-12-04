@@ -1246,7 +1246,12 @@ fn route_personal(r: &Req) -> Option<Action> {
         || r.any_ph(&["what do i have today", "what do i have tomorrow", "what's on today", "whats on today", "what's on tomorrow", "whats on tomorrow", "am i free today", "am i free tomorrow", "am i busy today", "am i busy tomorrow"])
     {
         if cal_word || r.any(&["today", "tomorrow"]) {
-            return Some(Action::Agenda(if r.has("tomorrow") { Day::Tomorrow } else { Day::Today }));
+            // "on Monday", "on the 14th": that day; otherwise today or tomorrow.
+            let day = match parse_day(&toks(&r.raw)) {
+                Some(d @ (Day::Weekday(_) | Day::Date(..) | Day::Tomorrow)) => d,
+                _ => Day::Today,
+            };
+            return Some(Action::Agenda(day));
         }
     }
     // Notes
@@ -2498,13 +2503,24 @@ pub const CAL_DENIED: &str = "OSBox needs your permission to use your calendar. 
 pub const REM_DENIED: &str = "OSBox needs your permission to use Reminders. If macOS doesn't ask, turn on OSBox in System Settings › Privacy & Security › Reminders, then ask again.";
 
 fn agenda(day: Day) -> Result<Outcome, String> {
-    let offset = if day == Day::Tomorrow { 1 } else { 0 };
+    // Any day the person named: its last minute, counted in days from today.
+    let offset = match day {
+        Day::Today | Day::In(_) => 0,
+        Day::Tomorrow => 1,
+        other => ((resolve(&When { day: Some(other), time: Some((23, 59)) }, (23, 59), now()) - start_of_day(0)) / 86400).max(0),
+    };
     let (from, to) = (start_of_day(offset), start_of_day(offset + 1));
     let out = cal(&["events", &from.to_string(), &to.to_string()])?;
     if out == "DENIED" {
         return Err(CAL_DENIED.into());
     }
-    let word = if offset == 1 { "tomorrow" } else { "today" };
+    const NAMES: [&str; 7] = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+    let named = format!("on {}", NAMES[local_tm(from + 3600).tm_wday.clamp(0, 6) as usize]);
+    let word = match offset {
+        0 => "today",
+        1 => "tomorrow",
+        _ => named.as_str(),
+    };
     let mut events: Vec<(f64, String)> = out
         .lines()
         .filter_map(|l| {

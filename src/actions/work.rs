@@ -293,7 +293,7 @@ pub fn route(r: &Req) -> Option<Action> {
                 .or_else(|| person_after(&r.raw, &["email", "mail"]).map(|p| p.0))
                 .map(|t| t.split_whitespace().take_while(|w| !matches!(w.to_lowercase().as_str(), "about" | "re" | "regarding" | "saying" | "that")).collect::<Vec<_>>().join(" "))
                 .filter(|t| !t.is_empty() && !matches!(t.to_lowercase().as_str(), "an" | "a" | "email"));
-            let subject = words_after(&r.raw, &["about", "regarding", "re:", "subject"]).unwrap_or_default();
+            let subject = words_after(&r.raw, &["about", "regarding", "re:", "subject", "saying", "that says", "telling them", "to say"]).unwrap_or_default();
             return Some(Action::Compose { to, subject });
         }
     }

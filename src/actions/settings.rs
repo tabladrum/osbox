@@ -746,12 +746,14 @@ fn route_appearance(r: &Req) -> Option<Action> {
 
 /// A picture path in the request: "/Users/me/x.jpg", "~/Pictures/x.png" or a quoted path.
 fn picture_path(raw: &str) -> Option<PathBuf> {
-    let candidate = router::quoted(raw).filter(|q| q.starts_with('/') || q.starts_with("~/")).or_else(|| {
+    // A path, or a picture's name ("beach.jpg", "Lake Sunset.heic") found at run time.
+    let is_picture = |t: &str| t.rsplit_once('.').is_some_and(|(stem, ext)| !stem.is_empty() && files::kind_for("images").is_some_and(|k| k.exts.iter().any(|e| e.eq_ignore_ascii_case(ext))));
+    let candidate = router::quoted(raw).filter(|q| q.starts_with('/') || q.starts_with("~/") || is_picture(q)).or_else(|| {
         raw.split_whitespace()
             .map(|t| t.trim_matches(|c| c == '"' || c == '\'' || c == '“' || c == '”' || c == ',' || c == '?'))
             .find(|t| t.starts_with('/') || t.starts_with("~/"))
             .map(String::from)
-    })?;
+    }).or_else(|| files::spaced_names(raw, &is_picture).into_iter().next())?;
     Some(match candidate.strip_prefix("~/") {
         Some(rest) => files::home().join(rest),
         None => PathBuf::from(candidate),
@@ -1121,6 +1123,8 @@ pub fn run(a: Action, ctx: &Context) -> Result<Outcome, String> {
         Action::Clock => clock_check(),
         Action::ClockFix(zone) => clock_fix(zone),
         Action::AccentColor(c) => accent_color(c),
+        // A picture named without its folder is looked up like any named file.
+        Action::Wallpaper(Some(p)) if p.is_relative() => wallpaper(Some(super::storage::find_name(&p.to_string_lossy(), ctx)?)),
         Action::Wallpaper(p) => wallpaper(p),
         Action::ScreenSaver(m) => screen_saver(m),
         Action::HotCorners(s) => hot_corners(s),

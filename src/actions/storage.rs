@@ -776,6 +776,8 @@ fn route_files(r: &Req) -> Option<Action> {
         // The whole rest as one name, so spaces stay: "open SOUTHERN TIER.pdf".
         let rest = r.raw.trim().splitn(if r.starts("look at") { 3 } else { 2 }, char::is_whitespace).last().unwrap_or("").trim();
         let rest = rest.trim_matches(|c| c == '"' || c == '“' || c == '”' || c == '\'' || c == '?' || c == '!').trim_end_matches('.').trim();
+        // "open up …", "pull up …": the particle isn't part of the name.
+        let rest = rest.strip_prefix("up ").unwrap_or(rest).trim();
         // A full path with spaces, typed or dragged in ("~/My Files/a b.pdf", "/x/a\ b.pdf").
         let unescaped = rest.replace("\\ ", " ");
         let full = if let Some(t) = unescaped.strip_prefix("~/") { home().join(t) } else { PathBuf::from(&unescaped) };
@@ -1582,7 +1584,7 @@ fn finder_selection() -> Result<Vec<PathBuf>, String> {
 
 /// Finds a typed file name: the working folder, then Desktop, Downloads, Documents, home,
 /// then Spotlight.
-fn find_name(name: &str, ctx: &Context) -> Result<PathBuf, String> {
+pub(super) fn find_name(name: &str, ctx: &Context) -> Result<PathBuf, String> {
     let lower = name.to_lowercase();
     let mut dirs: Vec<PathBuf> = Vec::new();
     if let Ok((here, _)) = files::resolve(&Place::Here, ctx) {
