@@ -53,6 +53,10 @@ impl Style {
 }
 
 fn main(args: Vec<String>) -> i32 {
+    if matches!(args.as_slice(), [flag] if flag == "--version" || flag == "-V") {
+        println!("OSBox {}", env!("CARGO_PKG_VERSION"));
+        return 0;
+    }
     // In the terminal the numbered list is the result: no Finder, Preview or
     // Settings windows pop up unless you open a result (OSBOX_WINDOWS=1 allows them).
     if std::env::var_os("OSBOX_WINDOWS").is_none() {
@@ -98,6 +102,7 @@ fn print_help() {
     println!(
         "o: OSBox in the terminal\n\n  o turn on dark mode          ask for something (previews ask y/N first)\n  o                            a conversation (q to quit, a number opens a result)\n  o 3                          open result 3 of the last answer; o 3 finder uses its button\n  o undo                       undo OSBox's last change\n  o --json …                   reply as JSON (previews are not applied)\n  o --yes …                    confirm previews without asking\n\nWords with ' or ? need quotes in zsh: o \"what's my ip?\""
     );
+    println!("  o --version, -V              show the CLI version");
 }
 
 // ---------- One request ----------
