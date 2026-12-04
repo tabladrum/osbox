@@ -141,17 +141,6 @@ mod request_tests {
 
 /// Asks, shows the answer, and if it's a preview asks "Verb? [y/N]".
 fn request_once(session: &mut Session, request: &str, yes: bool, style: &Style) -> i32 {
-    if request == "clear" {
-        let mut out = std::io::stdout().lock();
-        if out.is_terminal() {
-            // Erase the visible display and move home, preserving scrollback.
-            if let Err(e) = out.write_all(b"\x1b[2J\x1b[H").and_then(|_| out.flush()) {
-                eprintln!("Couldn't clear the terminal: {e}");
-                return 1;
-            }
-        }
-        return 0;
-    }
     let text = request_text(request);
     let mut reply = ask(session, &text, "");
     if let Some(again) = permission_retry(&reply, style) {
@@ -224,10 +213,6 @@ fn reply_status(reply: &Value) -> i32 {
 }
 
 fn json_request(session: &mut Session, request: &str, yes: bool) -> i32 {
-    if request == "clear" {
-        println!("{}", json!({"text": "Use o clear in a terminal to clear its display."}));
-        return 0;
-    }
     let mut reply = ask(session, &request_text(request), "");
     if let (true, Some(ticket)) = (yes, reply["pending"].as_str().map(str::to_string)) {
         let preview = reply["text"].clone();
