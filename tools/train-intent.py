@@ -233,8 +233,10 @@ if __name__ == "__main__":
     p.add_argument("--tag-weight", type=float, default=1.5, help="weight of the detail-marking loss")
     p.add_argument("--seed", type=int, default=7)
     p.add_argument("--ema", type=float, default=0, help="decay of a saved weight average (e.g. 0.999); 0 saves the last weights")
+    p.add_argument("--base", type=pathlib.Path, default=BASE, help="the pretrained encoder (default: MiniLM-L6 in target/minilm-base)")
     p.add_argument("--output-dir", type=pathlib.Path, default=OUT,
                    help="checkpoint/export directory; use a separate directory for candidates")
     a = p.parse_args()
     OUT = a.output_dir.resolve()
+    BASE = a.base.resolve()
     {"train": train, "export": export}[a.op](a)

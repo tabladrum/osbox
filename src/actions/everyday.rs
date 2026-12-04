@@ -672,7 +672,8 @@ pub fn route(r: &Req) -> Option<Act> {
     if r.any_ph(&["clear my downloads", "empty my downloads", "clean my downloads", "clean up my downloads", "clear the downloads folder", "empty the downloads folder", "delete everything in downloads", "delete everything in my downloads", "delete all my downloads", "clear downloads"]) {
         return e(Action::ClearDownloads);
     }
-    if r.any(&["shut", "shutdown", "startup", "start", "turn", "wake", "power"]) && r.any(&["at", "schedule", "every", "tonight", "tomorrow"]) && (r.any_ph(&["shut down at", "shutdown at", "turn off at", "power off at", "schedule shutdown", "schedule a shutdown", "shut down tonight", "schedule startup", "start up at", "startup at", "turn on at", "wake up at", "wake at", "schedule wake", "power on at"]) || r.ph("schedule a startup")) {
+    let switched = r.any(&["switch", "turn"]) && r.any(&["mac", "computer", "laptop", "itself", "it"]) && r.any_ph(&["off at", "on at"]);
+    if r.any(&["shut", "shutdown", "startup", "start", "turn", "wake", "power", "switch"]) && r.any(&["at", "schedule", "every", "tonight", "tomorrow"]) && (switched || r.any_ph(&["shut down at", "shutdown at", "turn off at", "power off at", "schedule shutdown", "schedule a shutdown", "shut down tonight", "schedule startup", "start up at", "startup at", "turn on at", "wake up at", "wake at", "schedule wake", "power on at"]) || r.ph("schedule a startup")) {
         let what = if r.any(&["shut", "shutdown", "off"]) { Power::Shutdown } else { Power::Startup };
         if let Some((hour, minute)) = time_in(r) {
             return e(Action::PowerSchedule { what, hour, minute });

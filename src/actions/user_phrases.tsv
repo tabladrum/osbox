@@ -444,3 +444,6 @@ add buy milk to my reminders	Apps(AddReminder { text: "buy milk"
 what does chmod 755 mean	Shell(Explain("chmod 755"))
 open a new terminal window	Shell(OpenTerminal(Here))
 what does ephemeral mean	Media(Define("ephemeral"))
+switch the mac off at 10:30 tonight	PowerSchedule { what: Shutdown, hour: 22, minute: 30 }
+remind me at 9:15 to stretch	AddReminder { text: "stretch"
+how much is an 18% tip on 64 bucks	Media(Calculate("18% of 64"))

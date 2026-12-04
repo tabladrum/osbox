@@ -112,9 +112,10 @@ pub fn normalize(input: &str) -> Req {
 
 /// Text after the first ':' in the original request, if any.
 pub fn after_colon(raw: &str) -> Option<String> {
-    raw.split_once(':')
-        .map(|(_, rest)| rest.trim().trim_matches('`').trim().to_string())
-        .filter(|r| !r.is_empty())
+    // The first colon that separates: not one inside a clock time ("9:15").
+    let b = raw.as_bytes();
+    let at = raw.char_indices().map(|(i, _)| i).find(|&i| b[i] == b':' && !(i > 0 && b[i - 1].is_ascii_digit() && b.get(i + 1).is_some_and(u8::is_ascii_digit)))?;
+    Some(raw[at + 1..].trim().trim_matches('`').trim().to_string()).filter(|r| !r.is_empty())
 }
 
 pub fn number(word: &str) -> Option<u8> {

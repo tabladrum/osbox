@@ -2400,8 +2400,10 @@ pub fn math_expression(raw: &str) -> Option<String> {
         s = s.rsplit_once(' ').map(|(a, _)| a.to_string()).unwrap_or(s);
     }
     // A tip asks for a percentage of an amount, not a modulo operation.
-    if let Some((percent, amount)) = s.split_once("% tip on ") {
-        let amount = amount.trim_end_matches(" dollars").trim_start_matches('$');
+    if let Some((percent, amount)) = s.split_once("% tip on ").or_else(|| s.split_once("% tip for ")) {
+        // "an 18% tip on 64 bucks", "a 20% tip for $45"
+        let percent = percent.trim_start_matches("an ").trim_start_matches("a ").trim();
+        let amount = amount.trim().trim_start_matches("a ").trim_end_matches(" dollars").trim_end_matches(" bucks").trim_end_matches(" usd").trim_end_matches(" bill").trim_start_matches('$').trim();
         if percent.parse::<f64>().is_ok() && amount.parse::<f64>().is_ok() {
             s = format!("{percent}% of {amount}");
         }

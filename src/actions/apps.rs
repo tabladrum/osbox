@@ -352,7 +352,8 @@ pub fn parse_time(t: &[String]) -> Option<(u8, u8)> {
             // No am/pm written: "in the morning" / "tonight" decide ("at 7 in
             // the morning" is 7:00, not 19:00).
             let explicit = ["am", "pm", "a.m", "p.m"].iter().any(|x| w.ends_with(x) || next == *x);
-            if !explicit && !w.contains(':') {
+            // (A 24-hour time like "22:30" is already past 12 and unaffected.)
+            if !explicit {
                 let has = |k: &str| t.iter().any(|x| x == k);
                 if has("morning") && (13..=23).contains(&h) {
                     return Some((h - 12, m));
