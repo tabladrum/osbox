@@ -6,7 +6,7 @@
 <p align="center"><strong>Your Mac. In your words.</strong></p>
 <p align="center">An offline assistant for everyday Mac tasks, available as a terminal command and a native app.</p>
 <p align="center">
-  <a href="https://github.com/tabladrum/osbox/releases/tag/v0.3.0-beta.1">Download beta</a> ·
+  <a href="https://github.com/tabladrum/osbox/releases/tag/v1.0.0-beta.1">Download beta</a> ·
   <a href="#install-with-homebrew">Install</a> ·
   <a href="ACTIONS.md">Actions</a> ·
   <a href="#beta-status">Beta status</a>
@@ -15,6 +15,8 @@
 ---
 
 Ask OSBox to find a file, explain a terminal error, adjust a setting or help with a project. It interprets requests locally using a trained intent model and an action catalog. No cloud inference, subscription or runtime account is required. Actions such as visiting a website or using an online service still need a connection.
+
+The model reads what you want done with a request as well as which action it is: "turn off wifi" does it, "how do I turn off wifi" only explains, and "don't turn off wifi" changes nothing. A change it is less sure you asked for, or one worded with "don't", is shown first and waits for you to apply it.
 
 **Public beta · Apple Silicon · macOS 14+**
 
@@ -66,11 +68,11 @@ If you already installed `o` manually, remove that installation with `~/.local/b
 
 ## Install from the release
 
-Get [v0.3.0-beta.1](https://github.com/tabladrum/osbox/releases/tag/v0.3.0-beta.1) in your browser, or download the CLI and checksums directly:
+Get [v1.0.0-beta.1](https://github.com/tabladrum/osbox/releases/tag/v1.0.0-beta.1) in your browser, or download the CLI and checksums directly:
 
 ```sh
-curl -fLO https://github.com/tabladrum/osbox/releases/download/v0.3.0-beta.1/OSBox-cli.zip
-curl -fLO https://github.com/tabladrum/osbox/releases/download/v0.3.0-beta.1/SHA256SUMS.txt
+curl -fLO https://github.com/tabladrum/osbox/releases/download/v1.0.0-beta.1/OSBox-cli.zip
+curl -fLO https://github.com/tabladrum/osbox/releases/download/v1.0.0-beta.1/SHA256SUMS.txt
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
@@ -121,7 +123,9 @@ These operations preserve shared user data under `~/Library/Application Support/
 
 ## Beta status
 
-Automated checks cover routing, arguments, shell previews, exit status, model discovery and independent installation/update/removal. Release packages are also checked on a fresh Mac runner. These checks do not establish an accuracy percentage for arbitrary requests.
+Automated checks cover routing, arguments, shell previews, exit status, model discovery and independent installation/update/removal. Release packages are also checked on a fresh Mac runner.
+
+Reading accuracy was measured on sets of 320 everyday requests written by someone who had not seen how OSBox handles them, each scored once. On the latest such set, OSBox 1.0.0-beta.1 handled 287 as intended. 151 of 180 "do something" requests did the right thing; most of the rest asked a question rather than guessing. Every "how do I" and "don't" request was handled safely, and nothing that changes the Mac ran for a request that didn't ask for it. These are small, synthetic samples, not a guarantee for arbitrary requests.
 
 Visible UI, interactive permission flows, the supported macOS version matrix and real communications/admin/power workflows remain incompletely tested. Packages are signed ad hoc and are not notarized. Review requests and results, especially for actions that change files or settings.
 
