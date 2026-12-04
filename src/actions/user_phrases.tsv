@@ -407,3 +407,10 @@ where are my downloads	OpenFolder(Path("/Users/tapabratapal/Downloads"))
 how do i find a file	Everyday(Apple(300,
 fix it	reply:What would you like me to fix or do?
 can you hear me	Everyday(Apple(451, [453, 454]))
+# File names with spaces and a digit-led last word (2026-12-04).
+print Boarding Pass.pdf	PrintFile { file: Some("Boarding Pass.pdf")
+print 2 copies of Recipe Card.pdf	PrintFile { file: Some("Recipe Card.pdf"), copies: 2
+delete Old Resume 2019.docx	Storage(Trash(Names(["Old Resume 2019.docx"])))
+rename Old Resume 2019.docx to cv.docx	Storage(Rename { what: Names(["Old Resume 2019.docx"]), to: "cv.docx" })
+zip Tax Return 2025.pdf	Storage(Zip(Names(["Tax Return 2025.pdf"])))
+zip up v1.0	DevTools(Git(Zip(Some("v1.0"))))

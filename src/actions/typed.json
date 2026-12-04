@@ -686,6 +686,48 @@
    }
   }
  },
+ "Apps(Schedule(Weekly))": {
+  "holes": [
+   {
+    "choices": {
+     "friday": 5,
+     "monday": 1,
+     "mondays": 1,
+     "saturday": 6,
+     "sunday": 0,
+     "sundays": 0,
+     "thursday": 4,
+     "tuesday": 2,
+     "wednesday": 3
+    },
+    "conv": "choice",
+    "path": [
+     "Apps",
+     "Schedule",
+     "repeat",
+     "Weekly",
+     0
+    ],
+    "slot": "day"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "Schedule": {
+     "repeat": {
+      "Weekly": [
+       {
+        "$": "day"
+       },
+       9,
+       0
+      ]
+     },
+     "task": "EmptyTrash"
+    }
+   }
+  }
+ },
  "Apps(ShowReminders)": {
   "holes": [],
   "skeleton": {
@@ -1244,7 +1286,17 @@
  "DevTools(Git(DefaultBranch))": {
   "holes": [
    {
-    "conv": "text",
+    "choices": {
+     "dev": "main",
+     "develop": "develop",
+     "main": "main",
+     "primary": "main",
+     "production": "main",
+     "release": "main",
+     "stable": "main",
+     "trunk": "trunk"
+    },
+    "conv": "choice",
     "path": [
      "DevTools",
      "Git",
@@ -1347,6 +1399,33 @@
   "skeleton": {
    "DevTools": {
     "Git": "Detached"
+   }
+  }
+ },
+ "DevTools(Git(Editor))": {
+  "holes": [
+   {
+    "choices": {
+     "nano": "nano",
+     "textedit": "textedit",
+     "vs code": "vscode"
+    },
+    "conv": "choice",
+    "path": [
+     "DevTools",
+     "Git",
+     "Editor"
+    ],
+    "slot": "editor"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Editor": {
+      "$": "editor"
+     }
+    }
    }
   }
  },
@@ -1716,7 +1795,7 @@
  "DevTools(Git(RemoteAdd))": {
   "holes": [
    {
-    "conv": "text",
+    "conv": "https",
     "path": [
      "DevTools",
      "Git",
@@ -1770,7 +1849,7 @@
  "DevTools(Git(RemoteSet))": {
   "holes": [
    {
-    "conv": "text",
+    "conv": "https",
     "path": [
      "DevTools",
      "Git",
@@ -1792,7 +1871,7 @@
  "DevTools(Git(Remove))": {
   "holes": [
    {
-    "conv": "domain",
+    "conv": "text",
     "path": [
      "DevTools",
      "Git",
@@ -2448,6 +2527,34 @@
    }
   }
  },
+ "DevTools(Install)": {
+  "holes": [
+   {
+    "choices": {
+     "brew": "homebrew",
+     "homebrew": "homebrew",
+     "node": "node",
+     "nodejs": "node",
+     "python": "python",
+     "python 3": "python",
+     "python3": "python"
+    },
+    "conv": "choice",
+    "path": [
+     "DevTools",
+     "Install"
+    ],
+    "slot": "tool"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Install": {
+     "$": "tool"
+    }
+   }
+  }
+ },
  "DevTools(InstallDevTools)": {
   "holes": [],
   "skeleton": {
@@ -2463,7 +2570,7 @@
  "DevTools(MakeRunnable)": {
   "holes": [
    {
-    "conv": "domain",
+    "conv": "text",
     "path": [
      "DevTools",
      "MakeRunnable"
@@ -2783,7 +2890,7 @@
  "DevTools(WhyNot)": {
   "holes": [
    {
-    "conv": "text",
+    "conv": "lower",
     "path": [
      "DevTools",
      "WhyNot"
@@ -3304,31 +3411,6 @@
     "limit": 30,
     "min_bytes": 0,
     "name": null,
-    "place": "Here",
-    "sort": "Newest"
-   }
-  }
- },
- "FindFiles(FileQuery(Some))": {
-  "holes": [
-   {
-    "conv": "text",
-    "path": [
-     "FindFiles",
-     "name"
-    ],
-    "slot": "name"
-   }
-  ],
-  "skeleton": {
-   "FindFiles": {
-    "days": null,
-    "kind": null,
-    "limit": 30,
-    "min_bytes": 0,
-    "name": {
-     "$": "name"
-    },
     "place": "Here",
     "sort": "Newest"
    }
@@ -3963,6 +4045,57 @@
    }
   }
  },
+ "Media(MonthCalendar(Some))": {
+  "holes": [
+   {
+    "choices": {
+     "april": 4,
+     "august": 8,
+     "december": 12,
+     "february": 2,
+     "jan": 1,
+     "january": 1,
+     "july": 7,
+     "june": 6,
+     "march": 3,
+     "may": 5,
+     "november": 11,
+     "october": 10,
+     "sept": 9,
+     "september": 9
+    },
+    "conv": "choice",
+    "path": [
+     "Media",
+     "MonthCalendar",
+     0
+    ],
+    "slot": "month"
+   },
+   {
+    "conv": "int",
+    "default": 2027,
+    "path": [
+     "Media",
+     "MonthCalendar",
+     1
+    ],
+    "slot": "year"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "MonthCalendar": [
+     {
+      "$": "month"
+     },
+     {
+      "$": "year"
+     }
+    ]
+   }
+  }
+ },
  "Media(Ocr(Selected))": {
   "holes": [],
   "skeleton": {
@@ -4100,6 +4233,75 @@
     "RecordScreen": {
      "$": "duration"
     }
+   }
+  }
+ },
+ "Media(RotateImage)": {
+  "holes": [
+   {
+    "choices": {
+     "180": 180,
+     "180 degrees": 180,
+     "270": 270,
+     "270 degrees": 270,
+     "90": 90,
+     "90 degrees": 90,
+     "clockwise": 90,
+     "left": 270,
+     "right": 90,
+     "upside down": 180
+    },
+    "conv": "choice",
+    "path": [
+     "Media",
+     "RotateImage",
+     1
+    ],
+    "slot": "angle"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "RotateImage": [
+     "Selected",
+     {
+      "$": "angle"
+     }
+    ]
+   }
+  }
+ },
+ "Media(RotatePdf)": {
+  "holes": [
+   {
+    "choices": {
+     "180": 180,
+     "180 degrees": 180,
+     "270 degrees": 270,
+     "90 degrees": 90,
+     "90 degrees clockwise": 90,
+     "90 degrees counterclockwise": 270,
+     "left": 270,
+     "right": 90,
+     "upside down": 180
+    },
+    "conv": "choice",
+    "path": [
+     "Media",
+     "RotatePdf",
+     1
+    ],
+    "slot": "angle"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "RotatePdf": [
+     "Selected",
+     {
+      "$": "angle"
+     }
+    ]
    }
   }
  },
@@ -4432,6 +4634,35 @@
    }
   }
  },
+ "Network(BluetoothBattery(Some))": {
+  "holes": [
+   {
+    "choices": {
+     "airpods": "airpods",
+     "airpods max": "airpods",
+     "airpods pro": "airpods",
+     "bluetooth headphones": "headphones",
+     "bose headphones": "headphones",
+     "headphones": "headphones",
+     "sony headphones": "headphones",
+     "wireless headphones": "headphones"
+    },
+    "conv": "choice",
+    "path": [
+     "Network",
+     "BluetoothBattery"
+    ],
+    "slot": "device"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "BluetoothBattery": {
+     "$": "device"
+    }
+   }
+  }
+ },
  "Network(BluetoothDevices)": {
   "holes": [],
   "skeleton": {
@@ -4495,7 +4726,7 @@
  "Network(ConnectShare(Some))": {
   "holes": [
    {
-    "conv": "text",
+    "conv": "https",
     "path": [
      "Network",
      "ConnectShare"
@@ -4718,7 +4949,7 @@
  "Network(Lookup)": {
   "holes": [
    {
-    "conv": "text",
+    "conv": "domain",
     "path": [
      "Network",
      "Lookup"
@@ -5020,6 +5251,100 @@
    }
   }
  },
+ "Network(ServiceEnable)": {
+  "holes": [
+   {
+    "choices": {
+     "off": false,
+     "on": true
+    },
+    "conv": "choice",
+    "path": [
+     "Network",
+     "ServiceEnable",
+     "on"
+    ],
+    "slot": "state"
+   },
+   {
+    "choices": {
+     "ethernet": "ethernet",
+     "ethernet adapter": "ethernet",
+     "lan adapter": "ethernet",
+     "thunderbolt bridge": "thunderbolt",
+     "usb ethernet": "ethernet",
+     "usb lan": "ethernet",
+     "wired": "ethernet",
+     "wired connection": "ethernet"
+    },
+    "conv": "choice",
+    "path": [
+     "Network",
+     "ServiceEnable",
+     "service"
+    ],
+    "slot": "service"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "ServiceEnable": {
+     "on": {
+      "$": "state"
+     },
+     "service": {
+      "$": "service"
+     }
+    }
+   }
+  }
+ },
+ "Network(ServiceFirst)": {
+  "holes": [
+   {
+    "choices": {
+     "cable": "ethernet",
+     "ethernet": "ethernet",
+     "iphone usb": "ethernet",
+     "lan cable": "ethernet",
+     "thunderbolt ethernet": "thunderbolt",
+     "usb ethernet": "ethernet",
+     "usb lan": "ethernet",
+     "wi-fi": "wifi",
+     "wifi": "wifi",
+     "wired connection": "ethernet"
+    },
+    "conv": "choice",
+    "path": [
+     "Network",
+     "ServiceFirst"
+    ],
+    "slot": "service"
+   },
+   {
+    "choices": {
+     "cable": "wifi",
+     "ethernet": "wifi",
+     "thunderbolt bridge": "wifi",
+     "wi-fi": "ethernet",
+     "wifi": "ethernet"
+    },
+    "conv": "choice",
+    "path": [
+     "Network",
+     "ServiceFirst"
+    ],
+    "slot": "other"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "ServiceFirst": {
+     "$": "other"
+    }
+   }
+  }
+ },
  "Network(ShareFolder(Here))": {
   "holes": [],
   "skeleton": {
@@ -5149,7 +5474,7 @@
  "Network(VpnApp)": {
   "holes": [
    {
-    "conv": "text",
+    "conv": "lower",
     "path": [
      "Network",
      "VpnApp"
@@ -5260,7 +5585,7 @@
     "slot": "network"
    },
    {
-    "conv": "text",
+    "conv": "clean",
     "path": [
      "Network",
      "WifiJoin",
@@ -5432,6 +5757,36 @@
   "holes": [],
   "skeleton": {
    "Project": "Claude"
+  }
+ },
+ "Project(Editor(Some))": {
+  "holes": [
+   {
+    "choices": {
+     "cursor": "cursor",
+     "sublime": "sublime text",
+     "sublime text": "sublime text",
+     "visual studio code": "vs code",
+     "vs code": "vs code",
+     "vscode": "vs code",
+     "windsurf": "windsurf",
+     "xcode": "xcode",
+     "zed": "zed"
+    },
+    "conv": "choice",
+    "path": [
+     "Project",
+     "Editor"
+    ],
+    "slot": "app"
+   }
+  ],
+  "skeleton": {
+   "Project": {
+    "Editor": {
+     "$": "app"
+    }
+   }
   }
  },
  "Project(Info)": {
@@ -6236,6 +6591,33 @@
    }
   }
  },
+ "Settings(ScreenshotFormat(Some))": {
+  "holes": [
+   {
+    "choices": {
+     "heic": "heic",
+     "jpeg": "jpg",
+     "jpg": "jpg",
+     "pdf": "pdf",
+     "png": "png",
+     "tiff": "tiff"
+    },
+    "conv": "choice",
+    "path": [
+     "Settings",
+     "ScreenshotFormat"
+    ],
+    "slot": "format"
+   }
+  ],
+  "skeleton": {
+   "Settings": {
+    "ScreenshotFormat": {
+     "$": "format"
+    }
+   }
+  }
+ },
  "Settings(ScrollBars(Check))": {
   "holes": [],
   "skeleton": {
@@ -6849,6 +7231,59 @@
     "FinderBar": {
      "on": true,
      "status": true
+    }
+   }
+  }
+ },
+ "Storage(FinderNewWindow)": {
+  "holes": [
+   {
+    "choices": {
+     "desktop": "PfDe",
+     "documents": "PfDo",
+     "downloads": "PfLo",
+     "home": "PfHm",
+     "home folder": "PfHm",
+     "recents": "PfAF"
+    },
+    "conv": "choice",
+    "path": [
+     "Storage",
+     "FinderNewWindow"
+    ],
+    "slot": "folder"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "FinderNewWindow": {
+     "$": "folder"
+    }
+   }
+  }
+ },
+ "Storage(FinderView)": {
+  "holes": [
+   {
+    "choices": {
+     "column": "clmv",
+     "columns": "clmv",
+     "gallery": "glyv",
+     "icon": "icnv",
+     "list": "Nlsv"
+    },
+    "conv": "choice",
+    "path": [
+     "Storage",
+     "FinderView"
+    ],
+    "slot": "view"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "FinderView": {
+     "$": "view"
     }
    }
   }
@@ -8042,7 +8477,7 @@
  "Work(AddContact)": {
   "holes": [
    {
-    "conv": "text",
+    "conv": "clean",
     "path": [
      "Work",
      "AddContact",
@@ -8306,6 +8741,34 @@
      },
      "text": {
       "$": "text"
+     }
+    }
+   }
+  }
+ },
+ "Work(ReplyWith)": {
+  "holes": [
+   {
+    "choices": {
+     "decline": "Sorry, I can't make it. Thanks for asking.",
+     "no": "Sorry, I can't make it. Thanks for asking.",
+     "yes": "Yes, that works for me. Thanks!"
+    },
+    "conv": "choice",
+    "path": [
+     "Work",
+     "ReplyWith",
+     "text"
+    ],
+    "slot": "answer"
+   }
+  ],
+  "skeleton": {
+   "Work": {
+    "ReplyWith": {
+     "from": null,
+     "text": {
+      "$": "answer"
      }
     }
    }

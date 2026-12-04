@@ -629,7 +629,9 @@ fn is_url(t: &str) -> bool {
 
 fn versionish(t: &str) -> bool {
     let rest = t.strip_prefix(['v', 'V']).unwrap_or(t);
-    !rest.is_empty() && rest.chars().next().is_some_and(|c| c.is_ascii_digit()) && rest.chars().all(|c| c.is_ascii_digit() || c == '.' || c == '-' || c.is_ascii_alphabetic()) && rest.contains('.')
+    // "2019.docx" is a file, not a version.
+    let file = rest.rsplit_once('.').is_some_and(|(_, ext)| ext.chars().any(|c| c.is_ascii_alphabetic()) && super::files::known_ext(ext));
+    !file && !rest.is_empty() && rest.chars().next().is_some_and(|c| c.is_ascii_digit()) && rest.chars().all(|c| c.is_ascii_digit() || c == '.' || c == '-' || c.is_ascii_alphabetic()) && rest.contains('.')
 }
 
 fn shaish(t: &str) -> bool {

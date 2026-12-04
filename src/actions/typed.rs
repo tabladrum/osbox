@@ -53,6 +53,42 @@ pub struct Hole {
     /// learned from wordings without it; None when the detail is required.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub default: Option<Value>,
+    /// For conv "choice": the fixed values the detail's words stand for,
+    /// learned from the operation's examples ("90 degrees", "right" → 90).
+    #[serde(default, skip_serializing_if = "BTreeMap::is_empty")]
+    pub choices: BTreeMap<String, Value>,
+}
+
+/// The words a choice is looked up by: lowercase, no punctuation, no "the"/"my".
+fn choice_key(t: &str) -> String {
+    let cleaned: String = t.to_lowercase().chars().map(|c| if c.is_alphanumeric() || c == '-' || c == '+' || c == '.' { c } else { ' ' }).collect();
+    bare(cleaned.trim_matches('.'))
+}
+
+/// The fixed value a detail's words stand for: the whole words, or else the
+/// longest known choice written inside them. Ambiguous or unknown: None.
+pub fn choose(choices: &BTreeMap<String, Value>, text: &str) -> Option<Value> {
+    let k = choice_key(text);
+    if k.is_empty() {
+        return None;
+    }
+    if let Some(v) = choices.get(&k) {
+        return Some(v.clone());
+    }
+    let padded = format!(" {k} ");
+    let found: Vec<(&String, &Value)> = choices.iter().filter(|(key, _)| !key.is_empty() && padded.contains(&format!(" {key} "))).collect();
+    // A match inside a longer one ("90" in "90 degrees") is part of it; the
+    // rest must agree ("left or right" has no single answer).
+    let outer: Vec<&Value> = found.iter().filter(|(key, _)| !found.iter().any(|(other, _)| other.len() > key.len() && format!(" {other} ").contains(&format!(" {key} ")))).map(|f| f.1).collect();
+    match outer.first() {
+        Some(first) if outer.iter().all(|v| v == first) => Some((*first).clone()),
+        _ => None,
+    }
+}
+
+/// A hole's value from the detail's words (converters, or a learned choice).
+fn fill(h: &Hole, text: &str, input: &str) -> Option<Value> {
+    if h.conv == "choice" { choose(&h.choices, text) } else { convert(&h.conv, text, input) }
 }
 
 /// Why an action could not be built from a reading.
@@ -136,7 +172,9 @@ pub fn convert(conv: &str, text: &str, input: &str) -> Option<Value> {
         // A web address with its scheme: "github.com/me/app" → "https://github.com/me/app"
         "https" => {
             let lower = t.to_ascii_lowercase();
-            if lower.starts_with("https://") || lower.starts_with("http://") {
+            // Addresses that already say how to reach them (a scheme, or git's
+            // "git@host:path") are kept as written.
+            if lower.starts_with("https://") || lower.starts_with("http://") || lower.contains("://") || (lower.starts_with("git@") && lower.contains(':')) {
                 Some(json!(t))
             } else if !t.contains(char::is_whitespace) && t.split('/').next().is_some_and(|host| host.contains('.') && host.len() > 3) && t.contains('/') {
                 Some(json!(format!("https://{t}")))
@@ -393,7 +431,14 @@ pub fn build(op: &str, slots: &[(String, String)], input: &str) -> Result<Act, B
     for h in &t.holes {
         let conv = h.conv.as_str();
         let tagged = slots.iter().find(|s| s.0 == h.slot).map(|s| s.1.as_str());
-        let value = if matches!(conv, "input" | "command") {
+        let value = if conv == "choice" {
+            match tagged.and_then(|t| choose(&h.choices, t)).or_else(|| choose(&h.choices, input)) {
+                Some(v) => Some(v),
+                // A value the examples never showed: the operation's own parser reads it.
+                None if tagged.is_some() => return Err(BuildError::Untyped),
+                None => None,
+            }
+        } else if matches!(conv, "input" | "command") {
             convert(conv, tagged.unwrap_or(""), input)
         } else if WHOLE_FIRST.contains(&conv) {
             convert(conv, input, input).or_else(|| tagged.and_then(|t| convert(conv, t, input)))
@@ -531,7 +576,50 @@ pub fn derive(row: &Value) -> Value {
         best.sort_by_key(|b| b.0.len());
         for (path, conv, _) in best {
             if !holes.iter().any(|h| h.slot == *n && path.starts_with(&h.path)) {
-                holes.push(Hole { path, slot: n.clone(), conv, default: None });
+                holes.push(Hole { path, slot: n.clone(), conv, default: None, choices: BTreeMap::new() });
+            }
+        }
+        // No converter explains this detail: a fixed choice (an angle, a DNS
+        // provider, a view) learned from the examples, at a single value of
+        // the action that takes few distinct values and follows the words.
+        // Times, dates and durations are read by their own parsers, never memorised.
+        if !holes.iter().any(|h| h.slot == *n) && !matches!(n.as_str(), "when" | "time" | "date" | "newtime" | "duration" | "number") {
+            let mut leaves: BTreeMap<String, (Vec<Value>, Vec<(String, Value)>)> = BTreeMap::new();
+            for (slots, act, _) in &cases {
+                let Some(text) = slots.get(n) else { continue };
+                let mut nodes = vec![];
+                walk(act, &mut vec![], &mut nodes);
+                for (path, value) in nodes {
+                    let scalar = matches!(value, Value::String(_) | Value::Number(_) | Value::Bool(_)) || value.as_array().is_some_and(|a| a.len() == 1 && !a[0].is_object() && !a[0].is_array());
+                    if scalar && !path.is_empty() {
+                        leaves.entry(serde_json::to_string(&path).unwrap_or_default()).or_insert_with(|| (path.clone(), vec![])).1.push((choice_key(text), value));
+                    }
+                }
+            }
+            let mut found: Option<(Vec<Value>, BTreeMap<String, Value>, usize)> = None;
+            for (_, (path, pairs)) in leaves {
+                let distinct: Vec<&Value> = pairs.iter().map(|p| &p.1).fold(vec![], |mut acc, v| {
+                    if !acc.contains(&v) {
+                        acc.push(v);
+                    }
+                    acc
+                });
+                // A value that never changes isn't this detail; one per example is a name, not a choice.
+                if distinct.len() < 2 || distinct.len() > 16 || distinct.len() * 2 > pairs.len() {
+                    continue;
+                }
+                let mut table: BTreeMap<String, BTreeMap<String, (Value, usize)>> = BTreeMap::new();
+                for (k, v) in &pairs {
+                    table.entry(k.clone()).or_default().entry(v.to_string()).or_insert_with(|| (v.clone(), 0)).1 += 1;
+                }
+                let choices: BTreeMap<String, Value> = table.iter().map(|(k, vs)| (k.clone(), vs.values().max_by_key(|x| x.1).map(|x| x.0.clone()).unwrap_or(Value::Null))).collect();
+                let consistent = pairs.iter().filter(|(k, v)| choices.get(k) == Some(v)).count();
+                if consistent >= need && found.as_ref().is_none_or(|f| consistent > f.2 || (consistent == f.2 && path.len() < f.0.len())) {
+                    found = Some((path, choices, consistent));
+                }
+            }
+            if let Some((path, choices, _)) = found {
+                holes.push(Hole { path, slot: n.clone(), conv: "choice".into(), default: None, choices });
             }
         }
     }
@@ -562,7 +650,7 @@ pub fn derive(row: &Value) -> Value {
         let mut seen: Vec<(Value, usize)> = vec![];
         let mut total = 0;
         for req in plain.iter().filter_map(|p| p.as_str()) {
-            if convert(&h.conv, req, req).is_some() {
+            if fill(h, req, req).is_some() {
                 continue;
             }
             if let Some(Routed::Act(a)) = super::router::route(req) {
@@ -580,6 +668,8 @@ pub fn derive(row: &Value) -> Value {
         }
         seen.sort_by(|a, b| b.1.cmp(&a.1));
         if let Some((v, n)) = seen.first() {
+            // (Fixed choices get no default: their plain wordings can depend on
+            // today's date, "next month", and don't show a stable value.)
             if total >= 2 && *n * 10 >= total * 7 {
                 defaults.push((hi, v.clone()));
             }
@@ -612,7 +702,7 @@ pub fn derive(row: &Value) -> Value {
     let mut verified = 0;
     for (slots, act, routed) in &cases {
         let mut v = skeleton.clone();
-        let ok = holes.iter().all(|h| slots.get(&h.slot).and_then(|t| convert(&h.conv, t, routed)).is_some_and(|val| set(&mut v, &h.path, val)));
+        let ok = holes.iter().all(|h| slots.get(&h.slot).and_then(|t| fill(h, t, routed)).is_some_and(|val| set(&mut v, &h.path, val)));
         if ok && &v == act && serde_json::from_value::<Act>(v).is_ok() {
             verified += 1;
         }
@@ -658,6 +748,26 @@ mod tests {
         assert_eq!(format!("{:?}", build("EmptyTrash", &[], "empty my trash").unwrap()), "EmptyTrash");
         // A command line is taken whole, exactly as typed.
         assert_eq!(format!("{:?}", build("Shell(Run)", &[], "ls -la | head").unwrap()), "Shell(Run(\"ls -la | head\"))");
+    }
+
+    #[test]
+    fn a_learned_choice_reads_whole_words_and_never_guesses() {
+        let choices: BTreeMap<String, Value> = [("90 degrees", json!(90)), ("right", json!(90)), ("left", json!(270)), ("upside down", json!(180))].into_iter().map(|(k, v)| (k.to_string(), v)).collect();
+        assert_eq!(choose(&choices, "90 degrees"), Some(json!(90)));
+        assert_eq!(choose(&choices, "a quarter turn to the left"), Some(json!(270)));
+        assert_eq!(choose(&choices, "Upside down!"), Some(json!(180)));
+        // Unknown, or two different answers in one phrase: no value.
+        assert_eq!(choose(&choices, "45 degrees"), None);
+        assert_eq!(choose(&choices, "left or right"), None);
+        // Inside another word is not a match ("bright" is not "right").
+        assert_eq!(choose(&choices, "bright"), None);
+    }
+
+    #[test]
+    fn web_and_git_addresses_keep_how_they_are_reached() {
+        assert_eq!(convert("https", "github.com/me/shop", ""), Some(json!("https://github.com/me/shop")));
+        assert_eq!(convert("https", "git@github.com:me/blog.git", ""), Some(json!("git@github.com:me/blog.git")));
+        assert_eq!(convert("https", "ssh://git@host/repo", ""), Some(json!("ssh://git@host/repo")));
     }
 
     #[test]

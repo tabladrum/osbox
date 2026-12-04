@@ -88,6 +88,10 @@ fn behavior(input: &str, p: &Prediction) -> (Behavior, f32) {
 /// Something that changes the Mac runs only when the model is at least this sure
 /// the person asked for it to be done (not explained, not forbidden).
 const PERFORM_SURE: f32 = 0.9;
+/// A change runs at once only when the model is at least this sure it was
+/// asked for; between PERFORM_SURE and this it is shown first for Apply.
+/// (Requests that ask for a change are almost all above 0.99.)
+const RUN_SURE: f32 = 0.97;
 
 /// Confirmation policy, not interpretation: wording that usually forbids
 /// something. When a request has it and the model still reads "do it" for an
@@ -109,6 +113,12 @@ fn gate(input: &str, act: Act, source: Source, perform: f32) -> (Routed, Source)
     // A how-to page only shows steps.
     let shows_steps = matches!(act, Act::Everyday(everyday::Action::Guide(_) | everyday::Action::Apple(..) | everyday::Action::AppleChoices(_)) | Act::Settings(super::settings::Action::Guide(_)));
     if super::read_only(&act) || shows_steps || (perform >= PERFORM_SURE && !alone) {
+        return (Routed::Act(act), source);
+    }
+    // Sure it's a "do it" ("don't wait, back up now"), read by the model
+    // alone: shown first and waits for Apply (Outcome::needs_confirmation),
+    // which asks the same question with the change in front of the person.
+    if alone && perform >= PERFORM_SURE && matches!(source, Source::Typed | Source::Untyped) {
         return (Routed::Act(act), source);
     }
     match router::say_it(&act) {
@@ -176,7 +186,9 @@ fn code_like(w: &str) -> bool {
 /// A detail's words, stretched to the whole name or command they are part of.
 /// The tagger sometimes marks only the end of one ("Mix" in "Running Mix",
 /// "-p" in "mkdir -p").
-fn stretch(family: &str, name: &str, value: &str, input: &str) -> String {
+fn stretch(family: &str, name: &str, value: &str, input: &str, others: &[&str]) -> String {
+    // A word where another detail starts is never taken ("Text Morgan The train…").
+    let starts_other = |words: &[&str], i: usize| others.iter().any(|o| o.split_whitespace().next().is_some_and(|f| f == words[i]) && words[i..].join(" ").starts_with(o));
     let words: Vec<&str> = input.split_whitespace().collect();
     let first = value.split_whitespace().next().unwrap_or("");
     let Some(at) = words.iter().position(|w| *w == first) else {
@@ -196,15 +208,40 @@ fn stretch(family: &str, name: &str, value: &str, input: &str) -> String {
                 break;
             }
         }
+    } else if matches!(name, "message") {
+        // A message after "Sam:" is everything after the colon: the tagger
+        // sometimes leaves out words that look like a command of their own.
+        let at_char = input.find(value).unwrap_or(0);
+        let colon = input[..at_char].rfind(": ").filter(|c| !input[..*c].ends_with(|ch: char| ch.is_ascii_digit()));
+        if let Some(c) = colon {
+            let rest = input[c + 1..].trim();
+            if rest.len() > value.len() && rest.contains(value) {
+                return rest.to_string();
+            }
+        }
+        return value.to_string();
     } else if matches!(name, "playlist" | "network" | "person" | "name" | "title" | "note" | "album" | "device" | "printer") {
-        // Back over capitalised words of the same name ("Lantern Guest"), but
-        // never to the request's first word, which is capitalised anyway.
+        // Over capitalised words of the same name on both sides ("Lantern
+        // Guest", "Work Guest"), but never back to the request's first word,
+        // which is capitalised anyway.
         let capital = |w: &str| w.chars().next().is_some_and(char::is_uppercase);
+        let n = value.split_whitespace().count();
+        let last = value.split_whitespace().last().unwrap_or("");
         if capital(first) {
-            while start > 1 && capital(words[start - 1]) {
+            while start > 1 && capital(words[start - 1]) && !others.iter().any(|o| o.split_whitespace().last() == Some(words[start - 1])) {
                 start -= 1;
             }
         }
+        let mut end = at + n;
+        if capital(last) && words.get(at + n - 1).is_some_and(|w| *w == last) {
+            while end < words.len() && capital(words[end]) && !starts_other(&words, end) {
+                end += 1;
+            }
+        }
+        if start == at && end == at + n {
+            return value.to_string();
+        }
+        return words[start..end].join(" ");
     }
     if start == at {
         return value.to_string();
@@ -212,12 +249,25 @@ fn stretch(family: &str, name: &str, value: &str, input: &str) -> String {
     format!("{} {value}", words[start..at].join(" "))
 }
 
+/// As the person wrote it ("Slack", not "slack"): a lowercased name found in
+/// the request, given back with the request's own capitals.
+fn as_written(name: &str, input: &str) -> String {
+    let lower_input = input.to_lowercase();
+    match lower_input.find(name) {
+        Some(at) if input.is_char_boundary(at) && input.is_char_boundary(at + name.len()) && lower_input.len() == input.len() => input[at..at + name.len()].to_string(),
+        _ => name.to_string(),
+    }
+}
+
 /// The details as the action code needs them: without stray punctuation or a
 /// possessive ("Sam:", "john's"), stretched to the whole name, one value per
 /// kind (the longest), and an app detail matched to a real app in the request.
-fn tidy(family: &str, slots: &[(String, String)], input: &str, needs_app: bool) -> Vec<(String, String)> {
+fn tidy(family: &str, slots: &[(String, String)], input: &str, needs_app: bool) -> (Vec<(String, String)>, Vec<String>) {
     let apps = apps_in(input);
     let mut out: Vec<(String, String)> = vec![];
+    // Values that lost to another of the same kind: sometimes a detail of
+    // another kind, tagged wrong ("Signal" marked as a second permission).
+    let mut spare: Vec<String> = vec![];
     for (name, text) in slots {
         let mut t = text.trim().trim_matches(|c| matches!(c, '"' | '“' | '”' | '‘' | '’' | ',' | ';' | ':')).trim().to_string();
         if matches!(name.as_str(), "person" | "app" | "browser" | "contact") {
@@ -230,32 +280,37 @@ fn tidy(family: &str, slots: &[(String, String)], input: &str, needs_app: bool) 
         if t.is_empty() {
             continue;
         }
-        t = stretch(family, name, &t, input);
+        let others: Vec<&str> = slots.iter().filter(|s| s.0 != *name).map(|s| s.1.trim()).collect();
+        t = stretch(family, name, &t, input, &others);
         if name == "app" {
             let lower = t.to_lowercase();
             let words: Vec<&str> = lower.split_whitespace().collect();
             if let Some(best) = apps.iter().filter(|a| a.split(' ').any(|w| words.contains(&w))).max_by_key(|a| a.len()) {
-                // As the person wrote it ("Slack", not "slack").
-                let lower_input = input.to_lowercase();
-                t = match lower_input.find(best.as_str()) {
-                    Some(at) if input.is_char_boundary(at) && input.is_char_boundary(at + best.len()) => input[at..at + best.len()].to_string(),
-                    _ => best.clone(),
-                };
+                t = as_written(best, input);
             }
         }
+        // A command line is the value that reads as one ("ls -a", not "the -a").
+        let command_like = |v: &str| v.split_whitespace().next().is_some_and(shell::known_command);
         match out.iter_mut().find(|s| s.0 == *name) {
+            Some(s) if name == "command" && command_like(&t) != command_like(&s.1) => {
+                if command_like(&t) {
+                    spare.push(std::mem::replace(&mut s.1, t));
+                } else {
+                    spare.push(t);
+                }
+            }
             // Two values of one kind: the longer, unless it's an app (the
             // first named app is the one meant: "open in Acrobat instead of Preview").
-            Some(s) if t.len() > s.1.len() && name != "app" => s.1 = t,
-            Some(_) => {}
+            Some(s) if t.len() > s.1.len() && name != "app" => spare.push(std::mem::replace(&mut s.1, t)),
+            Some(_) => spare.push(t),
             None => out.push((name.clone(), t)),
         }
     }
     // The app wasn't tagged but the request names exactly one.
     if needs_app && !out.iter().any(|s| s.0 == "app") && apps.len() == 1 {
-        out.push(("app".into(), apps[0].clone()));
+        out.push(("app".into(), as_written(&apps[0], input)));
     }
-    out
+    (out, spare)
 }
 
 /// The older rules' reading of the request, when it is the same operation the
@@ -282,14 +337,16 @@ fn second_choice(input: &str, p: &Prediction) -> Option<(Act, Source)> {
 }
 
 /// Builds the action for the model's reading, or says what is missing.
-///   1. Both readers name this operation: the operation's own parser reads the
-///      details from the request.
-///   2. Otherwise the typed template is filled from the details the model marked.
+///   1. The typed template is filled from the details the model marked.
+///   2. If that can't be done and the rules read the request as the same
+///      operation, that operation's own parser reads the details.
 ///   3. Operations without a safe typed template (listed by tools/build-typed.py)
 ///      fall back to their canonical wording, checked to be the same operation
 ///      and to keep every marked detail.
 fn build(input: &str, p: &Prediction) -> Result<(Act, Source), typed::BuildError> {
-    let typed_first = std::env::var("OSBOX_TYPED_FIRST").as_deref() == Ok("1");
+    // The model's own details first (the default); OSBOX_TYPED_FIRST=0 asks the
+    // operation's parser first, for comparisons.
+    let typed_first = std::env::var("OSBOX_TYPED_FIRST").as_deref() != Ok("0");
     if !typed_first {
         if let Some(mut act) = same_operation(input, &p.family) {
             super::restore_file_arguments(input, &mut act);
@@ -315,9 +372,30 @@ fn build_typed(input: &str, p: &Prediction) -> Result<(Act, Source), typed::Buil
             _ => Err(typed::BuildError::Untyped),
         };
     }
+    // Pasted program output is read by code, like a command line: when the
+    // error readers recognise a specific problem in it (a missing program, a
+    // port in use, a merge conflict), that is more useful than a general
+    // explanation of the error.
+    if p.family == "Shell(ExplainError)" {
+        if let Some(Routed::Act(act @ (Act::Shell(_) | Act::Git(_) | Act::DevTools(_)))) = router::route(input) {
+            if intent::family_of(&format!("{act:?}")) != p.family {
+                return Ok((act, Source::Agreed));
+            }
+        }
+    }
     let template = typed::template(&p.family);
     let needs_app = template.is_some_and(|t| t.holes.iter().any(|h| h.slot == "app"));
-    let mut slots = tidy(&p.family, &p.slots, input, needs_app);
+    let (mut slots, spare) = tidy(&p.family, &p.slots, input, needs_app);
+    // Exactly one free-text detail missing and exactly one spare value: the
+    // spare was that detail, tagged as another kind.
+    if let Some(t) = template {
+        let missing: Vec<&typed::Hole> = t.holes.iter().filter(|h| h.default.is_none() && !slots.iter().any(|s| s.0 == h.slot)).collect();
+        if let ([hole], [value]) = (missing.as_slice(), spare.as_slice()) {
+            if matches!(hole.conv.as_str(), "text" | "clean" | "bare" | "capital" | "lower") {
+                slots.push((hole.slot.clone(), value.clone()));
+            }
+        }
+    }
     // Pasted program output is taken whole, never as the few words marked in it.
     if p.family == "Shell(ExplainError)" {
         slots.retain(|s| s.0 != "message");
@@ -435,11 +513,26 @@ impl Outcome {
     /// Confirmation policy: an action that changes the Mac, read by the model
     /// alone (no second reading names the same operation), is shown first and
     /// waits for Apply instead of running at once.
+    ///
+    /// Also any change the model is less than RUN_SURE certain was asked for:
+    /// a second reader naming the same operation doesn't vouch for "do it"
+    /// ("no speed test please" names the speed test too).
     pub fn needs_confirmation(&self, input: &str) -> bool {
         let Some(Routed::Act(act)) = &self.routed else { return false };
-        matches!(self.source, Source::Typed | Source::Untyped)
-            && !super::read_only(act)
-            && same_operation(input, &intent::family_of(&format!("{act:?}"))).is_none()
+        if super::read_only(act) {
+            return false;
+        }
+        let perform = self.reading.as_ref().and_then(|(_, p)| p.behavior).map(|b| b[0]).unwrap_or(1.0);
+        if perform < RUN_SURE && !matches!(self.source, Source::Tested | Source::Explicit) {
+            return true;
+        }
+        // Wording that usually forbids ("I don't want the Cleanup shortcut to
+        // run") never starts a change at once, however sure the readers are:
+        // neither the rules nor the model read negation reliably enough.
+        if forbidding(input) && !matches!(self.source, Source::Tested | Source::Explicit) {
+            return true;
+        }
+        matches!(self.source, Source::Typed | Source::Untyped) && same_operation(input, &intent::family_of(&format!("{act:?}"))).is_none()
     }
 }
 
@@ -508,6 +601,24 @@ pub fn interpret(input: &str) -> Outcome {
         // until the model has operations for them.
         if let Some(r @ Routed::Reply(_)) = router::route(text) {
             return out(Some(r), Source::Reply);
+        }
+        // Clearly a "how do I …" question, unclear about what: instructions,
+        // or a lookup that changes nothing, never a menu of actions.
+        if b == Behavior::Explain && b_prob >= PERFORM_SURE {
+            if let Some(r) = instructions(text) {
+                return out(Some(r), Source::Explain);
+            }
+            // The rules' lookup, only when it is one of the model's own readings.
+            if let Some(Routed::Act(act)) = router::route(text) {
+                let op = typed::group_of(&intent::family_of(&format!("{act:?}")));
+                let proposed = typed::group_of(&p.family) == op || p.others.iter().any(|o| o.1 >= 0.05 && typed::group_of(&o.0) == op);
+                if super::read_only(&act) && proposed {
+                    return out(Some(Routed::Act(act)), Source::Explain);
+                }
+            }
+            if let Some(g) = guide(text) {
+                return out(Some(g), Source::Guide);
+            }
         }
         // The older rules as a second reader: used only to pick between the
         // model's own likeliest operations, never to add one.
@@ -622,6 +733,19 @@ mod tests {
             let o = interpret(request);
             assert!(matches!(o.routed, Some(Routed::Reply(_))), "{request}: {:?}", o.source);
             assert_eq!(o.source, Source::Prohibit, "{request}");
+        }
+    }
+
+    #[test]
+    fn forbidding_wording_never_starts_a_change_at_once() {
+        if !ready() {
+            return;
+        }
+        for request in ["I don't want the Cleanup shortcut to run", "don't wait for the schedule, take a backup immediately", "no need to restart, just lock the screen"] {
+            let o = interpret(request);
+            if let Some(Routed::Act(a)) = &o.routed {
+                assert!(super::super::read_only(a) || o.needs_confirmation(request), "{request}: {a:?} would run at once");
+            }
         }
     }
 

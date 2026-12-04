@@ -999,7 +999,8 @@ fn looks_like_file(t: &str) -> bool {
         && (1..=6).contains(&ext.len())
         && ext.chars().all(|c| c.is_ascii_alphanumeric())
         && ext.chars().any(|c| c.is_ascii_alphabetic())
-        && !stem.chars().all(|c| c.is_ascii_digit() || c == '.')
+        // "2.5ghz" and "10.15" aren't files; "2019.docx" is (a known kind of file).
+        && (!stem.chars().all(|c| c.is_ascii_digit() || c == '.') || super::files::known_ext(ext))
         && !t.contains("://")
         && !t.contains('@')
         && !t.to_lowercase().starts_with("www.")

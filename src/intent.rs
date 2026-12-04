@@ -285,19 +285,32 @@ impl Model {
         let chars: Vec<char> = text.chars().collect();
         let mut slots: Vec<(String, usize, usize)> = vec![];
         let mut prev_end: Option<usize> = None;
+        let mut word_start = 0;
         for (i, span) in spans.iter().enumerate().take(n - 2) {
             let row = &tag_logits[(i + 1) * nt..(i + 2) * nt];
             let best = row.iter().enumerate().max_by(|a, b| a.1.partial_cmp(b.1).unwrap_or(std::cmp::Ordering::Equal)).map(|b| b.0).unwrap_or(0);
             let tag = &self.tags[best];
+            let inside = tag.starts_with("I-");
             let name = tag.strip_prefix("B-").or_else(|| tag.strip_prefix("I-"));
             let glued = prev_end == Some(span.0);
+            if !glued {
+                word_start = span.0;
+            }
             prev_end = Some(span.1);
             match (name, slots.last_mut()) {
                 // A piece of the same word ("con" + "fig.json") always joins the detail before it.
                 (_, Some(last)) if glued && last.2 == span.0 && name.is_some() => last.2 = span.1,
                 // Words of the same kind with only spaces between ("Microsoft" "Teams") join too.
                 (Some(nm), Some(last)) if last.0 == nm && chars[last.2..span.0].iter().all(|c| c.is_whitespace()) => last.2 = span.1,
-                (Some(nm), _) => slots.push((nm.to_string(), span.0, span.1)),
+                // A continuation ("I-") of the detail that ended a word or two
+                // earlier: the words between were missed, not a new detail
+                // ("into an" … "GIF").
+                (Some(nm), Some(last)) if inside && last.0 == nm && {
+                    let gap: String = chars[last.2..word_start].iter().collect();
+                    gap.split_whitespace().count() <= 2 && !gap.contains([',', ';', '.', ':']) && !gap.split_whitespace().any(|w| matches!(w.to_lowercase().as_str(), "and" | "or" | "to" | "from" | "into" | "then"))
+                } => last.2 = span.1,
+                // A detail never starts in the middle of a word.
+                (Some(nm), _) => slots.push((nm.to_string(), word_start, span.1)),
                 (None, Some(last)) if glued && last.2 == span.0 => last.2 = span.1,
                 (None, _) => {}
             }

@@ -27,6 +27,15 @@ const IMAGES: &[&str] = &[
     "nef", "arw", "svg",
 ];
 
+/// A file extension one of the known kinds of file uses ("docx", "heic").
+pub fn known_ext(ext: &str) -> bool {
+    let ext = ext.to_lowercase();
+    ["pdf", "images", "videos", "audio", "documents", "spreadsheets", "presentations", "text", "archives", "code"]
+        .iter()
+        .filter_map(|w| kind_for(w))
+        .any(|k| k.exts.iter().any(|e| *e == ext))
+}
+
 /// Maps one request word to a file kind.
 pub fn kind_for(word: &str) -> Option<Kind> {
     Some(match word {

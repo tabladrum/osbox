@@ -16,7 +16,7 @@ tools/check-intent-data.py). Every 10th request (by hash) is held out for testin
   target/training-env/bin/python tools/train-intent.py train [--epochs N]
   target/training-env/bin/python tools/train-intent.py export   # -> target/intent/intent.bin
 """
-import argparse, collections, hashlib, json, math, pathlib, random, struct, sys
+import argparse, collections, copy, hashlib, json, math, pathlib, random, re, struct, sys
 import torch
 from torch import nn
 from transformers import AutoModel, AutoTokenizer
@@ -79,8 +79,12 @@ def encode(tok, rows, fam_ix, tag_ix):
         labels = ["O"] * MAXLEN
         low = r["request"].lower()
         for name, val in r["slots"].items():
-            a = low.find(val.lower())
-            if a < 0 or not val:
+            if not val:
+                continue
+            # The detail as whole words ("rent" is not the end of "current").
+            m = re.search(r"(?<!\w)" + re.escape(val.lower()) + r"(?!\w)", low)
+            a = m.start() if m else low.find(val.lower())
+            if a < 0:
                 continue
             b = a + len(val)
             first = True
@@ -99,8 +103,8 @@ def encode(tok, rows, fam_ix, tag_ix):
 
 
 def train(args):
-    torch.manual_seed(7)
-    random.seed(7)
+    torch.manual_seed(args.seed)
+    random.seed(args.seed)
     templates, rows = load()
     fams = sorted({r["family"] for r in rows})
     names = sorted({n for t in templates.values() for n in t["slots"]} | {n for r in rows for n in r["slots"]})
@@ -131,6 +135,10 @@ def train(args):
     n = len(trn)
     steps = args.epochs * math.ceil(n / args.batch)
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=[args.lr, args.lr * 20], total_steps=steps, pct_start=0.1)
+    # A running average of the weights (EMA) is what gets saved: it is less
+    # sensitive to where in the data order training happens to stop, so runs
+    # that differ only by data order or seed end up closer together.
+    ema = copy.deepcopy(model).eval() if args.ema > 0 else None
     for ep in range(args.epochs):
         model.train()
         order = torch.randperm(n)
@@ -148,11 +156,18 @@ def train(args):
             loss.backward()
             opt.step()
             sched.step()
+            if ema is not None:
+                with torch.no_grad():
+                    for e, m in zip(ema.state_dict().values(), model.state_dict().values()):
+                        if e.dtype.is_floating_point:
+                            e.mul_(args.ema).add_(m.detach(), alpha=1 - args.ema)
+                        else:
+                            e.copy_(m)
             total += loss.item() * len(idx)
-        acc, slot_ok, slot_n, beh_ok, beh_n = evaluate(model, V, dev)
+        acc, slot_ok, slot_n, beh_ok, beh_n = evaluate(ema or model, V, dev)
         print(f"epoch {ep + 1}: loss {total / n:.3f}  held-out family accuracy {acc:.3f}  detail tags right {slot_ok}/{slot_n}  behaviour right {beh_ok}/{beh_n}", flush=True)
     OUT.mkdir(parents=True, exist_ok=True)
-    torch.save(model.state_dict(), OUT / "model.pt")
+    torch.save((ema or model).state_dict(), OUT / "model.pt")
     (OUT / "labels.json").write_text(json.dumps({"families": fams, "tags": tags, "templates": templates, "maxlen": MAXLEN, "behaviors": BEHAVIORS}, indent=1, ensure_ascii=False))
     print("saved", OUT / "model.pt")
 
@@ -212,10 +227,12 @@ def export(_args):
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("op", choices=["train", "export"])
-    p.add_argument("--epochs", type=int, default=6)
+    p.add_argument("--epochs", type=int, default=8)
     p.add_argument("--batch", type=int, default=64)
     p.add_argument("--lr", type=float, default=5e-5)
-    p.add_argument("--tag-weight", type=float, default=0.5, help="weight of the detail-marking loss")
+    p.add_argument("--tag-weight", type=float, default=1.5, help="weight of the detail-marking loss")
+    p.add_argument("--seed", type=int, default=7)
+    p.add_argument("--ema", type=float, default=0, help="decay of a saved weight average (e.g. 0.999); 0 saves the last weights")
     p.add_argument("--output-dir", type=pathlib.Path, default=OUT,
                    help="checkpoint/export directory; use a separate directory for candidates")
     a = p.parse_args()

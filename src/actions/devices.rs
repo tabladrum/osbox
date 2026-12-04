@@ -425,18 +425,24 @@ fn file_slot(raw: &str) -> Option<String> {
     if let Some(q) = router::quoted(raw) {
         return Some(q);
     }
-    raw.split_whitespace()
+    let is_file = |t: &str| {
+        let Some((stem, ext)) = t.rsplit_once('.') else { return false };
+        !stem.is_empty()
+            && (1..=5).contains(&ext.len())
+            && ext.chars().all(|c| c.is_ascii_alphanumeric())
+            && ext.chars().any(|c| c.is_ascii_alphabetic())
+            && !matches!(t.to_lowercase().as_str(), "e.g" | "i.e" | "etc")
+    };
+    let one = raw
+        .split_whitespace()
         .map(|t| t.trim_matches(|c: char| c == '"' || c == '\'' || c == ',' || c == '?' || c == '!' || c == '“' || c == '”' || c == '(' || c == ')'))
         .map(|t| t.trim_end_matches('.'))
-        .find(|t| {
-            let Some((stem, ext)) = t.rsplit_once('.') else { return false };
-            !stem.is_empty()
-                && (1..=5).contains(&ext.len())
-                && ext.chars().all(|c| c.is_ascii_alphanumeric())
-                && ext.chars().any(|c| c.is_ascii_alphabetic())
-                && !matches!(t.to_lowercase().as_str(), "e.g" | "i.e" | "etc")
-        })
-        .map(str::to_string)
+        .find(|t| is_file(t))?;
+    // A name with spaces ("Boarding Pass.pdf") is read whole, as everywhere else.
+    // Only words that read as part of a title ("Boarding", "2019"), not "was".
+    let titled = |n: &str| n[..n.len() - one.len()].split_whitespace().all(|w| w.chars().next().is_some_and(|c| c.is_uppercase() || c.is_ascii_digit()));
+    let whole = super::files::spaced_names(raw, &is_file).into_iter().find(|n| n.ends_with(one) && n.len() > one.len() && titled(n));
+    Some(whole.unwrap_or_else(|| one.to_string()))
 }
 
 fn small_number(word: &str) -> Option<u8> {
