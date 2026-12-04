@@ -14,6 +14,8 @@ use serde_json::{json, Value};
 use std::io::{BufRead, IsTerminal, Write};
 use std::path::PathBuf;
 
+mod render;
+
 /// Runs the command line when OSBox was started as `o` (or `osbox o …`,
 /// `osbox install-command`). Returns the exit code, or None for other modes.
 pub fn run() -> Option<i32> {
@@ -49,7 +51,7 @@ impl Style {
     fn green(&self, t: &str) -> String { self.paint("32", t) }
     fn yellow(&self, t: &str) -> String { self.paint("33", t) }
     fn red(&self, t: &str) -> String { self.paint("31", t) }
-    fn blue(&self, t: &str) -> String { self.paint("34", t) }
+    fn cyan(&self, t: &str) -> String { self.paint("36", t) }
 }
 
 fn main(args: Vec<String>) -> i32 {
@@ -241,7 +243,7 @@ fn permission_retry(reply: &Value, style: &Style) -> Option<bool> {
     if !helper.is_file() || !std::io::stdin().is_terminal() {
         return Some(false);
     }
-    println!("{}", style.blue("macOS will ask for access. Check the app named in the permission prompt, then choose whether to allow it."));
+    println!("{}", style.cyan("macOS will ask for access. Check the app named in the permission prompt, then choose whether to allow it."));
     let out = std::process::Command::new(helper).arg(mode).output().ok()?;
     Some(String::from_utf8_lossy(&out.stdout).trim() == "OK")
 }
@@ -275,28 +277,42 @@ fn show(reply: &Value, style: &Style) {
     let icon = if lower.contains("🛑") || lower.starts_with("osbox can't help") {
         style.red("✕")
     } else if pending {
-        if reply["danger"] == true { style.yellow("⚠") } else { style.blue("?") }
+        if reply["danger"] == true { style.yellow("⚠") } else { style.cyan("?") }
     } else if lower.starts_with("i can't do that yet") || lower.starts_with("i couldn't") {
         style.dim("·")
+    } else if lower.starts_with("okay, i won't") {
+        style.yellow("⊘")
     } else if reply["undo"] == true {
         style.green("✓")
     } else {
-        style.blue("ℹ")
+        style.cyan("ℹ")
     };
     let title = strip_showing(&title);
-    println!("{icon} {}", style.bold(title.trim()));
-    // With numbered results, their lines in the text aren't repeated, and the
-    // results come before the closing lines ("Total size…").
-    let body_lines: Vec<&str> = body
-        .lines()
-        .filter(|line| {
-            let t = line.trim_start();
-            items.is_empty() || !(line.starts_with(' ') || line.starts_with('\t') || t.starts_with('•') || t.starts_with('●') || t.starts_with("📁") || t.starts_with("📄") || t.starts_with("Showing "))
+    println!("{icon} {}", render::title(title.trim(), style));
+    // With numbered results, their lines in the text aren't repeated (nor a
+    // heading over them), and the results come before the closing lines ("Total size…").
+    let listed = |line: &str| {
+        let t = line.trim_start();
+        line.starts_with(' ') || line.starts_with('\t') || t.starts_with('•') || t.starts_with('●') || t.starts_with("📁") || t.starts_with("📄") || t.starts_with("Showing ")
+    };
+    let all: Vec<&str> = body.lines().collect();
+    let body_lines: Vec<&str> = all
+        .iter()
+        .enumerate()
+        .filter(|(n, line)| {
+            items.is_empty() || !(listed(line) || (!line.trim().is_empty() && all[n + 1..].iter().find(|l| !l.trim().is_empty()).is_some_and(|l| listed(l))))
         })
+        .map(|(_, line)| *line)
         .collect();
     if items.is_empty() {
-        for line in &body_lines {
-            println!("  {line}");
+        if style.on {
+            for line in render::body(&body_lines, style) {
+                println!("{line}");
+            }
+        } else {
+            for line in &body_lines {
+                println!("  {line}");
+            }
         }
     }
     if !items.is_empty() {
@@ -305,13 +321,20 @@ fn show(reply: &Value, style: &Style) {
             let label: String = item["label"].as_str().unwrap_or("").chars().take(48).collect();
             let pad = width.saturating_sub(label.chars().count());
             let extra = item["extra"]["title"].as_str().map(|t| style.dim(&format!("  [{t}]"))).unwrap_or_default();
-            println!("  {} {label}{}  {}{extra}", style.blue(&format!("{:>2}", n + 1)), " ".repeat(pad), style.dim(item["detail"].as_str().unwrap_or("")));
+            println!("  {} {label}{}  {}{extra}", style.paint("1;36", &format!("{:>2}", n + 1)), " ".repeat(pad), style.dim(item["detail"].as_str().unwrap_or("")));
         }
         if items.len() > 30 {
             println!("  {}", style.dim(&format!("…and {} more", items.len() - 30)));
         }
-        for line in body_lines.iter().filter(|l| !l.trim().is_empty()) {
-            println!("  {}", strip_showing(line).trim());
+        let closing: Vec<String> = body_lines.iter().filter(|l| !l.trim().is_empty()).map(|l| strip_showing(l).trim().to_string()).collect();
+        if style.on {
+            for line in render::body(&closing.iter().map(String::as_str).collect::<Vec<_>>(), style) {
+                println!("{line}");
+            }
+        } else {
+            for line in &closing {
+                println!("  {line}");
+            }
         }
         println!("  {}", style.dim(&format!("o 1 opens the first{}", if items.iter().any(|i| i["extra"].is_object()) { "; o 1 b uses its button (Show in Finder, Join, Text, Done)" } else { "" })));
         save_items(reply);
@@ -402,7 +425,7 @@ fn conversation(session: &mut Session, style: &Style) -> i32 {
     }
     println!("{} {}", style.bold("OSBox"), style.dim("· say what you want, paste an error or command · a number opens a result · q quits"));
     loop {
-        print!("{} ", style.blue("o›"));
+        print!("{} ", style.paint("1;36", "o›"));
         let _ = std::io::stdout().flush();
         let mut line = String::new();
         if std::io::stdin().lock().read_line(&mut line).unwrap_or(0) == 0 {
