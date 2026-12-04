@@ -182,7 +182,8 @@ pub fn spaced_names(raw: &str, is_name: &dyn Fn(&str) -> bool) -> Vec<String> {
         // A title-cased name ("Lease Part 1.pdf") ends at the first lowercase
         // word before it ("join", "throw", "bring up").
         let titled = |w: &str| w.chars().next().is_some_and(|c| c.is_uppercase() || c.is_ascii_digit());
-        let mut in_title = titled(&last);
+        // Only a capital starts a title; "chapter 1.pdf" is a lowercase name.
+        let mut in_title = last.chars().next().is_some_and(char::is_uppercase);
         while start > 0 {
             let prev = clean(words[start - 1]);
             let lower = prev.to_lowercase();

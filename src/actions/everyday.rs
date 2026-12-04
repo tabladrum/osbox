@@ -255,6 +255,10 @@ fn words_after<'a>(r: &'a Req, keys: &[&str]) -> Option<String> {
 
 /// "at 11pm", "7am", "at 6:30", "23:00" → (hour, minute).
 fn time_in(r: &Req) -> Option<(u32, u32)> {
+    // The calendar's clock reader works on the typed text ("10:30pm", "6:45 am").
+    if let Some((h, m)) = super::apps::parse_time(&super::apps::toks(&r.raw)) {
+        return Some((h as u32, m as u32));
+    }
     for (i, w) in r.w.iter().enumerate() {
         let (num, mer) = if let Some(n) = w.strip_suffix("pm") { (n, Some(true)) } else if let Some(n) = w.strip_suffix("am") { (n, Some(false)) } else { (w.as_str(), None) };
         let mer = mer.or_else(|| match r.w.get(i + 1).map(String::as_str) {

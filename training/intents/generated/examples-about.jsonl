@@ -1,0 +1,375 @@
+{"family": "About(What)", "request": "who are you", "slots": {}}
+{"family": "About(What)", "request": "what are you", "slots": {}}
+{"family": "About(What)", "request": "what is this", "slots": {}}
+{"family": "About(What)", "request": "what is osbox", "slots": {}}
+{"family": "Help(None)", "request": "what can you do", "slots": {}}
+{"family": "Help(None)", "request": "what can you help with", "slots": {}}
+{"family": "About(What)", "request": "what's this app", "slots": {}}
+{"family": "About(What)", "request": "what is this thing", "slots": {}}
+{"family": "About(What)", "request": "tell me about yourself", "slots": {}}
+{"family": "Help(None)", "request": "what do you do", "slots": {}}
+{"family": "Help(None)", "request": "what can osbox do for me", "slots": {}}
+{"family": "About(What)", "request": "hi, what are you exactly?", "slots": {}}
+{"family": "Help(None)", "request": "wat can u do", "slots": {}}
+{"family": "About(What)", "request": "what is this app for", "slots": {}}
+{"family": "About(What)", "request": "explain what osbox is", "slots": {}}
+{"family": "About(What)", "request": "i just installed this, what does it do", "slots": {}}
+{"family": "Help(None)", "request": "what kind of things can you help me with", "slots": {}}
+{"family": "About(What)", "request": "are you a mac cleaner or something", "slots": {}}
+{"family": "About(What)", "request": "what's o", "slots": {}}
+{"family": "About(What)", "request": "what is the o command", "slots": {}}
+{"family": "Help(None)", "request": "give me an overview of what you can do", "slots": {}}
+{"family": "Help(None)", "request": "how can you help me", "slots": {}}
+{"family": "Help(None)", "request": "what are you good for", "slots": {}}
+{"family": "About(What)", "request": "help, what is this", "slots": {}}
+{"family": "Help(None)", "request": "what do I use you for", "slots": {}}
+{"family": "Help(None)", "request": "what are your features", "slots": {}}
+{"family": "Help(None)", "request": "what can I ask you", "slots": {}}
+{"family": "About(What)", "request": "whats osbox", "slots": {}}
+{"family": "About(What)", "request": "what is this program", "slots": {}}
+{"family": "About(What)", "request": "can you tell me what this tool does", "slots": {}}
+{"family": "About(What)", "request": "i dont get what this is", "slots": {}}
+{"family": "About(What)", "request": "what is it you do", "slots": {}}
+{"family": "Help(None)", "request": "So what exactly is OSBox, and what kind of stuff can it do on my Mac for me?", "slots": {}}
+{"family": "About(What)", "request": "what are your capabilities", "slots": {}}
+{"family": "About(What)", "request": "are you an assistant", "slots": {}}
+{"family": "About(Offline)", "request": "you offline?", "slots": {}}
+{"family": "About(Offline)", "request": "do you need internet", "slots": {}}
+{"family": "About(Offline)", "request": "does this work without wifi", "slots": {}}
+{"family": "About(Offline)", "request": "can I use you on a plane", "slots": {}}
+{"family": "About(Offline)", "request": "do you work offline", "slots": {}}
+{"family": "About(Offline)", "request": "is osbox online or offline", "slots": {}}
+{"family": "About(Offline)", "request": "need wifi for this?", "slots": {}}
+{"family": "About(Offline)", "request": "will this work with no connection", "slots": {}}
+{"family": "About(Offline)", "request": "does this app need the internet to work", "slots": {}}
+{"family": "About(Offline)", "request": "i'm on a flight, can i still use you", "slots": {}}
+{"family": "About(Offline)", "request": "works without internet?", "slots": {}}
+{"family": "About(Offline)", "request": "do u need a connection", "slots": {}}
+{"family": "About(Offline)", "request": "if my wifi is down will you still work", "slots": {}}
+{"family": "About(Offline)", "request": "are you an online thing", "slots": {}}
+{"family": "About(Offline)", "request": "do I have to be connected to use osbox", "slots": {}}
+{"family": "About(Offline)", "request": "is internet required", "slots": {}}
+{"family": "About(Offline)", "request": "can you run with airplane mode on", "slots": {}}
+{"family": "About(Offline)", "request": "what happens if I have no internet", "slots": {}}
+{"family": "About(Offline)", "request": "does it need to be online", "slots": {}}
+{"family": "About(Offline)", "request": "you work when the internet is off?", "slots": {}}
+{"family": "About(Offline)", "request": "i have bad wifi at the cabin, will osbox still do stuff", "slots": {}}
+{"family": "About(Offline)", "request": "do you call home", "slots": {}}
+{"family": "About(Offline)", "request": "is this a cloud thing or does it run locally", "slots": {}}
+{"family": "About(Offline)", "request": "does this thing run on my mac only", "slots": {}}
+{"family": "About(Offline)", "request": "does osbox need data or wifi", "slots": {}}
+{"family": "About(Offline)", "request": "internet needed?", "slots": {}}
+{"family": "About(Offline)", "request": "can I use this in a place with no signal", "slots": {}}
+{"family": "About(Offline)", "request": "offline mode?", "slots": {}}
+{"family": "About(Offline)", "request": "do you phone a server to understand me", "slots": {}}
+{"family": "About(Offline)", "request": "im about to lose wifi, are you going to stop working", "slots": {}}
+{"family": "About(Offline)", "request": "is a network connection needed for you to answer", "slots": {}}
+{"family": "About(Offline)", "request": "can osbox function without being online", "slots": {}}
+{"family": "About(Offline)", "request": "i'm travelling with no roaming, does o still work", "slots": {}}
+{"family": "About(Offline)", "request": "will you work if I unplug my router", "slots": {}}
+{"family": "About(Offline)", "request": "no internet = no osbox?", "slots": {}}
+{"family": "About(Free)", "request": "free?", "slots": {}}
+{"family": "About(Free)", "request": "is this free", "slots": {}}
+{"family": "About(Free)", "request": "do you cost money", "slots": {}}
+{"family": "About(Free)", "request": "is osbox free", "slots": {}}
+{"family": "About(Free)", "request": "how much does this cost", "slots": {}}
+{"family": "About(Free)", "request": "is there a subscription", "slots": {}}
+{"family": "About(Free)", "request": "do I have to pay", "slots": {}}
+{"family": "About(Free)", "request": "any hidden fees", "slots": {}}
+{"family": "About(Free)", "request": "what's the price", "slots": {}}
+{"family": "About(Free)", "request": "is this a paid app", "slots": {}}
+{"family": "About(Free)", "request": "will you ask me to pay later", "slots": {}}
+{"family": "About(Free)", "request": "is there a free trial or is it just free", "slots": {}}
+{"family": "About(Free)", "request": "does osbox have a premium version", "slots": {}}
+{"family": "About(Free)", "request": "are there in-app purchases", "slots": {}}
+{"family": "About(Free)", "request": "how much is osbox", "slots": {}}
+{"family": "About(Free)", "request": "do i need to subscribe", "slots": {}}
+{"family": "About(Free)", "request": "is it really free", "slots": {}}
+{"family": "About(Free)", "request": "free forever or just for now", "slots": {}}
+{"family": "About(Free)", "request": "do you charge anything", "slots": {}}
+{"family": "About(Free)", "request": "cost?", "slots": {}}
+{"family": "About(Free)", "request": "is there a paywall", "slots": {}}
+{"family": "About(Free)", "request": "Is this app free to use, or do I need a licence?", "slots": {}}
+{"family": "About(Free)", "request": "whats the catch, is it free", "slots": {}}
+{"family": "About(Free)", "request": "am I going to get billed for this", "slots": {}}
+{"family": "About(Free)", "request": "do you have a pro plan", "slots": {}}
+{"family": "About(Free)", "request": "are there ads or paid upgrades", "slots": {}}
+{"family": "About(Free)", "request": "is o free", "slots": {}}
+{"family": "About(Free)", "request": "do I need a credit card", "slots": {}}
+{"family": "About(Free)", "request": "how much per month", "slots": {}}
+{"family": "About(Free)", "request": "is this thing free or what", "slots": {}}
+{"family": "About(Free)", "request": "do I pay per request", "slots": {}}
+{"family": "About(Free)", "request": "any charges for using you", "slots": {}}
+{"family": "About(Free)", "request": "are all features free", "slots": {}}
+{"family": "About(Free)", "request": "price?", "slots": {}}
+{"family": "About(Free)", "request": "can I use this without paying", "slots": {}}
+{"family": "About(Privacy)", "request": "is this private", "slots": {}}
+{"family": "About(Privacy)", "request": "do you send my files anywhere", "slots": {}}
+{"family": "About(Privacy)", "request": "are my requests uploaded", "slots": {}}
+{"family": "About(Privacy)", "request": "I'm worried you'll send my files somewhere", "slots": {}}
+{"family": "About(Privacy)", "request": "does osbox upload anything", "slots": {}}
+{"family": "About(Privacy)", "request": "where does my data go", "slots": {}}
+{"family": "About(Privacy)", "request": "do you collect my data", "slots": {}}
+{"family": "About(Privacy)", "request": "are you spying on me", "slots": {}}
+{"family": "About(Privacy)", "request": "is my stuff safe from you", "slots": {}}
+{"family": "About(Privacy)", "request": "do you track what I type", "slots": {}}
+{"family": "About(Privacy)", "request": "who can see my requests", "slots": {}}
+{"family": "About(Privacy)", "request": "do you store what I ask", "slots": {}}
+{"family": "About(Privacy)", "request": "does anything leave my mac", "slots": {}}
+{"family": "About(Privacy)", "request": "are my documents sent to a server", "slots": {}}
+{"family": "About(Privacy)", "request": "is it private", "slots": {}}
+{"family": "About(Privacy)", "request": "privacy?", "slots": {}}
+{"family": "About(Privacy)", "request": "do you read my files and send them out", "slots": {}}
+{"family": "About(Privacy)", "request": "is my data shared with anyone", "slots": {}}
+{"family": "About(Privacy)", "request": "does this app phone home with my info", "slots": {}}
+{"family": "About(Privacy)", "request": "will you share my stuff with third parties", "slots": {}}
+{"family": "About(Privacy)", "request": "do you keep a log of what I say", "slots": {}}
+{"family": "About(Privacy)", "request": "can anyone else see what I ask you", "slots": {}}
+{"family": "About(Privacy)", "request": "are you uploading my photos", "slots": {}}
+{"family": "About(Privacy)", "request": "is osbox collecting analytics", "slots": {}}
+{"family": "About(Privacy)", "request": "is it safe to let you look at my documents privacy wise", "slots": {}}
+{"family": "About(Privacy)", "request": "does my stuff stay on my computer", "slots": {}}
+{"family": "About(Privacy)", "request": "is my data sent to the cloud", "slots": {}}
+{"family": "About(Privacy)", "request": "i don't want my files leaving my laptop, do they?", "slots": {}}
+{"family": "About(Privacy)", "request": "what do you do with my information", "slots": {}}
+{"family": "About(Privacy)", "request": "do you see my passwords", "slots": {}}
+{"family": "About(Privacy)", "request": "are you watching my screen", "slots": {}}
+{"family": "About(Privacy)", "request": "my files are personal, are they uploaded anywhere", "slots": {}}
+{"family": "About(Privacy)", "request": "no data leaves my mac right", "slots": {}}
+{"family": "About(Privacy)", "request": "is this thing sending my requests to some company", "slots": {}}
+{"family": "About(Privacy)", "request": "how private is osbox", "slots": {}}
+{"family": "About(Name)", "request": "why are you called osbox", "slots": {}}
+{"family": "About(Name)", "request": "what does osbox mean", "slots": {}}
+{"family": "About(Name)", "request": "what does OSBox stand for", "slots": {}}
+{"family": "About(Name)", "request": "why the name osbox", "slots": {}}
+{"family": "About(Name)", "request": "what's the o in osbox", "slots": {}}
+{"family": "About(Name)", "request": "where does the name come from", "slots": {}}
+{"family": "About(Name)", "request": "what does the o stand for", "slots": {}}
+{"family": "About(Name)", "request": "why is it called that", "slots": {}}
+{"family": "About(Name)", "request": "who named you", "slots": {}}
+{"family": "About(Name)", "request": "osbox meaning", "slots": {}}
+{"family": "About(Name)", "request": "is osbox an acronym", "slots": {}}
+{"family": "About(Name)", "request": "what does the box mean", "slots": {}}
+{"family": "About(Name)", "request": "why osbox", "slots": {}}
+{"family": "About(Name)", "request": "what's behind the name", "slots": {}}
+{"family": "About(Name)", "request": "name origin?", "slots": {}}
+{"family": "About(Name)", "request": "why do they call you o", "slots": {}}
+{"family": "About(Name)", "request": "does OSBox mean operating system box", "slots": {}}
+{"family": "About(Name)", "request": "what does your name mean", "slots": {}}
+{"family": "About(Name)", "request": "who came up with the name osbox", "slots": {}}
+{"family": "About(Name)", "request": "why is this app named osbox", "slots": {}}
+{"family": "About(Name)", "request": "what's osbox short for", "slots": {}}
+{"family": "About(Name)", "request": "is the name supposed to mean something", "slots": {}}
+{"family": "About(Name)", "request": "how did you get your name", "slots": {}}
+{"family": "About(Name)", "request": "why o", "slots": {}}
+{"family": "About(Name)", "request": "what's the story of your name", "slots": {}}
+{"family": "About(Name)", "request": "curious, why did they name this osbox", "slots": {}}
+{"family": "About(Name)", "request": "what does the 'os' stand for", "slots": {}}
+{"family": "About(Name)", "request": "is it OS as in operating system", "slots": {}}
+{"family": "About(Name)", "request": "the name osbox, what's it about", "slots": {}}
+{"family": "About(Name)", "request": "explain your name", "slots": {}}
+{"family": "About(Name)", "request": "what is osbox short for exactly", "slots": {}}
+{"family": "About(Name)", "request": "do you have a nickname", "slots": {}}
+{"family": "About(Name)", "request": "why that name", "slots": {}}
+{"family": "About(Name)", "request": "the name's weird, what does it mean", "slots": {}}
+{"family": "About(Name)", "request": "whats in a name, why osbox", "slots": {}}
+{"family": "About(Safety)", "request": "is it safe", "slots": {}}
+{"family": "About(Safety)", "request": "can you break my mac", "slots": {}}
+{"family": "About(Safety)", "request": "can I undo what you do", "slots": {}}
+{"family": "About(Safety)", "request": "is it safe to let you change things", "slots": {}}
+{"family": "About(Safety)", "request": "will you delete my files", "slots": {}}
+{"family": "About(Safety)", "request": "what if you make a mistake", "slots": {}}
+{"family": "About(Safety)", "request": "can changes be undone", "slots": {}}
+{"family": "About(Safety)", "request": "is this safe to use", "slots": {}}
+{"family": "About(Safety)", "request": "could you mess up my computer", "slots": {}}
+{"family": "About(Safety)", "request": "will you break anything", "slots": {}}
+{"family": "About(Safety)", "request": "do you ask before changing stuff", "slots": {}}
+{"family": "About(Safety)", "request": "is there an undo", "slots": {}}
+{"family": "About(Safety)", "request": "can i trust you with my settings", "slots": {}}
+{"family": "About(Safety)", "request": "what if it goes wrong", "slots": {}}
+{"family": "About(Safety)", "request": "I'm scared you'll wreck my mac", "slots": {}}
+{"family": "About(Safety)", "request": "are your changes reversible", "slots": {}}
+{"family": "About(Safety)", "request": "will osbox damage my system", "slots": {}}
+{"family": "About(Safety)", "request": "can you delete things without asking", "slots": {}}
+{"family": "About(Safety)", "request": "is it risky to use this", "slots": {}}
+{"family": "About(Safety)", "request": "what's the worst that could happen with you", "slots": {}}
+{"family": "About(Safety)", "request": "is it safe for a beginner", "slots": {}}
+{"family": "About(Safety)", "request": "can I get my stuff back if you change it", "slots": {}}
+{"family": "About(Safety)", "request": "do you ask for confirmation first", "slots": {}}
+{"family": "About(Safety)", "request": "will this harm my mac", "slots": {}}
+{"family": "About(Safety)", "request": "safe?", "slots": {}}
+{"family": "About(Safety)", "request": "what if I ask you something dangerous", "slots": {}}
+{"family": "About(Safety)", "request": "is it ok to let you run on my laptop", "slots": {}}
+{"family": "About(Safety)", "request": "can you brick my mac", "slots": {}}
+{"family": "About(Safety)", "request": "do you make backups before changing things", "slots": {}}
+{"family": "About(Safety)", "request": "if you change a setting can i put it back", "slots": {}}
+{"family": "About(Safety)", "request": "how safe is osbox", "slots": {}}
+{"family": "About(Safety)", "request": "am I going to lose my files using this", "slots": {}}
+{"family": "About(Safety)", "request": "will you change stuff behind my back", "slots": {}}
+{"family": "About(Safety)", "request": "is it dangerous to let an app do this", "slots": {}}
+{"family": "About(Safety)", "request": "I'm nervous about letting you touch my settings", "slots": {}}
+{"family": "About(Model)", "request": "are you AI", "slots": {}}
+{"family": "About(Model)", "request": "are you chatgpt", "slots": {}}
+{"family": "About(Model)", "request": "are you claude", "slots": {}}
+{"family": "About(Model)", "request": "what model are you", "slots": {}}
+{"family": "About(Model)", "request": "is this powered by AI", "slots": {}}
+{"family": "About(Model)", "request": "what's behind you", "slots": {}}
+{"family": "About(Model)", "request": "are you smart", "slots": {}}
+{"family": "About(Model)", "request": "are you a robot", "slots": {}}
+{"family": "About(Model)", "request": "what AI do you use", "slots": {}}
+{"family": "About(Model)", "request": "are you just rules or a real model", "slots": {}}
+{"family": "About(Model)", "request": "are you an LLM", "slots": {}}
+{"family": "About(Model)", "request": "do you use gpt", "slots": {}}
+{"family": "About(Model)", "request": "is there a language model in here", "slots": {}}
+{"family": "About(Model)", "request": "how do you understand me", "slots": {}}
+{"family": "About(Model)", "request": "how smart are you", "slots": {}}
+{"family": "About(Model)", "request": "are you a bot or a person", "slots": {}}
+{"family": "About(Model)", "request": "what are you built on", "slots": {}}
+{"family": "About(Model)", "request": "is this ai or just a script", "slots": {}}
+{"family": "About(Model)", "request": "what brain do you have", "slots": {}}
+{"family": "About(Model)", "request": "who made you", "slots": {}}
+{"family": "About(Model)", "request": "are you like siri", "slots": {}}
+{"family": "About(Model)", "request": "which AI is this", "slots": {}}
+{"family": "About(Model)", "request": "are you a chatbot", "slots": {}}
+{"family": "About(Model)", "request": "how do you work under the hood", "slots": {}}
+{"family": "About(Model)", "request": "do you use machine learning", "slots": {}}
+{"family": "About(Model)", "request": "are you intelligent", "slots": {}}
+{"family": "About(Model)", "request": "is osbox an AI", "slots": {}}
+{"family": "About(Model)", "request": "am I talking to a human", "slots": {}}
+{"family": "About(Model)", "request": "what technology is this", "slots": {}}
+{"family": "About(Model)", "request": "are you openai", "slots": {}}
+{"family": "About(Model)", "request": "is there a real model running on my mac", "slots": {}}
+{"family": "About(Model)", "request": "are you better than chatgpt", "slots": {}}
+{"family": "About(Model)", "request": "what kind of ai are you", "slots": {}}
+{"family": "About(Model)", "request": "how does osbox figure out what I mean", "slots": {}}
+{"family": "About(Model)", "request": "are you actually thinking or following a script", "slots": {}}
+{"family": "About(Version)", "request": "what version are you", "slots": {}}
+{"family": "About(Version)", "request": "which version of osbox is this", "slots": {}}
+{"family": "About(Version)", "request": "what version is installed", "slots": {}}
+{"family": "About(Version)", "request": "am I on the latest version", "slots": {}}
+{"family": "About(Version)", "request": "is osbox up to date", "slots": {}}
+{"family": "About(Version)", "request": "version?", "slots": {}}
+{"family": "About(Version)", "request": "what release is this", "slots": {}}
+{"family": "About(Version)", "request": "do I need to update osbox", "slots": {}}
+{"family": "About(Version)", "request": "is there a newer version", "slots": {}}
+{"family": "About(Version)", "request": "check my osbox version", "slots": {}}
+{"family": "About(Version)", "request": "what build are you", "slots": {}}
+{"family": "About(Version)", "request": "which version am I running", "slots": {}}
+{"family": "About(Version)", "request": "tell me your version number", "slots": {}}
+{"family": "About(Version)", "request": "is this the newest osbox", "slots": {}}
+{"family": "About(Version)", "request": "what's the current version", "slots": {}}
+{"family": "About(Version)", "request": "are you the latest release", "slots": {}}
+{"family": "About(Version)", "request": "what version of o do I have", "slots": {}}
+{"family": "About(Version)", "request": "osbox version", "slots": {}}
+{"family": "About(Version)", "request": "when was osbox last updated", "slots": {}}
+{"family": "About(Version)", "request": "do you have updates", "slots": {}}
+{"family": "About(Version)", "request": "how old is this version", "slots": {}}
+{"family": "About(Version)", "request": "version number please", "slots": {}}
+{"family": "About(Version)", "request": "am i running an old version of you", "slots": {}}
+{"family": "About(Version)", "request": "is there an update for you", "slots": {}}
+{"family": "About(Version)", "request": "which release of this app am I using", "slots": {}}
+{"family": "About(Version)", "request": "you up to date?", "slots": {}}
+{"family": "About(Version)", "request": "what version is this thing", "slots": {}}
+{"family": "About(Version)", "request": "can you tell me which version I have installed", "slots": {}}
+{"family": "About(Version)", "request": "show version", "slots": {}}
+{"family": "About(Version)", "request": "is my osbox current", "slots": {}}
+{"family": "About(Version)", "request": "what number version are you", "slots": {}}
+{"family": "About(Version)", "request": "have you been updated recently", "slots": {}}
+{"family": "About(Version)", "request": "i want to know your version", "slots": {}}
+{"family": "About(Version)", "request": "latest version?", "slots": {}}
+{"family": "About(Version)", "request": "is there a new osbox out", "slots": {}}
+{"family": "About(Feelings)", "request": "how are you", "slots": {}}
+{"family": "About(Feelings)", "request": "how are you doing today", "slots": {}}
+{"family": "About(Feelings)", "request": "are you having a good day", "slots": {}}
+{"family": "About(Feelings)", "request": "do you sleep", "slots": {}}
+{"family": "About(Feelings)", "request": "are you bored", "slots": {}}
+{"family": "About(Feelings)", "request": "how's it going", "slots": {}}
+{"family": "About(Feelings)", "request": "hey, how are you feeling", "slots": {}}
+{"family": "About(Feelings)", "request": "are you happy", "slots": {}}
+{"family": "About(Feelings)", "request": "do you get tired", "slots": {}}
+{"family": "About(Feelings)", "request": "what's up", "slots": {}}
+{"family": "About(Feelings)", "request": "are you okay", "slots": {}}
+{"family": "About(Feelings)", "request": "do you ever get lonely", "slots": {}}
+{"family": "About(Feelings)", "request": "how's your day", "slots": {}}
+{"family": "About(Feelings)", "request": "hi there, how are you", "slots": {}}
+{"family": "About(Feelings)", "request": "you good?", "slots": {}}
+{"family": "About(Feelings)", "request": "do you like your job", "slots": {}}
+{"family": "About(Feelings)", "request": "are you busy right now", "slots": {}}
+{"family": "About(Feelings)", "request": "do you have feelings", "slots": {}}
+{"family": "About(Feelings)", "request": "do you get annoyed with me", "slots": {}}
+{"family": "About(Feelings)", "request": "what did you do today", "slots": {}}
+{"family": "About(Feelings)", "request": "are you sad", "slots": {}}
+{"family": "About(Feelings)", "request": "you doing alright", "slots": {}}
+{"family": "About(Feelings)", "request": "did you have a nice morning", "slots": {}}
+{"family": "About(Feelings)", "request": "do you ever rest", "slots": {}}
+{"family": "About(Feelings)", "request": "are you glad to see me", "slots": {}}
+{"family": "About(Feelings)", "request": "how are things with you", "slots": {}}
+{"family": "About(Feelings)", "request": "whats your day been like", "slots": {}}
+{"family": "About(Feelings)", "request": "do you like helping me", "slots": {}}
+{"family": "About(Feelings)", "request": "are you in a good mood", "slots": {}}
+{"family": "About(Feelings)", "request": "you must be tired of all my questions", "slots": {}}
+{"family": "About(Feelings)", "request": "do you dream", "slots": {}}
+{"family": "About(Feelings)", "request": "are you alive", "slots": {}}
+{"family": "About(Feelings)", "request": "how do you feel", "slots": {}}
+{"family": "About(Feelings)", "request": "miss me?", "slots": {}}
+{"family": "About(Feelings)", "request": "hope you're having a great day", "slots": {}}
+{"family": "GUIDE", "request": "does my Mac need internet to update", "slots": {}}
+{"family": "GUIDE", "request": "is iCloud free", "slots": {}}
+{"family": "GUIDE", "request": "is Safari private browsing really private", "slots": {}}
+{"family": "GUIDE", "request": "what does macOS stand for", "slots": {}}
+{"family": "GUIDE", "request": "is it safe to delete system files", "slots": {}}
+{"family": "GUIDE", "request": "how do I check my macOS version", "slots": {}}
+{"family": "GUIDE", "request": "is Apple Music free", "slots": {}}
+{"family": "GUIDE", "request": "does Spotlight send my searches to Apple", "slots": {}}
+{"family": "GUIDE", "request": "is it safe to turn off System Integrity Protection", "slots": {}}
+{"family": "GUIDE", "request": "what is the Finder", "slots": {}}
+{"family": "GUIDE", "request": "is Time Machine free", "slots": {}}
+{"family": "GUIDE", "request": "can I undo a delete in Finder", "slots": {}}
+{"family": "GUIDE", "request": "does AirDrop work without wifi", "slots": {}}
+{"family": "GUIDE", "request": "what version of macOS is the latest", "slots": {}}
+{"family": "GUIDE", "request": "does Siri need internet", "slots": {}}
+{"family": "GUIDE", "request": "is Chrome private in incognito mode", "slots": {}}
+{"family": "GUIDE", "request": "why is my Mac so slow", "slots": {}}
+{"family": "GUIDE", "request": "is FaceTime free", "slots": {}}
+{"family": "GUIDE", "request": "does Photos upload my pictures to iCloud", "slots": {}}
+{"family": "GUIDE", "request": "is it safe to update to the newest macOS", "slots": {}}
+{"family": "GUIDE", "request": "what does the dock do", "slots": {}}
+{"family": "GUIDE", "request": "is Pages free on Mac", "slots": {}}
+{"family": "GUIDE", "request": "does my Mac work offline", "slots": {}}
+{"family": "GUIDE", "request": "how much does iCloud storage cost", "slots": {}}
+{"family": "GUIDE", "request": "is Terminal dangerous", "slots": {}}
+{"family": "GUIDE", "request": "what is Gatekeeper", "slots": {}}
+{"family": "GUIDE", "request": "does Safari send my data to Google", "slots": {}}
+{"family": "GUIDE", "request": "can I roll back a macOS update", "slots": {}}
+{"family": "GUIDE", "request": "what does the M in M1 stand for", "slots": {}}
+{"family": "GUIDE", "request": "is Dropbox free", "slots": {}}
+{"family": "GUIDE", "request": "does Time Machine need wifi", "slots": {}}
+{"family": "GUIDE", "request": "what is a .dmg file", "slots": {}}
+{"family": "GUIDE", "request": "is it safe to delete caches on my Mac", "slots": {}}
+{"family": "GUIDE", "request": "how does Apple handle my privacy", "slots": {}}
+{"family": "GUIDE", "request": "is Firefox better than Safari for privacy", "slots": {}}
+{"family": "GUIDE", "request": "what is the Apple ID for", "slots": {}}
+{"family": "GUIDE", "request": "does Mail work without internet", "slots": {}}
+{"family": "GUIDE", "request": "is Xcode free", "slots": {}}
+{"family": "GUIDE", "request": "what does the Apple logo menu do", "slots": {}}
+{"family": "GUIDE", "request": "is it safe to use public wifi on a Mac", "slots": {}}
+{"family": "GUIDE", "request": "will resetting my Mac delete everything", "slots": {}}
+{"family": "GUIDE", "request": "how do I know which Mac model I have", "slots": {}}
+{"family": "GUIDE", "request": "is Notes app synced to the cloud", "slots": {}}
+{"family": "GUIDE", "request": "does Maps work offline on a Mac", "slots": {}}
+{"family": "GUIDE", "request": "is Zoom free", "slots": {}}
+{"family": "GUIDE", "request": "what does FileVault do", "slots": {}}
+{"family": "GUIDE", "request": "can Apple see my iMessages", "slots": {}}
+{"family": "GUIDE", "request": "what is Rosetta", "slots": {}}
+{"family": "GUIDE", "request": "is it free to upgrade macOS", "slots": {}}
+{"family": "GUIDE", "request": "what does Activity Monitor show", "slots": {}}
+{"family": "GUIDE", "request": "does Chrome need internet to open", "slots": {}}
+{"family": "GUIDE", "request": "how safe is Homebrew", "slots": {}}
+{"family": "GUIDE", "request": "is Google Drive private", "slots": {}}
+{"family": "GUIDE", "request": "what does Safe Mode do on a Mac", "slots": {}}
+{"family": "GUIDE", "request": "what is the difference between macOS and iOS", "slots": {}}
+{"family": "GUIDE", "request": "can I use my Mac on a plane without wifi", "slots": {}}
+{"family": "GUIDE", "request": "is VS Code free", "slots": {}}
+{"family": "GUIDE", "request": "what is a kernel panic", "slots": {}}
+{"family": "GUIDE", "request": "does Apple charge for security updates", "slots": {}}
+{"family": "GUIDE", "request": "is WhatsApp end to end encrypted", "slots": {}}

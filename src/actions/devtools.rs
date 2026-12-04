@@ -1395,8 +1395,12 @@ fn route_setup(r: &Req) -> Option<Action> {
         return Some(Action::InstallDevTools);
     }
     if r.has("install") && !r.any(&["uninstall", "how", "npm", "pip"]) && r.w.len() <= 6 {
+        // The tool is what comes after "install" ("brew install ffmpeg" is not
+        // installing Homebrew).
+        let at = r.w.iter().position(|w| w == "install").unwrap_or(0);
+        let object: Vec<&str> = r.w[at + 1..].iter().map(String::as_str).filter(|w| !matches!(*w, "the" | "a" | "me" | "for" | "please")).collect();
         for (word, tool) in [("homebrew", "homebrew"), ("brew", "homebrew"), ("node", "node"), ("nodejs", "node"), ("node.js", "node"), ("python", "python"), ("python3", "python")] {
-            if r.has(word) {
+            if object.first() == Some(&word) {
                 return Some(Action::Install(tool.into()));
             }
         }

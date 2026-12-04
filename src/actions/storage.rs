@@ -738,7 +738,9 @@ fn route_files(r: &Req) -> Option<Action> {
         return Some(Action::Rename { what, to: name });
     }
     // One file: reveal, preview, info, open.
-    if r.any_ph(&["show me where", "show where", "show in finder", "show it in finder", "reveal", "where is the file", "where is this file", "find it in finder", "locate in finder", "which folder is", "what folder is", "folder this file is in", "folder it's in", "folder its in", "folder that this file is in", "file in finder", "files in finder", "this in finder", "it in finder"]) || (matches!(first, "where" | "where's" | "wheres") && !file_names(&r.raw).is_empty()) {
+    if r.any_ph(&["show me where", "show where", "show in finder", "show it in finder", "reveal", "where is the file", "where is this file", "find it in finder", "locate in finder", "which folder is", "what folder is", "folder this file is in", "folder it's in", "folder its in", "folder that this file is in", "file in finder", "files in finder", "this in finder", "it in finder"]) || (matches!(first, "where" | "where's" | "wheres") && !file_names(&r.raw).is_empty())
+        // "show Resume Draft.docx in Finder"
+        || (r.ph("in finder") && matches!(first, "show" | "find" | "locate" | "highlight") && !file_names(&r.raw).is_empty()) {
         let t = target(r).filter(|t| !matches!(t, Target::Kind(..) | Target::Folder(Place::Here))).or_else(|| (r.any(&["this", "file", "it", "these", "selected"]) || r.starts("reveal") || r.has("finder")).then_some(Target::Selection))?;
         return Some(Action::Reveal(t));
     }

@@ -259,7 +259,8 @@ pub fn route(r: &Req) -> Option<Action> {
             return Some(Action::ReplyLatest);
         }
         // "show todays emails", "what emails did I get today", "emails from yesterday".
-        if r.any(&["today", "today's", "todays", "yesterday", "yesterday's", "yesterdays"]) && !r.any(&["how", "many", "count", "send", "write", "compose", "remind"]) {
+        // ("email my boss saying I'm sick today" writes an email.)
+        if r.any(&["today", "today's", "todays", "yesterday", "yesterday's", "yesterdays"]) && !r.any(&["how", "many", "count", "send", "write", "compose", "remind", "saying"]) && !r.starts("email") {
             return Some(Action::EmailsOnDay(if r.any(&["yesterday", "yesterday's", "yesterdays"]) { 1 } else { 0 }));
         }
         // "check my email", "unread emails", "my inbox": what's waiting, grouped by sender.
@@ -293,7 +294,10 @@ pub fn route(r: &Req) -> Option<Action> {
                 .or_else(|| person_after(&r.raw, &["email", "mail"]).map(|p| p.0))
                 .map(|t| t.split_whitespace().take_while(|w| !matches!(w.to_lowercase().as_str(), "about" | "re" | "regarding" | "saying" | "that")).collect::<Vec<_>>().join(" "))
                 .filter(|t| !t.is_empty() && !matches!(t.to_lowercase().as_str(), "an" | "a" | "email"));
-            let subject = words_after(&r.raw, &["about", "regarding", "re:", "subject", "saying", "that says", "telling them", "to say"]).unwrap_or_default();
+            let subject = words_after(&r.raw, &["about", "regarding", "re:", "subject", "saying", "that says", "telling them", "to say"])
+                // "email the boss that I'm sick": what follows "that".
+                .or_else(|| words_after(&r.raw, &["that"]))
+                .unwrap_or_default();
             return Some(Action::Compose { to, subject });
         }
     }

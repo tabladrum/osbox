@@ -217,6 +217,25 @@ fn stretch(family: &str, name: &str, value: &str, input: &str, others: &[&str]) 
                 break;
             }
         }
+    } else if matches!(name, "query" | "subject") {
+        // A search phrase runs on to the next detail or a word that starts
+        // another part of the request ("the plumber quote from last week").
+        const STOPS: &[&str] = &["from", "by", "in", "on", "at", "sent", "received", "last", "this", "yesterday", "today", "before", "after", "since", "with", "and", "to", "for", "please", "that", "which"];
+        let n = value.split_whitespace().count();
+        let mut end = at + n;
+        let ends_clause = |w: &str| w.ends_with([',', '.', '?', '!', ';', ':']);
+        if !words.get(end.saturating_sub(1)).is_some_and(|w| ends_clause(w)) {
+            while end < words.len() && !STOPS.contains(&words[end].to_lowercase().as_str()) && !starts_other(&words, end) {
+                end += 1;
+                if ends_clause(words[end - 1]) {
+                    break;
+                }
+            }
+        }
+        if end == at + n {
+            return value.to_string();
+        }
+        return words[at..end].join(" ").trim_end_matches([',', '.', '?', '!', ';', ':']).to_string();
     } else if matches!(name, "message") {
         // A message after "Sam:" is everything after the colon: the tagger
         // sometimes leaves out words that look like a command of their own.
@@ -299,8 +318,9 @@ fn tidy(family: &str, slots: &[(String, String)], input: &str, needs_app: bool) 
         t = stretch(family, name, &t, input, &others);
         // The kind of thing isn't part of its name ("the Starbucks network").
         if name == "network" {
+            // Only a lowercase tail: "Starbucks WiFi" may be the network's own name.
             for tail in [" network", " wifi", " wi-fi", " wireless", " hotspot"] {
-                if t.to_lowercase().ends_with(tail) && t.len() > tail.len() {
+                if t.ends_with(tail) && t.len() > tail.len() {
                     t.truncate(t.len() - tail.len());
                 }
             }
@@ -539,6 +559,24 @@ fn instructions(input: &str) -> Option<Routed> {
     (top >= super::GUIDE_SURE).then(|| Routed::Act(Act::Everyday(everyday::Action::Apple(best, found.iter().skip(1).map(|f| f.0).collect()))))
 }
 
+/// Answers to questions about OSBox itself, one per topic the model reads
+/// ("About(Offline)" for "do you need the internet?"). Text only.
+fn about(family: &str) -> Option<String> {
+    let topic = family.strip_prefix("About(")?.strip_suffix(')')?;
+    Some(match topic {
+        "What" => "I'm OSBox: I do things on your Mac when you ask in plain words, offline, and offer short Mac guides with links to Apple's documentation. Commands and risky changes ask for Apply; some reversible settings and file creations happen immediately and offer undo. Say “help” for ideas.".into(),
+        "Offline" => "OSBox understands your requests on this Mac, without the internet. Actions that are about the internet (opening a website, checking your connection, sending a message, downloading something) need it, of course.".into(),
+        "Free" => "Yes: OSBox is free and runs entirely on your Mac.".into(),
+        "Privacy" => "OSBox interprets your requests locally, without sending them to a cloud model. Activity and undo records are stored on this Mac. Actions you request, such as opening websites, sending messages or downloading software, can use the internet and send data through those services. Offline understanding does not make those actions offline.".into(),
+        "Name" => "OSBox is the name of this Mac helper. I don't have an official meaning of the name to give you.".into(),
+        "Safety" => "Anything that deletes, sends or makes a bigger change is shown to you first and waits for Apply. Some small settings that are easy to reverse change right away; say “undo” to reverse the last change. A request that says not to do something never changes anything.".into(),
+        "Model" => "OSBox reads your request with a small language model that runs on this Mac (not ChatGPT or any cloud service), and the actions themselves are fixed, tested steps written in code.".into(),
+        "Version" => format!("This is OSBox {}. In Terminal, `o --version` shows it too.", env!("CARGO_PKG_VERSION")),
+        "Feelings" => "I'm doing fine, thanks for asking. What can I do on your Mac?".into(),
+        _ => return None,
+    })
+}
+
 /// How to ask OSBox for the operation. Text only.
 fn how_to_ask(input: &str, p: &Prediction) -> Routed {
     match phrase(&p.family, p).or_else(|| intent::model().and_then(|m| m.template(&p.family)).map(|t| t.0.clone())) {
@@ -594,6 +632,13 @@ impl Outcome {
         if forbidding(input) && !matches!(self.source, Source::Tested | Source::Explicit) {
             return true;
         }
+        // The model was unsure which operation it was and the rules' reading
+        // picked one of its alternatives ("throw away what I did to index.html"
+        // read as trashing the file): a change shown first, never run at once.
+        let operation = self.reading.as_ref().map(|(_, p)| p.prob).unwrap_or(1.0);
+        if operation < threshold() && matches!(self.source, Source::Agreed | Source::Rules) {
+            return true;
+        }
         matches!(self.source, Source::Typed | Source::Untyped) && same_operation(input, &intent::family_of(&format!("{act:?}"))).is_none()
     }
 }
@@ -643,6 +688,10 @@ pub fn interpret(input: &str) -> Outcome {
     let (b, b_prob) = behavior(text, &p);
     let reading = Some((b, p.clone()));
     let out = |routed: Option<Routed>, source| Outcome { routed, note: note.clone(), source, reading: reading.clone() };
+    // ---- A question about OSBox itself: a fixed answer. ----
+    if let Some(answer) = about(&p.family).filter(|_| p.prob >= 0.5) {
+        return out(Some(Routed::Reply(answer)), Source::Reply);
+    }
     let sure = p.prob >= threshold();
     let acted = |act: Act, source: Source| {
         let (routed, source) = gate(text, act, source, if b == Behavior::Perform { b_prob } else { 0.0 });

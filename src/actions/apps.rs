@@ -1313,7 +1313,13 @@ fn timer_label(raw: &str) -> String {
 
 fn event_title(raw: &str) -> String {
     let words = raw_words(raw);
-    let mut words = strip_prefix_words(&words, &["add", "put", "schedule", "create", "book", "new", "make", "an", "a", "event", "appointment:", "event:", "calendar", "called", "named", "for", "please"]);
+    // One verb ("add", "book"), then filler: "add Book Club" keeps "Book".
+    let words = strip_prefix_words(&words, &["please", "can", "you", "could"]);
+    let words = match words.first().map(|w| w.to_lowercase()) {
+        Some(v) if matches!(v.as_str(), "add" | "put" | "schedule" | "create" | "book" | "make") => words[1..].to_vec(),
+        _ => words,
+    };
+    let mut words = strip_prefix_words(&words, &["new", "an", "a", "event", "appointment:", "event:", "calendar", "called", "named", "for", "please"]);
     // "… to my calendar", "… on the calendar"
     if let Some(i) = words.iter().position(|w| w.eq_ignore_ascii_case("calendar")) {
         let mut j = i;

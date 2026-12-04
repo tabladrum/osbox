@@ -424,3 +424,12 @@ throw Old Resume 2019.docx in the trash	Storage(Trash(Names(["Old Resume 2019.do
 open up Family Recipes.zip	Storage(OpenFile(Names(["Family Recipes.zip"])))
 join Lease Part 1.pdf and Lease Part 2.pdf together	Media(MergePdfs(Given(["Lease Part 1.pdf", "Lease Part 2.pdf"])))
 turn on airdrop	Network(AirDropVisibility)
+# Rules fixes found while writing the fifth untouched set (2026-12-04).
+shut down at 10:30pm	PowerSchedule { what: Shutdown, hour: 22, minute: 30 }
+wake up at 6:45am	PowerSchedule { what: Startup, hour: 6, minute: 45 }
+add Book Club to my calendar on wednesday at 7pm	title: "Book Club"
+merge chapter 1.pdf and chapter 2.pdf into one	Media(MergePdfs(Given(["chapter 1.pdf", "chapter 2.pdf"])))
+email my boss saying i'm sick today	Work(Compose { to: Some("boss"), subject: "i'm sick today" })
+email the boss that i'm sick	subject: "i'm sick"
+show Resume Draft.docx in finder	Storage(Reveal(Names(["Resume Draft.docx"])))
+brew install ffmpeg for me	!Install("homebrew")

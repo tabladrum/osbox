@@ -64,7 +64,7 @@ def behavior_of(row):
     how-to topics and small talk have no operation to perform or forbid."""
     if row.get("behavior") in BEHAVIORS:
         return BEHAVIORS.index(row["behavior"])
-    if row["family"] in ("GUIDE", "NONE"):
+    if row["family"] in ("GUIDE", "NONE") or row["family"].startswith("About("):
         return -100
     # Older rows aren't marked: an opening like "how do I" asks for instructions.
     return 1 if row["request"].strip().lower().startswith(EXPLAIN_OPENERS) else 0

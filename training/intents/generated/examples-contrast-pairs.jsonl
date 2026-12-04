@@ -1,0 +1,630 @@
+{"family": "Apps(Media(Next))", "request": "this song is awful, get me out of it", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Next))", "request": "ugh not this one again, play something else from the queue", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Next))", "request": "I've heard enough of this track, move on", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Next))", "request": "next song please", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Next))", "request": "the intro goes on forever, jump ahead to whatever comes after this", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Next))", "request": "I'm bored of this one, what's next in the playlist", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Next))", "request": "skip this track", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Next))", "request": "my sister hates this song, can you advance to the following one", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Previous))", "request": "wait, that last song was great and I missed the end of it", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Previous))", "request": "I accidentally skipped something I loved, go back to it", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Previous))", "request": "what was the song that just played, put it on again", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Previous))", "request": "previous track please", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Previous))", "request": "oops, I hit skip too early, take me back one song", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Previous))", "request": "I want to hear the one before this again", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Previous))", "request": "rewind to the last song in the playlist", "slots": {}, "behavior": "perform"}
+{"family": "Apps(Media(Previous))", "request": "the track before this was way better, return to that", "slots": {}, "behavior": "perform"}
+{"family": "LowPowerSet(true)", "request": "my laptop is at 8% and the meeting runs two more hours, stretch the battery", "slots": {}, "behavior": "perform"}
+{"family": "LowPowerSet(true)", "request": "I'm on a flight with no outlet, make the battery last as long as possible", "slots": {}, "behavior": "perform"}
+{"family": "LowPowerSet(true)", "request": "the battery drains way too fast today, squeeze more out of it", "slots": {}, "behavior": "perform"}
+{"family": "LowPowerSet(true)", "request": "switch on low power mode", "slots": {}, "behavior": "perform"}
+{"family": "LowPowerSet(false)", "request": "my mac feels sluggish and the fans are quiet, I'm plugged in so let it run at full speed", "slots": {}, "behavior": "perform"}
+{"family": "LowPowerSet(false)", "request": "that yellow battery icon is bugging me, I want full performance again", "slots": {}, "behavior": "perform"}
+{"family": "LowPowerSet(false)", "request": "video exports take forever since I saved power, stop holding the mac back", "slots": {}, "behavior": "perform"}
+{"family": "LowPowerSet(false)", "request": "disable low power mode", "slots": {}, "behavior": "perform"}
+{"family": "Network(RemoteLogin(true))", "request": "I need to get into my mac from my laptop at the coffee shop over the terminal", "slots": {}, "behavior": "perform"}
+{"family": "Network(RemoteLogin(true))", "request": "my coworker should be able to connect to this machine with ssh to fix a script", "slots": {}, "behavior": "perform"}
+{"family": "Network(RemoteLogin(true))", "request": "I'm trying to ssh in from my work PC and it says connection refused, fix that", "slots": {}, "behavior": "perform"}
+{"family": "Network(RemoteLogin(true))", "request": "turn remote login on", "slots": {}, "behavior": "perform"}
+{"family": "Network(RemoteLogin(false))", "request": "I just realized strangers on the network could try to ssh into this mac, lock that down", "slots": {}, "behavior": "perform"}
+{"family": "Network(RemoteLogin(false))", "request": "security audit says nothing should be able to log in remotely, close that door", "slots": {}, "behavior": "perform"}
+{"family": "Network(RemoteLogin(false))", "request": "I no longer need to connect to my mac from elsewhere, so stop accepting those connections", "slots": {}, "behavior": "perform"}
+{"family": "Network(RemoteLogin(false))", "request": "turn remote login off", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ClockSeconds(On))", "request": "I need to time things exactly and the clock only shows minutes", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ClockSeconds(On))", "request": "I want to see the clock tick while I'm waiting for the stream to start", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ClockSeconds(On))", "request": "the top bar clock isn't precise enough for my stopwatch needs", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ClockSeconds(On))", "request": "show seconds on the clock", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ClockSeconds(Off))", "request": "the moving numbers in the clock are distracting me while I work", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ClockSeconds(Off))", "request": "I only need hours and minutes up top, the constantly changing digits stress me out", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ClockSeconds(Off))", "request": "the menu bar clock is too wide and crowding my icons because of the extra digits", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ClockSeconds(Off))", "request": "stop showing seconds in the clock", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Size(More)))", "request": "I squint every time I try to find Safari in the row at the bottom", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Size(More)))", "request": "those little app icons at the bottom are tiny, hard to hit with my mouse", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Size(More)))", "request": "my grandma can't tell the dock icons apart, enlarge them", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Size(More)))", "request": "increase the dock size", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Size(Less)))", "request": "the row of apps at the bottom takes up half my screen", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Size(Less)))", "request": "the dock covers the bottom of my spreadsheet, it's way too chunky", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Size(Less)))", "request": "I want more room on screen, the app bar at the bottom is gigantic", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Size(Less)))", "request": "shrink the dock a bit", "slots": {}, "behavior": "perform"}
+{"family": "Settings(MicLevel(Some(Up)))", "request": "my podcast guests say they can barely hear me, push the mic up 20", "slots": {"number": "20"}, "behavior": "perform"}
+{"family": "Settings(MicLevel(Some(Up)))", "request": "I whisper in the office and zoom keeps saying I'm inaudible, increase my input level by 15", "slots": {"number": "15"}, "behavior": "perform"}
+{"family": "Settings(MicLevel(Some(Up)))", "request": "the recording of my voice came out too faint, make it louder by 25 percent", "slots": {"number": "25"}, "behavior": "perform"}
+{"family": "Settings(MicLevel(Some(Up)))", "request": "raise the microphone by 10", "slots": {"number": "10"}, "behavior": "perform"}
+{"family": "Settings(MicLevel(Some(Down)))", "request": "my voice is clipping and distorting on the recording, bring the input down by 20", "slots": {"number": "20"}, "behavior": "perform"}
+{"family": "Settings(MicLevel(Some(Down)))", "request": "the teammates on the call winced when I spoke, my mic is blasting them, cut it by 15 percent", "slots": {"number": "15"}, "behavior": "perform"}
+{"family": "Settings(MicLevel(Some(Down)))", "request": "the audio meter is always in the red when I talk, reduce it 25", "slots": {"number": "25"}, "behavior": "perform"}
+{"family": "Settings(MicLevel(Some(Down)))", "request": "lower the mic level by 10", "slots": {"number": "10"}, "behavior": "perform"}
+{"family": "Settings(ScreenScale(More))", "request": "I can't read the words on my screen, everything looks microscopic", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScreenScale(More))", "request": "I forgot my glasses and the menus are way too small to click", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScreenScale(More))", "request": "I want the interface to look chunkier, easier on my eyes", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScreenScale(More))", "request": "make everything on screen larger", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScreenScale(Less))", "request": "I can only fit two windows because everything is so giant", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScreenScale(Less))", "request": "my spreadsheet needs more rows visible, the display feels zoomed in", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScreenScale(Less))", "request": "the buttons and text look cartoonishly large on this monitor, I want more workspace", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScreenScale(Less))", "request": "make the screen content smaller", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StartupChime(On))", "request": "my mac boots silently and I never know if it actually started", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StartupChime(On))", "request": "I used to love hearing that sound when the screen first lights up, where did it go", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StartupChime(On))", "request": "I want an audible confirmation each time I power on this computer", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StartupChime(On))", "request": "turn on the startup sound", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StartupChime(Off))", "request": "I turned my mac on in a quiet library and it blared at everyone", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StartupChime(Off))", "request": "the sound at power on wakes up my baby every morning", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StartupChime(Off))", "request": "I'd rather my computer boot up in silence", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StartupChime(Off))", "request": "disable the startup chime", "slots": {}, "behavior": "perform"}
+{"family": "System(DockStuck(true))", "request": "the clock and wifi icons at the top of my screen stopped updating", "slots": {}, "behavior": "perform"}
+{"family": "System(DockStuck(true))", "request": "the strip along the top with the battery icon is not responding to clicks", "slots": {}, "behavior": "perform"}
+{"family": "System(DockStuck(true))", "request": "my menu bar items are all gray and frozen, kick it back to life", "slots": {}, "behavior": "perform"}
+{"family": "System(DockStuck(true))", "request": "relaunch the menu bar", "slots": {}, "behavior": "perform"}
+{"family": "System(DockStuck(false))", "request": "the app icons at the bottom won't respond when I click them", "slots": {}, "behavior": "perform"}
+{"family": "System(DockStuck(false))", "request": "I can't switch apps because the row of icons at the bottom of the screen is stuck", "slots": {}, "behavior": "perform"}
+{"family": "System(DockStuck(false))", "request": "the bouncing icons never stop and the bottom bar is glitching, reset that", "slots": {}, "behavior": "perform"}
+{"family": "System(DockStuck(false))", "request": "relaunch the dock", "slots": {}, "behavior": "perform"}
+{"family": "BrightnessSet(Up)", "request": "I'm outside in the sun and can't make out a thing, brighten it by 30", "slots": {"number": "30"}, "behavior": "perform"}
+{"family": "BrightnessSet(Up)", "request": "the display looks dark and murky, bump it up 20 percent", "slots": {"number": "20"}, "behavior": "perform"}
+{"family": "BrightnessSet(Up)", "request": "I keep squinting at this screen, add 15 percent more light", "slots": {"number": "15"}, "behavior": "perform"}
+{"family": "BrightnessSet(Up)", "request": "raise brightness by 10", "slots": {"number": "10"}, "behavior": "perform"}
+{"family": "BrightnessSet(Up)", "request": "it's gloomy in here and the screen is too dim, lift it 25 percent", "slots": {"number": "25"}, "behavior": "perform"}
+{"family": "BrightnessSet(Up)", "request": "I can barely see my slides on the projector, make the display brighter by 40", "slots": {"number": "40"}, "behavior": "perform"}
+{"family": "BrightnessSet(Up)", "request": "the screen is so faint at the moment, crank it up by 35", "slots": {"number": "35"}, "behavior": "perform"}
+{"family": "BrightnessSet(Up)", "request": "brighter please, 20 more", "slots": {"number": "20"}, "behavior": "perform"}
+{"family": "BrightnessSet(Down)", "request": "it's midnight and the screen is blinding me, cut it by 40", "slots": {"number": "40"}, "behavior": "perform"}
+{"family": "BrightnessSet(Down)", "request": "my eyes hurt from this glare, take the light down 20 percent", "slots": {"number": "20"}, "behavior": "perform"}
+{"family": "BrightnessSet(Down)", "request": "the laptop is lighting up the whole bedroom, tone it down by 30", "slots": {"number": "30"}, "behavior": "perform"}
+{"family": "BrightnessSet(Down)", "request": "lower the brightness by 15", "slots": {"number": "15"}, "behavior": "perform"}
+{"family": "BrightnessSet(Down)", "request": "I'm watching a movie in a dark room and the glow is too harsh, reduce it 25 percent", "slots": {"number": "25"}, "behavior": "perform"}
+{"family": "BrightnessSet(Down)", "request": "battery is dying, drop the screen light by 50", "slots": {"number": "50"}, "behavior": "perform"}
+{"family": "BrightnessSet(Down)", "request": "the display is searing, make it dimmer by 10", "slots": {"number": "10"}, "behavior": "perform"}
+{"family": "BrightnessSet(Down)", "request": "dim it by 20", "slots": {"number": "20"}, "behavior": "perform"}
+{"family": "BrightnessSet(To)", "request": "whenever I change it I overshoot, just put the screen light at exactly 60 percent", "slots": {"number": "60"}, "behavior": "perform"}
+{"family": "BrightnessSet(To)", "request": "for my photo editing I need the display to sit at 80 percent, no matter where it is now", "slots": {"number": "80"}, "behavior": "perform"}
+{"family": "BrightnessSet(To)", "request": "make my screen glow at 45 percent so it's comfortable", "slots": {"number": "45"}, "behavior": "perform"}
+{"family": "BrightnessSet(To)", "request": "set brightness to 30", "slots": {"number": "30"}, "behavior": "perform"}
+{"family": "BrightnessSet(To)", "request": "I want the screen the same as my other monitor, which is at 75 percent", "slots": {"number": "75"}, "behavior": "perform"}
+{"family": "BrightnessSet(To)", "request": "put the display level at 50 percent for the presentation", "slots": {"number": "50"}, "behavior": "perform"}
+{"family": "BrightnessSet(To)", "request": "reset my screen light to 90 percent, it was like that yesterday", "slots": {"number": "90"}, "behavior": "perform"}
+{"family": "BrightnessSet(To)", "request": "brightness at 25", "slots": {"number": "25"}, "behavior": "perform"}
+{"family": "Mute(true)", "request": "my mac just blasted a video in the middle of a meeting, shut it up now", "slots": {}, "behavior": "perform"}
+{"family": "Mute(true)", "request": "the baby just fell asleep, I need absolute silence from this computer", "slots": {}, "behavior": "perform"}
+{"family": "Mute(true)", "request": "I don't want anything to make noise while I'm presenting", "slots": {}, "behavior": "perform"}
+{"family": "Mute(true)", "request": "mute the mac", "slots": {}, "behavior": "perform"}
+{"family": "Mute(false)", "request": "the video is playing but I hear nothing, bring the sound back", "slots": {}, "behavior": "perform"}
+{"family": "Mute(false)", "request": "people on the call say I'm silent, my computer must be on mute, fix it", "slots": {}, "behavior": "perform"}
+{"family": "Mute(false)", "request": "I silenced it earlier and now I want to hear the music again", "slots": {}, "behavior": "perform"}
+{"family": "Mute(false)", "request": "unmute my mac", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AlertSounds(On))", "request": "I keep missing notifications because nothing makes a sound anymore", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AlertSounds(On))", "request": "my mac used to ding when something went wrong, bring that back", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AlertSounds(On))", "request": "I want to hear a tone when an error pops up", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AlertSounds(On))", "request": "enable alert sounds", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AlertSounds(Off))", "request": "every time I press the wrong key it makes a boing and my coworkers laugh", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AlertSounds(Off))", "request": "the error ding is so annoying during late night coding", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AlertSounds(Off))", "request": "I want warnings to pop up without making any noise", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AlertSounds(Off))", "request": "disable alert sounds", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(On))", "request": "the white backgrounds are so harsh on my eyes at night", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(On))", "request": "I'm working in a dark room and the bright windows hurt", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(On))", "request": "I'd like the whole system to look black and moody", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(On))", "request": "switch to dark mode", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(On))", "request": "everything on my screen is glaringly white, flip it to the dark look", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(On))", "request": "my coding apps look better with dark windows, make the mac match", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(On))", "request": "light theme gives me headaches after dark, change my appearance to dark", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(On))", "request": "go dark", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(Off))", "request": "I can't read the gray text on this black background, go back to the bright look", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(Off))", "request": "my screen looks too gloomy in the daytime, I want white windows again", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(Off))", "request": "the dark theme makes my photos look wrong, I need the light appearance", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(Off))", "request": "turn off dark mode", "slots": {}, "behavior": "perform"}
+{"family": "Settings(FnKeys(On))", "request": "I'm using Excel and F2 never edits the cell, it changes the volume instead", "slots": {}, "behavior": "perform"}
+{"family": "Settings(FnKeys(On))", "request": "I'm tired of holding fn every time I want to hit F12 in the debugger", "slots": {}, "behavior": "perform"}
+{"family": "Settings(FnKeys(On))", "request": "the top row should send F1 through F12 when I press them in my IDE", "slots": {}, "behavior": "perform"}
+{"family": "Settings(FnKeys(On))", "request": "use F1 F2 etc as standard function keys", "slots": {}, "behavior": "perform"}
+{"family": "Settings(FnKeys(Off))", "request": "pressing the top row keys does nothing useful, I want them to control the speakers and screen light", "slots": {}, "behavior": "perform"}
+{"family": "Settings(FnKeys(Off))", "request": "I keep needing to hold fn just to lower the volume, make the keys do their special things by default", "slots": {}, "behavior": "perform"}
+{"family": "Settings(FnKeys(Off))", "request": "the little icons printed on my F keys should work when I tap them", "slots": {}, "behavior": "perform"}
+{"family": "Settings(FnKeys(Off))", "request": "make the top row keys do their special functions", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(On))", "request": "I use an iPad all day and my mac scrolls the opposite way, it feels backwards", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(On))", "request": "I want the page to follow my fingers like on a phone", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(On))", "request": "swiping two fingers up should drag the content up the way touch screens do", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(On))", "request": "turn on natural scrolling", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(Off))", "request": "I switched from Windows and when I scroll down the page goes up, it feels backwards", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(Off))", "request": "I want the content to move down when I scroll down like a mouse wheel normally does", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(Off))", "request": "swiping my fingers up should move me down the page, not up", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(Off))", "request": "disable natural scrolling", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScrollBars(On))", "request": "I can never tell how long a document is because the bar vanishes", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScrollBars(On))", "request": "I want to grab the slider on the side of the window but it's always hidden", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScrollBars(On))", "request": "the little scroll thing only appears when I move my fingers and I want it present permanently", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScrollBars(On))", "request": "always show scroll bars", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScrollBars(Off))", "request": "the permanent gray bars on the side of every window look ugly and clutter the page", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScrollBars(Off))", "request": "I want a cleaner look, the scroll sliders shouldn't be there unless I'm scrolling", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScrollBars(Off))", "request": "those thick bars on the right of my windows take up space all the time", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ScrollBars(Off))", "request": "hide scroll bars until I scroll", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(On))", "request": "pressing down on the trackpad is tiring, I'd rather just touch it lightly", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(On))", "request": "my finger hurts from clicking so hard on the pad all day", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(On))", "request": "I want a light touch on the trackpad to count as a click", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(On))", "request": "enable tap to click", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(Off))", "request": "I keep opening stuff by accident when my palm brushes the pad", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(Off))", "request": "my trackpad registers clicks whenever I rest a finger lightly, I only want real presses", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(Off))", "request": "typing is a nightmare because the cursor jumps and selects things when I graze the pad", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(Off))", "request": "turn off tap to click", "slots": {}, "behavior": "perform"}
+{"family": "VolumeSet(Up)", "request": "I can't hear the movie dialogue at all, bump it 20", "slots": {"number": "20"}, "behavior": "perform"}
+{"family": "VolumeSet(Up)", "request": "the music is barely audible over the dishwasher, raise it by 15", "slots": {"number": "15"}, "behavior": "perform"}
+{"family": "VolumeSet(Up)", "request": "my speakers are too faint for the room, give it 30 more", "slots": {"number": "30"}, "behavior": "perform"}
+{"family": "VolumeSet(Up)", "request": "turn the volume up 10", "slots": {"number": "10"}, "behavior": "perform"}
+{"family": "VolumeSet(Up)", "request": "the podcast is whisper quiet, louder by 25", "slots": {"number": "25"}, "behavior": "perform"}
+{"family": "VolumeSet(Up)", "request": "nobody on the other end of the line can make out the video, boost the sound by 40", "slots": {"number": "40"}, "behavior": "perform"}
+{"family": "VolumeSet(Up)", "request": "I'm across the room and can't hear a word, increase the volume by 20", "slots": {"number": "20"}, "behavior": "perform"}
+{"family": "VolumeSet(Up)", "request": "louder by 10", "slots": {"number": "10"}, "behavior": "perform"}
+{"family": "VolumeSet(Down)", "request": "the ad just blew out my ears, soften it by 30", "slots": {"number": "30"}, "behavior": "perform"}
+{"family": "VolumeSet(Down)", "request": "my neighbors are going to complain, make the sound lower by 20", "slots": {"number": "20"}, "behavior": "perform"}
+{"family": "VolumeSet(Down)", "request": "it's late and the speakers are far too loud for the apartment, cut 15", "slots": {"number": "15"}, "behavior": "perform"}
+{"family": "VolumeSet(Down)", "request": "turn the volume down 10", "slots": {"number": "10"}, "behavior": "perform"}
+{"family": "VolumeSet(Down)", "request": "the notification noise is too intense, reduce the audio by 25", "slots": {"number": "25"}, "behavior": "perform"}
+{"family": "VolumeSet(Down)", "request": "I'm in a quiet cafe and the video is blaring, back it off by 40", "slots": {"number": "40"}, "behavior": "perform"}
+{"family": "VolumeSet(Down)", "request": "the baby is sleeping in the next room, drop the sound level by 50", "slots": {"number": "50"}, "behavior": "perform"}
+{"family": "VolumeSet(Down)", "request": "quieter by 10", "slots": {"number": "10"}, "behavior": "perform"}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "I saved a bunch of screenshots somewhere and I can't locate any of them", "slots": {"kind": "screenshots"}, "behavior": "perform"}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "where did all my spreadsheets go, I need to see every one", "slots": {"kind": "spreadsheets"}, "behavior": "perform"}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "list every video I have on this mac", "slots": {"kind": "video"}, "behavior": "perform"}
+{"family": "FindFiles(FileQuery(Some(Kind)))", "request": "my accountant wants all my invoices as pdfs, locate them", "slots": {"kind": "pdfs"}, "behavior": "perform"}
+{"family": "Storage(SortView(Path))", "request": "my Downloads folder is a mess, line the files up newest first", "slots": {"folder": "Downloads"}, "behavior": "perform"}
+{"family": "Storage(SortView(Path))", "request": "I want to see the biggest files in Desktop first so I can clean up", "slots": {"folder": "Desktop"}, "behavior": "perform"}
+{"family": "Storage(SortView(Path))", "request": "arrange the Music folder alphabetically", "slots": {"folder": "Music"}, "behavior": "perform"}
+{"family": "Storage(SortView(Path))", "request": "sort Documents by kind", "slots": {"folder": "Documents"}, "behavior": "perform"}
+{"family": "IpLocal", "request": "my printer setup asks for my computer's address on the home network", "slots": {}, "behavior": "perform"}
+{"family": "IpLocal", "request": "I need the number other devices on my wifi would use to reach this mac", "slots": {}, "behavior": "perform"}
+{"family": "IpLocal", "request": "my phone wants to connect to the web server running here, what address do I type", "slots": {}, "behavior": "perform"}
+{"family": "IpLocal", "request": "show my local IP address", "slots": {}, "behavior": "perform"}
+{"family": "Network(MacAddress)", "request": "the router's allow list asks for my laptop's hardware ID, what is it", "slots": {}, "behavior": "perform"}
+{"family": "Network(MacAddress)", "request": "the office wifi wants the physical address of my network card to approve me", "slots": {}, "behavior": "perform"}
+{"family": "Network(MacAddress)", "request": "I'm blocked on the hotel network until I give them the unique identifier burned into my wifi chip", "slots": {}, "behavior": "perform"}
+{"family": "Network(MacAddress)", "request": "what's my mac address", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(SleepBlockers)", "request": "my laptop stays lit all night with the lid closed and the battery is dead by morning", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(SleepBlockers)", "request": "the display never turns off by itself and something must be holding it up, end that", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(SleepBlockers)", "request": "I want my computer to doze off when idle but some app refuses to let it, shut that app up", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(SleepBlockers)", "request": "which program is blocking sleep, quit it", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(SleepBlockers)", "request": "the machine won't nap no matter how long I leave it, find the culprit and stop it", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(SleepBlockers)", "request": "I closed everything but my mac still never goes to sleep, deal with whatever is stopping it", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(SleepBlockers)", "request": "something's holding my mac awake, release it", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(SleepBlockers)", "request": "let my computer sleep again, an app is preventing it", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(WakeReasons)", "request": "I found my laptop lit up on the desk at 3am, was it a notification or what", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(WakeReasons)", "request": "every morning the lid is closed but the fans are running, what pulled it out of sleep", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(WakeReasons)", "request": "it went to sleep last night and came back on by itself, I want to know the cause", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(WakeReasons)", "request": "show me what woke my mac", "slots": {}, "behavior": "perform"}
+{"family": "Devices(BackupNow)", "request": "I'm about to reinstall macOS and want a fresh copy of everything before I do", "slots": {}, "behavior": "perform"}
+{"family": "Devices(BackupNow)", "request": "I just finished my thesis and don't want to risk losing it, save a copy immediately", "slots": {}, "behavior": "perform"}
+{"family": "Devices(BackupNow)", "request": "my time machine drive is plugged in and the last backup is ancient, kick one off", "slots": {}, "behavior": "perform"}
+{"family": "Devices(BackupNow)", "request": "run a backup right now", "slots": {}, "behavior": "perform"}
+{"family": "Devices(BackupSettings)", "request": "I never set up any backups and I'm nervous about losing my photos, where do I start", "slots": {}, "behavior": "perform"}
+{"family": "Devices(BackupSettings)", "request": "I bought an external drive for time machine, now what do I pick it as", "slots": {}, "behavior": "perform"}
+{"family": "Devices(BackupSettings)", "request": "I want my files saved every hour without thinking about it, open that setup", "slots": {}, "behavior": "perform"}
+{"family": "Devices(BackupSettings)", "request": "open time machine settings", "slots": {}, "behavior": "perform"}
+{"family": "Git(NewBranch)", "request": "I'm about to start working on the login page and I don't want to touch main, make a place for it called feature-login", "slots": {"branch": "feature-login"}, "behavior": "perform"}
+{"family": "Git(NewBranch)", "request": "my teammate asked me to do the bugfix separately, start a fresh line of work named hotfix-header", "slots": {"branch": "hotfix-header"}, "behavior": "perform"}
+{"family": "Git(NewBranch)", "request": "I want to try an experiment without affecting anything, spin off a new branch named experiment-cache", "slots": {"branch": "experiment-cache"}, "behavior": "perform"}
+{"family": "Git(NewBranch)", "request": "create a branch called release-2", "slots": {"branch": "release-2"}, "behavior": "perform"}
+{"family": "Git(Switch)", "request": "I'm on the wrong branch, take me over to staging that already exists", "slots": {"branch": "staging"}, "behavior": "perform"}
+{"family": "Git(Switch)", "request": "I need to look at the code on develop again, move over to that", "slots": {"branch": "develop"}, "behavior": "perform"}
+{"family": "Git(Switch)", "request": "the fix I made lives on bugfix-nav, go back there", "slots": {"branch": "bugfix-nav"}, "behavior": "perform"}
+{"family": "Git(Switch)", "request": "check out the main branch", "slots": {"branch": "main"}, "behavior": "perform"}
+{"family": "Shell(ExplainError)", "request": "fatal: not a git repository (or any of the parent directories): .git", "slots": {"message": "fatal: not a git repository (or any of the parent directories): .git"}, "behavior": "perform"}
+{"family": "Shell(ExplainError)", "request": "what does this mean: npm ERR! code ENOENT", "slots": {"message": "npm ERR! code ENOENT"}, "behavior": "perform"}
+{"family": "Shell(ExplainError)", "request": "Permission denied (publickey).", "slots": {"message": "Permission denied (publickey)."}, "behavior": "perform"}
+{"family": "Shell(ExplainError)", "request": "I got this and have no idea why: ModuleNotFoundError: No module named 'requests'", "slots": {"message": "ModuleNotFoundError: No module named 'requests'"}, "behavior": "perform"}
+{"family": "Shell(ExplainError)", "request": "error: failed to push some refs to 'github.com:me/app.git'", "slots": {"message": "error: failed to push some refs to 'github.com:me/app.git'"}, "behavior": "perform"}
+{"family": "Shell(ExplainError)", "request": "what is this? zsh: permission denied: ./deploy.sh", "slots": {"message": "zsh: permission denied: ./deploy.sh"}, "behavior": "perform"}
+{"family": "Shell(ExplainError)", "request": "Segmentation fault: 11", "slots": {"message": "Segmentation fault: 11"}, "behavior": "perform"}
+{"family": "Shell(ExplainError)", "request": "the build screen showed Error: listen EADDRINUSE: address already in use :::3000 and I'm lost", "slots": {"message": "Error: listen EADDRINUSE: address already in use :::3000"}, "behavior": "perform"}
+{"family": "Shell(FixNotFound)", "request": "I installed it yesterday but my terminal says zsh: command not found: brew, make it work", "slots": {"command": "brew"}, "behavior": "perform"}
+{"family": "Shell(FixNotFound)", "request": "typing nvm gives command not found even though I know I installed it, sort that out", "slots": {"command": "nvm"}, "behavior": "perform"}
+{"family": "Shell(FixNotFound)", "request": "bash can't find pip anymore, set up my path so it does", "slots": {"command": "pip"}, "behavior": "perform"}
+{"family": "Shell(FixNotFound)", "request": "fix command not found for cargo", "slots": {"command": "cargo"}, "behavior": "perform"}
+{"family": "Everyday(ClipboardOneLine)", "request": "I copied a paragraph from a PDF and every line breaks in the wrong place when I paste", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(ClipboardOneLine)", "request": "the text I copied is split over ten lines and I need it in one row for a search box", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(ClipboardOneLine)", "request": "pasting this address into the form puts it on three lines, join them", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(ClipboardOneLine)", "request": "flatten my clipboard text onto one line", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Trash(Names))", "request": "that old-invoice.pdf is just clutter now, get rid of it", "slots": {"file": "old-invoice.pdf"}, "behavior": "perform"}
+{"family": "Storage(Trash(Names))", "request": "I never want to see screenshot-final.png again, bin it", "slots": {"file": "screenshot-final.png"}, "behavior": "perform"}
+{"family": "Storage(Trash(Names))", "request": "my Desktop is overflowing, remove notes-backup.txt from it", "slots": {"file": "notes-backup.txt"}, "behavior": "perform"}
+{"family": "Storage(Trash(Names))", "request": "throw away budget-2019.xlsx", "slots": {"file": "budget-2019.xlsx"}, "behavior": "perform"}
+{"family": "System(BatteryHealth)", "request": "my laptop dies after an hour now, is the battery wearing out", "slots": {}, "behavior": "perform"}
+{"family": "System(BatteryHealth)", "request": "I've had this mac for four years, how many charge cycles has the battery gone through", "slots": {}, "behavior": "perform"}
+{"family": "System(BatteryHealth)", "request": "should I pay for a battery replacement or is it still fine", "slots": {}, "behavior": "perform"}
+{"family": "System(BatteryHealth)", "request": "how healthy is my battery", "slots": {}, "behavior": "perform"}
+{"family": "System(BatteryLevel)", "request": "am I going to make it through the meeting without plugging in", "slots": {}, "behavior": "perform"}
+{"family": "System(BatteryLevel)", "request": "I'm about to leave the house, how much juice is left", "slots": {}, "behavior": "perform"}
+{"family": "System(BatteryLevel)", "request": "does the laptop have enough charge to finish this download", "slots": {}, "behavior": "perform"}
+{"family": "System(BatteryLevel)", "request": "how much battery do I have left", "slots": {}, "behavior": "perform"}
+{"family": "Git(Discard(None))", "request": "I messed up this whole refactor and just want the code back to how it was at the last commit", "slots": {}, "behavior": "perform"}
+{"family": "Git(Discard(None))", "request": "none of what I typed since lunch is any good, wipe my edits", "slots": {}, "behavior": "perform"}
+{"family": "Git(Discard(None))", "request": "the experiment failed, put every file back the way it was committed", "slots": {}, "behavior": "perform"}
+{"family": "Git(Discard(None))", "request": "undo all my uncommitted changes", "slots": {}, "behavior": "perform"}
+{"family": "Git(StashSave)", "request": "I'm halfway through something but my boss needs me to look at another branch, set my work aside for later", "slots": {}, "behavior": "perform"}
+{"family": "Git(StashSave)", "request": "git won't let me pull because of my local edits, tuck them away temporarily without losing them", "slots": {}, "behavior": "perform"}
+{"family": "Git(StashSave)", "request": "I want a clean working folder right now but I'll need these changes again afterward", "slots": {}, "behavior": "perform"}
+{"family": "Git(StashSave)", "request": "stash my work", "slots": {}, "behavior": "perform"}
+{"family": "Storage(OpenFile(Names))", "request": "I need to look at the contract, pull up signed-agreement.pdf", "slots": {"file": "signed-agreement.pdf"}, "behavior": "perform"}
+{"family": "Storage(OpenFile(Names))", "request": "my meeting notes are in standup-notes.txt, bring them up on screen", "slots": {"file": "standup-notes.txt"}, "behavior": "perform"}
+{"family": "Storage(OpenFile(Names))", "request": "let me see vacation-photo.jpg", "slots": {"file": "vacation-photo.jpg"}, "behavior": "perform"}
+{"family": "Storage(OpenFile(Names))", "request": "launch report-q3.docx", "slots": {"file": "report-q3.docx"}, "behavior": "perform"}
+{"family": "Storage(Unzip(Selection))", "request": "I downloaded a bunch of photos from my friend but it's just one compressed bundle I can't browse", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Unzip(Selection))", "request": "this zip I selected in Finder needs its contents pulled out into a folder", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Unzip(Selection))", "request": "there's a compressed archive highlighted and I want the files inside it", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Unzip(Selection))", "request": "unzip the selected file", "slots": {}, "behavior": "perform"}
+{"family": "Settings(KeyRepeat(Less))", "request": "when I hold down a letter I get a whole row of them before I can let go", "slots": {}, "behavior": "perform"}
+{"family": "Settings(KeyRepeat(Less))", "request": "I keep deleting way too much text when I hold backspace, it races through everything", "slots": {}, "behavior": "perform"}
+{"family": "Settings(KeyRepeat(Less))", "request": "my typing floods the page with extra characters, it fires too quickly", "slots": {}, "behavior": "perform"}
+{"family": "Settings(KeyRepeat(Less))", "request": "slow down key repeat", "slots": {}, "behavior": "perform"}
+{"family": "Settings(KeyRepeat(More))", "request": "moving the cursor with held arrow keys feels like crawling through the document", "slots": {}, "behavior": "perform"}
+{"family": "Settings(KeyRepeat(More))", "request": "I hold backspace and it takes ages to delete a line, it's so sluggish", "slots": {}, "behavior": "perform"}
+{"family": "Settings(KeyRepeat(More))", "request": "scrolling through a spreadsheet by holding down an arrow takes forever, it should zip", "slots": {}, "behavior": "perform"}
+{"family": "Settings(KeyRepeat(More))", "request": "speed up key repeat", "slots": {}, "behavior": "perform"}
+{"family": "Shell(Explain)", "request": "I keep seeing chmod 755 in tutorials, what does it actually do", "slots": {"command": "chmod 755"}, "behavior": "perform"}
+{"family": "Shell(Explain)", "request": "I don't understand what the awk command is for", "slots": {"command": "awk"}, "behavior": "perform"}
+{"family": "Shell(Explain)", "request": "tell me what git rebase -i does in plain words", "slots": {"command": "git rebase -i"}, "behavior": "perform"}
+{"family": "Shell(Explain)", "request": "explain tar -xzf", "slots": {"command": "tar -xzf"}, "behavior": "perform"}
+{"family": "Shell(Safety)", "request": "someone on a forum told me to paste curl https://get.example.com/install.sh | sh, will that hurt my computer", "slots": {"command": "curl https://get.example.com/install.sh | sh"}, "behavior": "perform"}
+{"family": "Shell(Safety)", "request": "before I hit enter, could rm -rf ~/Library/Caches break anything", "slots": {"command": "rm -rf ~/Library/Caches"}, "behavior": "perform"}
+{"family": "Shell(Safety)", "request": "my friend wants me to run sudo rm -rf /var/log, am I risking my system", "slots": {"command": "sudo rm -rf /var/log"}, "behavior": "perform"}
+{"family": "Shell(Safety)", "request": "is git push --force safe to run", "slots": {"command": "git push --force"}, "behavior": "perform"}
+{"family": "DevTools(PortWho)", "request": "my server says the address is already in use on 8080 and I don't know what grabbed it", "slots": {"port": "8080"}, "behavior": "perform"}
+{"family": "DevTools(PortWho)", "request": "I can't start my app because something else is listening on 4000, which program is it", "slots": {"port": "4000"}, "behavior": "perform"}
+{"family": "DevTools(PortWho)", "request": "some zombie process is sitting on 5173, tell me what it is", "slots": {"port": "5173"}, "behavior": "perform"}
+{"family": "DevTools(PortWho)", "request": "who's on port 3000", "slots": {"port": "3000"}, "behavior": "perform"}
+{"family": "Settings(NightShift(On))", "request": "looking at this bright blue screen late at night keeps me awake, make it warmer in color", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(On))", "request": "I want the display to take on an orange tint in the evening so it's easier on my sleep", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(On))", "request": "the colors are too cold and sterile at bedtime, warm them up", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(On))", "request": "enable night shift", "slots": {}, "behavior": "perform"}
+{"family": "System(KeepAwakeStop)", "request": "I started keeping the mac awake for a download and it's finished, let it go to sleep normally now", "slots": {}, "behavior": "perform"}
+{"family": "System(KeepAwakeStop)", "request": "the caffeinate thing I launched is still running, cancel it", "slots": {}, "behavior": "perform"}
+{"family": "System(KeepAwakeStop)", "request": "I don't need the awake session anymore, end it", "slots": {}, "behavior": "perform"}
+{"family": "System(KeepAwakeStop)", "request": "stop keeping my mac awake session I started", "slots": {}, "behavior": "perform"}
+{"family": "Media(MergePdfs(Given))", "request": "my landlord wants one pdf instead of two, glue Lease Part A.pdf onto Lease Part B.pdf", "slots": {"file": "Lease Part A.pdf", "file2": "Lease Part B.pdf"}, "behavior": "perform"}
+{"family": "Media(MergePdfs(Given))", "request": "I'd like to send cover.pdf and resume.pdf as a single attachment", "slots": {"file": "cover.pdf", "file2": "resume.pdf"}, "behavior": "perform"}
+{"family": "Media(MergePdfs(Given))", "request": "the scanner made two files, scan1.pdf and scan2.pdf, I want them stitched into one document", "slots": {"file": "scan1.pdf", "file2": "scan2.pdf"}, "behavior": "perform"}
+{"family": "Media(MergePdfs(Given))", "request": "join Receipts May.pdf and Receipts June.pdf into one file", "slots": {"file": "Receipts May.pdf", "file2": "Receipts June.pdf"}, "behavior": "perform"}
+{"family": "Media(SplitPdf(Given))", "request": "the manual is huge and I only want the troubleshooting section, pages 12-18 of Manual.pdf, in its own file", "slots": {"start": "12", "end": "18", "file": "Manual.pdf"}, "behavior": "perform"}
+{"family": "Media(SplitPdf(Given))", "request": "I need to email just the signature page, which is pages 7-8 of Contract.pdf, without the rest", "slots": {"start": "7", "end": "8", "file": "Contract.pdf"}, "behavior": "perform"}
+{"family": "Media(SplitPdf(Given))", "request": "my professor wants only the chapter on pages 20-35 from Textbook.pdf, cut that out", "slots": {"start": "20", "end": "35", "file": "Textbook.pdf"}, "behavior": "perform"}
+{"family": "Media(SplitPdf(Given))", "request": "extract pages 2-4 from Taxes 2024.pdf", "slots": {"start": "2", "end": "4", "file": "Taxes 2024.pdf"}, "behavior": "perform"}
+{"family": "Project(Browser)", "request": "I want to see how my website looks right now in a real browser window", "slots": {}, "behavior": "perform"}
+{"family": "Project(Browser)", "request": "the app is running but I can't see the page, pull it up on screen in a tab", "slots": {}, "behavior": "perform"}
+{"family": "Project(Browser)", "request": "let me look at my local site in Safari to check the layout", "slots": {}, "behavior": "perform"}
+{"family": "Project(Browser)", "request": "open my project in the browser", "slots": {}, "behavior": "perform"}
+{"family": "Project(Run)", "request": "I just cloned this repo and nothing is happening, get it going", "slots": {}, "behavior": "perform"}
+{"family": "Project(Run)", "request": "how do I get this project to start up so I can try it", "slots": {}, "behavior": "perform"}
+{"family": "Project(Run)", "request": "the server isn't up yet, launch whatever starts this app", "slots": {}, "behavior": "perform"}
+{"family": "Project(Run)", "request": "start my project", "slots": {}, "behavior": "perform"}
+{"family": "System(KeepAwake(None))", "request": "I'm leaving a huge render going overnight and the computer must not nod off until I say otherwise", "slots": {}, "behavior": "perform"}
+{"family": "System(KeepAwake(None))", "request": "my screen keeps dimming and sleeping while I read, keep it up indefinitely", "slots": {}, "behavior": "perform"}
+{"family": "System(KeepAwake(None))", "request": "stop my mac from sleeping, I'll tell you when I'm done", "slots": {}, "behavior": "perform"}
+{"family": "System(KeepAwake(None))", "request": "keep my mac awake", "slots": {}, "behavior": "perform"}
+{"family": "System(KeepAwake(Some))", "request": "I'm in a video call that runs about an hour and a half, keep the screen on for 90 minutes", "slots": {"duration": "90 minutes"}, "behavior": "perform"}
+{"family": "System(KeepAwake(Some))", "request": "the upload needs the computer up for a while, keep it from sleeping for 3 hours", "slots": {"duration": "3 hours"}, "behavior": "perform"}
+{"family": "System(KeepAwake(Some))", "request": "I'm reading a long article and don't want it dozing off in the next 30 minutes", "slots": {"duration": "30 minutes"}, "behavior": "perform"}
+{"family": "System(KeepAwake(Some))", "request": "keep awake for 2 hours", "slots": {"duration": "2 hours"}, "behavior": "perform"}
+{"family": "DevTools(Git(Protocol(Some(true))))", "request": "I'm sick of typing my GitHub password every time I push", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(Protocol(Some(true))))", "request": "pushing keeps asking for credentials and I'd rather just use my key", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(Protocol(Some(true))))", "request": "set my git remotes to use ssh instead of https", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(Protocol(Some(true))))", "request": "my company wants all GitHub access done with ssh keys, switch my repos over", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(Protocol(Some(false))))", "request": "I deleted my old key and now every push says permission denied, go back to the web address style", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(Protocol(Some(false))))", "request": "the office firewall blocks port 22 so git can't reach GitHub, use https", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(Protocol(Some(false))))", "request": "switch my git remotes to https", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(Protocol(Some(false))))", "request": "pushes over ssh keep timing out, make git use the regular web url instead", "slots": {}, "behavior": "perform"}
+{"family": "Network(BluetoothSet(true))", "request": "my AirPods aren't showing up anywhere", "slots": {}, "behavior": "perform"}
+{"family": "Network(BluetoothSet(true))", "request": "I want to use my wireless mouse but it can't pair with the mac", "slots": {}, "behavior": "perform"}
+{"family": "Network(BluetoothSet(true))", "request": "turn bluetooth on", "slots": {}, "behavior": "perform"}
+{"family": "Network(BluetoothSet(true))", "request": "the keyboard I just bought won't connect, I think the radio for it is off", "slots": {}, "behavior": "perform"}
+{"family": "Network(BluetoothSet(false))", "request": "my battery drains fast and I never use any wireless gadgets", "slots": {}, "behavior": "perform"}
+{"family": "Network(BluetoothSet(false))", "request": "my mac keeps latching onto my roommate's speaker, disable bluetooth", "slots": {}, "behavior": "perform"}
+{"family": "Network(BluetoothSet(false))", "request": "turn bluetooth off", "slots": {}, "behavior": "perform"}
+{"family": "Network(BluetoothSet(false))", "request": "I'm done with my headphones for the day, stop the bluetooth", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AutoCorrect(On))", "request": "I keep sending messages full of typos", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AutoCorrect(On))", "request": "my spelling is awful, can the mac fix my words as I type", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AutoCorrect(On))", "request": "turn autocorrect on", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AutoCorrect(On))", "request": "I make so many mistakes in emails, have it repair them for me automatically", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AutoCorrect(Off))", "request": "it changed my friend's name Siobhan into something silly again", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AutoCorrect(Off))", "request": "my mac keeps replacing words I typed on purpose", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AutoCorrect(Off))", "request": "turn off autocorrect", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AutoCorrect(Off))", "request": "I'm writing code and it keeps mangling my variable names", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(AutoHide(true)))", "request": "the dock takes up too much room on my small laptop screen", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(AutoHide(true)))", "request": "I want the whole screen for my spreadsheet without that bar at the bottom", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(AutoHide(true)))", "request": "make the dock auto-hide", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(AutoHide(true)))", "request": "the icons at the bottom cover my content, tuck them away until I need them", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(AutoHide(false)))", "request": "the dock keeps sliding away right when I need it", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(AutoHide(false)))", "request": "I want my apps bar always visible on screen", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(AutoHide(false)))", "request": "stop auto-hiding the dock", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(AutoHide(false)))", "request": "I'm tired of waiting for the dock to pop up, pin it in place", "slots": {}, "behavior": "perform"}
+{"family": "Settings(HotCorners(On))", "request": "I'd like to flick my mouse into a corner to see all my windows", "slots": {}, "behavior": "perform"}
+{"family": "Settings(HotCorners(On))", "request": "I want a screen-corner shortcut for Mission Control", "slots": {}, "behavior": "perform"}
+{"family": "Settings(HotCorners(On))", "request": "enable hot corners", "slots": {}, "behavior": "perform"}
+{"family": "Settings(HotCorners(On))", "request": "I want a quick way to show the desktop by throwing the cursor into the corner", "slots": {}, "behavior": "perform"}
+{"family": "Settings(HotCorners(Off))", "request": "every time my mouse hits the corner of the screen something pops up", "slots": {}, "behavior": "perform"}
+{"family": "Settings(HotCorners(Off))", "request": "my screensaver starts when I move into the corner to click close", "slots": {}, "behavior": "perform"}
+{"family": "Settings(HotCorners(Off))", "request": "turn hot corners off", "slots": {}, "behavior": "perform"}
+{"family": "Settings(HotCorners(Off))", "request": "Launchpad opens whenever I reach for the menu bar corner, stop it", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(On))", "request": "my eyes are strained from the cool light at night", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(On))", "request": "I get headaches from bright blue light before bed", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(On))", "request": "turn on night shift", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(On))", "request": "make the screen warmer in the evenings so I sleep better", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(Off))", "request": "colors look yellowish and I'm editing photos, I need accurate colors", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(Off))", "request": "the screen tint is bugging me during the day", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(Off))", "request": "disable night shift", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(Off))", "request": "everything looks too warm, go back to normal color", "slots": {}, "behavior": "perform"}
+{"family": "Settings(SmartQuotes(On))", "request": "I want my essays to have proper typographic quotation marks", "slots": {}, "behavior": "perform"}
+{"family": "Settings(SmartQuotes(On))", "request": "the quotes I type look like plain inch marks, make them curly", "slots": {}, "behavior": "perform"}
+{"family": "Settings(SmartQuotes(On))", "request": "turn on smart quotes", "slots": {}, "behavior": "perform"}
+{"family": "Settings(SmartQuotes(On))", "request": "my letters look sloppy with those up-and-down tick quotes, use the nice curved ones", "slots": {}, "behavior": "perform"}
+{"family": "Settings(SmartQuotes(Off))", "request": "when I paste code into TextEdit it breaks because the quotes turn curly", "slots": {}, "behavior": "perform"}
+{"family": "Settings(SmartQuotes(Off))", "request": "my terminal commands fail because of fancy quotes, I want plain ones", "slots": {}, "behavior": "perform"}
+{"family": "Settings(SmartQuotes(Off))", "request": "turn off smart quotes", "slots": {}, "behavior": "perform"}
+{"family": "Settings(SmartQuotes(Off))", "request": "scripts I type in Notes get curly quotes and error out, stop converting them", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowExtensions(true))", "request": "I can't tell whether report is a docx or a pdf", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowExtensions(true))", "request": "files named image look identical, I want to see if it's a png or jpg", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowExtensions(true))", "request": "show file extensions", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowExtensions(true))", "request": "I got fooled by a file that was secretly an app, I want full names always visible", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowExtensions(false))", "request": "file names look cluttered with all those dot-something endings", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowExtensions(false))", "request": "my mom gets confused by the .pages at the end of her documents", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowExtensions(false))", "request": "hide file extensions", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowExtensions(false))", "request": "I want clean names in Finder without the little tails", "slots": {}, "behavior": "perform"}
+{"family": "WifiSet(true)", "request": "I can't get online, no internet on my laptop", "slots": {}, "behavior": "perform"}
+{"family": "WifiSet(true)", "request": "we just landed and airplane mode is over, I need to get on the network", "slots": {}, "behavior": "perform"}
+{"family": "WifiSet(true)", "request": "turn wifi on", "slots": {}, "behavior": "perform"}
+{"family": "WifiSet(true)", "request": "my browser says there's no connection, I think the wireless got switched off", "slots": {}, "behavior": "perform"}
+{"family": "WifiSet(false)", "request": "I'm plugged in with ethernet and don't want wireless", "slots": {}, "behavior": "perform"}
+{"family": "WifiSet(false)", "request": "I'm boarding a plane in five minutes, kill the wireless", "slots": {}, "behavior": "perform"}
+{"family": "WifiSet(false)", "request": "turn off wifi", "slots": {}, "behavior": "perform"}
+{"family": "WifiSet(false)", "request": "my mac keeps joining the cafe network, stop the wireless entirely for now", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(PullMode(true)))", "request": "my history is full of Merge branch main noise, I want a straight line", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(PullMode(true)))", "request": "I want a linear history when I pull from the team", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(PullMode(true)))", "request": "make git pull rebase", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(PullMode(true)))", "request": "those little merge bubbles in the log drive me nuts when I update my branch", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(PullMode(false)))", "request": "pulling keeps replaying my local commits and causing conflicts, just merge", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(PullMode(false)))", "request": "rebasing on pull rewrote my work and I lost track, use plain merge", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(PullMode(false)))", "request": "set git pull to merge", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(PullMode(false)))", "request": "I'm a beginner and rebase scares me, make updates simply merge in", "slots": {}, "behavior": "perform"}
+{"family": "Network(FirewallSet(true))", "request": "I'm at a hotel and don't trust the network", "slots": {}, "behavior": "perform"}
+{"family": "Network(FirewallSet(true))", "request": "I don't want strangers on the coffee shop wifi poking at my mac", "slots": {}, "behavior": "perform"}
+{"family": "Network(FirewallSet(true))", "request": "turn the firewall on", "slots": {}, "behavior": "perform"}
+{"family": "Network(FirewallSet(true))", "request": "block incoming connections to my laptop, I'm worried about hackers", "slots": {}, "behavior": "perform"}
+{"family": "Network(FirewallSet(false))", "request": "my local dev server isn't reachable from my phone", "slots": {}, "behavior": "perform"}
+{"family": "Network(FirewallSet(false))", "request": "the multiplayer game I host keeps getting blocked", "slots": {}, "behavior": "perform"}
+{"family": "Network(FirewallSet(false))", "request": "turn the firewall off", "slots": {}, "behavior": "perform"}
+{"family": "Network(FirewallSet(false))", "request": "every time I run a server a popup asks to allow incoming connections, I'd rather drop the blocking", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ClickDesktop(On))", "request": "I'd love a quick way to see my desktop icons by clicking empty space", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ClickDesktop(On))", "request": "I want to peek at my desktop files by clicking the wallpaper", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ClickDesktop(On))", "request": "turn on click wallpaper to reveal desktop", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ClickDesktop(On))", "request": "clicking on the background should push my windows aside so I can reach the desktop", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ClickDesktop(Off))", "request": "I keep clicking the background and all my windows jump away", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ClickDesktop(Off))", "request": "everything disappears when I click the empty part of my screen", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ClickDesktop(Off))", "request": "turn off click wallpaper to reveal desktop", "slots": {}, "behavior": "perform"}
+{"family": "Settings(ClickDesktop(Off))", "request": "windows fly off to the sides whenever I misclick, it's infuriating", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Magnify(true)))", "request": "I can't make out the dock icons, they're so small", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Magnify(true)))", "request": "I want the icons to zoom in under my cursor", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Magnify(true)))", "request": "turn on dock magnification", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Magnify(true)))", "request": "hovering over the dock should enlarge the apps like on my old mac", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Magnify(false)))", "request": "the dock balloons up as I move the cursor across it and it makes me dizzy", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Magnify(false)))", "request": "the zooming dock icons are distracting when I just pass over them", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Magnify(false)))", "request": "turn off dock magnification", "slots": {}, "behavior": "perform"}
+{"family": "Settings(Dock(Magnify(false)))", "request": "I want the dock icons to stay the same size when I mouse over them", "slots": {}, "behavior": "perform"}
+{"family": "Settings(KeyRepeat(More))", "request": "holding backspace takes forever to delete a line", "slots": {}, "behavior": "perform"}
+{"family": "Settings(KeyRepeat(More))", "request": "scrolling through text with the arrow keys feels sluggish", "slots": {}, "behavior": "perform"}
+{"family": "Settings(KeyRepeat(More))", "request": "make keys repeat faster", "slots": {}, "behavior": "perform"}
+{"family": "Settings(KeyRepeat(More))", "request": "when I hold the arrow key the cursor crawls", "slots": {}, "behavior": "perform"}
+{"family": "Settings(KeyRepeat(Less))", "request": "I hold a key for a second and get a screen full of aaaaaaa", "slots": {}, "behavior": "perform"}
+{"family": "Settings(KeyRepeat(Less))", "request": "the cursor zips past where I want it when I hold the arrow key", "slots": {}, "behavior": "perform"}
+{"family": "Settings(KeyRepeat(Less))", "request": "make keys repeat slower", "slots": {}, "behavior": "perform"}
+{"family": "Settings(KeyRepeat(Less))", "request": "I hold delete for just a moment and it wipes out whole paragraphs", "slots": {}, "behavior": "perform"}
+{"family": "Settings(PointerSpeed(More))", "request": "I have to swipe my finger across the trackpad several times to cross the screen", "slots": {}, "behavior": "perform"}
+{"family": "Settings(PointerSpeed(More))", "request": "the cursor crawls across my big monitor", "slots": {}, "behavior": "perform"}
+{"family": "Settings(PointerSpeed(More))", "request": "make the pointer faster", "slots": {}, "behavior": "perform"}
+{"family": "Settings(PointerSpeed(More))", "request": "my mouse feels sluggish and heavy", "slots": {}, "behavior": "perform"}
+{"family": "Settings(PointerSpeed(Less))", "request": "the cursor flies off the edge when I nudge the mouse", "slots": {}, "behavior": "perform"}
+{"family": "Settings(PointerSpeed(Less))", "request": "I can't hit small buttons because the pointer overshoots", "slots": {}, "behavior": "perform"}
+{"family": "Settings(PointerSpeed(Less))", "request": "slow the pointer down", "slots": {}, "behavior": "perform"}
+{"family": "Settings(PointerSpeed(Less))", "request": "my mouse is twitchy, a tiny move sends it across the whole screen", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StageManager(On))", "request": "I want my apps grouped neatly with the current window front and center", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StageManager(On))", "request": "I'd like to try that thing where recent windows line up on the left", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StageManager(On))", "request": "turn on stage manager", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StageManager(On))", "request": "my desktop is cluttered with windows, organize them into sets on the side", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StageManager(Off))", "request": "my windows get pushed into little thumbnails on the left whenever I switch apps", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StageManager(Off))", "request": "I want my windows back where I left them, no more side strip", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StageManager(Off))", "request": "turn off stage manager", "slots": {}, "behavior": "perform"}
+{"family": "Settings(StageManager(Off))", "request": "that column of mini windows on the side keeps appearing and I hate it", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowHidden(true))", "request": "I can't find .gitignore in my project folder", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowHidden(true))", "request": "there's a Library folder that doesn't show in Finder and I need to dig into it", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowHidden(true))", "request": "show hidden files", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowHidden(true))", "request": "my .zshrc is invisible when I look in my home folder", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowHidden(false))", "request": "Finder is full of weird dot files I never asked to see", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowHidden(false))", "request": "my desktop looks messy with all those faint greyed-out files, tuck them away", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowHidden(false))", "request": "hide hidden files", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowHidden(false))", "request": "I'm done editing config and don't want to accidentally delete system files, conceal them", "slots": {}, "behavior": "perform"}
+{"family": "FindFiles(FileQuery(Path))", "request": "I can't remember where I saved resume_final.docx, track it down", "slots": {"name": "resume_final.docx"}, "behavior": "perform"}
+{"family": "FindFiles(FileQuery(Path))", "request": "find me the file named Vacation Plan", "slots": {"name": "Vacation Plan"}, "behavior": "perform"}
+{"family": "FindFiles(FileQuery(Path))", "request": "my landlord sent something called lease-2024 and I lost it, locate that file", "slots": {"name": "lease-2024"}, "behavior": "perform"}
+{"family": "FindFiles(FileQuery(Path))", "request": "which file has IMG_4021 in its name", "slots": {"name": "IMG_4021"}, "behavior": "perform"}
+{"family": "Storage(FindText)", "request": "I need the document where I wrote about the Henderson contract", "slots": {"text": "Henderson contract"}, "behavior": "perform"}
+{"family": "Storage(FindText)", "request": "which of my notes mention the word turquoise", "slots": {"text": "turquoise"}, "behavior": "perform"}
+{"family": "Storage(FindText)", "request": "find files that talk about warranty claim 88213", "slots": {"text": "warranty claim 88213"}, "behavior": "perform"}
+{"family": "Storage(FindText)", "request": "search inside my documents for the phrase quarterly forecast", "slots": {"text": "quarterly forecast"}, "behavior": "perform"}
+{"family": "Apps(Uninstall)", "request": "Slack is eating my RAM and I never use it, delete it", "slots": {"app": "Slack"}, "behavior": "perform"}
+{"family": "Apps(Uninstall)", "request": "get Photoshop off my computer, the trial ended", "slots": {"app": "Photoshop"}, "behavior": "perform"}
+{"family": "Apps(Uninstall)", "request": "I need disk space, remove Spotify from my mac", "slots": {"app": "Spotify"}, "behavior": "perform"}
+{"family": "Apps(Uninstall)", "request": "uninstall Dropbox", "slots": {"app": "Dropbox"}, "behavior": "perform"}
+{"family": "Settings(AutoCorrect(Off))", "request": "it keeps fixing my slang into real words and I want it left alone", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AutoCorrect(Off))", "request": "texts to my brother turn into nonsense because of the automatic corrections", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AutoCorrect(Off))", "request": "stop my mac from changing what I type", "slots": {}, "behavior": "perform"}
+{"family": "Settings(AutoCorrect(Off))", "request": "I want to type exactly what I mean, switch off spelling correction while typing", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(Off))", "request": "my cursor jumps and clicks things when my palm brushes the trackpad", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(Off))", "request": "I accidentally open links while resting my fingers", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(Off))", "request": "typing is a nightmare, my thumb taps register as clicks", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(On))", "request": "pressing down hard on the trackpad is tiring my finger", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(On))", "request": "clicking physically hurts my wrist, I'd rather just tap", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(On))", "request": "turn on tap to click", "slots": {}, "behavior": "perform"}
+{"family": "Settings(TapToClick(On))", "request": "I want to touch the pad lightly instead of pushing it down", "slots": {}, "behavior": "perform"}
+{"family": "Network(WifiJoin)", "request": "I'm at my sister's, get me online on HomeBase17 with the password lemon-tree-5", "slots": {"network": "HomeBase17", "password": "lemon-tree-5"}, "behavior": "perform"}
+{"family": "Network(WifiJoin)", "request": "the guest wifi at the office is OfficeGuest and the password is welcome2026, hook me up", "slots": {"network": "OfficeGuest", "password": "welcome2026"}, "behavior": "perform"}
+{"family": "Network(WifiJoin)", "request": "connect me to CafeLatte, password espresso99", "slots": {"network": "CafeLatte", "password": "espresso99"}, "behavior": "perform"}
+{"family": "Network(WifiJoin)", "request": "I'm in the hotel lobby and can't browse, join Hilton_Lobby using password stay4free", "slots": {"network": "Hilton_Lobby", "password": "stay4free"}, "behavior": "perform"}
+{"family": "Network(WifiPrefer)", "request": "my mac keeps hopping onto the slow network, always favor FastNet5G", "slots": {"network": "FastNet5G"}, "behavior": "perform"}
+{"family": "Network(WifiPrefer)", "request": "I want to rank Basement_Mesh above everything else it knows", "slots": {"network": "Basement_Mesh"}, "behavior": "perform"}
+{"family": "Network(WifiPrefer)", "request": "put TP-Link_9A at the top of my wifi list", "slots": {"network": "TP-Link_9A"}, "behavior": "perform"}
+{"family": "Network(WifiPrefer)", "request": "when more than one is in range, prefer Orange5", "slots": {"network": "Orange5"}, "behavior": "perform"}
+{"family": "Devices(PrintFile)", "request": "everyone at the meeting needs a paper version, print 8 copies of this document", "slots": {"number": "8"}, "behavior": "perform"}
+{"family": "Devices(PrintFile)", "request": "I need hard copies for the whole class, print 25 copies of this document", "slots": {"number": "25"}, "behavior": "perform"}
+{"family": "Devices(PrintFile)", "request": "print 3 copies of this", "slots": {"number": "3"}, "behavior": "perform"}
+{"family": "Devices(PrintFile)", "request": "the boss wants this on paper, run off 2 copies of it", "slots": {"number": "2"}, "behavior": "perform"}
+{"family": "Storage(Duplicate(Selection))", "request": "I'm about to edit this file and want a backup first", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Duplicate(Selection))", "request": "make me a second version of this I can mess with", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Duplicate(Selection))", "request": "duplicate this file", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Duplicate(Selection))", "request": "I need a copy of this next to the original so I can try changes", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(Reword))", "request": "I made a typo in my last commit note, it should say \"Fix login redirect\"", "slots": {"message": "Fix login redirect"}, "behavior": "perform"}
+{"family": "DevTools(Git(Reword))", "request": "the commit title is embarrassing, change what it says to \"Refactor auth module\"", "slots": {"message": "Refactor auth module"}, "behavior": "perform"}
+{"family": "DevTools(Git(Reword))", "request": "I wrote the wrong description on my latest commit, make it say \"Bump version to 2.3\"", "slots": {"message": "Bump version to 2.3"}, "behavior": "perform"}
+{"family": "DevTools(Git(Reword))", "request": "reword the last commit as \"Handle empty cart state\"", "slots": {"message": "Handle empty cart state"}, "behavior": "perform"}
+{"family": "Git(Save(Some))", "request": "I finished the footer work and nothing is recorded yet, commit it saying \"Add footer links\"", "slots": {"message": "Add footer links"}, "behavior": "perform"}
+{"family": "Git(Save(Some))", "request": "save my progress in git with the note \"Wire up search box\"", "slots": {"message": "Wire up search box"}, "behavior": "perform"}
+{"family": "Git(Save(Some))", "request": "commit my changes with message Fix off-by-one in pager", "slots": {"message": "Fix off-by-one in pager"}, "behavior": "perform"}
+{"family": "Git(Save(Some))", "request": "I'm done for today, record what I did as \"Tidy settings page\"", "slots": {"message": "Tidy settings page"}, "behavior": "perform"}
+{"family": "DevTools(Git(Revert(None)))", "request": "the bad commit is already on GitHub so my teammates have it, reverse it without rewriting history", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(Revert(None)))", "request": "add a new commit that cancels out the last one since it's shared", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(Revert(None)))", "request": "revert my last commit", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(Revert(None)))", "request": "production broke from the latest push, back it out and keep the history intact", "slots": {}, "behavior": "perform"}
+{"family": "Git(UndoCommit)", "request": "I haven't pushed yet, take my last commit off but keep my work", "slots": {}, "behavior": "perform"}
+{"family": "Git(UndoCommit)", "request": "oops, I committed too early, un-commit it", "slots": {}, "behavior": "perform"}
+{"family": "Git(UndoCommit)", "request": "undo my last commit", "slots": {}, "behavior": "perform"}
+{"family": "Git(UndoCommit)", "request": "that commit only exists on my laptop, pull it back out of the history so I can redo it", "slots": {}, "behavior": "perform"}
+{"family": "FindFiles(FileQuery(Path))", "request": "search the whole mac for anything called Budget Draft", "slots": {"name": "Budget Draft"}, "behavior": "perform"}
+{"family": "FindFiles(FileQuery(Path))", "request": "I need to locate every file named holiday-photos", "slots": {"name": "holiday-photos"}, "behavior": "perform"}
+{"family": "FindFiles(FileQuery(Path))", "request": "find files named tax_2023.pdf", "slots": {"name": "tax_2023.pdf"}, "behavior": "perform"}
+{"family": "FindFiles(FileQuery(Path))", "request": "look for a file named TeamRoster, I have no idea where it ended up", "slots": {"name": "TeamRoster"}, "behavior": "perform"}
+{"family": "Storage(Reveal(Names))", "request": "I know I have contract.pdf but which folder is it hiding in", "slots": {"file": "contract.pdf"}, "behavior": "perform"}
+{"family": "Storage(Reveal(Names))", "request": "show me in Finder where invoice-77.xlsx lives", "slots": {"file": "invoice-77.xlsx"}, "behavior": "perform"}
+{"family": "Storage(Reveal(Names))", "request": "take me to the folder holding notes.txt", "slots": {"file": "notes.txt"}, "behavior": "perform"}
+{"family": "Storage(Reveal(Names))", "request": "where did I put banner.psd", "slots": {"file": "banner.psd"}, "behavior": "perform"}
+{"family": "Storage(FolderSize(Folder(Here)))", "request": "this folder feels huge, how much space is it using", "slots": {}, "behavior": "perform"}
+{"family": "Storage(FolderSize(Folder(Here)))", "request": "I'm in my Projects folder and my disk is filling up, what's the size of this one", "slots": {}, "behavior": "perform"}
+{"family": "Storage(FolderSize(Folder(Here)))", "request": "how big is the folder I'm in", "slots": {}, "behavior": "perform"}
+{"family": "Storage(FolderSize(Folder(Here)))", "request": "tell me the total size of the current folder before I zip it", "slots": {}, "behavior": "perform"}
+{"family": "Storage(PhotosLibrary)", "request": "my storage is nearly full and I think the pictures are the cause", "slots": {}, "behavior": "perform"}
+{"family": "Storage(PhotosLibrary)", "request": "does my collection in the Photos app hog the disk", "slots": {}, "behavior": "perform"}
+{"family": "Storage(PhotosLibrary)", "request": "how big is my photos library", "slots": {}, "behavior": "perform"}
+{"family": "Storage(PhotosLibrary)", "request": "I have ten years of pictures in Photos, how much room do they take", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(Off))", "request": "my wheel scrolls opposite to what my hand does, I want classic scrolling", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(Off))", "request": "I want the old-style scroll direction back", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(Off))", "request": "turn off natural scrolling", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(Off))", "request": "scrolling feels backwards since I got a mouse, disable the natural one", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(Toggle))", "request": "flip the scroll direction", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(Toggle))", "request": "swap which way the page moves when I scroll", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(Toggle))", "request": "whatever scroll direction I have now, reverse it", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NaturalScroll(Toggle))", "request": "toggle natural scrolling", "slots": {}, "behavior": "perform"}
+{"family": "Apps(ShowReminders)", "request": "what did I ask you to remind me about", "slots": {}, "behavior": "perform"}
+{"family": "Apps(ShowReminders)", "request": "did I set anything to do today", "slots": {}, "behavior": "perform"}
+{"family": "Apps(ShowReminders)", "request": "show my reminders", "slots": {}, "behavior": "perform"}
+{"family": "Apps(ShowReminders)", "request": "I'm forgetting tasks, list the things on my to-do list", "slots": {}, "behavior": "perform"}
+{"family": "Media(ClipboardShow)", "request": "I copied an address a minute ago, what was it", "slots": {}, "behavior": "perform"}
+{"family": "Media(ClipboardShow)", "request": "what text is sitting on my clipboard", "slots": {}, "behavior": "perform"}
+{"family": "Media(ClipboardShow)", "request": "show clipboard", "slots": {}, "behavior": "perform"}
+{"family": "Media(ClipboardShow)", "request": "I hit copy on something and forgot what, tell me what's stored", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Copy(Names))", "request": "copy report.docx to the Desktop", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Copy(Names))", "request": "I need a copy of resume.pdf in the Shared folder for my boss", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Copy(Names))", "request": "send a copy of photo.png over to Pictures and leave the original where it is", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Copy(Names))", "request": "back up thesis.docx by copying it into Backups", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Duplicate(Selection))", "request": "make another one of the file I have selected", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Duplicate(Selection))", "request": "I want a twin of this file in the same folder", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Duplicate(Selection))", "request": "clone this file", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Duplicate(Selection))", "request": "put a copy right beside the selected file", "slots": {}, "behavior": "perform"}
+{"family": "Apps(AlertAt(When(Some(In))))", "request": "tell me when the laundry should be done, about 40 minutes from now", "slots": {"duration": "40 minutes"}, "behavior": "perform"}
+{"family": "Apps(AlertAt(When(Some(In))))", "request": "my tea needs to steep, nudge me in 5 minutes", "slots": {"duration": "5 minutes"}, "behavior": "perform"}
+{"family": "Apps(AlertAt(When(Some(In))))", "request": "remind me in 3 hours to call the dentist", "slots": {"duration": "3 hours"}, "behavior": "perform"}
+{"family": "Apps(AlertAt(When(Some(In))))", "request": "I'm going to nap, wake me with an alert in 20 minutes", "slots": {"duration": "20 minutes"}, "behavior": "perform"}
+{"family": "OpenApp", "request": "I need to write an email, bring up Mail", "slots": {"app": "Mail"}, "behavior": "perform"}
+{"family": "OpenApp", "request": "launch Spotify, I want some music", "slots": {"app": "Spotify"}, "behavior": "perform"}
+{"family": "OpenApp", "request": "start Calculator", "slots": {"app": "Calculator"}, "behavior": "perform"}
+{"family": "OpenApp", "request": "open Safari so I can check the news", "slots": {"app": "Safari"}, "behavior": "perform"}
+{"family": "Everyday(PowerSchedule)", "request": "I'm leaving the office soon, shut the laptop down at 5:45pm today", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(PowerSchedule)", "request": "the download will be done by midnight, power off at 12:30am", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(PowerSchedule)", "request": "shut down at 8pm", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(PowerSchedule)", "request": "tonight at 11pm turn the mac off, I'll forget", "slots": {}, "behavior": "perform"}
+{"family": "System(Schedule(Sched))", "request": "I leave it on all night, make it power down on its own every night at 11 PM", "slots": {"when": "every night at 11 PM"}, "behavior": "perform"}
+{"family": "System(Schedule(Sched))", "request": "to save electricity I want my mac to turn itself off every weekday at 6 PM", "slots": {"when": "every weekday at 6 PM"}, "behavior": "perform"}
+{"family": "System(Schedule(Sched))", "request": "I keep leaving the computer running over weekends, power it down every Friday at 7 PM", "slots": {"when": "every Friday at 7 PM"}, "behavior": "perform"}
+{"family": "System(Schedule(Sched))", "request": "make it a habit and shut down each evening at 9:45 PM", "slots": {"when": "each evening at 9:45 PM"}, "behavior": "perform"}
+{"family": "ListFolder(Here)", "request": "I've lost track of what's in this directory", "slots": {}, "behavior": "perform"}
+{"family": "ListFolder(Here)", "request": "what's inside the folder I'm in", "slots": {}, "behavior": "perform"}
+{"family": "ListFolder(Here)", "request": "list the files here", "slots": {}, "behavior": "perform"}
+{"family": "ListFolder(Here)", "request": "I just opened this folder and want to see its contents", "slots": {}, "behavior": "perform"}
+{"family": "Project(Info)", "request": "I inherited this codebase, what does it do", "slots": {}, "behavior": "perform"}
+{"family": "Project(Info)", "request": "what language and framework is this repo using", "slots": {}, "behavior": "perform"}
+{"family": "Project(Info)", "request": "give me an overview of this project", "slots": {}, "behavior": "perform"}
+{"family": "Project(Info)", "request": "I'm new on the team, explain what this project is for", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(FixRejected))", "request": "git says my push was rejected, make it go through", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(FixRejected))", "request": "my teammate pushed first and now mine bounces, fix that", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(FixRejected))", "request": "I can't push because the remote has new commits, resolve it", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(FixRejected))", "request": "my push keeps bouncing back with non-fast-forward, sort this out", "slots": {}, "behavior": "perform"}
+{"family": "Shell(ExplainError)", "request": "what does this mean: ModuleNotFoundError: No module named 'requests'", "slots": {"message": "ModuleNotFoundError: No module named 'requests'"}, "behavior": "perform"}
+{"family": "Shell(ExplainError)", "request": "I got this error and don't get it: npm ERR! code ENOENT", "slots": {"message": "npm ERR! code ENOENT"}, "behavior": "perform"}
+{"family": "Shell(ExplainError)", "request": "the terminal printed zsh: command not found: brew", "slots": {"message": "zsh: command not found: brew"}, "behavior": "perform"}
+{"family": "Shell(ExplainError)", "request": "explain this to me: fatal: not a git repository (or any of the parent directories): .git", "slots": {"message": "fatal: not a git repository (or any of the parent directories): .git"}, "behavior": "perform"}
+{"family": "Devices(PrintFile(Some))", "request": "I need hard copies of agenda.pdf for the meeting, print it twice", "slots": {"file": "agenda.pdf"}, "behavior": "perform"}
+{"family": "Devices(PrintFile(Some))", "request": "print resume.pdf twice, I have two interviews", "slots": {"file": "resume.pdf"}, "behavior": "perform"}
+{"family": "Devices(PrintFile(Some))", "request": "the teacher wants worksheet.docx on paper, two copies please", "slots": {"file": "worksheet.docx"}, "behavior": "perform"}
+{"family": "Devices(PrintFile(Some))", "request": "run off menu.pdf twice for tomorrow's dinner", "slots": {"file": "menu.pdf"}, "behavior": "perform"}
+{"family": "Storage(Duplicate(Selection))", "request": "make a clone of this file so I can try out new ideas", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Duplicate(Selection))", "request": "save an extra copy of the one I'm looking at", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Duplicate(Selection))", "request": "I want two of these in the folder, not on paper", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Duplicate(Selection))", "request": "duplicate the selected file", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(Off))", "request": "the black theme makes text hard to read, go back to white", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(Off))", "request": "I find the dark interface depressing, switch to the light appearance", "slots": {}, "behavior": "perform"}
+{"family": "Settings(DarkMode(Off))", "request": "all my apps are dark and I'd rather see the bright look", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(Off))", "request": "the amber tint on my screen is making my photos look yellow", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(Off))", "request": "the warm glow in the evening distorts my colors, stop it", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(Off))", "request": "switch off night shift", "slots": {}, "behavior": "perform"}
+{"family": "Settings(NightShift(Off))", "request": "my screen goes orangey at sunset, I want regular colors back", "slots": {}, "behavior": "perform"}
+{"family": "Storage(Rename(Names))", "request": "the file notes.txt has a bad name, call it meeting-notes.txt", "slots": {"file": "notes.txt", "name": "meeting-notes.txt"}, "behavior": "perform"}
+{"family": "Storage(Rename(Names))", "request": "scan001.pdf should be called Passport Scan", "slots": {"file": "scan001.pdf", "name": "Passport Scan"}, "behavior": "perform"}
+{"family": "Storage(Rename(Names))", "request": "change IMG_2210.jpg to beach.jpg", "slots": {"file": "IMG_2210.jpg", "name": "beach.jpg"}, "behavior": "perform"}
+{"family": "Storage(Rename(Names))", "request": "I want draft.docx to be named final.docx", "slots": {"file": "draft.docx", "name": "final.docx"}, "behavior": "perform"}
+{"family": "Storage(ResizeImages)", "request": "these pictures are too large for the website, scale them to 800 pixels wide", "slots": {"number": "800"}, "behavior": "perform"}
+{"family": "Storage(ResizeImages)", "request": "emailing my vacation photos bounces because they're huge, shrink them to 1200 pixels", "slots": {"number": "1200"}, "behavior": "perform"}
+{"family": "Storage(ResizeImages)", "request": "make these screenshots smaller, 640 wide", "slots": {"number": "640"}, "behavior": "perform"}
+{"family": "Storage(ResizeImages)", "request": "shrink the selected pictures to 50 percent", "slots": {"number": "50"}, "behavior": "perform"}
+{"family": "Work(EmailsFrom)", "request": "did Priya write to me about the schedule, show her messages", "slots": {"person": "Priya"}, "behavior": "perform"}
+{"family": "Work(EmailsFrom)", "request": "find what Alvarez emailed me", "slots": {"person": "Alvarez"}, "behavior": "perform"}
+{"family": "Work(EmailsFrom)", "request": "pull up mail from Jun", "slots": {"person": "Jun"}, "behavior": "perform"}
+{"family": "Work(EmailsFrom)", "request": "what has Tomas been emailing me lately", "slots": {"person": "Tomas"}, "behavior": "perform"}
+{"family": "Work(UnreadDigest)", "request": "I've been offline all weekend, what did I miss in my inbox", "slots": {}, "behavior": "perform"}
+{"family": "Work(UnreadDigest)", "request": "give me the rundown of new messages", "slots": {}, "behavior": "perform"}
+{"family": "Work(UnreadDigest)", "request": "summarize unread mail", "slots": {}, "behavior": "perform"}
+{"family": "Work(UnreadDigest)", "request": "my inbox is overflowing, what's new", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(ClearDownloads)", "request": "my Downloads folder is bloated with old installers", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(ClearDownloads)", "request": "free up space by emptying the stuff I downloaded", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(ClearDownloads)", "request": "clear downloads", "slots": {}, "behavior": "perform"}
+{"family": "Everyday(ClearDownloads)", "request": "I've never cleaned the folder where Safari saves files, wipe it", "slots": {}, "behavior": "perform"}
+{"family": "System(DisplayOff)", "request": "I'm listening to a podcast and don't need the screen lit", "slots": {}, "behavior": "perform"}
+{"family": "System(DisplayOff)", "request": "the monitor glow is bothering me in the dark room but keep the mac running", "slots": {}, "behavior": "perform"}
+{"family": "System(DisplayOff)", "request": "turn the screen off", "slots": {}, "behavior": "perform"}
+{"family": "System(DisplayOff)", "request": "put the display to sleep while the download finishes", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(SparseOff))", "request": "my repo checkout is missing most directories because of sparse checkout", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(SparseOff))", "request": "I only pulled part of the monorepo, I want the full tree back", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(SparseOff))", "request": "disable sparse checkout", "slots": {}, "behavior": "perform"}
+{"family": "DevTools(Git(SparseOff))", "request": "git only shows the services folder, restore everything", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowHidden(true))", "request": "where's my .DS_Store, .htaccess and other files starting with a dot", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowHidden(true))", "request": "Finder won't show files whose names start with a period", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowHidden(true))", "request": "unhide invisible files in Finder", "slots": {}, "behavior": "perform"}
+{"family": "Storage(ShowHidden(true))", "request": "I need to edit .bash_profile but can't see it in the folder", "slots": {}, "behavior": "perform"}
