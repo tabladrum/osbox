@@ -1,0 +1,278 @@
+{"family": "Shell(Run)", "request": "npm ci", "slots": {"command": "npm ci"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "grep TODO app.py", "slots": {"command": "grep TODO app.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vi main.rs", "slots": {"command": "vi main.rs"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "less style.css", "slots": {"command": "less style.css"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "defaults read com.apple.dock", "slots": {"command": "defaults read com.apple.dock"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "brew search node", "slots": {"command": "brew search node"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "pip3 install -r requirements.txt", "slots": {"command": "pip3 install -r requirements.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "less report.csv", "slots": {"command": "less report.csv"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "brew doctor", "slots": {"command": "brew doctor"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "sh run.sh", "slots": {"command": "sh run.sh"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vim setup.sh", "slots": {"command": "vim setup.sh"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "env", "slots": {"command": "env"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "lsof -i :3000", "slots": {"command": "lsof -i :3000"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cat app.py", "slots": {"command": "cat app.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "rm notes.txt", "slots": {"command": "rm notes.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "wc index.html", "slots": {"command": "wc index.html"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "tail setup.sh", "slots": {"command": "tail setup.sh"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "touch notes.txt", "slots": {"command": "touch notes.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "python app.py", "slots": {"command": "python app.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "node app.js", "slots": {"command": "node app.js"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "pnpm dev", "slots": {"command": "pnpm dev"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "echo $HOME", "slots": {"command": "echo $HOME"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "tar -czf backup.tar.gz docs", "slots": {"command": "tar -czf backup.tar.gz docs"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "ls -lh", "slots": {"command": "ls -lh"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cat README.md", "slots": {"command": "cat README.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "make", "slots": {"command": "make"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cat report.csv", "slots": {"command": "cat report.csv"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "ps -ef", "slots": {"command": "ps -ef"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "touch README.md", "slots": {"command": "touch README.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "touch report.csv", "slots": {"command": "touch report.csv"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "pmset -g", "slots": {"command": "pmset -g"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "wc report.csv", "slots": {"command": "wc report.csv"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "mkdir data", "slots": {"command": "mkdir data"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "python3 script.py", "slots": {"command": "python3 script.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vim main.rs", "slots": {"command": "vim main.rs"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "nano setup.sh", "slots": {"command": "nano setup.sh"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "brew install ripgrep", "slots": {"command": "brew install ripgrep"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "head data.json", "slots": {"command": "head data.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "pip list", "slots": {"command": "pip list"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "killall node", "slots": {"command": "killall node"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "ln -s ../shared shared", "slots": {"command": "ln -s ../shared shared"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "top", "slots": {"command": "top"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cat index.html", "slots": {"command": "cat index.html"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "history | tail", "slots": {"command": "history | tail"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "nano todo.md", "slots": {"command": "nano todo.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "yarn install", "slots": {"command": "yarn install"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "less main.rs", "slots": {"command": "less main.rs"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "du -sh *", "slots": {"command": "du -sh *"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "wc todo.md", "slots": {"command": "wc todo.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "sw_vers", "slots": {"command": "sw_vers"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "npm start", "slots": {"command": "npm start"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "npm run build", "slots": {"command": "npm run build"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "wc app.py", "slots": {"command": "wc app.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vim index.html", "slots": {"command": "vim index.html"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "mkdir backup", "slots": {"command": "mkdir backup"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "npx create-react-app my-app", "slots": {"command": "npx create-react-app my-app"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cat main.rs", "slots": {"command": "cat main.rs"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "brew upgrade", "slots": {"command": "brew upgrade"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "touch config.json", "slots": {"command": "touch config.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "nano server.js", "slots": {"command": "nano server.js"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "mkdir notes", "slots": {"command": "mkdir notes"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "docker build -t app .", "slots": {"command": "docker build -t app ."}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "ls", "slots": {"command": "ls"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "pip3 install flask", "slots": {"command": "pip3 install flask"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vim README.md", "slots": {"command": "vim README.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "pnpm install", "slots": {"command": "pnpm install"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "mkdir test", "slots": {"command": "mkdir test"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "less data.json", "slots": {"command": "less data.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vim data.json", "slots": {"command": "vim data.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "history", "slots": {"command": "history"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "rm server.js", "slots": {"command": "rm server.js"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "head app.py", "slots": {"command": "head app.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "tar -xzf archive.tar.gz", "slots": {"command": "tar -xzf archive.tar.gz"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cp -r src old", "slots": {"command": "cp -r src old"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "wc style.css", "slots": {"command": "wc style.css"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "rm report.csv", "slots": {"command": "rm report.csv"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "zsh setup.sh", "slots": {"command": "zsh setup.sh"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vi style.css", "slots": {"command": "vi style.css"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "nano config.json", "slots": {"command": "nano config.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "tail todo.md", "slots": {"command": "tail todo.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "source venv/bin/activate", "slots": {"command": "source venv/bin/activate"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cat style.css", "slots": {"command": "cat style.css"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "less setup.sh", "slots": {"command": "less setup.sh"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "rm index.html", "slots": {"command": "rm index.html"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "tail server.js", "slots": {"command": "tail server.js"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "curl wttr.in", "slots": {"command": "curl wttr.in"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "git branch -a", "slots": {"command": "git branch -a"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vim todo.md", "slots": {"command": "vim todo.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cargo run", "slots": {"command": "cargo run"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "grep -r error .", "slots": {"command": "grep -r error ."}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "diskutil list", "slots": {"command": "diskutil list"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "rm app.py", "slots": {"command": "rm app.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "nano README.md", "slots": {"command": "nano README.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "docker images", "slots": {"command": "docker images"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "nano index.html", "slots": {"command": "nano index.html"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "pip install requests", "slots": {"command": "pip install requests"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vim server.js", "slots": {"command": "vim server.js"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "find . -type d", "slots": {"command": "find . -type d"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cp notes.txt backup.txt", "slots": {"command": "cp notes.txt backup.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "mkdir photos2026", "slots": {"command": "mkdir photos2026"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "rm todo.md", "slots": {"command": "rm todo.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "touch style.css", "slots": {"command": "touch style.css"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vi report.csv", "slots": {"command": "vi report.csv"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "git log --oneline", "slots": {"command": "git log --oneline"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "zip -r site.zip site", "slots": {"command": "zip -r site.zip site"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "networksetup -listallhardwareports", "slots": {"command": "networksetup -listallhardwareports"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "echo $SHELL", "slots": {"command": "echo $SHELL"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "caffeinate -t 3600", "slots": {"command": "caffeinate -t 3600"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "mv old.txt new.txt", "slots": {"command": "mv old.txt new.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "wc main.rs", "slots": {"command": "wc main.rs"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "ls -la", "slots": {"command": "ls -la"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "brew install jq", "slots": {"command": "brew install jq"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cargo build", "slots": {"command": "cargo build"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "sudo purge", "slots": {"command": "sudo purge"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vi setup.sh", "slots": {"command": "vi setup.sh"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cargo new my-app", "slots": {"command": "cargo new my-app"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "brew install wget", "slots": {"command": "brew install wget"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "uname", "slots": {"command": "uname"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "less server.js", "slots": {"command": "less server.js"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "make clean", "slots": {"command": "make clean"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "sudo shutdown -r now", "slots": {"command": "sudo shutdown -r now"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "mkdir tmp", "slots": {"command": "mkdir tmp"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "mkdir my-app", "slots": {"command": "mkdir my-app"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "head config.json", "slots": {"command": "head config.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "rm setup.sh", "slots": {"command": "rm setup.sh"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "mkdir project", "slots": {"command": "mkdir project"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "wc config.json", "slots": {"command": "wc config.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "open .", "slots": {"command": "open ."}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "ifconfig", "slots": {"command": "ifconfig"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "wc server.js", "slots": {"command": "wc server.js"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vi config.json", "slots": {"command": "vi config.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "source ~/.zshrc", "slots": {"command": "source ~/.zshrc"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vim notes.txt", "slots": {"command": "vim notes.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "rm style.css", "slots": {"command": "rm style.css"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "make test", "slots": {"command": "make test"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "ps", "slots": {"command": "ps"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "python3 app.py", "slots": {"command": "python3 app.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "find . -name '*.txt'", "slots": {"command": "find . -name '*.txt'"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "brew install node", "slots": {"command": "brew install node"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "softwareupdate -l", "slots": {"command": "softwareupdate -l"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "nano data.json", "slots": {"command": "nano data.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "node index.js", "slots": {"command": "node index.js"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "brew install tree", "slots": {"command": "brew install tree"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "curl example.com", "slots": {"command": "curl example.com"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "sudo dscacheutil -flushcache", "slots": {"command": "sudo dscacheutil -flushcache"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "npm install", "slots": {"command": "npm install"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "clear", "slots": {"command": "clear"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cargo check", "slots": {"command": "cargo check"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "ssh deploy@example.org", "slots": {"command": "ssh deploy@example.org"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "tail app.py", "slots": {"command": "tail app.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vim style.css", "slots": {"command": "vim style.css"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "tail data.json", "slots": {"command": "tail data.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "pbcopy < notes.txt", "slots": {"command": "pbcopy < notes.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "nano notes.txt", "slots": {"command": "nano notes.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "head README.md", "slots": {"command": "head README.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "uniq names.txt", "slots": {"command": "uniq names.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "touch app.py", "slots": {"command": "touch app.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vi app.py", "slots": {"command": "vi app.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "npm test", "slots": {"command": "npm test"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "tail report.csv", "slots": {"command": "tail report.csv"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "killall Dock", "slots": {"command": "killall Dock"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vi todo.md", "slots": {"command": "vi todo.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cargo test", "slots": {"command": "cargo test"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "wc data.json", "slots": {"command": "wc data.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "brew install python", "slots": {"command": "brew install python"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "head main.rs", "slots": {"command": "head main.rs"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "less config.json", "slots": {"command": "less config.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "tail style.css", "slots": {"command": "tail style.css"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cat data.json", "slots": {"command": "cat data.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "python3 main.py", "slots": {"command": "python3 main.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "git checkout -b feature", "slots": {"command": "git checkout -b feature"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "nano app.py", "slots": {"command": "nano app.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "tail config.json", "slots": {"command": "tail config.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "mv notes.txt docs/", "slots": {"command": "mv notes.txt docs/"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "killall Finder", "slots": {"command": "killall Finder"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "mkdir build", "slots": {"command": "mkdir build"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "git add .", "slots": {"command": "git add ."}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cat notes.txt", "slots": {"command": "cat notes.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "touch setup.sh", "slots": {"command": "touch setup.sh"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "npx serve", "slots": {"command": "npx serve"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "touch todo.md", "slots": {"command": "touch todo.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "tail notes.txt", "slots": {"command": "tail notes.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "brew install tmux", "slots": {"command": "brew install tmux"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "make install", "slots": {"command": "make install"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "brew cleanup", "slots": {"command": "brew cleanup"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "node server.js", "slots": {"command": "node server.js"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "less index.html", "slots": {"command": "less index.html"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "wc README.md", "slots": {"command": "wc README.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "ls -l", "slots": {"command": "ls -l"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "nano report.csv", "slots": {"command": "nano report.csv"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "brew install ffmpeg", "slots": {"command": "brew install ffmpeg"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "less todo.md", "slots": {"command": "less todo.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "kubectl get pods", "slots": {"command": "kubectl get pods"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "scp notes.txt me@myserver.com:~/", "slots": {"command": "scp notes.txt me@myserver.com:~/"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "touch main.rs", "slots": {"command": "touch main.rs"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "git fetch --all", "slots": {"command": "git fetch --all"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "yarn dev", "slots": {"command": "yarn dev"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "defaults write com.apple.dock autohide -bool true", "slots": {"command": "defaults write com.apple.dock autohide -bool true"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "rm config.json", "slots": {"command": "rm config.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "mkdir docs", "slots": {"command": "mkdir docs"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "tail README.md", "slots": {"command": "tail README.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "df -h", "slots": {"command": "df -h"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "yarn build", "slots": {"command": "yarn build"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "rm README.md", "slots": {"command": "rm README.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "mkdir old", "slots": {"command": "mkdir old"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "head server.js", "slots": {"command": "head server.js"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "kubectl get nodes", "slots": {"command": "kubectl get nodes"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "head setup.sh", "slots": {"command": "head setup.sh"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "top -o cpu", "slots": {"command": "top -o cpu"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "kill -9 4321", "slots": {"command": "kill -9 4321"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "rm data.json", "slots": {"command": "rm data.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vi README.md", "slots": {"command": "vi README.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "npm install express", "slots": {"command": "npm install express"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vim config.json", "slots": {"command": "vim config.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "npm init -y", "slots": {"command": "npm init -y"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "npm run dev", "slots": {"command": "npm run dev"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "tail main.rs", "slots": {"command": "tail main.rs"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "head report.csv", "slots": {"command": "head report.csv"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "htop", "slots": {"command": "htop"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "brew update", "slots": {"command": "brew update"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "grep -n main main.rs", "slots": {"command": "grep -n main main.rs"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "chmod 755 run.sh", "slots": {"command": "chmod 755 run.sh"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "wc setup.sh", "slots": {"command": "wc setup.sh"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "ls -a", "slots": {"command": "ls -a"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "less README.md", "slots": {"command": "less README.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "brew install git", "slots": {"command": "brew install git"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "head notes.txt", "slots": {"command": "head notes.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "less notes.txt", "slots": {"command": "less notes.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "touch server.js", "slots": {"command": "touch server.js"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vi data.json", "slots": {"command": "vi data.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "python3 manage.py", "slots": {"command": "python3 manage.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "df", "slots": {"command": "df"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "wc notes.txt", "slots": {"command": "wc notes.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "open -a Safari", "slots": {"command": "open -a Safari"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "python script.py", "slots": {"command": "python script.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "touch index.html", "slots": {"command": "touch index.html"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "nano main.rs", "slots": {"command": "nano main.rs"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "docker compose up", "slots": {"command": "docker compose up"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "who", "slots": {"command": "who"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "head index.html", "slots": {"command": "head index.html"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vi server.js", "slots": {"command": "vi server.js"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vim app.py", "slots": {"command": "vim app.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "curl ifconfig.me", "slots": {"command": "curl ifconfig.me"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "du -sh .", "slots": {"command": "du -sh ."}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "ssh me@myserver.com", "slots": {"command": "ssh me@myserver.com"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "docker run hello-world", "slots": {"command": "docker run hello-world"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "bash setup.sh", "slots": {"command": "bash setup.sh"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "touch data.json", "slots": {"command": "touch data.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "bash install.sh", "slots": {"command": "bash install.sh"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cat setup.sh", "slots": {"command": "cat setup.sh"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cat server.js", "slots": {"command": "cat server.js"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "make build", "slots": {"command": "make build"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vim report.csv", "slots": {"command": "vim report.csv"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "npx prettier --write .", "slots": {"command": "npx prettier --write ."}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cat todo.md", "slots": {"command": "cat todo.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "chmod 644 notes.txt", "slots": {"command": "chmod 644 notes.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "head todo.md", "slots": {"command": "head todo.md"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "ssh pi@raspberrypi.local", "slots": {"command": "ssh pi@raspberrypi.local"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "less app.py", "slots": {"command": "less app.py"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "nano style.css", "slots": {"command": "nano style.css"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "tail index.html", "slots": {"command": "tail index.html"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "ls ~/Downloads", "slots": {"command": "ls ~/Downloads"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "brew install htop", "slots": {"command": "brew install htop"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "yarn add react", "slots": {"command": "yarn add react"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "docker ps", "slots": {"command": "docker ps"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "sort names.txt", "slots": {"command": "sort names.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "mkdir site", "slots": {"command": "mkdir site"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vi notes.txt", "slots": {"command": "vi notes.txt"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "rsync -av src/ backup/", "slots": {"command": "rsync -av src/ backup/"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "echo $PATH", "slots": {"command": "echo $PATH"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "head style.css", "slots": {"command": "head style.css"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "cat config.json", "slots": {"command": "cat config.json"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "mkdir src", "slots": {"command": "mkdir src"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "vi index.html", "slots": {"command": "vi index.html"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "brew list", "slots": {"command": "brew list"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "xcode-select --install", "slots": {"command": "xcode-select --install"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "rm main.rs", "slots": {"command": "rm main.rs"}, "behavior": "perform"}
+{"family": "Shell(Run)", "request": "mkdir work", "slots": {"command": "mkdir work"}, "behavior": "perform"}

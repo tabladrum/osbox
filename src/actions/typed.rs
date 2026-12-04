@@ -1,0 +1,597 @@
+//! Typed actions: building an action directly from the intent model's result
+//! (operation plus argument spans), with no English sentence in between.
+use serde::Deserialize;
+use std::collections::HashSet;
+use std::sync::{Mutex, OnceLock};
+
+/// A fixed string inside an action (written as an alias so the serializer treats
+/// it as an owned value rather than borrowing from its input).
+pub type Fixed = &'static str;
+
+/// Deserializes a string into a `&'static str` (a few action variants hold fixed
+/// strings). Each distinct value is kept once for the life of the process.
+pub fn static_str<'de, D: serde::Deserializer<'de>>(d: D) -> Result<&'static str, D::Error> {
+    static SEEN: OnceLock<Mutex<HashSet<&'static str>>> = OnceLock::new();
+    let s = String::deserialize(d)?;
+    let mut seen = SEEN.get_or_init(|| Mutex::new(HashSet::new())).lock().unwrap_or_else(|e| e.into_inner());
+    if let Some(k) = seen.get(s.as_str()) {
+        return Ok(k);
+    }
+    let leaked: &'static str = Box::leak(s.into_boxed_str());
+    seen.insert(leaked);
+    Ok(leaked)
+}
+
+use super::{Act, Routed};
+use serde_json::{json, Value};
+use std::collections::{BTreeMap, HashMap};
+
+/// One operation's typed template: the action as data, with holes that the
+/// request's details fill. Built and verified by `osbox --derive-typed`
+/// (tools/build-typed.py) and stored in typed.json.
+#[derive(Debug, Clone, serde::Serialize, serde::Deserialize)]
+pub struct Template {
+    pub skeleton: Value,
+    pub holes: Vec<Hole>,
+    /// The operation's name covers actions that differ in a fixed choice (which
+    /// task, mine or theirs, on or off). Its template is right for only one of
+    /// them, so the interpreter acts on it only when the rules read the request
+    /// the same way.
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub confirm: bool,
+}
+
+#[derive(Debug, Clone, PartialEq, serde::Serialize, serde::Deserialize)]
+pub struct Hole {
+    /// Where in the skeleton the value goes: object keys and array indices.
+    pub path: Vec<Value>,
+    /// The detail (slot) it comes from.
+    pub slot: String,
+    /// How the detail's words become a value (see `convert`).
+    pub conv: String,
+    /// The value when the request doesn't give this detail ("brighter" = +10),
+    /// learned from wordings without it; None when the detail is required.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub default: Option<Value>,
+}
+
+/// Why an action could not be built from a reading.
+#[derive(Debug, Clone, PartialEq)]
+pub enum BuildError {
+    /// The operation has no typed template yet.
+    Untyped,
+    /// A required detail is missing from the request ("open" with no app).
+    Missing(String),
+    /// A detail could not be read as the kind of value the action needs.
+    Invalid(String),
+}
+
+fn registry() -> &'static HashMap<String, Template> {
+    static R: OnceLock<HashMap<String, Template>> = OnceLock::new();
+    R.get_or_init(|| {
+        let mut all: HashMap<String, Template> = serde_json::from_str(include_str!("typed.json")).unwrap_or_default();
+        for t in all.values_mut() {
+            rehome(&mut t.skeleton, false);
+        }
+        all
+    })
+}
+
+pub fn template(op: &str) -> Option<&'static Template> {
+    registry().get(op)
+}
+
+/// The converters: how a detail's words become a typed value. Each is small,
+/// total and independent of the operation. Order matters only for derivation
+/// (the first that reproduces the action wins).
+pub const CONVERTERS: &[&str] = &[
+    "input", "command", "text", "lower", "upper", "clean", "bare", "capital", "list", "int", "float", "seconds", "minutes", "time", "hour", "minute", "day", "when", "kind", "place", "path", "url", "domain", "unit", "currency", "permission",
+];
+
+/// A detail's words as tokens for the date, time and duration readers.
+fn tokens(t: &str) -> Vec<String> {
+    super::apps::toks(t)
+}
+
+/// Without a leading "the", "my", "a"… and without sentence punctuation.
+fn bare(t: &str) -> String {
+    let cleaned: String = t.chars().filter(|c| !matches!(c, '"' | '“' | '”' | '.' | ',' | '!' | '?')).collect();
+    let mut words: Vec<&str> = cleaned.split_whitespace().collect();
+    while words.len() > 1 && matches!(words[0].to_lowercase().as_str(), "the" | "my" | "a" | "an" | "our" | "your") {
+        words.remove(0);
+    }
+    words.join(" ")
+}
+
+/// `text` is the detail's own words; `input` the whole request (for values that
+/// are the request itself, like a pasted error, or that code reads from it under
+/// its own rules, like a command line).
+pub fn convert(conv: &str, text: &str, input: &str) -> Option<Value> {
+    let t = text.trim();
+    match conv {
+        "input" => return (!input.trim().is_empty()).then(|| json!(input.trim())),
+        // A command line, checked and cut out by the shell reader (quotes and
+        // pipes kept exactly); the tagged words only if that finds nothing.
+        "command" => return super::shell::pasted_command(input).or_else(|| super::shell::pasted_command(t)).or_else(|| (!t.is_empty()).then(|| t.to_string())).map(|c| json!(c)),
+        _ => {}
+    }
+    if t.is_empty() {
+        return None;
+    }
+    let value = |v: Result<Value, serde_json::Error>| v.ok();
+    match conv {
+        "text" => Some(json!(t)),
+        "lower" => Some(json!(t.to_lowercase())),
+        "upper" => Some(json!(t.to_uppercase())),
+        // Without quotes and sentence punctuation ("Dr. Patel" → "Dr Patel").
+        "clean" => Some(json!(t.chars().filter(|c| !matches!(c, '"' | '“' | '”' | '.' | ',' | '!' | '?')).collect::<String>().split_whitespace().collect::<Vec<_>>().join(" "))),
+        "bare" => Some(json!(bare(t))),
+        "capital" => {
+            let mut c = t.chars();
+            c.next().map(|f| json!(format!("{}{}", f.to_uppercase(), c.as_str().to_lowercase())))
+        }
+        "list" => Some(json!([bare(t)])),
+        "int" => first_number(t).filter(|n| n.fract() == 0.0 && *n >= 0.0).map(|n| json!(n as u64)),
+        "float" => first_number(t).map(|n| json!(n)),
+        // "45 seconds", "half an hour", "2 hours"
+        "seconds" => super::apps::parse_duration(&tokens(t)).map(|s| json!(s)),
+        "minutes" => super::apps::parse_duration(&tokens(t)).map(|s| json!(s / 60)),
+        // "8pm" → [20, 0]
+        "time" => super::apps::parse_time(&tokens(t)).map(|(h, m)| json!([h, m])),
+        "hour" => super::apps::parse_time(&tokens(t)).map(|(h, _)| json!(h)),
+        "minute" => super::apps::parse_time(&tokens(t)).map(|(_, m)| json!(m)),
+        "day" => super::apps::parse_day(&tokens(t)).and_then(|d| value(serde_json::to_value(d))),
+        // "tomorrow at 5pm" → day and time
+        "when" => {
+            let w = super::apps::parse_when(&tokens(t));
+            (w.day.is_some() || w.time.is_some()).then(|| value(serde_json::to_value(w))).flatten()
+        }
+        // "pdfs", "photos" → a kind of file
+        "kind" => {
+            let lower = t.to_lowercase();
+            super::files::kind_for(&lower).or_else(|| lower.split_whitespace().find_map(super::files::kind_for)).and_then(|k| value(serde_json::to_value(k)))
+        }
+        // "downloads", "my desktop", "~/Projects" → a place
+        "place" => super::router::place(&super::router::normalize(&format!("in {t}")), &["in"]).and_then(|p| value(serde_json::to_value(p))),
+        "path" => match super::router::place(&super::router::normalize(&format!("in {t}")), &["in"]) {
+            Some(super::Place::Path(p)) => Some(json!(p)),
+            _ => None,
+        },
+        // "youtube" → "https://youtube.com"; "amazon" → "amazon.com"
+        "url" => super::apps::website(&t.to_lowercase()).map(|u| json!(u)).or_else(|| super::network::site(t).map(|d| json!(format!("https://{d}")))),
+        "domain" => super::network::site(t).map(|d| json!(d)),
+        // "miles" → "mi"
+        "unit" => super::media::unit(t).and_then(|u| u.names.first().map(|n| json!(n))),
+        "currency" => super::media::currency(&t.to_lowercase()).map(|c| json!(c)),
+        "permission" => super::settings::permission_index(t).map(|i| json!(i)),
+        _ => None,
+    }
+    .map(portable)
+}
+
+/// This Mac's home folder written as "~" in stored values, and back.
+fn portable(v: Value) -> Value {
+    v
+}
+
+const HOME: &str = "$HOME";
+
+/// Replaces the home folder by a marker (when the registry is built) or the
+/// marker by the home folder (when it is loaded), everywhere in a value.
+fn rehome(v: &mut Value, to_marker: bool) {
+    let home = dirs::home_dir().map(|h| h.to_string_lossy().into_owned()).unwrap_or_default();
+    if home.is_empty() {
+        return;
+    }
+    match v {
+        Value::String(s) => {
+            if to_marker && (s == &home || s.starts_with(&format!("{home}/"))) {
+                *s = format!("{HOME}{}", &s[home.len()..]);
+            } else if !to_marker && s.starts_with(HOME) {
+                *s = format!("{home}{}", &s[HOME.len()..]);
+            }
+        }
+        Value::Array(a) => a.iter_mut().for_each(|x| rehome(x, to_marker)),
+        Value::Object(o) => o.values_mut().for_each(|x| rehome(x, to_marker)),
+        _ => {}
+    }
+}
+
+/// The first number written in the text, in digits ("30%", "1.5 hours") or as a
+/// small number word ("five").
+fn first_number(t: &str) -> Option<f64> {
+    let mut cur = String::new();
+    for c in t.chars().chain(std::iter::once(' ')) {
+        if c.is_ascii_digit() || (c == '.' && !cur.is_empty() && !cur.contains('.')) {
+            cur.push(c);
+        } else if !cur.is_empty() {
+            return cur.trim_end_matches('.').parse().ok();
+        }
+    }
+    t.to_lowercase().split(|c: char| !(c.is_alphabetic() || c == '-')).find_map(|w| super::router::number(w).map(f64::from))
+}
+
+fn get<'a>(v: &'a Value, path: &[Value]) -> Option<&'a Value> {
+    path.iter().try_fold(v, |v, key| match key {
+        Value::String(k) => v.get(k.as_str()),
+        Value::Number(i) => v.get(i.as_u64()? as usize),
+        _ => None,
+    })
+}
+
+fn set(v: &mut Value, path: &[Value], new: Value) -> bool {
+    let Some((last, parents)) = path.split_last() else {
+        *v = new;
+        return true;
+    };
+    let mut cur = v;
+    for key in parents {
+        let next = match key {
+            Value::String(k) => cur.get_mut(k.as_str()),
+            Value::Number(i) => i.as_u64().and_then(|i| cur.get_mut(i as usize)),
+            _ => None,
+        };
+        match next {
+            Some(n) => cur = n,
+            None => return false,
+        }
+    }
+    match last {
+        Value::String(k) => cur.as_object_mut().map(|o| o.insert(k.clone(), new)).is_some(),
+        Value::Number(i) => i.as_u64().and_then(|i| cur.get_mut(i as usize)).map(|slot| *slot = new).is_some(),
+        _ => false,
+    }
+}
+
+/// Whether a value is a "which files" choice: the selected item, named files,
+/// a folder or a kind of file (storage::Target, media::Src).
+fn is_source(v: &Value) -> bool {
+    match v {
+        Value::String(s) => matches!(s.as_str(), "Selection" | "Selected" | "Installers"),
+        Value::Object(o) if o.len() == 1 => matches!(o.keys().next().map(String::as_str), Some("Paths" | "Names" | "Given" | "Folder" | "Kind")),
+        _ => false,
+    }
+}
+
+fn erase_sources(v: &mut Value) {
+    if is_source(v) || v.get("$").is_some() {
+        *v = json!("§");
+        return;
+    }
+    match v {
+        Value::Array(a) => a.iter_mut().for_each(erase_sources),
+        Value::Object(o) => o.values_mut().for_each(erase_sources),
+        _ => {}
+    }
+}
+
+/// The operation a family belongs to: families that differ only in which files
+/// they act on ("zip the selected file", "zip this folder", "zip report.pdf") are
+/// one operation, and code reads the files from the request.
+pub fn group_of(family: &str) -> String {
+    if !(family.starts_with("Storage(") || family.starts_with("Media(")) {
+        return family.to_string();
+    }
+    const SOURCES: &[&str] = &["(Given)", "(Selected)", "(Selection)", "(Names)", "(Paths)", "(Installers)", "(Folder(Here))", "(Folder(Path))", "(Folder)", "(Kind(Kind))", "(Kind)", "(File)"];
+    let mut key = family.to_string();
+    while let Some(found) = SOURCES.iter().find(|t| key.contains(**t)) {
+        key = key.replacen(found, "", 1);
+    }
+    key
+}
+
+/// Sets which files an action is about from the request itself: files and
+/// folders it names, or "this file" / "this folder". The model chooses the
+/// operation; which files is read by the same code that reads them everywhere.
+pub fn resolve_sources(act: &mut Act, input: &str) {
+    let Ok(mut v) = serde_json::to_value(&*act) else { return };
+    let r = super::router::normalize(input);
+    let replacement = match v.as_object().and_then(|o| o.keys().next()).map(String::as_str) {
+        Some("Storage") => super::storage::target(&r).and_then(|t| serde_json::to_value(t).ok()),
+        Some("Media") if !super::media::file_refs(input).is_empty() => serde_json::to_value(super::media::src(&r)).ok(),
+        _ => None,
+    };
+    let Some(new) = replacement else { return };
+    fn swap(v: &mut Value, new: &Value, done: &mut bool) {
+        if *done {
+            return;
+        }
+        if is_source(v) {
+            *v = new.clone();
+            *done = true;
+            return;
+        }
+        match v {
+            Value::Array(a) => a.iter_mut().for_each(|x| swap(x, new, done)),
+            Value::Object(o) => o.values_mut().for_each(|x| swap(x, new, done)),
+            _ => {}
+        }
+    }
+    let mut done = false;
+    swap(&mut v, &new, &mut done);
+    if done {
+        if let Ok(a) = serde_json::from_value::<Act>(v) {
+            *act = a;
+        }
+    }
+}
+
+/// Converters that read the whole request (their readers were written for whole
+/// requests: "dark mode every afternoon at 3" needs "afternoon" to read "3").
+const WHOLE_FIRST: &[&str] = &["when", "time", "hour", "minute", "day", "seconds", "minutes"];
+/// Converters that may fall back to the whole request when the detail wasn't tagged.
+const WHOLE_FALLBACK: &[&str] = &["kind", "permission", "unit", "currency", "place", "path", "int", "float", "url", "domain"];
+
+/// Builds the action for an operation from the request's details. No English is
+/// generated or parsed: the details go straight into the action's fields, and the
+/// result must be a valid action or nothing is built.
+pub fn build(op: &str, slots: &[(String, String)], input: &str) -> Result<Act, BuildError> {
+    let t = template(op).ok_or(BuildError::Untyped)?;
+    let mut v = t.skeleton.clone();
+    for h in &t.holes {
+        let conv = h.conv.as_str();
+        let tagged = slots.iter().find(|s| s.0 == h.slot).map(|s| s.1.as_str());
+        let value = if matches!(conv, "input" | "command") {
+            convert(conv, tagged.unwrap_or(""), input)
+        } else if WHOLE_FIRST.contains(&conv) {
+            convert(conv, input, input).or_else(|| tagged.and_then(|t| convert(conv, t, input)))
+        } else {
+            tagged.and_then(|t| convert(conv, t, input)).or_else(|| WHOLE_FALLBACK.contains(&conv).then(|| convert(conv, input, input)).flatten())
+        };
+        let value = match (value, tagged, &h.default) {
+            (Some(v), _, _) => v,
+            (None, _, Some(d)) => d.clone(),
+            (None, None, None) => return Err(BuildError::Missing(h.slot.clone())),
+            (None, Some(_), None) => return Err(BuildError::Invalid(h.slot.clone())),
+        };
+        if !set(&mut v, &h.path, value) {
+            return Err(BuildError::Invalid(h.slot.clone()));
+        }
+    }
+    serde_json::from_value(v).map_err(|_| BuildError::Invalid(t.holes.first().map(|h| h.slot.clone()).unwrap_or_default()))
+}
+
+fn walk(v: &Value, path: &mut Vec<Value>, out: &mut Vec<(Vec<Value>, Value)>) {
+    out.push((path.clone(), v.clone()));
+    match v {
+        Value::Object(o) => {
+            for (k, c) in o {
+                path.push(json!(k));
+                walk(c, path, out);
+                path.pop();
+            }
+        }
+        Value::Array(a) => {
+            for (i, c) in a.iter().enumerate() {
+                path.push(json!(i));
+                walk(c, path, out);
+                path.pop();
+            }
+        }
+        _ => {}
+    }
+}
+
+/// Derives and verifies one operation's typed template from its examples.
+/// Input: {"family", "template" (the English one, used only here to learn what
+/// action each example means), "slots": [names], "examples": [{"request", "slots"}]}.
+/// Output: {"family", "typed": Template or null, "verified", "total", "why"}.
+pub fn derive(row: &Value) -> Value {
+    let family = row["family"].as_str().unwrap_or("");
+    let english = row["template"].as_str().unwrap_or("");
+    let names: Vec<String> = row["slots"].as_array().map(|a| a.iter().filter_map(|s| s.as_str().map(str::to_string)).collect()).unwrap_or_default();
+    let fail = |why: &str, total: usize| json!({"family": family, "typed": null, "verified": 0, "total": total, "why": why});
+    // What each example means: its slots in the English template, read by the
+    // existing parser. (Only here, when the registry is built; never at run time.)
+    let mut cases: Vec<(BTreeMap<String, String>, Value, String)> = vec![];
+    let examples = row["examples"].as_array().cloned().unwrap_or_default();
+    let mut unroutable = 0;
+    for e in &examples {
+        let slots: BTreeMap<String, String> = e["slots"].as_object().map(|o| o.iter().map(|(k, v)| (k.clone(), v.as_str().unwrap_or("").to_string())).collect()).unwrap_or_default();
+        // An operation without details: any of its wordings shows its action.
+        let mut text = if names.is_empty() { e["request"].as_str().unwrap_or(english).to_string() } else { english.to_string() };
+        let mut complete = true;
+        for n in &names {
+            match slots.get(n) {
+                Some(v) => text = text.replace(&format!("{{{n}}}"), v),
+                None => complete = false,
+            }
+        }
+        let act = match (complete, super::router::route(&text)) {
+            (true, Some(Routed::Act(a))) if crate::intent::family_of(&format!("{a:?}")) == family => a,
+            _ => {
+                unroutable += 1;
+                continue;
+            }
+        };
+        cases.push((slots, serde_json::to_value(&act).unwrap_or(Value::Null), text));
+    }
+    if cases.is_empty() {
+        return fail("no example's template routes to this operation", examples.len());
+    }
+    // For each slot, the places in the action whose value a converter reproduces
+    // from the slot's words in at least 90% of the examples.
+    let mut holes: Vec<Hole> = vec![];
+    let need = (cases.len() * 9).div_ceil(10).max(1);
+    for n in &names {
+        let mut counts: BTreeMap<(String, String), (Vec<Value>, usize)> = BTreeMap::new();
+        for (slots, act, routed) in &cases {
+            let text = slots.get(n).map(String::as_str).unwrap_or("");
+            let mut nodes = vec![];
+            walk(act, &mut vec![], &mut nodes);
+            for (path, value) in &nodes {
+                for c in CONVERTERS {
+                    if convert(c, text, routed).as_ref() == Some(value) {
+                        let key = (serde_json::to_string(path).unwrap_or_default(), c.to_string());
+                        counts.entry(key).or_insert_with(|| (path.clone(), 0)).1 += 1;
+                    }
+                }
+            }
+        }
+        // Best converter per path (most examples; earlier converters win ties),
+        // shallowest paths first so a whole value is preferred over its parts.
+        let mut best: Vec<(Vec<Value>, String, usize)> = vec![];
+        for ((_, conv), (path, count)) in &counts {
+            if *count < need {
+                continue;
+            }
+            let rank = |c: &str| CONVERTERS.iter().position(|x| *x == c).unwrap_or(99);
+            match best.iter_mut().find(|b| &b.0 == path) {
+                Some(b) if *count > b.2 || (*count == b.2 && rank(conv) < rank(&b.1)) => *b = (path.clone(), conv.clone(), *count),
+                Some(_) => {}
+                None => best.push((path.clone(), conv.clone(), *count)),
+            }
+        }
+        best.sort_by_key(|b| b.0.len());
+        for (path, conv, _) in best {
+            if !holes.iter().any(|h| h.slot == *n && path.starts_with(&h.path)) {
+                holes.push(Hole { path, slot: n.clone(), conv, default: None });
+            }
+        }
+    }
+    // The skeleton: the action with its holes blanked. It must be the same for
+    // (nearly) every example, or details are being lost somewhere.
+    let blank = |act: &Value| {
+        let mut v = act.clone();
+        for h in &holes {
+            set(&mut v, &h.path, json!({"$": h.slot}));
+        }
+        v
+    };
+    let mut groups: Vec<(Value, usize)> = vec![];
+    for (_, act, _) in &cases {
+        let b = blank(act);
+        match groups.iter_mut().find(|g| g.0 == b) {
+            Some(g) => g.1 += 1,
+            None => groups.push((b, 1)),
+        }
+    }
+    groups.sort_by(|a, b| b.1.cmp(&a.1));
+    let skeleton = groups[0].0.clone();
+    // Defaults: what the action holds at a number's place when the wording gives
+    // no number ("make it brighter"), if such wordings agree.
+    let plain: Vec<Value> = row["plain"].as_array().cloned().unwrap_or_default();
+    let mut defaults: Vec<(usize, Value)> = vec![];
+    for (hi, h) in holes.iter().enumerate().filter(|(_, h)| matches!(h.conv.as_str(), "int" | "float" | "seconds" | "minutes")) {
+        let mut seen: Vec<(Value, usize)> = vec![];
+        let mut total = 0;
+        for req in plain.iter().filter_map(|p| p.as_str()) {
+            if convert(&h.conv, req, req).is_some() {
+                continue;
+            }
+            if let Some(Routed::Act(a)) = super::router::route(req) {
+                if crate::intent::family_of(&format!("{a:?}")) != family {
+                    continue;
+                }
+                if let Some(v) = serde_json::to_value(&a).ok().as_ref().and_then(|j| get(j, &h.path)).cloned() {
+                    total += 1;
+                    match seen.iter_mut().find(|s| s.0 == v) {
+                        Some(s) => s.1 += 1,
+                        None => seen.push((v, 1)),
+                    }
+                }
+            }
+        }
+        seen.sort_by(|a, b| b.1.cmp(&a.1));
+        if let Some((v, n)) = seen.first() {
+            if total >= 2 && *n * 10 >= total * 7 {
+                defaults.push((hi, v.clone()));
+            }
+        }
+    }
+    // Other actions under the same name (its other canonical wordings): if any
+    // differs outside the holes, one template can't stand for the operation.
+    let mut differs: Vec<String> = vec![];
+    for phrase in row["variants"].as_array().into_iter().flatten().filter_map(|p| p.as_str()) {
+        if let Some(Routed::Act(a)) = super::router::route(phrase) {
+            if crate::intent::family_of(&format!("{a:?}")) == family {
+                let mut b = blank(&serde_json::to_value(&a).unwrap_or(Value::Null));
+                let mut k = skeleton.clone();
+                erase_sources(&mut b);
+                erase_sources(&mut k);
+                if b != k {
+                    differs.push(phrase.to_string());
+                }
+            }
+        }
+    }
+    let mut stored = skeleton.clone();
+    rehome(&mut stored, true);
+    let mut final_holes = holes.clone();
+    for (hi, v) in defaults {
+        final_holes[hi].default = Some(v);
+    }
+    let typed = Template { skeleton: stored, holes: final_holes, confirm: !differs.is_empty() };
+    // Verify: building from each example's details gives exactly its action.
+    let mut verified = 0;
+    for (slots, act, routed) in &cases {
+        let mut v = skeleton.clone();
+        let ok = holes.iter().all(|h| slots.get(&h.slot).and_then(|t| convert(&h.conv, t, routed)).is_some_and(|val| set(&mut v, &h.path, val)));
+        if ok && &v == act && serde_json::from_value::<Act>(v).is_ok() {
+            verified += 1;
+        }
+    }
+    let unused: Vec<&String> = names.iter().filter(|n| !holes.iter().any(|h| &h.slot == *n)).collect();
+    let total = examples.len();
+    let good = verified * 10 >= cases.len() * 9;
+    json!({
+        "family": family,
+        "typed": if good { serde_json::to_value(&typed).unwrap_or(Value::Null) } else { Value::Null },
+        "verified": verified, "total": total, "unroutable": unroutable,
+        "skeletons": groups.len(), "unused_slots": unused, "differs": differs,
+        "why": if good { "" } else if groups.len() > 1 { "details change the action in ways no converter explains" } else { "a detail's value is not reproduced" },
+    })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn slots(pairs: &[(&str, &str)]) -> Vec<(String, String)> {
+        pairs.iter().map(|(a, b)| (a.to_string(), b.to_string())).collect()
+    }
+
+    #[test]
+    fn every_template_builds_an_action_or_names_what_is_missing() {
+        // No operation's template may be malformed: with no details it either
+        // builds (operations without details) or reports the missing detail.
+        for (op, t) in registry() {
+            match build(op, &[], "") {
+                Ok(_) => {}
+                Err(BuildError::Missing(_)) | Err(BuildError::Invalid(_)) => assert!(!t.holes.is_empty(), "{op}"),
+                Err(BuildError::Untyped) => panic!("{op} is in the registry but reported untyped"),
+            }
+        }
+    }
+
+    #[test]
+    fn details_become_typed_values_without_an_english_round_trip() {
+        assert_eq!(format!("{:?}", build("VolumeSet(To)", &slots(&[("number", "70")]), "volume to 70").unwrap()), "VolumeSet(To(70))");
+        assert_eq!(format!("{:?}", build("VolumeSet(To)", &slots(&[("number", "seventy")]), "volume at seventy percent").unwrap()), "VolumeSet(To(70))");
+        assert_eq!(format!("{:?}", build("OpenApp", &slots(&[("app", "Safari")]), "open Safari").unwrap()), "OpenApp(\"safari\")");
+        assert_eq!(format!("{:?}", build("EmptyTrash", &[], "empty my trash").unwrap()), "EmptyTrash");
+        // A command line is taken whole, exactly as typed.
+        assert_eq!(format!("{:?}", build("Shell(Run)", &slots(&[("command", "mkdir test")]), "mkdir test").unwrap()), "Shell(Run(\"mkdir test\"))");
+        assert_eq!(format!("{:?}", build("Shell(Run)", &[], "ls -la | head").unwrap()), "Shell(Run(\"ls -la | head\"))");
+    }
+
+    #[test]
+    fn a_missing_or_unreadable_detail_is_reported_not_guessed() {
+        assert!(matches!(build("OpenApp", &[], "open it"), Err(BuildError::Missing(s)) if s == "app"));
+        assert!(matches!(build("VolumeSet(To)", &slots(&[("number", "loud")]), "make it loud"), Err(BuildError::Invalid(s)) if s == "number"));
+        assert!(matches!(build("No(Such(Operation))", &[], "x"), Err(BuildError::Untyped)));
+    }
+
+    #[test]
+    fn which_files_is_read_from_the_request_not_from_the_operation_variant() {
+        // "Selected" and "Given" forms are one operation.
+        assert_eq!(group_of("Media(ConvertVideo)"), group_of("Media(ConvertVideo(Given))"));
+        assert_ne!(group_of("Media(DocToPdf(Selected))"), group_of("Media(ExtractAudio(Selected))"));
+        let mut act = build("Media(DocToPdf(Selected))", &[], "convert Quarterly Review.docx to PDF").unwrap();
+        resolve_sources(&mut act, "convert Quarterly Review.docx to PDF");
+        assert_eq!(format!("{act:?}"), "Media(DocToPdf(Given([\"Quarterly Review.docx\"])))");
+        let mut act = build("Media(DocToPdf(Selected))", &[], "convert this document to PDF").unwrap();
+        resolve_sources(&mut act, "convert this document to PDF");
+        assert_eq!(format!("{act:?}"), "Media(DocToPdf(Selected))");
+    }
+}

@@ -65,6 +65,35 @@ fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
         }
         return Ok(());
     }
+    // Developer check: the new interpreter's outcome for each request (runs nothing).
+    if std::env::args().any(|a| a == "--interpret-lines") {
+        for line in std::io::stdin().lock().lines() {
+            let line = line?;
+            let o = actions::interpret::interpret(&line);
+            let routed = o.routed.map(|r| match r {
+                actions::Routed::Act(a) => serde_json::json!({"act": format!("{a:?}"), "read_only": actions::read_only(&a), "note": o.note}),
+                actions::Routed::Reply(t) => serde_json::json!({"reply": format!("{}{t}", o.note)}),
+            });
+            let reading = o.reading.map(|(b, p)| serde_json::json!({"behavior": format!("{b:?}"), "behavior_p": p.behavior, "op": p.family, "prob": p.prob, "slots": p.slots}));
+            // Choices offered back to the person, as the actions they would ask for.
+            let offers: Vec<String> = actions::take_items().iter().filter_map(|i| i["open"].as_str()?.strip_prefix("ask:").map(str::to_string)).filter_map(|ask| match actions::route(&ask) {
+                Some(actions::Routed::Act(a)) => Some(format!("{a:?}")),
+                _ => None,
+            }).collect();
+            println!("{}", serde_json::json!({"input": line, "routed": routed, "source": format!("{:?}", o.source), "reading": reading, "offers": offers}));
+        }
+        return Ok(());
+    }
+    // Developer tool: derive and verify typed templates (runs nothing).
+    if std::env::args().any(|a| a == "--derive-typed") {
+        for line in std::io::stdin().lock().lines() {
+            let line = line?;
+            if let Ok(row) = serde_json::from_str::<serde_json::Value>(&line) {
+                println!("{}", actions::typed::derive(&row));
+            }
+        }
+        return Ok(());
+    }
     if std::env::args().any(|a| a == "--stdio") {
         return serve_stdio();
     }

@@ -38,7 +38,7 @@ use std::{
 // ---------------------------------------------------------------------------
 
 /// Which files a request is about.
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Target {
     /// The items selected in the front Finder window ("these files", "this file").
     Selection,
@@ -79,14 +79,14 @@ fn named_folder(raw: &str) -> Option<(String, Option<PathBuf>)> {
 }
 
 /// Where moved or copied files go.
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Dest {
     Place(Place),
     /// An external drive, optionally by name ("my USB drive", "the drive called KINGSTON").
     Drive(Option<String>),
 }
 
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum SortBy {
     Name,
     Modified,
@@ -95,7 +95,7 @@ pub enum SortBy {
     Kind,
 }
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Action {
     // 1. Files
     FindText { text: String, kind: Option<Kind>, place: Option<Place> },
@@ -1090,7 +1090,7 @@ fn image_format(r: &Req) -> Option<String> {
 }
 
 /// What a request's source files are.
-fn target(r: &Req) -> Option<Target> {
+pub(super) fn target(r: &Req) -> Option<Target> {
     let paths = raw_paths(&r.raw);
     if !paths.is_empty() {
         return Some(Target::Paths(paths));

@@ -24,6 +24,8 @@ pub mod mac;
 pub mod router;
 pub mod shell;
 pub mod spell;
+pub mod typed;
+pub mod interpret;
 
 use serde_json::{json, Value};
 use std::path::PathBuf;
@@ -31,28 +33,28 @@ use std::path::PathBuf;
 pub use router::route;
 
 /// Requested change in a 0–100 level (volume, brightness).
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum Level {
     Up(u8),
     Down(u8),
     To(u8),
 }
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Place {
     /// "this folder", "here": working folder, else the front Finder window, else home.
     Here,
     Path(PathBuf),
 }
 
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum Sort {
     Newest,
     Largest,
     Name,
 }
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub struct FileQuery {
     pub kind: Option<files::Kind>,
     pub place: Place,
@@ -63,7 +65,7 @@ pub struct FileQuery {
     pub min_bytes: u64,
 }
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Act {
     VolumeGet,
     VolumeSet(Level),
@@ -103,7 +105,7 @@ pub enum Act {
 }
 
 /// What the router decided.
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Routed {
     Act(Act),
     /// A direct reply without running anything (negation, clarification).
@@ -589,8 +591,8 @@ const WORDING_EDGE: f32 = 0.0;
 /// scores within GUIDE_CLOSE of it is offered as a choice instead of shown.
 /// Measured on 235 held-back how-to requests: confidently wrong pages fell from
 /// 86 to 55, and the right page is shown or offered for 133 instead of 121.
-const GUIDE_SURE: f32 = 1.2;
-const GUIDE_CLOSE: f32 = 0.8;
+pub(crate) const GUIDE_SURE: f32 = 1.2;
+pub(crate) const GUIDE_CLOSE: f32 = 0.8;
 
 /// How sure the intent model must be before its reading is used.
 const INTENT_SURE: f32 = 0.8;
@@ -598,7 +600,7 @@ const INTENT_SURE: f32 = 0.8;
 /// Wordings with a tested answer (src/actions/user_phrases.tsv): the rules answer
 /// them, never the model. Adding a line there is the instant fix for a wording the
 /// model gets wrong, with no retraining; the next training run learns it too.
-fn pinned(input: &str) -> bool {
+pub(crate) fn pinned(input: &str) -> bool {
     use std::sync::OnceLock;
     static P: OnceLock<std::collections::HashSet<String>> = OnceLock::new();
     let plain = |t: &str| t.trim().trim_end_matches(['?', '.', '!']).to_lowercase().split_whitespace().collect::<Vec<_>>().join(" ");
@@ -774,7 +776,7 @@ fn route_by_model(input: &str, rules: &Option<Routed>, prediction: Option<&crate
 // pick the correct operation but its Selected template has no filename slot.
 // Resolve explicit files from the original request after validating the template,
 // without changing the selected operation or unrelated arguments.
-fn restore_file_arguments(input: &str, action: &mut Act) {
+pub(crate) fn restore_file_arguments(input: &str, action: &mut Act) {
     use media::{Action::*, Input, Src};
     let Act::Media(action) = action else { return };
     let source = match action {
@@ -827,7 +829,34 @@ mod model_argument_tests {
     }
 }
 
+/// Which reader handles ordinary language. "typed": the model's typed reading
+/// (interpret.rs). "legacy": the phrase rules arbitrated against the model.
+/// OSBOX_PIPELINE overrides; without a model, or with OSBOX_INTENT=off (the data
+/// tools' rules-only mode), only the rules exist.
+pub fn typed_pipeline() -> bool {
+    if std::env::var("OSBOX_INTENT").as_deref() == Ok("off") || crate::intent::model().is_none() {
+        return false;
+    }
+    match std::env::var("OSBOX_PIPELINE").as_deref() {
+        Ok("typed") => true,
+        Ok("legacy") => false,
+        // An older model can't tell "do it" from "don't": it keeps the older reader.
+        _ => DEFAULT_TYPED && crate::intent::reads_behavior(),
+    }
+}
+
+/// The default reader for ordinary language (see `typed_pipeline`).
+const DEFAULT_TYPED: bool = true;
+
 pub fn route_fixing(input: &str) -> Option<(Routed, String)> {
+    if typed_pipeline() {
+        let outcome = interpret::interpret(input);
+        return outcome.routed.map(|r| (r, outcome.note));
+    }
+    route_legacy(input)
+}
+
+pub fn route_legacy(input: &str) -> Option<(Routed, String)> {
     let req = router::normalize(input);
     let prediction = (std::env::var("OSBOX_INTENT").as_deref() != Ok("off"))
         .then(|| crate::intent::predict(input)).flatten();

@@ -1,0 +1,8325 @@
+{
+ "Apps(AddEvent)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Apps",
+     "AddEvent",
+     "title"
+    ],
+    "slot": "title"
+   },
+   {
+    "conv": "when",
+    "path": [
+     "Apps",
+     "AddEvent",
+     "when"
+    ],
+    "slot": "when"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "AddEvent": {
+     "title": {
+      "$": "title"
+     },
+     "when": {
+      "$": "when"
+     }
+    }
+   }
+  }
+ },
+ "Apps(AddReminder)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Apps",
+     "AddReminder",
+     "text"
+    ],
+    "slot": "text"
+   },
+   {
+    "conv": "when",
+    "path": [
+     "Apps",
+     "AddReminder",
+     "when"
+    ],
+    "slot": "when"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "AddReminder": {
+     "text": {
+      "$": "text"
+     },
+     "when": {
+      "$": "when"
+     }
+    }
+   }
+  }
+ },
+ "Apps(Agenda(Today))": {
+  "holes": [],
+  "skeleton": {
+   "Apps": {
+    "Agenda": "Today"
+   }
+  }
+ },
+ "Apps(Agenda(Tomorrow))": {
+  "holes": [],
+  "skeleton": {
+   "Apps": {
+    "Agenda": "Tomorrow"
+   }
+  }
+ },
+ "Apps(AirPlay)": {
+  "holes": [],
+  "skeleton": {
+   "Apps": "AirPlay"
+  }
+ },
+ "Apps(AlertAt(When(Some(In))))": {
+  "holes": [
+   {
+    "conv": "seconds",
+    "path": [
+     "Apps",
+     "AlertAt",
+     "when",
+     "day",
+     "In"
+    ],
+    "slot": "duration"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "AlertAt": {
+     "label": "Time's up",
+     "when": {
+      "day": {
+       "In": {
+        "$": "duration"
+       }
+      },
+      "time": null
+     }
+    }
+   }
+  }
+ },
+ "Apps(AlertAt(When(Some)))": {
+  "holes": [
+   {
+    "conv": "when",
+    "path": [
+     "Apps",
+     "AlertAt",
+     "when"
+    ],
+    "slot": "when"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "AlertAt": {
+     "label": "Time's up",
+     "when": {
+      "$": "when"
+     }
+    }
+   }
+  }
+ },
+ "Apps(AppVersion)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Apps",
+     "AppVersion"
+    ],
+    "slot": "app"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "AppVersion": {
+     "$": "app"
+    }
+   }
+  }
+ },
+ "Apps(BrowserDownloads(None))": {
+  "holes": [],
+  "skeleton": {
+   "Apps": {
+    "BrowserDownloads": null
+   }
+  }
+ },
+ "Apps(BrowserDownloads(Some))": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "Apps",
+     "BrowserDownloads"
+    ],
+    "slot": "browser"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "BrowserDownloads": {
+     "$": "browser"
+    }
+   }
+  }
+ },
+ "Apps(BrowserSlow(None))": {
+  "holes": [],
+  "skeleton": {
+   "Apps": {
+    "BrowserSlow": null
+   }
+  }
+ },
+ "Apps(BrowserSlow(Some))": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "Apps",
+     "BrowserSlow"
+    ],
+    "slot": "browser"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "BrowserSlow": {
+     "$": "browser"
+    }
+   }
+  }
+ },
+ "Apps(CantOpen(None))": {
+  "holes": [],
+  "skeleton": {
+   "Apps": {
+    "CantOpen": null
+   }
+  }
+ },
+ "Apps(CantOpen(Some))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Apps",
+     "CantOpen"
+    ],
+    "slot": "app"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "CantOpen": {
+     "$": "app"
+    }
+   }
+  }
+ },
+ "Apps(ClearHistory(None))": {
+  "holes": [],
+  "skeleton": {
+   "Apps": {
+    "ClearHistory": null
+   }
+  }
+ },
+ "Apps(ClearHistory(Some))": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "Apps",
+     "ClearHistory"
+    ],
+    "slot": "browser"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "ClearHistory": {
+     "$": "browser"
+    }
+   }
+  }
+ },
+ "Apps(DefaultAppGet)": {
+  "holes": [
+   {
+    "conv": "list",
+    "path": [
+     "Apps",
+     "DefaultAppGet"
+    ],
+    "slot": "ext"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "DefaultAppGet": {
+     "$": "ext"
+    }
+   }
+  }
+ },
+ "Apps(DefaultAppSet)": {
+  "holes": [
+   {
+    "conv": "list",
+    "path": [
+     "Apps",
+     "DefaultAppSet",
+     "exts"
+    ],
+    "slot": "kind"
+   },
+   {
+    "conv": "command",
+    "path": [
+     "Apps",
+     "DefaultAppSet",
+     "app"
+    ],
+    "slot": "app"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "DefaultAppSet": {
+     "app": {
+      "$": "app"
+     },
+     "exts": {
+      "$": "kind"
+     }
+    }
+   }
+  }
+ },
+ "Apps(DefaultBrowserGet)": {
+  "holes": [],
+  "skeleton": {
+   "Apps": "DefaultBrowserGet"
+  }
+ },
+ "Apps(DefaultBrowserSet)": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "Apps",
+     "DefaultBrowserSet"
+    ],
+    "slot": "browser"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "DefaultBrowserSet": {
+     "$": "browser"
+    }
+   }
+  }
+ },
+ "Apps(EmailFile(Some))": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Apps",
+     "EmailFile",
+     "to"
+    ],
+    "slot": "person"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "EmailFile": {
+     "file": null,
+     "to": {
+      "$": "person"
+     }
+    }
+   }
+  }
+ },
+ "Apps(FindContact)": {
+  "holes": [
+   {
+    "conv": "bare",
+    "path": [
+     "Apps",
+     "FindContact"
+    ],
+    "slot": "person"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "FindContact": {
+     "$": "person"
+    }
+   }
+  }
+ },
+ "Apps(FindNote)": {
+  "holes": [
+   {
+    "conv": "bare",
+    "path": [
+     "Apps",
+     "FindNote"
+    ],
+    "slot": "query"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "FindNote": {
+     "$": "query"
+    }
+   }
+  }
+ },
+ "Apps(ListApps)": {
+  "holes": [],
+  "skeleton": {
+   "Apps": "ListApps"
+  }
+ },
+ "Apps(ListAutomations)": {
+  "holes": [],
+  "skeleton": {
+   "Apps": "ListAutomations"
+  }
+ },
+ "Apps(ListShortcuts)": {
+  "holes": [],
+  "skeleton": {
+   "Apps": "ListShortcuts"
+  }
+ },
+ "Apps(MacUpdates)": {
+  "holes": [],
+  "skeleton": {
+   "Apps": "MacUpdates"
+  }
+ },
+ "Apps(Media(Next))": {
+  "holes": [],
+  "skeleton": {
+   "Apps": {
+    "Media": "Next"
+   }
+  }
+ },
+ "Apps(Media(PlayPause))": {
+  "holes": [],
+  "skeleton": {
+   "Apps": {
+    "Media": "PlayPause"
+   }
+  }
+ },
+ "Apps(Media(Previous))": {
+  "holes": [],
+  "skeleton": {
+   "Apps": {
+    "Media": "Previous"
+   }
+  }
+ },
+ "Apps(Media(Start))": {
+  "holes": [],
+  "skeleton": {
+   "Apps": {
+    "Media": "Start"
+   }
+  }
+ },
+ "Apps(NewNote)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Apps",
+     "NewNote"
+    ],
+    "slot": "text"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "NewNote": {
+     "$": "text"
+    }
+   }
+  }
+ },
+ "Apps(NowPlaying)": {
+  "holes": [],
+  "skeleton": {
+   "Apps": "NowPlaying"
+  }
+ },
+ "Apps(PlayPlaylist)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Apps",
+     "PlayPlaylist"
+    ],
+    "slot": "playlist"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "PlayPlaylist": {
+     "$": "playlist"
+    }
+   }
+  }
+ },
+ "Apps(PrivateWindow(None))": {
+  "holes": [],
+  "skeleton": {
+   "Apps": {
+    "PrivateWindow": null
+   }
+  }
+ },
+ "Apps(PrivateWindow(Some))": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "Apps",
+     "PrivateWindow"
+    ],
+    "slot": "browser"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "PrivateWindow": {
+     "$": "browser"
+    }
+   }
+  }
+ },
+ "Apps(RemoveAutomation)": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "Apps",
+     "RemoveAutomation"
+    ],
+    "slot": "name"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "RemoveAutomation": {
+     "$": "name"
+    }
+   }
+  }
+ },
+ "Apps(RunShortcut)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Apps",
+     "RunShortcut"
+    ],
+    "slot": "name"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "RunShortcut": {
+     "$": "name"
+    }
+   }
+  }
+ },
+ "Apps(Schedule(Daily))": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "time",
+    "path": [
+     "Apps",
+     "Schedule",
+     "repeat",
+     "Daily"
+    ],
+    "slot": "when"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "Schedule": {
+     "repeat": {
+      "Daily": {
+       "$": "when"
+      }
+     },
+     "task": "EmptyTrash"
+    }
+   }
+  }
+ },
+ "Apps(Schedule(Notify))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Apps",
+     "Schedule",
+     "task",
+     "Notify"
+    ],
+    "slot": "text"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "Schedule": {
+     "repeat": "Hourly",
+     "task": {
+      "Notify": {
+       "$": "text"
+      }
+     }
+    }
+   }
+  }
+ },
+ "Apps(Schedule(OpenWebsite))": {
+  "holes": [
+   {
+    "conv": "url",
+    "path": [
+     "Apps",
+     "Schedule",
+     "task",
+     "OpenWebsite"
+    ],
+    "slot": "site"
+   },
+   {
+    "conv": "time",
+    "path": [
+     "Apps",
+     "Schedule",
+     "repeat",
+     "Daily"
+    ],
+    "slot": "time"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "Schedule": {
+     "repeat": {
+      "Daily": {
+       "$": "time"
+      }
+     },
+     "task": {
+      "OpenWebsite": {
+       "$": "site"
+      }
+     }
+    }
+   }
+  }
+ },
+ "Apps(ShowReminders)": {
+  "holes": [],
+  "skeleton": {
+   "Apps": "ShowReminders"
+  }
+ },
+ "Apps(Timer)": {
+  "holes": [
+   {
+    "conv": "seconds",
+    "path": [
+     "Apps",
+     "Timer",
+     "secs"
+    ],
+    "slot": "duration"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "Timer": {
+     "label": "Timer",
+     "secs": {
+      "$": "duration"
+     }
+    }
+   }
+  }
+ },
+ "Apps(Uninstall)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Apps",
+     "Uninstall"
+    ],
+    "slot": "app"
+   }
+  ],
+  "skeleton": {
+   "Apps": {
+    "Uninstall": {
+     "$": "app"
+    }
+   }
+  }
+ },
+ "Apps(UnreadMail)": {
+  "holes": [],
+  "skeleton": {
+   "Apps": "UnreadMail"
+  }
+ },
+ "BrightnessGet": {
+  "holes": [],
+  "skeleton": "BrightnessGet"
+ },
+ "BrightnessSet(Down)": {
+  "holes": [
+   {
+    "conv": "int",
+    "default": 10,
+    "path": [
+     "BrightnessSet",
+     "Down"
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "BrightnessSet": {
+    "Down": {
+     "$": "number"
+    }
+   }
+  }
+ },
+ "BrightnessSet(To)": {
+  "holes": [
+   {
+    "conv": "int",
+    "path": [
+     "BrightnessSet",
+     "To"
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "BrightnessSet": {
+    "To": {
+     "$": "number"
+    }
+   }
+  }
+ },
+ "BrightnessSet(Up)": {
+  "holes": [
+   {
+    "conv": "int",
+    "default": 10,
+    "path": [
+     "BrightnessSet",
+     "Up"
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "BrightnessSet": {
+    "Up": {
+     "$": "number"
+    }
+   }
+  }
+ },
+ "DevTools(Background)": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": "Background"
+  }
+ },
+ "DevTools(CertCheck)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "CertCheck"
+    ],
+    "slot": "site"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "CertCheck": {
+     "$": "site"
+    }
+   }
+  }
+ },
+ "DevTools(DevClean(Brew))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "DevClean": "Brew"
+   }
+  }
+ },
+ "DevTools(DevClean(DerivedData))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "DevClean": "DerivedData"
+   }
+  }
+ },
+ "DevTools(DevClean(DeviceSupport))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "DevClean": "DeviceSupport"
+   }
+  }
+ },
+ "DevTools(DevClean(Gradle))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "DevClean": "Gradle"
+   }
+  }
+ },
+ "DevTools(DevClean(NodeModules(None)))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "DevClean": {
+     "NodeModules": null
+    }
+   }
+  }
+ },
+ "DevTools(DevClean(NodeModules(Some)))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "DevClean",
+     "NodeModules"
+    ],
+    "slot": "project"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "DevClean": {
+     "NodeModules": {
+      "$": "project"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(DevClean(Npm))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "DevClean": "Npm"
+   }
+  }
+ },
+ "DevTools(DevClean(Pip))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "DevClean": "Pip"
+   }
+  }
+ },
+ "DevTools(DevClean(Pods))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "DevClean": "Pods"
+   }
+  }
+ },
+ "DevTools(DevClean(Simulators))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "DevClean": "Simulators"
+   }
+  }
+ },
+ "DevTools(DevClean(Yarn))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "DevClean": "Yarn"
+   }
+  }
+ },
+ "DevTools(DevReport)": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": "DevReport"
+  }
+ },
+ "DevTools(DevSpace)": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": "DevSpace"
+  }
+ },
+ "DevTools(FindProject(None))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "FindProject": null
+   }
+  }
+ },
+ "DevTools(FindProject(Some))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "FindProject"
+    ],
+    "slot": "project"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "FindProject": {
+     "$": "project"
+    }
+   }
+  }
+ },
+ "DevTools(Git(Alias))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Alias",
+     0
+    ],
+    "slot": "name"
+   },
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Alias",
+     1
+    ],
+    "slot": "command"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Alias": [
+      {
+       "$": "name"
+      },
+      {
+       "$": "command"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "DevTools(Git(AmendAdd(None)))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "AmendAdd": null
+    }
+   }
+  }
+ },
+ "DevTools(Git(AmendAdd(Some)))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "AmendAdd"
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "AmendAdd": {
+      "$": "file"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(ApplyPatch))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "ApplyPatch"
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "ApplyPatch": {
+      "$": "file"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Bisect(Bad)))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Bisect": "Bad"
+    }
+   }
+  }
+ },
+ "DevTools(Git(Bisect(Good)))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Bisect": "Good"
+    }
+   }
+  }
+ },
+ "DevTools(Git(Bisect(Start(None))))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Bisect": {
+      "Start": null
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Bisect(Stop)))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Bisect": "Stop"
+    }
+   }
+  }
+ },
+ "DevTools(Git(Blame))": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "text",
+    "path": [
+     "DevTools",
+     "Git",
+     "Blame",
+     "file"
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Blame": {
+      "file": {
+       "$": "file"
+      },
+      "from": null,
+      "to": null
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(CherryPick))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "CherryPick"
+    ],
+    "slot": "commit"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "CherryPick": {
+      "$": "commit"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Clean))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "Clean"
+   }
+  }
+ },
+ "DevTools(Git(CleanMerged))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "CleanMerged"
+   }
+  }
+ },
+ "DevTools(Git(Clone))": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Clone",
+     "url"
+    ],
+    "slot": "url"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Clone": {
+      "shallow": false,
+      "url": {
+       "$": "url"
+      }
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Compare(Some)))": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Compare",
+     "base"
+    ],
+    "slot": "branch"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Compare": {
+      "base": {
+       "$": "branch"
+      },
+      "other": null
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Continue))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "Continue"
+   }
+  }
+ },
+ "DevTools(Git(Contributors))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "Contributors"
+   }
+  }
+ },
+ "DevTools(Git(DefaultBranch))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "DefaultBranch"
+    ],
+    "slot": "branch"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "DefaultBranch": {
+      "$": "branch"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(DeleteBranch))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "DeleteBranch"
+    ],
+    "slot": "branch"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "DeleteBranch": {
+      "$": "branch"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(DeleteRemoteBranch))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "DeleteRemoteBranch"
+    ],
+    "slot": "branch"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "DeleteRemoteBranch": {
+      "$": "branch"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(DeleteTag))": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "DeleteTag",
+     "name"
+    ],
+    "slot": "tag"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "DeleteTag": {
+      "name": {
+       "$": "tag"
+      },
+      "remote": false
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Describe))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "Describe"
+   }
+  }
+ },
+ "DevTools(Git(Detached))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "Detached"
+   }
+  }
+ },
+ "DevTools(Git(Fetch))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "Fetch"
+   }
+  }
+ },
+ "DevTools(Git(FileHistory))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "FileHistory"
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "FileHistory": {
+      "$": "file"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(FixRejected))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "FixRejected"
+   }
+  }
+ },
+ "DevTools(Git(ForcePush))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "ForcePush"
+   }
+  }
+ },
+ "DevTools(Git(Fsck))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "Fsck"
+   }
+  }
+ },
+ "DevTools(Git(Hooks))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "Hooks"
+   }
+  }
+ },
+ "DevTools(Git(IgnoreJunk))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "IgnoreJunk"
+   }
+  }
+ },
+ "DevTools(Git(IsRepo))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "IsRepo"
+   }
+  }
+ },
+ "DevTools(Git(Keep { mine: true, file: None }))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Keep": {
+      "file": null,
+      "mine": true
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Keep(Some)))": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Keep",
+     "file"
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Keep": {
+      "file": {
+       "$": "file"
+      },
+      "mine": true
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Keychain))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "Keychain"
+   }
+  }
+ },
+ "DevTools(Git(Lfs(None)))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Lfs": null
+    }
+   }
+  }
+ },
+ "DevTools(Git(Lfs(Some)))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Lfs"
+    ],
+    "slot": "pattern"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Lfs": {
+      "$": "pattern"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(LineEndings))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "LineEndings"
+   }
+  }
+ },
+ "DevTools(Git(MakePatch))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "MakePatch"
+   }
+  }
+ },
+ "DevTools(Git(Merge))": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Merge",
+     "branch"
+    ],
+    "slot": "branch"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Merge": {
+      "branch": {
+       "$": "branch"
+      },
+      "into": null
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Move))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Move",
+     0
+    ],
+    "slot": "file"
+   },
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Move",
+     1
+    ],
+    "slot": "newname"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Move": [
+      {
+       "$": "file"
+      },
+      {
+       "$": "newname"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "DevTools(Git(Protocol(Some(false))))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Protocol": false
+    }
+   }
+  }
+ },
+ "DevTools(Git(Protocol(Some(true))))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Protocol": true
+    }
+   }
+  }
+ },
+ "DevTools(Git(PullMode(false)))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "PullMode": false
+    }
+   }
+  }
+ },
+ "DevTools(Git(PullMode(true)))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "PullMode": true
+    }
+   }
+  }
+ },
+ "DevTools(Git(Purge))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Purge"
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Purge": {
+      "$": "file"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(PushTags(None)))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "PushTags": null
+    }
+   }
+  }
+ },
+ "DevTools(Git(PushTags(Some)))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "PushTags"
+    ],
+    "slot": "tag"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "PushTags": {
+      "$": "tag"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(RecoverAt))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "RecoverAt"
+    ],
+    "slot": "commit"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "RecoverAt": {
+      "$": "commit"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Reflog))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "Reflog"
+   }
+  }
+ },
+ "DevTools(Git(RemoteAdd))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "RemoteAdd"
+    ],
+    "slot": "url"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "RemoteAdd": {
+      "$": "url"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(RemoteRemove(None)))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "RemoteRemove": null
+    }
+   }
+  }
+ },
+ "DevTools(Git(RemoteRemove(Some)))": {
+  "holes": [
+   {
+    "conv": "text",
+    "path": [
+     "DevTools",
+     "Git",
+     "RemoteRemove"
+    ],
+    "slot": "remote"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "RemoteRemove": {
+      "$": "remote"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(RemoteSet))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "RemoteSet"
+    ],
+    "slot": "url"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "RemoteSet": {
+      "$": "url"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Remove))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Remove"
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Remove": {
+      "$": "file"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(RemoveSecret(None)))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "RemoveSecret": null
+    }
+   }
+  }
+ },
+ "DevTools(Git(RemoveSecret(Some)))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "RemoveSecret"
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "RemoveSecret": {
+      "$": "file"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(RenameBranch(Some)))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "RenameBranch",
+     "from"
+    ],
+    "slot": "old"
+   },
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "RenameBranch",
+     "to"
+    ],
+    "slot": "new"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "RenameBranch": {
+      "from": {
+       "$": "old"
+      },
+      "to": {
+       "$": "new"
+      }
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(RenameBranch))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "RenameBranch",
+     "to"
+    ],
+    "slot": "branch"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "RenameBranch": {
+      "from": null,
+      "to": {
+       "$": "branch"
+      }
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(RepoSize))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "RepoSize"
+   }
+  }
+ },
+ "DevTools(Git(RestoreDeleted))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "RestoreDeleted"
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "RestoreDeleted": {
+      "$": "file"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Revert(None)))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Revert": null
+    }
+   }
+  }
+ },
+ "DevTools(Git(Revert(Some)))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Revert"
+    ],
+    "slot": "commit"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Revert": {
+      "$": "commit"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Reword))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Reword"
+    ],
+    "slot": "message"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Reword": {
+      "$": "message"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(SearchCode))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "SearchCode"
+    ],
+    "slot": "query"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "SearchCode": {
+      "$": "query"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(ShowCommit(None)))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "ShowCommit": null
+    }
+   }
+  }
+ },
+ "DevTools(Git(ShowCommit(Some)))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "ShowCommit"
+    ],
+    "slot": "commit"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "ShowCommit": {
+      "$": "commit"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(SignCommits))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "SignCommits"
+   }
+  }
+ },
+ "DevTools(Git(Sparse))": {
+  "holes": [
+   {
+    "conv": "list",
+    "path": [
+     "DevTools",
+     "Git",
+     "Sparse"
+    ],
+    "slot": "folder"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Sparse": {
+      "$": "folder"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(SparseOff))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "SparseOff"
+   }
+  }
+ },
+ "DevTools(Git(Squash))": {
+  "holes": [
+   {
+    "conv": "int",
+    "path": [
+     "DevTools",
+     "Git",
+     "Squash",
+     0
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Squash": [
+      {
+       "$": "number"
+      },
+      null
+     ]
+    }
+   }
+  }
+ },
+ "DevTools(Git(Stage))": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Stage",
+     0
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Stage": [
+      {
+       "$": "file"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "DevTools(Git(StashDrop))": {
+  "holes": [
+   {
+    "conv": "int",
+    "path": [
+     "DevTools",
+     "Git",
+     "StashDrop"
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "StashDrop": {
+      "$": "number"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(StashShow))": {
+  "holes": [
+   {
+    "conv": "int",
+    "default": 0,
+    "path": [
+     "DevTools",
+     "Git",
+     "StashShow"
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "StashShow": {
+      "$": "number"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Submodules))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "Submodules"
+   }
+  }
+ },
+ "DevTools(Git(SyncFork(None)))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "SyncFork": null
+    }
+   }
+  }
+ },
+ "DevTools(Git(Tag))": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Tag",
+     "name"
+    ],
+    "slot": "tag"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Tag": {
+      "message": null,
+      "name": {
+       "$": "tag"
+      }
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Tags))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "Tags"
+   }
+  }
+ },
+ "DevTools(Git(Tidy))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "Tidy"
+   }
+  }
+ },
+ "DevTools(Git(Unstage(None)))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Unstage": null
+    }
+   }
+  }
+ },
+ "DevTools(Git(Unstage(Some)))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Unstage"
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Unstage": {
+      "$": "file"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Untrack))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Untrack"
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Untrack": {
+      "$": "file"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(UpdateFrom(Some)))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "UpdateFrom"
+    ],
+    "slot": "branch"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "UpdateFrom": {
+      "$": "branch"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(WhyIgnored))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "WhyIgnored"
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "WhyIgnored": {
+      "$": "file"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(WorktreeAdd))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "WorktreeAdd"
+    ],
+    "slot": "branch"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "WorktreeAdd": {
+      "$": "branch"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(WorktreeList))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": "WorktreeList"
+   }
+  }
+ },
+ "DevTools(Git(WorktreeRemove))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "WorktreeRemove"
+    ],
+    "slot": "branch"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "WorktreeRemove": {
+      "$": "branch"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(Git(Zip(None)))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Zip": null
+    }
+   }
+  }
+ },
+ "DevTools(Git(Zip(Some)))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Git",
+     "Zip"
+    ],
+    "slot": "tag"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Git": {
+     "Zip": {
+      "$": "tag"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(HistoryToday)": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": "HistoryToday"
+  }
+ },
+ "DevTools(HttpTest)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "HttpTest"
+    ],
+    "slot": "url"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "HttpTest": {
+     "$": "url"
+    }
+   }
+  }
+ },
+ "DevTools(InstallDevTools)": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": "InstallDevTools"
+  }
+ },
+ "DevTools(ListEnv)": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": "ListEnv"
+  }
+ },
+ "DevTools(MakeRunnable)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "MakeRunnable"
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "MakeRunnable": {
+     "$": "file"
+    }
+   }
+  }
+ },
+ "DevTools(NewProject)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "NewProject"
+    ],
+    "slot": "name"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "NewProject": {
+     "$": "name"
+    }
+   }
+  }
+ },
+ "DevTools(NpmFix)": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": "NpmFix"
+  }
+ },
+ "DevTools(OpenLocal(None))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "OpenLocal": null
+   }
+  }
+ },
+ "DevTools(OpenLocal(Some))": {
+  "holes": [
+   {
+    "conv": "int",
+    "path": [
+     "DevTools",
+     "OpenLocal"
+    ],
+    "slot": "port"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "OpenLocal": {
+     "$": "port"
+    }
+   }
+  }
+ },
+ "DevTools(Phone(None))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Phone": null
+   }
+  }
+ },
+ "DevTools(Phone(Some))": {
+  "holes": [
+   {
+    "conv": "int",
+    "path": [
+     "DevTools",
+     "Phone"
+    ],
+    "slot": "port"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Phone": {
+     "$": "port"
+    }
+   }
+  }
+ },
+ "DevTools(PortFree)": {
+  "holes": [
+   {
+    "conv": "int",
+    "path": [
+     "DevTools",
+     "PortFree"
+    ],
+    "slot": "port"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "PortFree": {
+     "$": "port"
+    }
+   }
+  }
+ },
+ "DevTools(PortWho)": {
+  "holes": [
+   {
+    "conv": "int",
+    "path": [
+     "DevTools",
+     "PortWho"
+    ],
+    "slot": "port"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "PortWho": {
+     "$": "port"
+    }
+   }
+  }
+ },
+ "DevTools(Reachable(None))": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "Reachable": null
+   }
+  }
+ },
+ "DevTools(Reachable(Some))": {
+  "holes": [
+   {
+    "conv": "int",
+    "path": [
+     "DevTools",
+     "Reachable"
+    ],
+    "slot": "port"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Reachable": {
+     "$": "port"
+    }
+   }
+  }
+ },
+ "DevTools(RepairProfile)": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": "RepairProfile"
+  }
+ },
+ "DevTools(Repeat)": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": "Repeat"
+  }
+ },
+ "DevTools(RestoreSettings)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "RestoreSettings"
+    ],
+    "slot": "setting"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "RestoreSettings": {
+     "$": "setting"
+    }
+   }
+  }
+ },
+ "DevTools(SaveScript)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "SaveScript",
+     "name"
+    ],
+    "slot": "name"
+   },
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "SaveScript",
+     "commands"
+    ],
+    "slot": "command"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "SaveScript": {
+     "commands": {
+      "$": "command"
+     },
+     "name": {
+      "$": "name"
+     }
+    }
+   }
+  }
+ },
+ "DevTools(SearchHistory { term: None, yesterday: true })": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": {
+    "SearchHistory": {
+     "term": null,
+     "yesterday": true
+    }
+   }
+  }
+ },
+ "DevTools(SshKey)": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": "SshKey"
+  }
+ },
+ "DevTools(StopProgram)": {
+  "holes": [
+   {
+    "conv": "int",
+    "path": [
+     "DevTools",
+     "StopProgram"
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "StopProgram": {
+     "$": "number"
+    }
+   }
+  }
+ },
+ "DevTools(Stuck)": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": "Stuck"
+  }
+ },
+ "DevTools(SwitchShell)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "SwitchShell"
+    ],
+    "slot": "shell"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "SwitchShell": {
+     "$": "shell"
+    }
+   }
+  }
+ },
+ "DevTools(TestGithub)": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": "TestGithub"
+  }
+ },
+ "DevTools(UndoProfile)": {
+  "holes": [],
+  "skeleton": {
+   "DevTools": "UndoProfile"
+  }
+ },
+ "DevTools(Unquarantine)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "Unquarantine"
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "Unquarantine": {
+     "$": "file"
+    }
+   }
+  }
+ },
+ "DevTools(WhyNot)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "DevTools",
+     "WhyNot"
+    ],
+    "slot": "task"
+   }
+  ],
+  "skeleton": {
+   "DevTools": {
+    "WhyNot": {
+     "$": "task"
+    }
+   }
+  }
+ },
+ "Devices(BackupNow)": {
+  "holes": [],
+  "skeleton": {
+   "Devices": "BackupNow"
+  }
+ },
+ "Devices(BackupSettings)": {
+  "holes": [],
+  "skeleton": {
+   "Devices": "BackupSettings"
+  }
+ },
+ "Devices(BackupStatus)": {
+  "holes": [],
+  "skeleton": {
+   "Devices": "BackupStatus"
+  }
+ },
+ "Devices(CheckDrive(None))": {
+  "holes": [],
+  "skeleton": {
+   "Devices": {
+    "CheckDrive": null
+   }
+  }
+ },
+ "Devices(ClearPrintJobs)": {
+  "holes": [],
+  "skeleton": {
+   "Devices": "ClearPrintJobs"
+  }
+ },
+ "Devices(DefaultPrinter)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Devices",
+     "DefaultPrinter"
+    ],
+    "slot": "printer"
+   }
+  ],
+  "skeleton": {
+   "Devices": {
+    "DefaultPrinter": {
+     "$": "printer"
+    }
+   }
+  }
+ },
+ "Devices(Eject(None))": {
+  "holes": [],
+  "skeleton": {
+   "Devices": {
+    "Eject": null
+   }
+  }
+ },
+ "Devices(Eject(Some))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Devices",
+     "Eject"
+    ],
+    "slot": "drive"
+   }
+  ],
+  "skeleton": {
+   "Devices": {
+    "Eject": {
+     "$": "drive"
+    }
+   }
+  }
+ },
+ "Devices(FixPrinter(None))": {
+  "holes": [],
+  "skeleton": {
+   "Devices": {
+    "FixPrinter": null
+   }
+  }
+ },
+ "Devices(FixPrinter(Some))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Devices",
+     "FixPrinter"
+    ],
+    "slot": "printer"
+   }
+  ],
+  "skeleton": {
+   "Devices": {
+    "FixPrinter": {
+     "$": "printer"
+    }
+   }
+  }
+ },
+ "Devices(FormatAdvice)": {
+  "holes": [],
+  "skeleton": {
+   "Devices": "FormatAdvice"
+  }
+ },
+ "Devices(FormatForBoth { drive: None, label: None })": {
+  "holes": [],
+  "skeleton": {
+   "Devices": {
+    "FormatForBoth": {
+     "drive": null,
+     "label": null
+    }
+   }
+  }
+ },
+ "Devices(FormatForBoth(Some))": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Devices",
+     "FormatForBoth",
+     "label"
+    ],
+    "slot": "name"
+   }
+  ],
+  "skeleton": {
+   "Devices": {
+    "FormatForBoth": {
+     "drive": null,
+     "label": {
+      "$": "name"
+     }
+    }
+   }
+  }
+ },
+ "Devices(ListDrives)": {
+  "holes": [],
+  "skeleton": {
+   "Devices": "ListDrives"
+  }
+ },
+ "Devices(ListPrinters)": {
+  "holes": [],
+  "skeleton": {
+   "Devices": "ListPrinters"
+  }
+ },
+ "Devices(MacDiskHealth)": {
+  "holes": [],
+  "skeleton": {
+   "Devices": "MacDiskHealth"
+  }
+ },
+ "Devices(PrintFile(Some))": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Devices",
+     "PrintFile",
+     "file"
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "Devices": {
+    "PrintFile": {
+     "copies": 2,
+     "file": {
+      "$": "file"
+     },
+     "kind": null,
+     "printer": null
+    }
+   }
+  }
+ },
+ "Devices(PrintFile)": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "int",
+    "default": 1,
+    "path": [
+     "Devices",
+     "PrintFile",
+     "copies"
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "Devices": {
+    "PrintFile": {
+     "copies": {
+      "$": "number"
+     },
+     "file": null,
+     "kind": null,
+     "printer": null
+    }
+   }
+  }
+ },
+ "Devices(PrinterSettings)": {
+  "holes": [],
+  "skeleton": {
+   "Devices": "PrinterSettings"
+  }
+ },
+ "Devices(ScamEscape)": {
+  "holes": [],
+  "skeleton": {
+   "Devices": "ScamEscape"
+  }
+ },
+ "Devices(SecurityCheck)": {
+  "holes": [],
+  "skeleton": {
+   "Devices": "SecurityCheck"
+  }
+ },
+ "Devices(WhereFrom(None))": {
+  "holes": [],
+  "skeleton": {
+   "Devices": {
+    "WhereFrom": null
+   }
+  }
+ },
+ "Devices(WhyCantEject(None))": {
+  "holes": [],
+  "skeleton": {
+   "Devices": {
+    "WhyCantEject": null
+   }
+  }
+ },
+ "Devices(WhyCantEject(Some))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Devices",
+     "WhyCantEject"
+    ],
+    "slot": "drive"
+   }
+  ],
+  "skeleton": {
+   "Devices": {
+    "WhyCantEject": {
+     "$": "drive"
+    }
+   }
+  }
+ },
+ "Devices(WhyReadOnly(None))": {
+  "holes": [],
+  "skeleton": {
+   "Devices": {
+    "WhyReadOnly": null
+   }
+  }
+ },
+ "EmptyTrash": {
+  "holes": [],
+  "skeleton": "EmptyTrash"
+ },
+ "Everyday(AllWindows)": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": "AllWindows"
+  }
+ },
+ "Everyday(BackupExclude { path: None, exclude: true })": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": {
+    "BackupExclude": {
+     "exclude": true,
+     "path": null
+    }
+   }
+  }
+ },
+ "Everyday(ClearDownloads)": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": "ClearDownloads"
+  }
+ },
+ "Everyday(ClipboardOneLine)": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": "ClipboardOneLine"
+  }
+ },
+ "Everyday(CopyDate)": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": "CopyDate"
+  }
+ },
+ "Everyday(DesktopIcons(false))": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": {
+    "DesktopIcons": false
+   }
+  }
+ },
+ "Everyday(FoldersFirst(true))": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": {
+    "FoldersFirst": true
+   }
+  }
+ },
+ "Everyday(NewDocument(Text))": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": {
+    "NewDocument": "Text"
+   }
+  }
+ },
+ "Everyday(NewFinderWindow)": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": "NewFinderWindow"
+  }
+ },
+ "Everyday(NoteAppend)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Everyday",
+     "NoteAppend",
+     "text"
+    ],
+    "slot": "text"
+   },
+   {
+    "conv": "command",
+    "path": [
+     "Everyday",
+     "NoteAppend",
+     "note"
+    ],
+    "slot": "note"
+   }
+  ],
+  "skeleton": {
+   "Everyday": {
+    "NoteAppend": {
+     "note": {
+      "$": "note"
+     },
+     "text": {
+      "$": "text"
+     }
+    }
+   }
+  }
+ },
+ "Everyday(NotesList)": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": "NotesList"
+  }
+ },
+ "Everyday(OpenClipboardLink)": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": "OpenClipboardLink"
+  }
+ },
+ "Everyday(OpenSiri)": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": "OpenSiri"
+  }
+ },
+ "Everyday(PhotosCount)": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": "PhotosCount"
+  }
+ },
+ "Everyday(Ports)": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": "Ports"
+  }
+ },
+ "Everyday(ShareWithUsers)": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": "ShareWithUsers"
+  }
+ },
+ "Everyday(Shuffle)": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": "Shuffle"
+  }
+ },
+ "Everyday(SleepBlockers)": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": "SleepBlockers"
+  }
+ },
+ "Everyday(Spell)": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "Everyday",
+     "Spell"
+    ],
+    "slot": "word"
+   }
+  ],
+  "skeleton": {
+   "Everyday": {
+    "Spell": {
+     "$": "word"
+    }
+   }
+  }
+ },
+ "Everyday(Stopwatch(Start))": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": {
+    "Stopwatch": "Start"
+   }
+  }
+ },
+ "Everyday(TrashAutoEmpty(true))": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": {
+    "TrashAutoEmpty": true
+   }
+  }
+ },
+ "Everyday(TrashWarning(false))": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": {
+    "TrashWarning": false
+   }
+  }
+ },
+ "Everyday(WakeReasons)": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": "WakeReasons"
+  }
+ },
+ "Everyday(WhereAmI)": {
+  "holes": [],
+  "skeleton": {
+   "Everyday": "WhereAmI"
+  }
+ },
+ "FindFiles(FileQuery(Some(Kind)))": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "kind",
+    "path": [
+     "FindFiles",
+     "kind"
+    ],
+    "slot": "kind"
+   }
+  ],
+  "skeleton": {
+   "FindFiles": {
+    "days": null,
+    "kind": {
+     "$": "kind"
+    },
+    "limit": 30,
+    "min_bytes": 0,
+    "name": null,
+    "place": "Here",
+    "sort": "Newest"
+   }
+  }
+ },
+ "FindFiles(FileQuery(Some))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "FindFiles",
+     "name"
+    ],
+    "slot": "name"
+   }
+  ],
+  "skeleton": {
+   "FindFiles": {
+    "days": null,
+    "kind": null,
+    "limit": 30,
+    "min_bytes": 0,
+    "name": {
+     "$": "name"
+    },
+    "place": "Here",
+    "sort": "Newest"
+   }
+  }
+ },
+ "Git(Abort)": {
+  "holes": [],
+  "skeleton": {
+   "Git": "Abort"
+  }
+ },
+ "Git(Branch)": {
+  "holes": [],
+  "skeleton": {
+   "Git": "Branch"
+  }
+ },
+ "Git(Branches)": {
+  "holes": [],
+  "skeleton": {
+   "Git": "Branches"
+  }
+ },
+ "Git(Conflicts)": {
+  "holes": [],
+  "skeleton": {
+   "Git": "Conflicts"
+  }
+ },
+ "Git(Diff)": {
+  "holes": [],
+  "skeleton": {
+   "Git": "Diff"
+  }
+ },
+ "Git(Discard(None))": {
+  "holes": [],
+  "skeleton": {
+   "Git": {
+    "Discard": null
+   }
+  }
+ },
+ "Git(Identity)": {
+  "holes": [],
+  "skeleton": {
+   "Git": "Identity"
+  }
+ },
+ "Git(Init)": {
+  "holes": [],
+  "skeleton": {
+   "Git": "Init"
+  }
+ },
+ "Git(Log)": {
+  "holes": [],
+  "skeleton": {
+   "Git": "Log"
+  }
+ },
+ "Git(NewBranch)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Git",
+     "NewBranch"
+    ],
+    "slot": "branch"
+   }
+  ],
+  "skeleton": {
+   "Git": {
+    "NewBranch": {
+     "$": "branch"
+    }
+   }
+  }
+ },
+ "Git(Pull)": {
+  "holes": [],
+  "skeleton": {
+   "Git": "Pull"
+  }
+ },
+ "Git(Push)": {
+  "holes": [],
+  "skeleton": {
+   "Git": "Push"
+  }
+ },
+ "Git(Save(None))": {
+  "holes": [],
+  "skeleton": {
+   "Git": {
+    "Save": null
+   }
+  }
+ },
+ "Git(Save(Some))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Git",
+     "Save"
+    ],
+    "slot": "message"
+   }
+  ],
+  "skeleton": {
+   "Git": {
+    "Save": {
+     "$": "message"
+    }
+   }
+  }
+ },
+ "Git(StashList)": {
+  "holes": [],
+  "skeleton": {
+   "Git": "StashList"
+  }
+ },
+ "Git(StashPop)": {
+  "holes": [],
+  "skeleton": {
+   "Git": "StashPop"
+  }
+ },
+ "Git(StashSave)": {
+  "holes": [],
+  "skeleton": {
+   "Git": "StashSave"
+  }
+ },
+ "Git(Status)": {
+  "holes": [],
+  "skeleton": {
+   "Git": "Status"
+  }
+ },
+ "Git(Switch)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Git",
+     "Switch"
+    ],
+    "slot": "branch"
+   }
+  ],
+  "skeleton": {
+   "Git": {
+    "Switch": {
+     "$": "branch"
+    }
+   }
+  }
+ },
+ "Git(UndoCommit)": {
+  "holes": [],
+  "skeleton": {
+   "Git": "UndoCommit"
+  }
+ },
+ "Help(None)": {
+  "holes": [],
+  "skeleton": {
+   "Help": null
+  }
+ },
+ "IpLocal": {
+  "holes": [],
+  "skeleton": "IpLocal"
+ },
+ "IpPublic": {
+  "holes": [],
+  "skeleton": "IpPublic"
+ },
+ "Journal": {
+  "holes": [],
+  "skeleton": "Journal"
+ },
+ "ListFolder(Here)": {
+  "holes": [],
+  "skeleton": {
+   "ListFolder": "Here"
+  }
+ },
+ "ListFolder(Path)": {
+  "holes": [
+   {
+    "conv": "place",
+    "path": [
+     "ListFolder"
+    ],
+    "slot": "folder"
+   }
+  ],
+  "skeleton": {
+   "ListFolder": {
+    "$": "folder"
+   }
+  }
+ },
+ "LowPowerGet": {
+  "holes": [],
+  "skeleton": "LowPowerGet"
+ },
+ "LowPowerSet(false)": {
+  "holes": [],
+  "skeleton": {
+   "LowPowerSet": false
+  }
+ },
+ "LowPowerSet(true)": {
+  "holes": [],
+  "skeleton": {
+   "LowPowerSet": true
+  }
+ },
+ "Media(ChangeCase(Lower, None))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "ChangeCase": [
+     "Lower",
+     null
+    ]
+   }
+  }
+ },
+ "Media(ChangeCase(Sentence, None))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "ChangeCase": [
+     "Sentence",
+     null
+    ]
+   }
+  }
+ },
+ "Media(ChangeCase(Title, None))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "ChangeCase": [
+     "Title",
+     null
+    ]
+   }
+  }
+ },
+ "Media(ChangeCase(Upper, None))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "ChangeCase": [
+     "Upper",
+     null
+    ]
+   }
+  }
+ },
+ "Media(ClipboardClear)": {
+  "holes": [],
+  "skeleton": {
+   "Media": "ClipboardClear"
+  }
+ },
+ "Media(ClipboardShow)": {
+  "holes": [],
+  "skeleton": {
+   "Media": "ClipboardShow"
+  }
+ },
+ "Media(CompressPdf(Selected))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "CompressPdf": "Selected"
+   }
+  }
+ },
+ "Media(CompressVideo(Selected))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "CompressVideo": "Selected"
+   }
+  }
+ },
+ "Media(ConvertAudio)": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "Media",
+     "ConvertAudio",
+     1
+    ],
+    "slot": "format"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "ConvertAudio": [
+     "Selected",
+     {
+      "$": "format"
+     }
+    ]
+   }
+  }
+ },
+ "Media(ConvertUnits)": {
+  "holes": [
+   {
+    "conv": "float",
+    "path": [
+     "Media",
+     "ConvertUnits",
+     0
+    ],
+    "slot": "number"
+   },
+   {
+    "conv": "unit",
+    "path": [
+     "Media",
+     "ConvertUnits",
+     1
+    ],
+    "slot": "from"
+   },
+   {
+    "conv": "unit",
+    "path": [
+     "Media",
+     "ConvertUnits",
+     2
+    ],
+    "slot": "to"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "ConvertUnits": [
+     {
+      "$": "number"
+     },
+     {
+      "$": "from"
+     },
+     {
+      "$": "to"
+     }
+    ]
+   }
+  }
+ },
+ "Media(ConvertVideo(Given))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Media",
+     "ConvertVideo",
+     0,
+     "Given",
+     0
+    ],
+    "slot": "file"
+   },
+   {
+    "conv": "lower",
+    "path": [
+     "Media",
+     "ConvertVideo",
+     1
+    ],
+    "slot": "format"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "ConvertVideo": [
+     {
+      "Given": [
+       {
+        "$": "file"
+       }
+      ]
+     },
+     {
+      "$": "format"
+     }
+    ]
+   }
+  }
+ },
+ "Media(ConvertVideo)": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "Media",
+     "ConvertVideo",
+     1
+    ],
+    "slot": "format"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "ConvertVideo": [
+     "Selected",
+     {
+      "$": "format"
+     }
+    ]
+   }
+  }
+ },
+ "Media(Currency)": {
+  "holes": [
+   {
+    "conv": "float",
+    "path": [
+     "Media",
+     "Currency",
+     0
+    ],
+    "slot": "number"
+   },
+   {
+    "conv": "currency",
+    "path": [
+     "Media",
+     "Currency",
+     1
+    ],
+    "slot": "from"
+   },
+   {
+    "conv": "currency",
+    "path": [
+     "Media",
+     "Currency",
+     2
+    ],
+    "slot": "to"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "Currency": [
+     {
+      "$": "number"
+     },
+     {
+      "$": "from"
+     },
+     {
+      "$": "to"
+     }
+    ]
+   }
+  }
+ },
+ "Media(DateMath(Offset))": {
+  "holes": [
+   {
+    "conv": "int",
+    "path": [
+     "Media",
+     "DateMath",
+     "Offset",
+     0
+    ],
+    "slot": "number"
+   },
+   {
+    "conv": "capital",
+    "path": [
+     "Media",
+     "DateMath",
+     "Offset",
+     1
+    ],
+    "slot": "unit"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "DateMath": {
+     "Offset": [
+      {
+       "$": "number"
+      },
+      {
+       "$": "unit"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "Media(Define)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Media",
+     "Define"
+    ],
+    "slot": "word"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "Define": {
+     "$": "word"
+    }
+   }
+  }
+ },
+ "Media(DocToPdf(Selected))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "DocToPdf": "Selected"
+   }
+  }
+ },
+ "Media(DocToText(Selected))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "DocToText": "Selected"
+   }
+  }
+ },
+ "Media(ExtractAudio(Selected))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "ExtractAudio": "Selected"
+   }
+  }
+ },
+ "Media(ImageInfo(Selected))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "ImageInfo": "Selected"
+   }
+  }
+ },
+ "Media(ImportIphone)": {
+  "holes": [],
+  "skeleton": {
+   "Media": "ImportIphone"
+  }
+ },
+ "Media(MediaLength(Selected))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "MediaLength": "Selected"
+   }
+  }
+ },
+ "Media(MergePdfs(Given))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Media",
+     "MergePdfs",
+     "Given",
+     0
+    ],
+    "slot": "file"
+   },
+   {
+    "conv": "command",
+    "path": [
+     "Media",
+     "MergePdfs",
+     "Given",
+     1
+    ],
+    "slot": "file2"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "MergePdfs": {
+     "Given": [
+      {
+       "$": "file"
+      },
+      {
+       "$": "file2"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "Media(MergePdfs(Selected))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "MergePdfs": "Selected"
+   }
+  }
+ },
+ "Media(MonthCalendar(None, None))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "MonthCalendar": [
+     null,
+     null
+    ]
+   }
+  }
+ },
+ "Media(Ocr(Selected))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "Ocr": "Selected"
+   }
+  }
+ },
+ "Media(PageCount(Selected))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "PageCount": "Selected"
+   }
+  }
+ },
+ "Media(Password)": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "int",
+    "default": 20,
+    "path": [
+     "Media",
+     "Password",
+     0
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "Password": [
+     {
+      "$": "number"
+     },
+     true
+    ]
+   }
+  }
+ },
+ "Media(PdfText(Selected))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "PdfText": "Selected"
+   }
+  }
+ },
+ "Media(PlainText)": {
+  "holes": [],
+  "skeleton": {
+   "Media": "PlainText"
+  }
+ },
+ "Media(PlayAudio(Selected))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "PlayAudio": "Selected"
+   }
+  }
+ },
+ "Media(QrCode)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Media",
+     "QrCode"
+    ],
+    "slot": "url"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "QrCode": {
+     "$": "url"
+    }
+   }
+  }
+ },
+ "Media(ReadAloud(Clipboard))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "ReadAloud": "Clipboard"
+   }
+  }
+ },
+ "Media(ReadAloud(File(Selected)))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "ReadAloud": {
+     "File": "Selected"
+    }
+   }
+  }
+ },
+ "Media(RecordAudio)": {
+  "holes": [
+   {
+    "conv": "seconds",
+    "default": 300,
+    "path": [
+     "Media",
+     "RecordAudio"
+    ],
+    "slot": "duration"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "RecordAudio": {
+     "$": "duration"
+    }
+   }
+  }
+ },
+ "Media(RecordScreen)": {
+  "holes": [
+   {
+    "conv": "seconds",
+    "default": 300,
+    "path": [
+     "Media",
+     "RecordScreen"
+    ],
+    "slot": "duration"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "RecordScreen": {
+     "$": "duration"
+    }
+   }
+  }
+ },
+ "Media(Screenshot)": {
+  "holes": [],
+  "skeleton": {
+   "Media": "Screenshot"
+  }
+ },
+ "Media(ScreenshotWindow)": {
+  "holes": [],
+  "skeleton": {
+   "Media": "ScreenshotWindow"
+  }
+ },
+ "Media(SpeechToFile(Clipboard))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "SpeechToFile": "Clipboard"
+   }
+  }
+ },
+ "Media(SplitPdf(Given))": {
+  "holes": [
+   {
+    "conv": "int",
+    "path": [
+     "Media",
+     "SplitPdf",
+     1,
+     0
+    ],
+    "slot": "start"
+   },
+   {
+    "conv": "int",
+    "path": [
+     "Media",
+     "SplitPdf",
+     1,
+     1
+    ],
+    "slot": "end"
+   },
+   {
+    "conv": "command",
+    "path": [
+     "Media",
+     "SplitPdf",
+     0,
+     "Given",
+     0
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "SplitPdf": [
+     {
+      "Given": [
+       {
+        "$": "file"
+       }
+      ]
+     },
+     [
+      {
+       "$": "start"
+      },
+      {
+       "$": "end"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "Media(SplitPdf(Selected, None))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "SplitPdf": [
+     "Selected",
+     null
+    ]
+   }
+  }
+ },
+ "Media(SplitPdf(Some))": {
+  "holes": [
+   {
+    "conv": "int",
+    "path": [
+     "Media",
+     "SplitPdf",
+     1,
+     0
+    ],
+    "slot": "start"
+   },
+   {
+    "conv": "int",
+    "path": [
+     "Media",
+     "SplitPdf",
+     1,
+     1
+    ],
+    "slot": "end"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "SplitPdf": [
+     "Selected",
+     [
+      {
+       "$": "start"
+      },
+      {
+       "$": "end"
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "Media(StopMedia)": {
+  "holes": [],
+  "skeleton": {
+   "Media": "StopMedia"
+  }
+ },
+ "Media(StripLocation(Selected))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "StripLocation": "Selected"
+   }
+  }
+ },
+ "Media(Thumbnail(Selected))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "Thumbnail": "Selected"
+   }
+  }
+ },
+ "Media(Translate(Some))": {
+  "holes": [
+   {
+    "conv": "capital",
+    "path": [
+     "Media",
+     "Translate",
+     1
+    ],
+    "slot": "language"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "Translate": [
+     null,
+     {
+      "$": "language"
+     }
+    ]
+   }
+  }
+ },
+ "Media(WordCount(Clipboard))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "WordCount": "Clipboard"
+   }
+  }
+ },
+ "Media(WordCount(File(Given)))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Media",
+     "WordCount",
+     "File",
+     "Given",
+     0
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "WordCount": {
+     "File": {
+      "Given": [
+       {
+        "$": "file"
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ "Media(WordCount(File(Selected)))": {
+  "holes": [],
+  "skeleton": {
+   "Media": {
+    "WordCount": {
+     "File": "Selected"
+    }
+   }
+  }
+ },
+ "Media(WordCount(Text))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Media",
+     "WordCount",
+     "Text"
+    ],
+    "slot": "text"
+   }
+  ],
+  "skeleton": {
+   "Media": {
+    "WordCount": {
+     "Text": {
+      "$": "text"
+     }
+    }
+   }
+  }
+ },
+ "Mute(false)": {
+  "holes": [],
+  "skeleton": {
+   "Mute": false
+  }
+ },
+ "Mute(true)": {
+  "holes": [],
+  "skeleton": {
+   "Mute": true
+  }
+ },
+ "Network(AdapterCheck)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "AdapterCheck"
+  }
+ },
+ "Network(Adapters)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "Adapters"
+  }
+ },
+ "Network(AirDrop(None))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "AirDrop": null
+   }
+  }
+ },
+ "Network(AirDropVisibility)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "AirDropVisibility"
+  }
+ },
+ "Network(AllowedApps)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "AllowedApps"
+  }
+ },
+ "Network(AutoIp(None))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "AutoIp": null
+   }
+  }
+ },
+ "Network(Block)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Network",
+     "Block"
+    ],
+    "slot": "site"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "Block": {
+     "$": "site"
+    }
+   }
+  }
+ },
+ "Network(BlockIncoming)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Network",
+     "BlockIncoming"
+    ],
+    "slot": "app"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "BlockIncoming": {
+     "$": "app"
+    }
+   }
+  }
+ },
+ "Network(BluetoothDevices)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "BluetoothDevices"
+  }
+ },
+ "Network(BluetoothRepair)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "BluetoothRepair"
+  }
+ },
+ "Network(BluetoothSet(false))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "BluetoothSet": false
+   }
+  }
+ },
+ "Network(BluetoothSet(true))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "BluetoothSet": true
+   }
+  }
+ },
+ "Network(BluetoothStatus)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "BluetoothStatus"
+  }
+ },
+ "Network(CableStatus)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "CableStatus"
+  }
+ },
+ "Network(CaptivePage)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "CaptivePage"
+  }
+ },
+ "Network(ComputerName)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "ComputerName"
+  }
+ },
+ "Network(ConnectShare(None))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "ConnectShare": null
+   }
+  }
+ },
+ "Network(ConnectShare(Some))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Network",
+     "ConnectShare"
+    ],
+    "slot": "url"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "ConnectShare": {
+     "$": "url"
+    }
+   }
+  }
+ },
+ "Network(Connections)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "Connections"
+  }
+ },
+ "Network(DataPerApp)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "DataPerApp"
+  }
+ },
+ "Network(Diagnose)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "Diagnose"
+  }
+ },
+ "Network(DisconnectDrive(None))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "DisconnectDrive": null
+   }
+  }
+ },
+ "Network(DnsProblem)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "DnsProblem"
+  }
+ },
+ "Network(DnsReset)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "DnsReset"
+  }
+ },
+ "Network(DnsShow)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "DnsShow"
+  }
+ },
+ "Network(EncryptedDns)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "EncryptedDns"
+  }
+ },
+ "Network(EthernetSpeed)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "EthernetSpeed"
+  }
+ },
+ "Network(FindMy)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "FindMy"
+  }
+ },
+ "Network(FindServices)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "FindServices"
+  }
+ },
+ "Network(FirewallSet(false))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "FirewallSet": false
+   }
+  }
+ },
+ "Network(FirewallSet(true))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "FirewallSet": true
+   }
+  }
+ },
+ "Network(FirewallStatus)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "FirewallStatus"
+  }
+ },
+ "Network(FlushDns)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "FlushDns"
+  }
+ },
+ "Network(HostsShow)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "HostsShow"
+  }
+ },
+ "Network(Hotspot)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "Hotspot"
+  }
+ },
+ "Network(InternetSharing)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "InternetSharing"
+  }
+ },
+ "Network(Ipv6 { on: false, service: None })": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "Ipv6": {
+     "on": false,
+     "service": null
+    }
+   }
+  }
+ },
+ "Network(Ipv6 { on: true, service: None })": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "Ipv6": {
+     "on": true,
+     "service": null
+    }
+   }
+  }
+ },
+ "Network(LanDevices)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "LanDevices"
+  }
+ },
+ "Network(Listening)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "Listening"
+  }
+ },
+ "Network(LocAuto)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "LocAuto"
+  }
+ },
+ "Network(LocCreate)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Network",
+     "LocCreate"
+    ],
+    "slot": "name"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "LocCreate": {
+     "$": "name"
+    }
+   }
+  }
+ },
+ "Network(LocCurrent)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "LocCurrent"
+  }
+ },
+ "Network(LocList)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "LocList"
+  }
+ },
+ "Network(LocSwitch)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Network",
+     "LocSwitch"
+    ],
+    "slot": "name"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "LocSwitch": {
+     "$": "name"
+    }
+   }
+  }
+ },
+ "Network(Lookup)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Network",
+     "Lookup"
+    ],
+    "slot": "site"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "Lookup": {
+     "$": "site"
+    }
+   }
+  }
+ },
+ "Network(MacAddress)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "MacAddress"
+  }
+ },
+ "Network(NetApps)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "NetApps"
+  }
+ },
+ "Network(NetDrives)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "NetDrives"
+  }
+ },
+ "Network(PacketLoss)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "PacketLoss"
+  }
+ },
+ "Network(Ping)": {
+  "holes": [
+   {
+    "conv": "text",
+    "path": [
+     "Network",
+     "Ping"
+    ],
+    "slot": "site"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "Ping": {
+     "$": "site"
+    }
+   }
+  }
+ },
+ "Network(PrivateRelay)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "PrivateRelay"
+  }
+ },
+ "Network(Profiles)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "Profiles"
+  }
+ },
+ "Network(ProxyAutoDiscover(true))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "ProxyAutoDiscover": true
+   }
+  }
+ },
+ "Network(ProxyBypass)": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "ProxyBypass": [
+     "*.local",
+     "169.254/16",
+     "localhost",
+     "127.0.0.1",
+     "10.0.0.0/8",
+     "172.16.0.0/12",
+     "192.168.0.0/16"
+    ]
+   }
+  }
+ },
+ "Network(ProxyDetails)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "ProxyDetails"
+  }
+ },
+ "Network(ProxyDev)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "ProxyDev"
+  }
+ },
+ "Network(ProxyOff)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "ProxyOff"
+  }
+ },
+ "Network(ProxyPac(None))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "ProxyPac": null
+   }
+  }
+ },
+ "Network(ProxyPerLocation)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "ProxyPerLocation"
+  }
+ },
+ "Network(ProxySet(Some))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Network",
+     "ProxySet",
+     "host"
+    ],
+    "slot": "host"
+   },
+   {
+    "conv": "int",
+    "path": [
+     "Network",
+     "ProxySet",
+     "port"
+    ],
+    "slot": "port"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "ProxySet": {
+     "host": {
+      "$": "host"
+     },
+     "password": null,
+     "port": {
+      "$": "port"
+     },
+     "user": null
+    }
+   }
+  }
+ },
+ "Network(ProxySocks)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Network",
+     "ProxySocks",
+     "host"
+    ],
+    "slot": "host"
+   },
+   {
+    "conv": "int",
+    "path": [
+     "Network",
+     "ProxySocks",
+     "port"
+    ],
+    "slot": "port"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "ProxySocks": {
+     "host": {
+      "$": "host"
+     },
+     "port": {
+      "$": "port"
+     }
+    }
+   }
+  }
+ },
+ "Network(ProxyStatus)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "ProxyStatus"
+  }
+ },
+ "Network(ProxyTest)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "ProxyTest"
+  }
+ },
+ "Network(ProxyWho)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "ProxyWho"
+  }
+ },
+ "Network(PublicWifiSafe)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "PublicWifiSafe"
+  }
+ },
+ "Network(ReconnectAtLogin)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "ReconnectAtLogin"
+  }
+ },
+ "Network(RemoteLogin(false))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "RemoteLogin": false
+   }
+  }
+ },
+ "Network(RemoteLogin(true))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "RemoteLogin": true
+   }
+  }
+ },
+ "Network(RenameMac(None))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "RenameMac": null
+   }
+  }
+ },
+ "Network(RenameMac(Some))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Network",
+     "RenameMac"
+    ],
+    "slot": "name"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "RenameMac": {
+     "$": "name"
+    }
+   }
+  }
+ },
+ "Network(RenewIp)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "RenewIp"
+  }
+ },
+ "Network(RouterIp)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "RouterIp"
+  }
+ },
+ "Network(RouterPage)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "RouterPage"
+  }
+ },
+ "Network(ScreenSharing)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "ScreenSharing"
+  }
+ },
+ "Network(SearchDomains([]))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "SearchDomains": []
+   }
+  }
+ },
+ "Network(ShareFolder(Here))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "ShareFolder": "Here"
+   }
+  }
+ },
+ "Network(SharingStatus)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "SharingStatus"
+  }
+ },
+ "Network(Sidecar)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "Sidecar"
+  }
+ },
+ "Network(SiteUp)": {
+  "holes": [
+   {
+    "conv": "domain",
+    "path": [
+     "Network",
+     "SiteUp"
+    ],
+    "slot": "site"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "SiteUp": {
+     "$": "site"
+    }
+   }
+  }
+ },
+ "Network(SpeedTest)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "SpeedTest"
+  }
+ },
+ "Network(StaticIp)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Network",
+     "StaticIp",
+     "ip"
+    ],
+    "slot": "ip"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "StaticIp": {
+     "ip": {
+      "$": "ip"
+     },
+     "service": null
+    }
+   }
+  }
+ },
+ "Network(Stealth(true))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "Stealth": true
+   }
+  }
+ },
+ "Network(TraceRoute)": {
+  "holes": [
+   {
+    "conv": "text",
+    "path": [
+     "Network",
+     "TraceRoute"
+    ],
+    "slot": "site"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "TraceRoute": {
+     "$": "site"
+    }
+   }
+  }
+ },
+ "Network(Unblock)": {
+  "holes": [
+   {
+    "conv": "domain",
+    "path": [
+     "Network",
+     "Unblock"
+    ],
+    "slot": "site"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "Unblock": {
+     "$": "site"
+    }
+   }
+  }
+ },
+ "Network(UniversalClipboard)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "UniversalClipboard"
+  }
+ },
+ "Network(VpnAdd)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "VpnAdd"
+  }
+ },
+ "Network(VpnApp)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Network",
+     "VpnApp"
+    ],
+    "slot": "app"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "VpnApp": {
+     "$": "app"
+    }
+   }
+  }
+ },
+ "Network(VpnConnect(Some))": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "Network",
+     "VpnConnect"
+    ],
+    "slot": "name"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "VpnConnect": {
+     "$": "name"
+    }
+   }
+  }
+ },
+ "Network(VpnDisconnect(None))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "VpnDisconnect": null
+   }
+  }
+ },
+ "Network(VpnList)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "VpnList"
+  }
+ },
+ "Network(VpnStatus)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "VpnStatus"
+  }
+ },
+ "Network(VpnTrouble)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "VpnTrouble"
+  }
+ },
+ "Network(WifiAutoJoin)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "WifiAutoJoin"
+  }
+ },
+ "Network(WifiBand)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "WifiBand"
+  }
+ },
+ "Network(WifiDiagnostics)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "WifiDiagnostics"
+  }
+ },
+ "Network(WifiForget)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Network",
+     "WifiForget"
+    ],
+    "slot": "network"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "WifiForget": {
+     "$": "network"
+    }
+   }
+  }
+ },
+ "Network(WifiJoin)": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Network",
+     "WifiJoin",
+     "name"
+    ],
+    "slot": "network"
+   },
+   {
+    "conv": "command",
+    "path": [
+     "Network",
+     "WifiJoin",
+     "password"
+    ],
+    "slot": "password"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "WifiJoin": {
+     "hidden": false,
+     "name": {
+      "$": "network"
+     },
+     "password": {
+      "$": "password"
+     }
+    }
+   }
+  }
+ },
+ "Network(WifiLinkSpeed)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "WifiLinkSpeed"
+  }
+ },
+ "Network(WifiLowData)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "WifiLowData"
+  }
+ },
+ "Network(WifiNetwork)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "WifiNetwork"
+  }
+ },
+ "Network(WifiPassword(None))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "WifiPassword": null
+   }
+  }
+ },
+ "Network(WifiPrefer)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Network",
+     "WifiPrefer"
+    ],
+    "slot": "network"
+   }
+  ],
+  "skeleton": {
+   "Network": {
+    "WifiPrefer": {
+     "$": "network"
+    }
+   }
+  }
+ },
+ "Network(WifiPrivateAddress)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "WifiPrivateAddress"
+  }
+ },
+ "Network(WifiQr(None))": {
+  "holes": [],
+  "skeleton": {
+   "Network": {
+    "WifiQr": null
+   }
+  }
+ },
+ "Network(WifiReport)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "WifiReport"
+  }
+ },
+ "Network(WifiRestart)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "WifiRestart"
+  }
+ },
+ "Network(WifiSaved)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "WifiSaved"
+  }
+ },
+ "Network(WifiScan)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "WifiScan"
+  }
+ },
+ "Network(WifiSecurity)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "WifiSecurity"
+  }
+ },
+ "Network(WifiSignal)": {
+  "holes": [],
+  "skeleton": {
+   "Network": "WifiSignal"
+  }
+ },
+ "OpenApp": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "OpenApp"
+    ],
+    "slot": "app"
+   }
+  ],
+  "skeleton": {
+   "OpenApp": {
+    "$": "app"
+   }
+  }
+ },
+ "OpenFolder(Here)": {
+  "holes": [],
+  "skeleton": {
+   "OpenFolder": "Here"
+  }
+ },
+ "OpenFolder(Path)": {
+  "holes": [
+   {
+    "conv": "place",
+    "path": [
+     "OpenFolder"
+    ],
+    "slot": "folder"
+   }
+  ],
+  "skeleton": {
+   "OpenFolder": {
+    "$": "folder"
+   }
+  }
+ },
+ "Project(Browser)": {
+  "holes": [],
+  "skeleton": {
+   "Project": "Browser"
+  }
+ },
+ "Project(Build)": {
+  "holes": [],
+  "skeleton": {
+   "Project": "Build"
+  }
+ },
+ "Project(Claude)": {
+  "holes": [],
+  "skeleton": {
+   "Project": "Claude"
+  }
+ },
+ "Project(Info)": {
+  "holes": [],
+  "skeleton": {
+   "Project": "Info"
+  }
+ },
+ "Project(Install)": {
+  "holes": [],
+  "skeleton": {
+   "Project": "Install"
+  }
+ },
+ "Project(Run)": {
+  "holes": [],
+  "skeleton": {
+   "Project": "Run"
+  }
+ },
+ "Project(Running)": {
+  "holes": [],
+  "skeleton": {
+   "Project": "Running"
+  }
+ },
+ "Project(Stop)": {
+  "holes": [],
+  "skeleton": {
+   "Project": "Stop"
+  }
+ },
+ "Project(Test)": {
+  "holes": [],
+  "skeleton": {
+   "Project": "Test"
+  }
+ },
+ "Settings(AccentColor(None))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "AccentColor": null
+   }
+  }
+ },
+ "Settings(AccentColor(Some))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Settings",
+     "AccentColor"
+    ],
+    "slot": "color"
+   }
+  ],
+  "skeleton": {
+   "Settings": {
+    "AccentColor": {
+     "$": "color"
+    }
+   }
+  }
+ },
+ "Settings(AlertSounds(Check))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "AlertSounds": "Check"
+   }
+  }
+ },
+ "Settings(AlertSounds(Off))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "AlertSounds": "Off"
+   }
+  }
+ },
+ "Settings(AlertSounds(On))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "AlertSounds": "On"
+   }
+  }
+ },
+ "Settings(AutoCorrect(Check))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "AutoCorrect": "Check"
+   }
+  }
+ },
+ "Settings(AutoCorrect(Off))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "AutoCorrect": "Off"
+   }
+  }
+ },
+ "Settings(AutoCorrect(On))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "AutoCorrect": "On"
+   }
+  }
+ },
+ "Settings(CapsLock(Control))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "CapsLock": "Control"
+   }
+  }
+ },
+ "Settings(CapsLock(Escape))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "CapsLock": "Escape"
+   }
+  }
+ },
+ "Settings(CapsLock(Normal))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "CapsLock": "Normal"
+   }
+  }
+ },
+ "Settings(CapsLock(Nothing))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "CapsLock": "Nothing"
+   }
+  }
+ },
+ "Settings(ClickDesktop(Check))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "ClickDesktop": "Check"
+   }
+  }
+ },
+ "Settings(ClickDesktop(Off))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "ClickDesktop": "Off"
+   }
+  }
+ },
+ "Settings(ClickDesktop(On))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "ClickDesktop": "On"
+   }
+  }
+ },
+ "Settings(Clock)": {
+  "holes": [],
+  "skeleton": {
+   "Settings": "Clock"
+  }
+ },
+ "Settings(ClockSeconds(Off))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "ClockSeconds": "Off"
+   }
+  }
+ },
+ "Settings(ClockSeconds(On))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "ClockSeconds": "On"
+   }
+  }
+ },
+ "Settings(DarkMode(Check))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "DarkMode": "Check"
+   }
+  }
+ },
+ "Settings(DarkMode(Off))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "DarkMode": "Off"
+   }
+  }
+ },
+ "Settings(DarkMode(On))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "DarkMode": "On"
+   }
+  }
+ },
+ "Settings(Dock(AutoHide(false)))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Dock": {
+     "AutoHide": false
+    }
+   }
+  }
+ },
+ "Settings(Dock(AutoHide(true)))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Dock": {
+     "AutoHide": true
+    }
+   }
+  }
+ },
+ "Settings(Dock(Check))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Dock": "Check"
+   }
+  }
+ },
+ "Settings(Dock(Magnify(false)))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Dock": {
+     "Magnify": false
+    }
+   }
+  }
+ },
+ "Settings(Dock(Magnify(true)))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Dock": {
+     "Magnify": true
+    }
+   }
+  }
+ },
+ "Settings(Dock(Position))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Settings",
+     "Dock",
+     "Position"
+    ],
+    "slot": "side"
+   }
+  ],
+  "skeleton": {
+   "Settings": {
+    "Dock": {
+     "Position": {
+      "$": "side"
+     }
+    }
+   }
+  }
+ },
+ "Settings(Dock(Size(Less)))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Dock": {
+     "Size": "Less"
+    }
+   }
+  }
+ },
+ "Settings(Dock(Size(More)))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Dock": {
+     "Size": "More"
+    }
+   }
+  }
+ },
+ "Settings(Emoji)": {
+  "holes": [],
+  "skeleton": {
+   "Settings": "Emoji"
+  }
+ },
+ "Settings(FindWindows(None))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "FindWindows": null
+   }
+  }
+ },
+ "Settings(FindWindows(Some))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Settings",
+     "FindWindows"
+    ],
+    "slot": "app"
+   }
+  ],
+  "skeleton": {
+   "Settings": {
+    "FindWindows": {
+     "$": "app"
+    }
+   }
+  }
+ },
+ "Settings(FnKeys(Check))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "FnKeys": "Check"
+   }
+  }
+ },
+ "Settings(FnKeys(Off))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "FnKeys": "Off"
+   }
+  }
+ },
+ "Settings(FnKeys(On))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "FnKeys": "On"
+   }
+  }
+ },
+ "Settings(Guide(Contrast))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Guide": "Contrast"
+   }
+  }
+ },
+ "Settings(Guide(Focus))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Guide": "Focus"
+   }
+  }
+ },
+ "Settings(Guide(LanguageRegion))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Guide": "LanguageRegion"
+   }
+  }
+ },
+ "Settings(Guide(LockPassword))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Guide": "LockPassword"
+   }
+  }
+ },
+ "Settings(Guide(PointerSize))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Guide": "PointerSize"
+   }
+  }
+ },
+ "Settings(Guide(TextReplacements))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Guide": "TextReplacements"
+   }
+  }
+ },
+ "Settings(Guide(VoiceOver))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Guide": "VoiceOver"
+   }
+  }
+ },
+ "Settings(Guide(Zoom))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Guide": "Zoom"
+   }
+  }
+ },
+ "Settings(HotCorners(Off))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "HotCorners": "Off"
+   }
+  }
+ },
+ "Settings(HotCorners(On))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "HotCorners": "On"
+   }
+  }
+ },
+ "Settings(KeyRepeat(Less))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "KeyRepeat": "Less"
+   }
+  }
+ },
+ "Settings(KeyRepeat(More))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "KeyRepeat": "More"
+   }
+  }
+ },
+ "Settings(Keyboard(None))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Keyboard": null
+   }
+  }
+ },
+ "Settings(Keyboard(Some))": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "Settings",
+     "Keyboard"
+    ],
+    "slot": "language"
+   }
+  ],
+  "skeleton": {
+   "Settings": {
+    "Keyboard": {
+     "$": "language"
+    }
+   }
+  }
+ },
+ "Settings(MicLevel(None))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "MicLevel": null
+   }
+  }
+ },
+ "Settings(MicLevel(Some(Down)))": {
+  "holes": [
+   {
+    "conv": "int",
+    "default": 10,
+    "path": [
+     "Settings",
+     "MicLevel",
+     "Down"
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "Settings": {
+    "MicLevel": {
+     "Down": {
+      "$": "number"
+     }
+    }
+   }
+  }
+ },
+ "Settings(MicLevel(Some(To)))": {
+  "holes": [
+   {
+    "conv": "int",
+    "path": [
+     "Settings",
+     "MicLevel",
+     "To"
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "Settings": {
+    "MicLevel": {
+     "To": {
+      "$": "number"
+     }
+    }
+   }
+  }
+ },
+ "Settings(MicLevel(Some(Up)))": {
+  "holes": [
+   {
+    "conv": "int",
+    "default": 10,
+    "path": [
+     "Settings",
+     "MicLevel",
+     "Up"
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "Settings": {
+    "MicLevel": {
+     "Up": {
+      "$": "number"
+     }
+    }
+   }
+  }
+ },
+ "Settings(NaturalScroll(Check))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "NaturalScroll": "Check"
+   }
+  }
+ },
+ "Settings(NaturalScroll(Off))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "NaturalScroll": "Off"
+   }
+  }
+ },
+ "Settings(NaturalScroll(On))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "NaturalScroll": "On"
+   }
+  }
+ },
+ "Settings(NaturalScroll(Toggle))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "NaturalScroll": "Toggle"
+   }
+  }
+ },
+ "Settings(NightShift(Check))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "NightShift": "Check"
+   }
+  }
+ },
+ "Settings(NightShift(Off))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "NightShift": "Off"
+   }
+  }
+ },
+ "Settings(NightShift(On))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "NightShift": "On"
+   }
+  }
+ },
+ "Settings(Notifications(None))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Notifications": null
+   }
+  }
+ },
+ "Settings(PointerSpeed(Less))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "PointerSpeed": "Less"
+   }
+  }
+ },
+ "Settings(PointerSpeed(More))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "PointerSpeed": "More"
+   }
+  }
+ },
+ "Settings(PrivacyExplain)": {
+  "holes": [
+   {
+    "conv": "permission",
+    "path": [
+     "Settings",
+     "PrivacyExplain"
+    ],
+    "slot": "permission"
+   }
+  ],
+  "skeleton": {
+   "Settings": {
+    "PrivacyExplain": {
+     "$": "permission"
+    }
+   }
+  }
+ },
+ "Settings(PrivacyPage)": {
+  "confirm": true,
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "PrivacyPage": {
+     "app": null,
+     "perm": 0
+    }
+   }
+  }
+ },
+ "Settings(ScreenSaver(None))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "ScreenSaver": null
+   }
+  }
+ },
+ "Settings(ScreenSaver(Some))": {
+  "holes": [
+   {
+    "conv": "int",
+    "default": 0,
+    "path": [
+     "Settings",
+     "ScreenSaver"
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "Settings": {
+    "ScreenSaver": {
+     "$": "number"
+    }
+   }
+  }
+ },
+ "Settings(ScreenScale(Less))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "ScreenScale": "Less"
+   }
+  }
+ },
+ "Settings(ScreenScale(More))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "ScreenScale": "More"
+   }
+  }
+ },
+ "Settings(ScreenshotFolder(None))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "ScreenshotFolder": null
+   }
+  }
+ },
+ "Settings(ScreenshotFolder(Some(Path)))": {
+  "holes": [
+   {
+    "conv": "place",
+    "path": [
+     "Settings",
+     "ScreenshotFolder"
+    ],
+    "slot": "folder"
+   }
+  ],
+  "skeleton": {
+   "Settings": {
+    "ScreenshotFolder": {
+     "$": "folder"
+    }
+   }
+  }
+ },
+ "Settings(ScreenshotFormat(None))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "ScreenshotFormat": null
+   }
+  }
+ },
+ "Settings(ScrollBars(Check))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "ScrollBars": "Check"
+   }
+  }
+ },
+ "Settings(ScrollBars(Off))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "ScrollBars": "Off"
+   }
+  }
+ },
+ "Settings(ScrollBars(On))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "ScrollBars": "On"
+   }
+  }
+ },
+ "Settings(ShowDesktop)": {
+  "holes": [],
+  "skeleton": {
+   "Settings": "ShowDesktop"
+  }
+ },
+ "Settings(SmartQuotes(Check))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "SmartQuotes": "Check"
+   }
+  }
+ },
+ "Settings(SmartQuotes(Off))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "SmartQuotes": "Off"
+   }
+  }
+ },
+ "Settings(SmartQuotes(On))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "SmartQuotes": "On"
+   }
+  }
+ },
+ "Settings(SoundOutput(None))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "SoundOutput": null
+   }
+  }
+ },
+ "Settings(SoundOutput(Some))": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "Settings",
+     "SoundOutput"
+    ],
+    "slot": "device"
+   }
+  ],
+  "skeleton": {
+   "Settings": {
+    "SoundOutput": {
+     "$": "device"
+    }
+   }
+  }
+ },
+ "Settings(StageManager(Check))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "StageManager": "Check"
+   }
+  }
+ },
+ "Settings(StageManager(Off))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "StageManager": "Off"
+   }
+  }
+ },
+ "Settings(StageManager(On))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "StageManager": "On"
+   }
+  }
+ },
+ "Settings(StartupChime(Check))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "StartupChime": "Check"
+   }
+  }
+ },
+ "Settings(StartupChime(Off))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "StartupChime": "Off"
+   }
+  }
+ },
+ "Settings(StartupChime(On))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "StartupChime": "On"
+   }
+  }
+ },
+ "Settings(TapToClick(Check))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "TapToClick": "Check"
+   }
+  }
+ },
+ "Settings(TapToClick(Off))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "TapToClick": "Off"
+   }
+  }
+ },
+ "Settings(TapToClick(On))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "TapToClick": "On"
+   }
+  }
+ },
+ "Settings(TypeChar(None))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "TypeChar": null
+   }
+  }
+ },
+ "Settings(TypeChar(Some))": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "Settings",
+     "TypeChar"
+    ],
+    "slot": "char"
+   }
+  ],
+  "skeleton": {
+   "Settings": {
+    "TypeChar": {
+     "$": "char"
+    }
+   }
+  }
+ },
+ "Settings(Wallpaper(None))": {
+  "holes": [],
+  "skeleton": {
+   "Settings": {
+    "Wallpaper": null
+   }
+  }
+ },
+ "Settings(Wallpaper(Some))": {
+  "holes": [
+   {
+    "conv": "path",
+    "path": [
+     "Settings",
+     "Wallpaper"
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "Settings": {
+    "Wallpaper": {
+     "$": "file"
+    }
+   }
+  }
+ },
+ "Shell(Explain)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Shell",
+     "Explain"
+    ],
+    "slot": "command"
+   }
+  ],
+  "skeleton": {
+   "Shell": {
+    "Explain": {
+     "$": "command"
+    }
+   }
+  }
+ },
+ "Shell(ExplainError)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Shell",
+     "ExplainError"
+    ],
+    "slot": "message"
+   }
+  ],
+  "skeleton": {
+   "Shell": {
+    "ExplainError": {
+     "$": "message"
+    }
+   }
+  }
+ },
+ "Shell(FixNotFound)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Shell",
+     "FixNotFound"
+    ],
+    "slot": "command"
+   }
+  ],
+  "skeleton": {
+   "Shell": {
+    "FixNotFound": {
+     "$": "command"
+    }
+   }
+  }
+ },
+ "Shell(OpenTerminal(Here))": {
+  "holes": [],
+  "skeleton": {
+   "Shell": {
+    "OpenTerminal": "Here"
+   }
+  }
+ },
+ "Shell(Run)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Shell",
+     "Run"
+    ],
+    "slot": "command"
+   }
+  ],
+  "skeleton": {
+   "Shell": {
+    "Run": {
+     "$": "command"
+    }
+   }
+  }
+ },
+ "Shell(Safety)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Shell",
+     "Safety"
+    ],
+    "slot": "command"
+   }
+  ],
+  "skeleton": {
+   "Shell": {
+    "Safety": {
+     "$": "command"
+    }
+   }
+  }
+ },
+ "Shell(ShowPath)": {
+  "holes": [],
+  "skeleton": {
+   "Shell": "ShowPath"
+  }
+ },
+ "Shell(Which)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Shell",
+     "Which"
+    ],
+    "slot": "command"
+   }
+  ],
+  "skeleton": {
+   "Shell": {
+    "Which": {
+     "$": "command"
+    }
+   }
+  }
+ },
+ "Storage(Alias(Path))": {
+  "holes": [
+   {
+    "conv": "place",
+    "path": [
+     "Storage",
+     "Alias",
+     "place"
+    ],
+    "slot": "place"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "Alias": {
+     "place": {
+      "$": "place"
+     },
+     "what": {
+      "Folder": "Here"
+     }
+    }
+   }
+  }
+ },
+ "Storage(BigVideos)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "BigVideos"
+  }
+ },
+ "Storage(BiggestFiles)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "BiggestFiles"
+  }
+ },
+ "Storage(Caches)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "Caches"
+  }
+ },
+ "Storage(Checksum { what: Selection, expected: None })": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "Checksum": {
+     "expected": null,
+     "what": "Selection"
+    }
+   }
+  }
+ },
+ "Storage(CleanXcode)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "CleanXcode"
+  }
+ },
+ "Storage(CloudStatus(Selection))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "CloudStatus": "Selection"
+   }
+  }
+ },
+ "Storage(CompareFiles(Selection))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "CompareFiles": "Selection"
+   }
+  }
+ },
+ "Storage(CompareFolders(Selection))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "CompareFolders": "Selection"
+   }
+  }
+ },
+ "Storage(Copy { what: Folder(Here), to: Drive(None) })": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "Copy": {
+     "to": {
+      "Drive": null
+     },
+     "what": {
+      "Folder": "Here"
+     }
+    }
+   }
+  }
+ },
+ "Storage(CopyPath(Folder(Here)))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "CopyPath": {
+     "Folder": "Here"
+    }
+   }
+  }
+ },
+ "Storage(CopyPath(Selection))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "CopyPath": "Selection"
+   }
+  }
+ },
+ "Storage(DeleteSnapshots)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "DeleteSnapshots"
+  }
+ },
+ "Storage(DesktopGone)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "DesktopGone"
+  }
+ },
+ "Storage(Duplicate(Selection))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "Duplicate": "Selection"
+   }
+  }
+ },
+ "Storage(Duplicates { place: Here, kind: None })": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "Duplicates": {
+     "kind": null,
+     "place": "Here"
+    }
+   }
+  }
+ },
+ "Storage(Duplicates(Some(Kind)))": {
+  "holes": [
+   {
+    "conv": "kind",
+    "path": [
+     "Storage",
+     "Duplicates",
+     "kind"
+    ],
+    "slot": "kind"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "Duplicates": {
+     "kind": {
+      "$": "kind"
+     },
+     "place": "Here"
+    }
+   }
+  }
+ },
+ "Storage(ExcludeFromSearch(Some(Folder(Here))))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "ExcludeFromSearch": {
+     "Folder": "Here"
+    }
+   }
+  }
+ },
+ "Storage(FindTag)": {
+  "holes": [
+   {
+    "conv": "capital",
+    "path": [
+     "Storage",
+     "FindTag"
+    ],
+    "slot": "color"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "FindTag": {
+     "$": "color"
+    }
+   }
+  }
+ },
+ "Storage(FindText)": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Storage",
+     "FindText",
+     "text"
+    ],
+    "slot": "text"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "FindText": {
+     "kind": {
+      "exts": [
+       "pdf",
+       "doc",
+       "docx",
+       "pages",
+       "rtf",
+       "txt",
+       "odt",
+       "md"
+      ],
+      "label": "documents",
+      "name_has": []
+     },
+     "place": null,
+     "text": {
+      "$": "text"
+     }
+    }
+   }
+  }
+ },
+ "Storage(FinderBar { status: false, on: false })": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "FinderBar": {
+     "on": false,
+     "status": false
+    }
+   }
+  }
+ },
+ "Storage(FinderBar { status: false, on: true })": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "FinderBar": {
+     "on": true,
+     "status": false
+    }
+   }
+  }
+ },
+ "Storage(FinderBar { status: true, on: false })": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "FinderBar": {
+     "on": false,
+     "status": true
+    }
+   }
+  }
+ },
+ "Storage(FinderBar { status: true, on: true })": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "FinderBar": {
+     "on": true,
+     "status": true
+    }
+   }
+  }
+ },
+ "Storage(FolderSize(Folder(Here)))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "FolderSize": {
+     "Folder": "Here"
+    }
+   }
+  }
+ },
+ "Storage(IndexDrive(None))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "IndexDrive": null
+   }
+  }
+ },
+ "Storage(Info(Selection))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "Info": "Selection"
+   }
+  }
+ },
+ "Storage(KeepLocal(Folder(Here)))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "KeepLocal": {
+     "Folder": "Here"
+    }
+   }
+  }
+ },
+ "Storage(LockFolder(Folder(Here)))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "LockFolder": {
+     "Folder": "Here"
+    }
+   }
+  }
+ },
+ "Storage(MailSize)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "MailSize"
+  }
+ },
+ "Storage(MessagesSize)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "MessagesSize"
+  }
+ },
+ "Storage(Move(Names))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Storage",
+     "Move",
+     "what",
+     "Names",
+     0
+    ],
+    "slot": "file"
+   },
+   {
+    "conv": "place",
+    "path": [
+     "Storage",
+     "Move",
+     "to",
+     "Place"
+    ],
+    "slot": "folder"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "Move": {
+     "to": {
+      "Place": {
+       "$": "folder"
+      }
+     },
+     "what": {
+      "Names": [
+       {
+        "$": "file"
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ "Storage(Move(Place(Path)))": {
+  "holes": [
+   {
+    "conv": "place",
+    "path": [
+     "Storage",
+     "Move",
+     "to",
+     "Place"
+    ],
+    "slot": "folder"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "Move": {
+     "to": {
+      "Place": {
+       "$": "folder"
+      }
+     },
+     "what": "Selection"
+    }
+   }
+  }
+ },
+ "Storage(NewFolder)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Storage",
+     "NewFolder",
+     "name"
+    ],
+    "slot": "name"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "NewFolder": {
+     "name": {
+      "$": "name"
+     },
+     "place": "Here"
+    }
+   }
+  }
+ },
+ "Storage(OldInstallers)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "OldInstallers"
+  }
+ },
+ "Storage(OpenFile(Names))": {
+  "holes": [
+   {
+    "conv": "text",
+    "path": [
+     "Storage",
+     "OpenFile",
+     "Names",
+     0
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "OpenFile": {
+     "Names": [
+      {
+       "$": "file"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "Storage(OpenLibrary)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "OpenLibrary"
+  }
+ },
+ "Storage(OpenRecent(Some(Kind)))": {
+  "holes": [
+   {
+    "conv": "kind",
+    "path": [
+     "Storage",
+     "OpenRecent",
+     "kind"
+    ],
+    "slot": "kind"
+   },
+   {
+    "conv": "place",
+    "path": [
+     "Storage",
+     "OpenRecent",
+     "place"
+    ],
+    "slot": "folder"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "OpenRecent": {
+     "kind": {
+      "$": "kind"
+     },
+     "place": {
+      "$": "folder"
+     },
+     "selected": false
+    }
+   }
+  }
+ },
+ "Storage(OpenRecent(Some(Path)))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "OpenRecent": {
+     "kind": null,
+     "place": {
+      "Path": "$HOME/Downloads"
+     },
+     "selected": false
+    }
+   }
+  }
+ },
+ "Storage(OpenWith)": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "Storage",
+     "OpenWith",
+     1
+    ],
+    "slot": "app"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "OpenWith": [
+     "Selection",
+     {
+      "$": "app"
+     }
+    ]
+   }
+  }
+ },
+ "Storage(OrganizeDownloads)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "OrganizeDownloads"
+  }
+ },
+ "Storage(Overview)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "Overview"
+  }
+ },
+ "Storage(PhoneBackups)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "PhoneBackups"
+  }
+ },
+ "Storage(PhotosLibrary)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "PhotosLibrary"
+  }
+ },
+ "Storage(Preview(Selection))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "Preview": "Selection"
+   }
+  }
+ },
+ "Storage(PutBack)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "PutBack"
+  }
+ },
+ "Storage(RebuildIndex)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "RebuildIndex"
+  }
+ },
+ "Storage(RecentDownloads)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "RecentDownloads"
+  }
+ },
+ "Storage(RecentlyUsed)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "RecentlyUsed"
+  }
+ },
+ "Storage(Rename(Names))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Storage",
+     "Rename",
+     "what",
+     "Names",
+     0
+    ],
+    "slot": "file"
+   },
+   {
+    "conv": "command",
+    "path": [
+     "Storage",
+     "Rename",
+     "to"
+    ],
+    "slot": "name"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "Rename": {
+     "to": {
+      "$": "name"
+     },
+     "what": {
+      "Names": [
+       {
+        "$": "file"
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ "Storage(Rename)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Storage",
+     "Rename",
+     "to"
+    ],
+    "slot": "name"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "Rename": {
+     "to": {
+      "$": "name"
+     },
+     "what": "Selection"
+    }
+   }
+  }
+ },
+ "Storage(ResizeImages)": {
+  "holes": [
+   {
+    "conv": "int",
+    "default": 1600,
+    "path": [
+     "Storage",
+     "ResizeImages",
+     "pixels"
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "ResizeImages": {
+     "pixels": {
+      "$": "number"
+     },
+     "what": "Selection"
+    }
+   }
+  }
+ },
+ "Storage(RestoreFromTrash)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "RestoreFromTrash"
+  }
+ },
+ "Storage(Reveal(Names))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Storage",
+     "Reveal",
+     "Names",
+     0
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "Reveal": {
+     "Names": [
+      {
+       "$": "file"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "Storage(Reveal(Selection))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "Reveal": "Selection"
+   }
+  }
+ },
+ "Storage(Screenshots)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "Screenshots"
+  }
+ },
+ "Storage(SharedWithMe)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "SharedWithMe"
+  }
+ },
+ "Storage(ShowExtensions(false))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "ShowExtensions": false
+   }
+  }
+ },
+ "Storage(ShowExtensions(true))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "ShowExtensions": true
+   }
+  }
+ },
+ "Storage(ShowHidden(false))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "ShowHidden": false
+   }
+  }
+ },
+ "Storage(ShowHidden(true))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "ShowHidden": true
+   }
+  }
+ },
+ "Storage(Snapshots)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "Snapshots"
+  }
+ },
+ "Storage(SortView(Path))": {
+  "holes": [
+   {
+    "conv": "place",
+    "path": [
+     "Storage",
+     "SortView",
+     "place"
+    ],
+    "slot": "folder"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "SortView": {
+     "by": "Modified",
+     "place": {
+      "$": "folder"
+     }
+    }
+   }
+  }
+ },
+ "Storage(SpaceFreed)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "SpaceFreed"
+  }
+ },
+ "Storage(SpaceHogs)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "SpaceHogs"
+  }
+ },
+ "Storage(SpotlightStatus)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "SpotlightStatus"
+  }
+ },
+ "Storage(StorageSettings)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "StorageSettings"
+  }
+ },
+ "Storage(Tag { what: Selection, color: None })": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "Tag": {
+     "color": null,
+     "what": "Selection"
+    }
+   }
+  }
+ },
+ "Storage(Tag(Some))": {
+  "holes": [
+   {
+    "conv": "capital",
+    "path": [
+     "Storage",
+     "Tag",
+     "color"
+    ],
+    "slot": "color"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "Tag": {
+     "color": {
+      "$": "color"
+     },
+     "what": "Selection"
+    }
+   }
+  }
+ },
+ "Storage(TidyDesktop)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "TidyDesktop"
+  }
+ },
+ "Storage(Trash(Names))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Storage",
+     "Trash",
+     "Names",
+     0
+    ],
+    "slot": "file"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "Trash": {
+     "Names": [
+      {
+       "$": "file"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "Storage(Trash(Selection))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "Trash": "Selection"
+   }
+  }
+ },
+ "Storage(TrashContents)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "TrashContents"
+  }
+ },
+ "Storage(TrashSize)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "TrashSize"
+  }
+ },
+ "Storage(Unzip(Selection))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "Unzip": "Selection"
+   }
+  }
+ },
+ "Storage(XcodeJunk)": {
+  "holes": [],
+  "skeleton": {
+   "Storage": "XcodeJunk"
+  }
+ },
+ "Storage(Zip(Folder(Here)))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "Zip": {
+     "Folder": "Here"
+    }
+   }
+  }
+ },
+ "Storage(Zip(Names))": {
+  "holes": [
+   {
+    "conv": "list",
+    "path": [
+     "Storage",
+     "Zip",
+     "Names"
+    ],
+    "slot": "folder"
+   }
+  ],
+  "skeleton": {
+   "Storage": {
+    "Zip": {
+     "Names": {
+      "$": "folder"
+     }
+    }
+   }
+  }
+ },
+ "Storage(Zip(Selection))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "Zip": "Selection"
+   }
+  }
+ },
+ "Storage(ZipWithPassword(Folder(Here)))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "ZipWithPassword": {
+     "Folder": "Here"
+    }
+   }
+  }
+ },
+ "Storage(ZipWithPassword(Selection))": {
+  "holes": [],
+  "skeleton": {
+   "Storage": {
+    "ZipWithPassword": "Selection"
+   }
+  }
+ },
+ "System(BatteryDrain)": {
+  "holes": [],
+  "skeleton": {
+   "System": "BatteryDrain"
+  }
+ },
+ "System(BatteryHealth)": {
+  "holes": [],
+  "skeleton": {
+   "System": "BatteryHealth"
+  }
+ },
+ "System(BatteryLevel)": {
+  "holes": [],
+  "skeleton": {
+   "System": "BatteryLevel"
+  }
+ },
+ "System(Camera)": {
+  "holes": [],
+  "skeleton": {
+   "System": "Camera"
+  }
+ },
+ "System(ChangePassword)": {
+  "holes": [],
+  "skeleton": {
+   "System": "ChangePassword"
+  }
+ },
+ "System(ChargeLimit)": {
+  "holes": [],
+  "skeleton": {
+   "System": "ChargeLimit"
+  }
+ },
+ "System(Charger)": {
+  "holes": [],
+  "skeleton": {
+   "System": "Charger"
+  }
+ },
+ "System(Crashes)": {
+  "holes": [],
+  "skeleton": {
+   "System": "Crashes"
+  }
+ },
+ "System(DisplayOff)": {
+  "holes": [],
+  "skeleton": {
+   "System": "DisplayOff"
+  }
+ },
+ "System(Displays)": {
+  "holes": [],
+  "skeleton": {
+   "System": "Displays"
+  }
+ },
+ "System(DockStuck(false))": {
+  "holes": [],
+  "skeleton": {
+   "System": {
+    "DockStuck": false
+   }
+  }
+ },
+ "System(DockStuck(true))": {
+  "holes": [],
+  "skeleton": {
+   "System": {
+    "DockStuck": true
+   }
+  }
+ },
+ "System(FinderStuck)": {
+  "holes": [],
+  "skeleton": {
+   "System": "FinderStuck"
+  }
+ },
+ "System(ForceQuit)": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "System",
+     "ForceQuit"
+    ],
+    "slot": "app"
+   }
+  ],
+  "skeleton": {
+   "System": {
+    "ForceQuit": {
+     "$": "app"
+    }
+   }
+  }
+ },
+ "System(Frozen)": {
+  "holes": [],
+  "skeleton": {
+   "System": "Frozen"
+  }
+ },
+ "System(Guest)": {
+  "holes": [],
+  "skeleton": {
+   "System": "Guest"
+  }
+ },
+ "System(Heat)": {
+  "holes": [],
+  "skeleton": {
+   "System": "Heat"
+  }
+ },
+ "System(InputDevices)": {
+  "holes": [],
+  "skeleton": {
+   "System": "InputDevices"
+  }
+ },
+ "System(IsAdmin)": {
+  "holes": [],
+  "skeleton": {
+   "System": "IsAdmin"
+  }
+ },
+ "System(KeepAwake(None))": {
+  "holes": [],
+  "skeleton": {
+   "System": {
+    "KeepAwake": null
+   }
+  }
+ },
+ "System(KeepAwake(Some))": {
+  "holes": [
+   {
+    "conv": "minutes",
+    "default": 60,
+    "path": [
+     "System",
+     "KeepAwake"
+    ],
+    "slot": "duration"
+   }
+  ],
+  "skeleton": {
+   "System": {
+    "KeepAwake": {
+     "$": "duration"
+    }
+   }
+  }
+ },
+ "System(KeepAwakeStop)": {
+  "holes": [],
+  "skeleton": {
+   "System": "KeepAwakeStop"
+  }
+ },
+ "System(Lock)": {
+  "holes": [],
+  "skeleton": {
+   "System": "Lock"
+  }
+ },
+ "System(MacOs)": {
+  "holes": [],
+  "skeleton": {
+   "System": "MacOs"
+  }
+ },
+ "System(MemoryHistory)": {
+  "holes": [],
+  "skeleton": {
+   "System": "MemoryHistory"
+  }
+ },
+ "System(MemoryStorage)": {
+  "holes": [],
+  "skeleton": {
+   "System": "MemoryStorage"
+  }
+ },
+ "System(Model)": {
+  "holes": [],
+  "skeleton": {
+   "System": "Model"
+  }
+ },
+ "System(NoSound)": {
+  "holes": [],
+  "skeleton": {
+   "System": "NoSound"
+  }
+ },
+ "System(Power(LogOut))": {
+  "holes": [],
+  "skeleton": {
+   "System": {
+    "Power": "LogOut"
+   }
+  }
+ },
+ "System(Power(Restart))": {
+  "holes": [],
+  "skeleton": {
+   "System": {
+    "Power": "Restart"
+   }
+  }
+ },
+ "System(Power(ShutDown))": {
+  "holes": [],
+  "skeleton": {
+   "System": {
+    "Power": "ShutDown"
+   }
+  }
+ },
+ "System(Quit)": {
+  "holes": [
+   {
+    "conv": "lower",
+    "path": [
+     "System",
+     "Quit"
+    ],
+    "slot": "app"
+   }
+  ],
+  "skeleton": {
+   "System": {
+    "Quit": {
+     "$": "app"
+    }
+   }
+  }
+ },
+ "System(QuitAll)": {
+  "holes": [],
+  "skeleton": {
+   "System": "QuitAll"
+  }
+ },
+ "System(Reinstall)": {
+  "holes": [],
+  "skeleton": {
+   "System": "Reinstall"
+  }
+ },
+ "System(Resolution)": {
+  "holes": [],
+  "skeleton": {
+   "System": "Resolution"
+  }
+ },
+ "System(RunningApps)": {
+  "holes": [],
+  "skeleton": {
+   "System": "RunningApps"
+  }
+ },
+ "System(SafeMode)": {
+  "holes": [],
+  "skeleton": {
+   "System": "SafeMode"
+  }
+ },
+ "System(SavedPasswords)": {
+  "holes": [],
+  "skeleton": {
+   "System": "SavedPasswords"
+  }
+ },
+ "System(Schedule(Sched))": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "hour",
+    "path": [
+     "System",
+     "Schedule",
+     "hour"
+    ],
+    "slot": "when"
+   },
+   {
+    "conv": "minute",
+    "path": [
+     "System",
+     "Schedule",
+     "minute"
+    ],
+    "slot": "when"
+   }
+  ],
+  "skeleton": {
+   "System": {
+    "Schedule": {
+     "days": "MTWRFSU",
+     "hour": {
+      "$": "when"
+     },
+     "kind": "ShutDown",
+     "minute": {
+      "$": "when"
+     }
+    }
+   }
+  }
+ },
+ "System(ScheduleCancel)": {
+  "holes": [],
+  "skeleton": {
+   "System": "ScheduleCancel"
+  }
+ },
+ "System(ScheduleShow)": {
+  "holes": [],
+  "skeleton": {
+   "System": "ScheduleShow"
+  }
+ },
+ "System(Serial)": {
+  "holes": [],
+  "skeleton": {
+   "System": "Serial"
+  }
+ },
+ "System(SleepIn)": {
+  "holes": [
+   {
+    "conv": "minutes",
+    "path": [
+     "System",
+     "SleepIn"
+    ],
+    "slot": "duration"
+   }
+  ],
+  "skeleton": {
+   "System": {
+    "SleepIn": {
+     "$": "duration"
+    }
+   }
+  }
+ },
+ "System(SleepNow)": {
+  "holes": [],
+  "skeleton": {
+   "System": "SleepNow"
+  }
+ },
+ "System(SleepTimerCancel)": {
+  "holes": [],
+  "skeleton": {
+   "System": "SleepTimerCancel"
+  }
+ },
+ "System(Slow)": {
+  "holes": [],
+  "skeleton": {
+   "System": "Slow"
+  }
+ },
+ "System(SoundRestart)": {
+  "holes": [],
+  "skeleton": {
+   "System": "SoundRestart"
+  }
+ },
+ "System(StartupApps)": {
+  "holes": [],
+  "skeleton": {
+   "System": "StartupApps"
+  }
+ },
+ "System(Uptime)": {
+  "holes": [],
+  "skeleton": {
+   "System": "Uptime"
+  }
+ },
+ "System(Users)": {
+  "holes": [],
+  "skeleton": {
+   "System": "Users"
+  }
+ },
+ "System(WhoAmI)": {
+  "holes": [],
+  "skeleton": {
+   "System": "WhoAmI"
+  }
+ },
+ "System(WhyRestart)": {
+  "holes": [],
+  "skeleton": {
+   "System": "WhyRestart"
+  }
+ },
+ "Undo": {
+  "holes": [],
+  "skeleton": "Undo"
+ },
+ "VolumeGet": {
+  "holes": [],
+  "skeleton": "VolumeGet"
+ },
+ "VolumeSet(Down)": {
+  "holes": [
+   {
+    "conv": "int",
+    "default": 10,
+    "path": [
+     "VolumeSet",
+     "Down"
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "VolumeSet": {
+    "Down": {
+     "$": "number"
+    }
+   }
+  }
+ },
+ "VolumeSet(To)": {
+  "holes": [
+   {
+    "conv": "int",
+    "path": [
+     "VolumeSet",
+     "To"
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "VolumeSet": {
+    "To": {
+     "$": "number"
+    }
+   }
+  }
+ },
+ "VolumeSet(Up)": {
+  "holes": [
+   {
+    "conv": "int",
+    "default": 10,
+    "path": [
+     "VolumeSet",
+     "Up"
+    ],
+    "slot": "number"
+   }
+  ],
+  "skeleton": {
+   "VolumeSet": {
+    "Up": {
+     "$": "number"
+    }
+   }
+  }
+ },
+ "WifiGet": {
+  "holes": [],
+  "skeleton": "WifiGet"
+ },
+ "WifiSet(false)": {
+  "holes": [],
+  "skeleton": {
+   "WifiSet": false
+  }
+ },
+ "WifiSet(true)": {
+  "holes": [],
+  "skeleton": {
+   "WifiSet": true
+  }
+ },
+ "Work(AddContact)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Work",
+     "AddContact",
+     "name"
+    ],
+    "slot": "name"
+   },
+   {
+    "conv": "command",
+    "path": [
+     "Work",
+     "AddContact",
+     "phone"
+    ],
+    "slot": "phone"
+   }
+  ],
+  "skeleton": {
+   "Work": {
+    "AddContact": {
+     "email": null,
+     "name": {
+      "$": "name"
+     },
+     "phone": {
+      "$": "phone"
+     }
+    }
+   }
+  }
+ },
+ "Work(Call)": {
+  "confirm": true,
+  "holes": [
+   {
+    "conv": "bare",
+    "path": [
+     "Work",
+     "Call",
+     "who"
+    ],
+    "slot": "person"
+   }
+  ],
+  "skeleton": {
+   "Work": {
+    "Call": {
+     "video": false,
+     "who": {
+      "$": "person"
+     }
+    }
+   }
+  }
+ },
+ "Work(Cancel(At))": {
+  "holes": [
+   {
+    "conv": "time",
+    "path": [
+     "Work",
+     "Cancel",
+     "At",
+     1
+    ],
+    "slot": "time"
+   }
+  ],
+  "skeleton": {
+   "Work": {
+    "Cancel": {
+     "At": [
+      null,
+      {
+       "$": "time"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "Work(Compose(Some))": {
+  "holes": [
+   {
+    "conv": "bare",
+    "path": [
+     "Work",
+     "Compose",
+     "to"
+    ],
+    "slot": "person"
+   },
+   {
+    "conv": "command",
+    "path": [
+     "Work",
+     "Compose",
+     "subject"
+    ],
+    "slot": "subject"
+   }
+  ],
+  "skeleton": {
+   "Work": {
+    "Compose": {
+     "subject": {
+      "$": "subject"
+     },
+     "to": {
+      "$": "person"
+     }
+    }
+   }
+  }
+ },
+ "Work(Directions)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Work",
+     "Directions"
+    ],
+    "slot": "place"
+   }
+  ],
+  "skeleton": {
+   "Work": {
+    "Directions": {
+     "$": "place"
+    }
+   }
+  }
+ },
+ "Work(EmailsFrom)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Work",
+     "EmailsFrom"
+    ],
+    "slot": "person"
+   }
+  ],
+  "skeleton": {
+   "Work": {
+    "EmailsFrom": {
+     "$": "person"
+    }
+   }
+  }
+ },
+ "Work(Explain)": {
+  "holes": [],
+  "skeleton": {
+   "Work": {
+    "Explain": "OSBox can only see your own calendar, so it can't check when someone else is free unless their calendar is shared with you in the Calendar app. Say “when am I free tomorrow” for your free slots, then “schedule a meeting with Sam tomorrow at 3pm” to invite them; they can accept or suggest another time."
+   }
+  }
+ },
+ "Work(FreeTime(Tomorrow))": {
+  "holes": [],
+  "skeleton": {
+   "Work": {
+    "FreeTime": "Tomorrow"
+   }
+  }
+ },
+ "Work(JoinMeeting)": {
+  "holes": [],
+  "skeleton": {
+   "Work": "JoinMeeting"
+  }
+ },
+ "Work(NextMeeting)": {
+  "holes": [],
+  "skeleton": {
+   "Work": "NextMeeting"
+  }
+ },
+ "Work(OpenLatestEmail)": {
+  "holes": [],
+  "skeleton": {
+   "Work": "OpenLatestEmail"
+  }
+ },
+ "Work(RemindEmail(When { day: Some(Today), time: None }))": {
+  "holes": [],
+  "skeleton": {
+   "Work": {
+    "RemindEmail": {
+     "day": "Today",
+     "time": null
+    }
+   }
+  }
+ },
+ "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))": {
+  "holes": [],
+  "skeleton": {
+   "Work": {
+    "RemindEmail": {
+     "day": "Tomorrow",
+     "time": null
+    }
+   }
+  }
+ },
+ "Work(ReminderDone)": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Work",
+     "ReminderDone"
+    ],
+    "slot": "text"
+   }
+  ],
+  "skeleton": {
+   "Work": {
+    "ReminderDone": {
+     "$": "text"
+    }
+   }
+  }
+ },
+ "Work(ReplyLatest)": {
+  "holes": [],
+  "skeleton": {
+   "Work": "ReplyLatest"
+  }
+ },
+ "Work(ReplyWith(Some))": {
+  "holes": [
+   {
+    "conv": "command",
+    "path": [
+     "Work",
+     "ReplyWith",
+     "from"
+    ],
+    "slot": "person"
+   },
+   {
+    "conv": "command",
+    "path": [
+     "Work",
+     "ReplyWith",
+     "text"
+    ],
+    "slot": "text"
+   }
+  ],
+  "skeleton": {
+   "Work": {
+    "ReplyWith": {
+     "from": {
+      "$": "person"
+     },
+     "text": {
+      "$": "text"
+     }
+    }
+   }
+  }
+ },
+ "Work(SearchEmail)": {
+  "holes": [
+   {
+    "conv": "bare",
+    "path": [
+     "Work",
+     "SearchEmail"
+    ],
+    "slot": "query"
+   }
+  ],
+  "skeleton": {
+   "Work": {
+    "SearchEmail": {
+     "$": "query"
+    }
+   }
+  }
+ },
+ "Work(ShareScreen)": {
+  "holes": [],
+  "skeleton": {
+   "Work": "ShareScreen"
+  }
+ },
+ "Work(Text)": {
+  "holes": [
+   {
+    "conv": "bare",
+    "path": [
+     "Work",
+     "Text",
+     "who"
+    ],
+    "slot": "person"
+   },
+   {
+    "conv": "command",
+    "path": [
+     "Work",
+     "Text",
+     "message"
+    ],
+    "slot": "message"
+   }
+  ],
+  "skeleton": {
+   "Work": {
+    "Text": {
+     "message": {
+      "$": "message"
+     },
+     "who": {
+      "$": "person"
+     }
+    }
+   }
+  }
+ },
+ "Work(UnreadDigest)": {
+  "holes": [],
+  "skeleton": {
+   "Work": "UnreadDigest"
+  }
+ },
+ "Work(Weather)": {
+  "holes": [],
+  "skeleton": {
+   "Work": "Weather"
+  }
+ },
+ "Work(Week)": {
+  "holes": [],
+  "skeleton": {
+   "Work": "Week"
+  }
+ },
+ "Work(Workday)": {
+  "holes": [],
+  "skeleton": {
+   "Work": "Workday"
+  }
+ }
+}

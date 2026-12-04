@@ -1,0 +1,736 @@
+{"family": "Apps(OpenWebsite)", "request": "visit perplexity.ai", "slots": {"site": "perplexity.ai"}}
+{"family": "Apps(OpenWebsite)", "request": "visit claude.ai for me", "slots": {"site": "claude.ai"}}
+{"family": "Apps(OpenWebsite)", "request": "can you visit youtube", "slots": {"site": "youtube"}}
+{"family": "Apps(OpenWebsite)", "request": "I want to visit netflix", "slots": {"site": "netflix"}}
+{"family": "Apps(OpenWebsite)", "request": "visit gemini.google.com", "slots": {"site": "gemini.google.com"}}
+{"family": "Apps(OpenWebsite)", "request": "visit chatgpt.com in my browser", "slots": {"site": "chatgpt.com"}}
+{"family": "Apps(OpenWebsite)", "request": "let's visit linkedin", "slots": {"site": "linkedin"}}
+{"family": "Apps(OpenWebsite)", "request": "please visit instagram now", "slots": {"site": "instagram"}}
+{"family": "Apps(OpenWebsite)", "request": "visit the openai.com site", "slots": {"site": "openai.com"}}
+{"family": "Apps(OpenWebsite)", "request": "visit twitter", "slots": {"site": "twitter"}}
+{"family": "Apps(OpenWebsite)", "request": "visit copilot.microsoft.com", "slots": {"site": "copilot.microsoft.com"}}
+{"family": "Apps(OpenWebsite)", "request": "pay a visit to wikipedia", "slots": {"site": "wikipedia"}}
+{"family": "Shell(ExplainError)", "request": "git pull gives fatal: refusing to merge unrelated histories", "slots": {"message": "fatal: refusing to merge unrelated histories"}}
+{"family": "Shell(ExplainError)", "request": "git clone says git@github.com: Permission denied (publickey).", "slots": {"message": "git@github.com: Permission denied (publickey)."}}
+{"family": "Shell(ExplainError)", "request": "git push gives fatal: unable to access 'https://github.com/acme/site.git/': The requested URL returned error: 403", "slots": {"message": "fatal: unable to access 'https://github.com/acme/site.git/': The requested URL returned error: 403"}}
+{"family": "Shell(ExplainError)", "request": "when I push I get fatal: Authentication failed for 'https://github.com/maria/blog.git/'", "slots": {"message": "fatal: Authentication failed for 'https://github.com/maria/blog.git/'"}}
+{"family": "Shell(ExplainError)", "request": "git push says fatal: The current branch feature has no upstream branch.", "slots": {"message": "fatal: The current branch feature has no upstream branch."}}
+{"family": "Shell(ExplainError)", "request": "git remote update gives fatal: 'origin' does not appear to be a git repository", "slots": {"message": "fatal: 'origin' does not appear to be a git repository"}}
+{"family": "Shell(ExplainError)", "request": "git clone gives fatal: repository 'https://github.com/team/app.git/' not found", "slots": {"message": "fatal: repository 'https://github.com/team/app.git/' not found"}}
+{"family": "Shell(ExplainError)", "request": "git push gives Host key verification failed. fatal: Could not read from remote repository.", "slots": {"message": "Host key verification failed. fatal: Could not read from remote repository."}}
+{"family": "Shell(ExplainError)", "request": "git pull gives fatal: unable to access 'https://github.com/dev/api.git/': Could not resolve host: github.com", "slots": {"message": "fatal: unable to access 'https://github.com/dev/api.git/': Could not resolve host: github.com"}}
+{"family": "Shell(ExplainError)", "request": "git fetch gives ssh: connect to host github.com port 22: Connection timed out", "slots": {"message": "ssh: connect to host github.com port 22: Connection timed out"}}
+{"family": "Shell(ExplainError)", "request": "git pull gives error: Your local changes to the following files would be overwritten by merge", "slots": {"message": "error: Your local changes to the following files would be overwritten by merge"}}
+{"family": "Shell(ExplainError)", "request": "git push origin main gives error: src refspec main does not match any", "slots": {"message": "error: src refspec main does not match any"}}
+{"family": "DevTools(Git(FixRejected))", "request": "I can't push because it was rejected, help me get it through", "slots": {}}
+{"family": "DevTools(Git(FixRejected))", "request": "github rejected my push, sort it out", "slots": {}}
+{"family": "DevTools(Git(FixRejected))", "request": "my push keeps getting rejected, fix it", "slots": {}}
+{"family": "DevTools(Git(FixRejected))", "request": "the push I tried was rejected, make it work", "slots": {}}
+{"family": "Network(WifiJoin)", "request": "join the network called Maple Cafe with password latte2024", "slots": {"network": "Maple Cafe", "password": "latte2024"}}
+{"family": "Network(WifiJoin)", "request": "please join the network called Hilton Honors using password stay4free", "slots": {"network": "Hilton Honors", "password": "stay4free"}}
+{"family": "Network(WifiJoin)", "request": "join the network called Airport Lounge password flyaway77", "slots": {"network": "Airport Lounge", "password": "flyaway77"}}
+{"family": "Network(WifiJoin)", "request": "can you join the network called Blue Bottle for me? password is pourover9", "slots": {"network": "Blue Bottle", "password": "pourover9"}}
+{"family": "Network(WifiJoin)", "request": "I want to join the network called Library Public, the password is books2025", "slots": {"network": "Library Public", "password": "books2025"}}
+{"family": "Network(WifiJoin)", "request": "join the network called Grandma House with the password cookies4u", "slots": {"network": "Grandma House", "password": "cookies4u"}}
+{"family": "Network(WifiJoin)", "request": "join the network called Train Car 4 and use password railpass55", "slots": {"network": "Train Car 4", "password": "railpass55"}}
+{"family": "Network(WifiJoin)", "request": "join the network called Panera Guest, the password's breadbowl3", "slots": {"network": "Panera Guest", "password": "breadbowl3"}}
+{"family": "Network(WifiJoin)", "request": "join the wi-fi called Marriott Lobby, password suite4410", "slots": {"network": "Marriott Lobby", "password": "suite4410"}}
+{"family": "Network(WifiJoin)", "request": "join the wifi called Riverside Guest, password welcome123", "slots": {"network": "Riverside Guest", "password": "welcome123"}}
+{"family": "Network(WifiJoin)", "request": "get me on the network called Bean Scene password espresso1", "slots": {"network": "Bean Scene", "password": "espresso1"}}
+{"family": "Network(WifiJoin)", "request": "hey join the network called Gym Members, password liftheavy8", "slots": {"network": "Gym Members", "password": "liftheavy8"}}
+{"family": "Network(WifiScan)", "request": "what networks are available around here", "slots": {}}
+{"family": "Network(WifiScan)", "request": "show me the wifi networks in range", "slots": {}}
+{"family": "Network(WifiScan)", "request": "scan for nearby wifi", "slots": {}}
+{"family": "Network(WifiScan)", "request": "is there a Starbucks network nearby, show me what's available", "slots": {}}
+{"family": "Media(CompressVideo(Selected))", "request": "make this video file smaller so I can email it", "slots": {}}
+{"family": "Media(CompressVideo(Selected))", "request": "reduce the size of this video file", "slots": {}}
+{"family": "Media(CompressVideo(Selected))", "request": "compress this video to save space", "slots": {}}
+{"family": "Media(CompressVideo(Selected))", "request": "this video's file size is huge, shrink it", "slots": {}}
+{"family": "Storage(FinderView)", "request": "always open folders in list view", "slots": {"view": "list"}}
+{"family": "Storage(FinderView)", "request": "make column view the default for every finder window", "slots": {"view": "column"}}
+{"family": "Storage(FinderView)", "request": "I want icon view everywhere from now on", "slots": {"view": "icon"}}
+{"family": "Storage(FinderView)", "request": "use gallery view by default in all folders", "slots": {"view": "gallery"}}
+{"family": "Network(WifiJoin)", "request": "join the network named Studio Loft with password paintbrush7", "slots": {"network": "Studio Loft", "password": "paintbrush7"}}
+{"family": "Network(WifiJoin)", "request": "join the wifi named Front Desk, password checkin2026", "slots": {"network": "Front Desk", "password": "checkin2026"}}
+{"family": "Network(WifiJoin)", "request": "join the network named Lab 204 password pipette44", "slots": {"network": "Lab 204", "password": "pipette44"}}
+{"family": "Network(WifiJoin)", "request": "could you join the network named Warehouse B using the password forklift12", "slots": {"network": "Warehouse B", "password": "forklift12"}}
+{"family": "Network(WifiJoin)", "request": "I need to join the network named Clinic Staff, password is scrubs909", "slots": {"network": "Clinic Staff", "password": "scrubs909"}}
+{"family": "Network(WifiJoin)", "request": "join the wireless network named Sales Floor with password quota2025", "slots": {"network": "Sales Floor", "password": "quota2025"}}
+{"family": "Network(WifiJoin)", "request": "join the network named Conference Room password agenda321", "slots": {"network": "Conference Room", "password": "agenda321"}}
+{"family": "Network(WifiJoin)", "request": "please join the network named Dev Team 5G and enter password shipit888", "slots": {"network": "Dev Team 5G", "password": "shipit888"}}
+{"family": "Network(WifiJoin)", "request": "join the network named Reception, its password is hello2you", "slots": {"network": "Reception", "password": "hello2you"}}
+{"family": "Network(WifiJoin)", "request": "join the network named Coworking Hub pw deskpass19", "slots": {"network": "Coworking Hub", "password": "deskpass19"}}
+{"family": "Network(WifiJoin)", "request": "my mac should join the network named Head Office with password payroll66", "slots": {"network": "Head Office", "password": "payroll66"}}
+{"family": "Network(WifiJoin)", "request": "now join the network named Annex Upstairs, password stairs4567", "slots": {"network": "Annex Upstairs", "password": "stairs4567"}}
+{"family": "Network(LocCreate)", "request": "create a network location named Office", "slots": {"name": "Office"}}
+{"family": "Network(LocCreate)", "request": "set up a new network location named Client Site", "slots": {"name": "Client Site"}}
+{"family": "Network(LocCreate)", "request": "add a network location named Travel", "slots": {"name": "Travel"}}
+{"family": "Network(LocCreate)", "request": "new network location named Hotdesk", "slots": {"name": "Hotdesk"}}
+{"family": "Devices(WhyCantEject(None))", "request": "which app is using my flash drive", "slots": {}}
+{"family": "Devices(WhyCantEject(None))", "request": "which program has my usb stick open", "slots": {}}
+{"family": "Devices(WhyCantEject(None))", "request": "something is using my usb, what is it", "slots": {}}
+{"family": "Devices(WhyCantEject(None))", "request": "what app is holding on to my thumb drive", "slots": {}}
+{"family": "Devices(WhyCantEject(None))", "request": "who's using my external disk", "slots": {}}
+{"family": "Devices(WhyCantEject(None))", "request": "which app is still using the usb drive", "slots": {}}
+{"family": "Devices(WhyCantEject(None))", "request": "tell me what's keeping my usb busy", "slots": {}}
+{"family": "Devices(WhyCantEject(None))", "request": "what is using my sd card right now", "slots": {}}
+{"family": "Devices(WhyCantEject(None))", "request": "find out which app is using my backup drive", "slots": {}}
+{"family": "Devices(WhyCantEject(None))", "request": "some app is using my usb and I don't know which one", "slots": {}}
+{"family": "Devices(WhyCantEject(None))", "request": "what's got my usb drive open", "slots": {}}
+{"family": "Devices(WhyCantEject(None))", "request": "which app is using my usb stick", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "Open another Finder window for me", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "Open a second Finder window so I can drag files across", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "I'd like another Finder window to look through my files", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "Open a new Finder window alongside this one", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "Bring up another Finder window so I can browse", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "Open yet another Finder window", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "Open one more Finder window please", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "Give me one more Finder window to browse in", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "Open an extra Finder window", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "Pop open one more Finder window", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "Can you open an additional Finder window for browsing my folders", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "One more Finder window, please", "slots": {}}
+{"family": "OpenApp", "request": "Bring Notes up so I can write something down", "slots": {"app": "Notes"}}
+{"family": "OpenApp", "request": "Bring Stickies up for me to scribble a thought", "slots": {"app": "Stickies"}}
+{"family": "OpenApp", "request": "Bring TextEdit up for me to type a quick draft", "slots": {"app": "TextEdit"}}
+{"family": "OpenApp", "request": "Bring Calculator up for me to add something up", "slots": {"app": "Calculator"}}
+{"family": "OpenApp", "request": "Get Notes on screen so I can take notes during the call", "slots": {"app": "Notes"}}
+{"family": "OpenApp", "request": "Bring Freeform up for me to sketch something out", "slots": {"app": "Freeform"}}
+{"family": "OpenApp", "request": "Bring Bear up for me to jot a few lines", "slots": {"app": "Bear"}}
+{"family": "OpenApp", "request": "Pull Notes up, I need to scribble something", "slots": {"app": "Notes"}}
+{"family": "OpenApp", "request": "Bring Voice Memos up for me to record a thought", "slots": {"app": "Voice Memos"}}
+{"family": "OpenApp", "request": "Bring Obsidian up for me to write down my ideas", "slots": {"app": "Obsidian"}}
+{"family": "OpenApp", "request": "Bring Drafts up for me to jot a quick line", "slots": {"app": "Drafts"}}
+{"family": "OpenApp", "request": "Bring Keynote up for me to tweak my slides", "slots": {"app": "Keynote"}}
+{"family": "Everyday(NoteAppend)", "request": "jot down call the plumber in my todo note", "slots": {"text": "call the plumber", "note": "todo"}}
+{"family": "Everyday(NoteAppend)", "request": "put dentist on Friday in my appointments note", "slots": {"text": "dentist on Friday", "note": "appointments"}}
+{"family": "Everyday(NoteAppend)", "request": "add renew passport to my travel note", "slots": {"text": "renew passport", "note": "travel"}}
+{"family": "Everyday(NoteAppend)", "request": "write return library books into my weekend note", "slots": {"text": "return library books", "note": "weekend"}}
+{"family": "Everyday(NewFinderWindow)", "request": "I need a new finder window", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "I could use a new finder window right now", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "I need another finder window open", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "get me a brand new finder window", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "we need a new finder window here", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "new finder window, I need one", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "I want a fresh finder window", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "give me a fresh finder window", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "I need a blank finder window", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "need a clean finder window to start from", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "fresh finder window please", "slots": {}}
+{"family": "Everyday(NewFinderWindow)", "request": "I'd like a fresh finder window to work in", "slots": {}}
+{"family": "Storage(ShowHidden(true))", "request": "I can't find my .gitignore in finder, it's invisible", "slots": {}}
+{"family": "Storage(ShowHidden(true))", "request": "I can't see the .git folder in finder", "slots": {}}
+{"family": "Storage(ShowHidden(true))", "request": "dotfiles like .env aren't showing in finder, make them appear", "slots": {}}
+{"family": "Storage(ShowHidden(true))", "request": "my .env file doesn't show up in finder", "slots": {}}
+{"family": "Storage(ShowHidden(true))", "request": "finder isn't showing my .zshrc file", "slots": {}}
+{"family": "Storage(ShowHidden(true))", "request": "why can't I see the .env file in this folder", "slots": {}}
+{"family": "Storage(ShowHidden(true))", "request": "the .env file is missing from the finder window but I know it's there", "slots": {}}
+{"family": "Storage(ShowHidden(true))", "request": "I can't see files starting with a dot in finder", "slots": {}}
+{"family": "Storage(ShowHidden(true))", "request": "where did my .htaccess go, finder doesn't show it", "slots": {}}
+{"family": "Storage(ShowHidden(true))", "request": "my .env.local is not visible in finder", "slots": {}}
+{"family": "Storage(ShowHidden(true))", "request": "finder hides my .bash_profile, I need to see it", "slots": {}}
+{"family": "Storage(ShowHidden(true))", "request": "there should be a .npmrc here but finder shows nothing", "slots": {}}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "request": "my .env file got committed by mistake", "slots": {"file": ".env"}}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "request": "I committed my .env.local to git and need it out", "slots": {"file": ".env.local"}}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "request": "oh no, .env is in my last commit", "slots": {"file": ".env"}}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "request": "I checked in .env.staging by accident, remove it from git", "slots": {"file": ".env.staging"}}
+{"family": "OpenApp", "request": "fire up xcode", "slots": {"app": "xcode"}}
+{"family": "OpenApp", "request": "fire up terminal for me", "slots": {"app": "terminal"}}
+{"family": "OpenApp", "request": "fire up cursor", "slots": {"app": "cursor"}}
+{"family": "OpenApp", "request": "spin up docker", "slots": {"app": "docker"}}
+{"family": "OpenApp", "request": "fire up visual studio code", "slots": {"app": "visual studio code"}}
+{"family": "OpenApp", "request": "boot up pycharm", "slots": {"app": "pycharm"}}
+{"family": "OpenApp", "request": "fire up slack please", "slots": {"app": "slack"}}
+{"family": "OpenApp", "request": "crank up spotify", "slots": {"app": "spotify"}}
+{"family": "OpenApp", "request": "fire up iterm real quick", "slots": {"app": "iterm"}}
+{"family": "OpenApp", "request": "can you fire up android studio", "slots": {"app": "android studio"}}
+{"family": "OpenApp", "request": "fire up zed", "slots": {"app": "zed"}}
+{"family": "OpenApp", "request": "get vs code going", "slots": {"app": "vs code"}}
+{"family": "System(StartupApps)", "request": "every time I start my mac, skype opens, stop that", "slots": {}}
+{"family": "System(StartupApps)", "request": "keep whatsapp from opening when my mac starts up", "slots": {}}
+{"family": "System(StartupApps)", "request": "why does music open every time I start my mac, make it stop", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop chrome from opening automatically every time I start my mac", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop discord from opening every time I turn on my mac", "slots": {}}
+{"family": "System(StartupApps)", "request": "I don't want steam launching every time my mac starts", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop teams from popping up whenever I start my computer", "slots": {}}
+{"family": "System(StartupApps)", "request": "make dropbox stop opening each time I boot my mac", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop onedrive opening every time I restart", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop slack from launching itself every time I switch my mac on", "slots": {}}
+{"family": "System(StartupApps)", "request": "I'm tired of zoom opening on its own every time the mac boots", "slots": {}}
+{"family": "System(StartupApps)", "request": "prevent adobe creative cloud from opening every time I start the computer", "slots": {}}
+{"family": "System(ScheduleCancel)", "request": "cancel the scheduled startup time", "slots": {}}
+{"family": "System(ScheduleCancel)", "request": "stop my mac from starting up on a schedule", "slots": {}}
+{"family": "System(ScheduleCancel)", "request": "my mac turns itself on every morning at 7, cancel that schedule", "slots": {}}
+{"family": "System(ScheduleCancel)", "request": "get rid of the automatic wake and shutdown schedule", "slots": {}}
+{"family": "Network(WifiJoin)", "request": "join the network called BeanHouse password mocha4me", "slots": {"network": "BeanHouse", "password": "mocha4me"}}
+{"family": "Network(WifiJoin)", "request": "join the network called CafeNero with password flatwhite22", "slots": {"network": "CafeNero", "password": "flatwhite22"}}
+{"family": "Network(WifiJoin)", "request": "join the wifi network called TeaRoom, password oolong777", "slots": {"network": "TeaRoom", "password": "oolong777"}}
+{"family": "Network(WifiJoin)", "request": "can you join the network called BagelSpot using password schmear15", "slots": {"network": "BagelSpot", "password": "schmear15"}}
+{"family": "Network(WifiJoin)", "request": "join the network called Bookstore, the password is chapter11x", "slots": {"network": "Bookstore", "password": "chapter11x"}}
+{"family": "Network(WifiJoin)", "request": "I'd like to join the network called DinerWifi password pancakes88", "slots": {"network": "DinerWifi", "password": "pancakes88"}}
+{"family": "Network(WifiJoin)", "request": "join the network called PizzaPlace with the password slice2go", "slots": {"network": "PizzaPlace", "password": "slice2go"}}
+{"family": "Network(WifiJoin)", "request": "join the network called JuiceBar pw greens2024", "slots": {"network": "JuiceBar", "password": "greens2024"}}
+{"family": "Network(WifiJoin)", "request": "please join the network called BrewPub, password hoppy1234", "slots": {"network": "BrewPub", "password": "hoppy1234"}}
+{"family": "Network(WifiJoin)", "request": "join the network called Bakery_Guest and type password croissant6", "slots": {"network": "Bakery_Guest", "password": "croissant6"}}
+{"family": "Network(WifiJoin)", "request": "join the network called IceCreamShop password is sprinkles05", "slots": {"network": "IceCreamShop", "password": "sprinkles05"}}
+{"family": "Network(WifiJoin)", "request": "ok join the network called NoodleBar, password ramen4life", "slots": {"network": "NoodleBar", "password": "ramen4life"}}
+{"family": "Network(LocCreate)", "request": "make a network location called CoffeeShops", "slots": {"name": "CoffeeShops"}}
+{"family": "Network(LocCreate)", "request": "new network location called Cafe, please", "slots": {"name": "Cafe"}}
+{"family": "Network(LocCreate)", "request": "create a location for my network settings called Campus", "slots": {"name": "Campus"}}
+{"family": "Network(LocCreate)", "request": "I move between places, add a network location called Roaming", "slots": {"name": "Roaming"}}
+{"family": "Network(SpeedTest)", "request": "how many megabits am I getting", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "check how many mbps I'm getting right now", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "see how many megabits per second my wifi gives me", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "how many megabits is my connection doing", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "measure how many mbps I get", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "check how many megabits I'm pulling down", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "what mbps am I getting on this network", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "find out how many megabits my internet is delivering", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "check the megabits on my connection", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "I pay for 500 megabits, check what I'm really getting", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "count the megabits I'm getting", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "tell me how many megabits per second I have", "slots": {}}
+{"family": "Network(FlushDns)", "request": "web pages won't load even though wifi is connected", "slots": {}}
+{"family": "Network(FlushDns)", "request": "wifi shows connected but pages won't load", "slots": {}}
+{"family": "Network(FlushDns)", "request": "wifi's connected, pages won't load, what gives", "slots": {}}
+{"family": "Network(FlushDns)", "request": "pages won't load in any browser but the wifi is connected fine", "slots": {}}
+{"family": "Network(FlushDns)", "request": "I'm connected to wifi but no page will load", "slots": {}}
+{"family": "Network(FlushDns)", "request": "pages refuse to load, wifi looks fine though", "slots": {}}
+{"family": "Network(FlushDns)", "request": "the wifi is on and connected, pages just won't load", "slots": {}}
+{"family": "Network(FlushDns)", "request": "safari won't load pages but I have full wifi bars", "slots": {}}
+{"family": "Network(FlushDns)", "request": "pages aren't loading although my wifi says connected", "slots": {}}
+{"family": "Network(FlushDns)", "request": "connected to wifi, yet every page fails to load", "slots": {}}
+{"family": "Network(FlushDns)", "request": "my wifi is connected so why won't any page load", "slots": {}}
+{"family": "Network(FlushDns)", "request": "chrome can't load pages and the wifi is definitely connected", "slots": {}}
+{"family": "Network(CaptivePage)", "request": "the wifi is connected but the login page never appeared", "slots": {}}
+{"family": "Network(CaptivePage)", "request": "connected to the cafe wifi and it wants me to sign in, show the sign-in page", "slots": {}}
+{"family": "Network(CaptivePage)", "request": "show me the sign-in page for this public wifi", "slots": {}}
+{"family": "Network(CaptivePage)", "request": "the airport wifi needs me to accept terms, bring up that page", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "save power, I'm almost out of battery", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "save power please, there's no outlet here and the battery is fading", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "save power now, battery low", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "my battery is nearly dead, save power", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "battery's running out, make it last", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "conserve power, the battery is getting low", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "I'm down to 8 percent, save power", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "save energy, my battery won't last the meeting", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "battery is about to die, stretch it out", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "running low on battery, go easy on power", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "my charge is running out, save what's left", "slots": {}}
+{"family": "LowPowerSet(true)", "request": "the battery is almost empty, switch to saving power", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "why is my battery running out so quickly, what's using it", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "something is draining my battery, find out what", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "show me which apps are using the most battery", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "which app is burning through my battery", "slots": {}}
+{"family": "System(Slow)", "request": "the mac is sluggish as anything today", "slots": {}}
+{"family": "System(Slow)", "request": "my mac is crawling", "slots": {}}
+{"family": "System(Slow)", "request": "my macbook is crawling this morning", "slots": {}}
+{"family": "System(Slow)", "request": "this mac is moving at a crawl", "slots": {}}
+{"family": "System(Slow)", "request": "my computer is crawling along today", "slots": {}}
+{"family": "System(Slow)", "request": "everything on my mac is crawling", "slots": {}}
+{"family": "System(Slow)", "request": "my mac has slowed to a crawl", "slots": {}}
+{"family": "System(Slow)", "request": "my imac is dragging today", "slots": {}}
+{"family": "System(Slow)", "request": "my mac feels like it's wading through mud today", "slots": {}}
+{"family": "System(Slow)", "request": "ugh, my mac is chugging today", "slots": {}}
+{"family": "System(Slow)", "request": "my laptop is crawling right now", "slots": {}}
+{"family": "System(Slow)", "request": "mac's been crawling all day", "slots": {}}
+{"family": "Apps(UnreadMail)", "request": "has anybody emailed me", "slots": {}}
+{"family": "Apps(UnreadMail)", "request": "has anyone emailed me today", "slots": {}}
+{"family": "Apps(UnreadMail)", "request": "has anyone sent me an email", "slots": {}}
+{"family": "Apps(UnreadMail)", "request": "did anybody email me while I was out", "slots": {}}
+{"family": "Apps(UnreadMail)", "request": "has anyone emailed me since this morning", "slots": {}}
+{"family": "Apps(UnreadMail)", "request": "did someone email me", "slots": {}}
+{"family": "Apps(UnreadMail)", "request": "have people emailed me", "slots": {}}
+{"family": "Apps(UnreadMail)", "request": "has anyone emailed me back yet", "slots": {}}
+{"family": "Apps(UnreadMail)", "request": "anyone emailed me?", "slots": {}}
+{"family": "Apps(UnreadMail)", "request": "did I get emailed by anyone", "slots": {}}
+{"family": "Apps(UnreadMail)", "request": "has anyone written me an email", "slots": {}}
+{"family": "Apps(UnreadMail)", "request": "has anyone emailed me lately", "slots": {}}
+{"family": "Work(Text)", "request": "open my messages with Dana and say running ten minutes late", "slots": {"person": "Dana", "message": "running ten minutes late"}}
+{"family": "Work(Text)", "request": "open my messages with Marcus and send got the tickets", "slots": {"person": "Marcus", "message": "got the tickets"}}
+{"family": "Work(Text)", "request": "open messages with Hannah, say happy birthday", "slots": {"person": "Hannah", "message": "happy birthday"}}
+{"family": "Work(Text)", "request": "open my messages with Grandpa and type see you Sunday", "slots": {"person": "Grandpa", "message": "see you Sunday"}}
+{"family": "Work(Text)", "request": "open my messages with Carol and write landed safely", "slots": {"person": "Carol", "message": "landed safely"}}
+{"family": "Work(Text)", "request": "open my conversation with Priya and text are we still on for lunch", "slots": {"person": "Priya", "message": "are we still on for lunch"}}
+{"family": "Work(Text)", "request": "go to my texts with Olivia and write call me when you land", "slots": {"person": "Olivia", "message": "call me when you land"}}
+{"family": "Work(Text)", "request": "open my chat with Ben and tell him the door code is 4821", "slots": {"person": "Ben", "message": "the door code is 4821"}}
+{"family": "Work(Text)", "request": "open my message thread with Diego and send on my way", "slots": {"person": "Diego", "message": "on my way"}}
+{"family": "Work(Text)", "request": "pull up my texts with Nora and say thanks for dinner", "slots": {"person": "Nora", "message": "thanks for dinner"}}
+{"family": "Work(Text)", "request": "open my iMessage chat with Leo and send did you feed the cat", "slots": {"person": "Leo", "message": "did you feed the cat"}}
+{"family": "Work(Text)", "request": "bring up my messages with Tyler and text practice is cancelled", "slots": {"person": "Tyler", "message": "practice is cancelled"}}
+{"family": "Work(EmailsFrom)", "request": "open my emails from Chris", "slots": {"person": "Chris"}}
+{"family": "Work(EmailsFrom)", "request": "pull up my mail from Marcus", "slots": {"person": "Marcus"}}
+{"family": "Work(EmailsFrom)", "request": "show the emails Dana sent me", "slots": {"person": "Dana"}}
+{"family": "Work(EmailsFrom)", "request": "what did Priya email me", "slots": {"person": "Priya"}}
+{"family": "Work(Cancel(At))", "request": "cancel my 9am", "slots": {"time": "9am"}}
+{"family": "Work(Cancel(At))", "request": "cancel my 2pm", "slots": {"time": "2pm"}}
+{"family": "Work(Cancel(At))", "request": "cancel my 11:30am please", "slots": {"time": "11:30am"}}
+{"family": "Work(Cancel(At))", "request": "cancel the 4pm", "slots": {"time": "4pm"}}
+{"family": "Work(Cancel(At))", "request": "drop my 3pm", "slots": {"time": "3pm"}}
+{"family": "Work(Cancel(At))", "request": "I can't make my 1pm, cancel it", "slots": {"time": "1pm"}}
+{"family": "Work(Cancel(At))", "request": "cancel my 8:30am today", "slots": {"time": "8:30am"}}
+{"family": "Work(Cancel(At))", "request": "scrap my 12pm", "slots": {"time": "12pm"}}
+{"family": "Work(Cancel(At))", "request": "cancel my 10:30am tomorrow", "slots": {"time": "10:30am"}}
+{"family": "Work(Cancel(At))", "request": "please cancel my 7pm", "slots": {"time": "7pm"}}
+{"family": "Work(Cancel(At))", "request": "get rid of my 9:15am", "slots": {"time": "9:15am"}}
+{"family": "Work(Cancel(At))", "request": "cancel my 6pm tonight", "slots": {"time": "6pm"}}
+{"family": "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))", "request": "resurface this email tomorrow as a reminder", "slots": {}}
+{"family": "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))", "request": "bring this email back up tomorrow", "slots": {}}
+{"family": "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))", "request": "I'll answer this email tomorrow, remind me", "slots": {}}
+{"family": "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))", "request": "put this email back in front of me tomorrow", "slots": {}}
+{"family": "DevTools(Git(LineEndings))", "request": "git keeps warning that LF will be replaced by CRLF, fix it", "slots": {}}
+{"family": "DevTools(Git(LineEndings))", "request": "stop the line ending warnings in git", "slots": {}}
+{"family": "DevTools(Git(LineEndings))", "request": "fix the CRLF warnings in my repo", "slots": {}}
+{"family": "DevTools(Git(LineEndings))", "request": "git complains about line endings every time I commit, sort that out", "slots": {}}
+{"family": "Apps(PlayPlaylist)", "request": "play my workout playlist", "slots": {"playlist": "workout"}}
+{"family": "Apps(PlayPlaylist)", "request": "put on my road trip playlist", "slots": {"playlist": "road trip"}}
+{"family": "Apps(PlayPlaylist)", "request": "play the chill playlist", "slots": {"playlist": "chill"}}
+{"family": "Apps(PlayPlaylist)", "request": "start my focus playlist", "slots": {"playlist": "focus"}}
+{"family": "Settings(PrivacyPage)", "request": "show me what has permission to use my microphone, I want to check Zoom", "slots": {"app": "Zoom"}}
+{"family": "Settings(PrivacyPage)", "request": "open the list of apps with microphone access, I need to turn on Teams", "slots": {"app": "Teams"}}
+{"family": "Settings(PrivacyPage)", "request": "show me what has permission to record my screen so I can add OBS", "slots": {"app": "OBS"}}
+{"family": "Settings(PrivacyPage)", "request": "show me what has access to my mic, Audacity can't hear me", "slots": {"app": "Audacity"}}
+{"family": "Settings(PrivacyPage)", "request": "which apps have permission to listen in on my mic, show me, I'm worried about WhatsApp", "slots": {"app": "WhatsApp"}}
+{"family": "Settings(PrivacyPage)", "request": "show me the apps with camera permission, Photo Booth should be allowed", "slots": {"app": "Photo Booth"}}
+{"family": "Settings(PrivacyPage)", "request": "take me to what has mic permission, GarageBand needs it", "slots": {"app": "GarageBand"}}
+{"family": "Settings(PrivacyPage)", "request": "show me which apps can listen through my mic, Discord shouldn't be there", "slots": {"app": "Discord"}}
+{"family": "Settings(PrivacyPage)", "request": "show me what's allowed to use my camera, I think Skype still is", "slots": {"app": "Skype"}}
+{"family": "Settings(PrivacyPage)", "request": "let me see what can hear my microphone, is Chrome on the list", "slots": {"app": "Chrome"}}
+{"family": "Settings(PrivacyPage)", "request": "show what's permitted to use the microphone, I want Slack off that list", "slots": {"app": "Slack"}}
+{"family": "Settings(PrivacyPage)", "request": "show me what has permission to watch my screen, Loom isn't recording", "slots": {"app": "Loom"}}
+{"family": "Settings(PrivacyExplain)", "request": "what does microphone permission actually let an app do", "slots": {"permission": "microphone"}}
+{"family": "Settings(PrivacyExplain)", "request": "explain what screen recording permission means", "slots": {"permission": "screen recording"}}
+{"family": "Settings(PrivacyExplain)", "request": "what is full disk access permission for", "slots": {"permission": "full disk access"}}
+{"family": "Settings(PrivacyExplain)", "request": "what does giving an app accessibility permission mean", "slots": {"permission": "accessibility"}}
+{"family": "Everyday(BackupExclude { path: None, exclude: true })", "request": "stop time machine from backing up this folder", "slots": {}}
+{"family": "Everyday(BackupExclude { path: None, exclude: true })", "request": "leave this folder out of my backups", "slots": {}}
+{"family": "Everyday(BackupExclude { path: None, exclude: true })", "request": "exclude this folder from time machine", "slots": {}}
+{"family": "Everyday(BackupExclude { path: None, exclude: true })", "request": "make time machine ignore this folder", "slots": {}}
+{"family": "Git(Save(Some))", "request": "save a restore point called before claude before the AI changes anything", "slots": {"message": "before claude"}}
+{"family": "Git(Save(Some))", "request": "save a restore point with the note before big rewrite so I can go back", "slots": {"message": "before big rewrite"}}
+{"family": "Git(Save(Some))", "request": "I'm about to let claude edit things, save a restore point named last good copy first", "slots": {"message": "last good copy"}}
+{"family": "Git(Save(Some))", "request": "save a restore point titled known good before claude begins", "slots": {"message": "known good"}}
+{"family": "Git(Save(Some))", "request": "save a checkpoint named working login before claude edits anything", "slots": {"message": "working login"}}
+{"family": "Git(Save(Some))", "request": "make a restore point labeled pre-refactor before I let claude loose", "slots": {"message": "pre-refactor"}}
+{"family": "Git(Save(Some))", "request": "before claude touches my code, save a snapshot called clean slate", "slots": {"message": "clean slate"}}
+{"family": "Git(Save(Some))", "request": "save my work as stable version before claude starts", "slots": {"message": "stable version"}}
+{"family": "Git(Save(Some))", "request": "create a save point named everything works before the AI makes changes", "slots": {"message": "everything works"}}
+{"family": "Git(Save(Some))", "request": "take a checkpoint called safe state before claude code runs", "slots": {"message": "safe state"}}
+{"family": "Git(Save(Some))", "request": "save a backup point labeled before experiments before anything gets touched", "slots": {"message": "before experiments"}}
+{"family": "Git(Save(Some))", "request": "checkpoint my project as pre-AI edits before claude does anything", "slots": {"message": "pre-AI edits"}}
+{"family": "Project(Claude)", "request": "start claude in this project", "slots": {}}
+{"family": "Project(Claude)", "request": "open claude in this folder", "slots": {}}
+{"family": "Project(Claude)", "request": "start up claude in here", "slots": {}}
+{"family": "Project(Claude)", "request": "open claude code in this project folder", "slots": {}}
+{"family": "Git(Discard(None))", "request": "throw out all of claude's edits", "slots": {}}
+{"family": "Git(Discard(None))", "request": "throw away all the changes claude made", "slots": {}}
+{"family": "Git(Discard(None))", "request": "throw away everything the AI did", "slots": {}}
+{"family": "Git(Discard(None))", "request": "dump everything claude did since my last save", "slots": {}}
+{"family": "Git(Discard(None))", "request": "get rid of everything claude did to my code", "slots": {}}
+{"family": "Git(Discard(None))", "request": "toss everything claude changed", "slots": {}}
+{"family": "Git(Discard(None))", "request": "claude made a mess, throw it all away", "slots": {}}
+{"family": "Git(Discard(None))", "request": "wipe out everything claude code did", "slots": {}}
+{"family": "Git(Discard(None))", "request": "I don't want any of what claude did, throw it away", "slots": {}}
+{"family": "Git(Discard(None))", "request": "scrap everything claude wrote", "slots": {}}
+{"family": "Git(Discard(None))", "request": "bin all of claude's changes", "slots": {}}
+{"family": "Git(Discard(None))", "request": "throw away whatever the assistant did to my files", "slots": {}}
+{"family": "Git(Pull)", "request": "sync down what my team pushed", "slots": {}}
+{"family": "Git(Pull)", "request": "bring down whatever my coworkers pushed", "slots": {}}
+{"family": "Git(Pull)", "request": "grab what my teammates pushed", "slots": {}}
+{"family": "Git(Pull)", "request": "sync down my teammates' latest work", "slots": {}}
+{"family": "Git(Pull)", "request": "get whatever the team pushed overnight", "slots": {}}
+{"family": "Git(Pull)", "request": "pull down what everyone else pushed", "slots": {}}
+{"family": "Git(Pull)", "request": "sync my copy with what my teammates pushed", "slots": {}}
+{"family": "Git(Pull)", "request": "download whatever my collaborators pushed", "slots": {}}
+{"family": "Git(Pull)", "request": "my teammates pushed stuff, sync it down", "slots": {}}
+{"family": "Git(Pull)", "request": "sync down the changes my partner pushed", "slots": {}}
+{"family": "Git(Pull)", "request": "bring my project up to date with what the team pushed", "slots": {}}
+{"family": "Git(Pull)", "request": "sync down whatever got pushed while I was away", "slots": {}}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "request": "just realized I pushed .env.dev with secrets to github", "slots": {"file": ".env.dev"}}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "request": "my .env.secrets got pushed to github with secrets inside", "slots": {"file": ".env.secrets"}}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "request": "I pushed my .env file to github by mistake", "slots": {"file": ".env"}}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "request": "my .env.local with all my keys got pushed to github", "slots": {"file": ".env.local"}}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "request": "I pushed .env.production with our passwords to the repo", "slots": {"file": ".env.production"}}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "request": "help, I pushed my .env with secrets in it", "slots": {"file": ".env"}}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "request": "I uploaded my .env file to github and it has my passwords", "slots": {"file": ".env"}}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "request": "the .env file with my database password is on github now, I pushed it", "slots": {"file": ".env"}}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "request": "I pushed secrets.env to github, it's full of tokens", "slots": {"file": "secrets.env"}}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "request": "I pushed my .env.private with secrets to a public repo", "slots": {"file": ".env.private"}}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "request": "my .env.keys with a token in it got pushed to github", "slots": {"file": ".env.keys"}}
+{"family": "DevTools(Git(RemoveSecret(Some)))", "request": "I pushed my .env.docker file to github", "slots": {"file": ".env.docker"}}
+{"family": "DevTools(Git(RemoveSecret(None)))", "request": "I pushed my api key to github", "slots": {}}
+{"family": "DevTools(Git(RemoveSecret(None)))", "request": "I committed a secret key and pushed it", "slots": {}}
+{"family": "DevTools(Git(RemoveSecret(None)))", "request": "my password is in a commit I pushed", "slots": {}}
+{"family": "DevTools(Git(RemoveSecret(None)))", "request": "I leaked a secret token in my git history", "slots": {}}
+{"family": "Shell(Which)", "request": "do I have git installed on this mac", "slots": {"command": "git"}}
+{"family": "Shell(Which)", "request": "is ffmpeg installed here", "slots": {"command": "ffmpeg"}}
+{"family": "Shell(Which)", "request": "is node installed on this mac", "slots": {"command": "node"}}
+{"family": "Shell(Which)", "request": "is ruby installed on this computer", "slots": {"command": "ruby"}}
+{"family": "Shell(Which)", "request": "is docker installed on this machine", "slots": {"command": "docker"}}
+{"family": "Shell(Which)", "request": "is php installed on this mac already", "slots": {"command": "php"}}
+{"family": "Shell(Which)", "request": "check if rust is installed on this mac", "slots": {"command": "rust"}}
+{"family": "Shell(Which)", "request": "is go installed on my macbook", "slots": {"command": "go"}}
+{"family": "Shell(Which)", "request": "is npm installed on this mac or not", "slots": {"command": "npm"}}
+{"family": "Shell(Which)", "request": "does this mac have python3 installed", "slots": {"command": "python3"}}
+{"family": "Shell(Which)", "request": "is swift installed on this thing", "slots": {"command": "swift"}}
+{"family": "Shell(Which)", "request": "is perl installed on this mac", "slots": {"command": "perl"}}
+{"family": "Shell(ExplainError)", "request": "hint: Updates were rejected because the tip of your current branch is behind its remote counterpart.", "slots": {"message": "hint: Updates were rejected because the tip of your current branch is behind its remote counterpart."}}
+{"family": "Shell(ExplainError)", "request": "error: failed to push some refs to 'github.com:sam/notes.git'", "slots": {"message": "error: failed to push some refs to 'github.com:sam/notes.git'"}}
+{"family": "Shell(ExplainError)", "request": "remote: error: GH006: Protected branch update failed for refs/heads/main.", "slots": {"message": "remote: error: GH006: Protected branch update failed for refs/heads/main."}}
+{"family": "Shell(ExplainError)", "request": "error: You have not concluded your merge (MERGE_HEAD exists).", "slots": {"message": "error: You have not concluded your merge (MERGE_HEAD exists)."}}
+{"family": "Shell(ExplainError)", "request": "hint: Integrate the remote changes (e.g. 'git pull ...') before pushing again.", "slots": {"message": "hint: Integrate the remote changes (e.g. 'git pull ...') before pushing again."}}
+{"family": "Shell(ExplainError)", "request": "remote: error: File video.mp4 is 148.20 MB; this exceeds GitHub's file size limit of 100.00 MB", "slots": {"message": "remote: error: File video.mp4 is 148.20 MB; this exceeds GitHub's file size limit of 100.00 MB"}}
+{"family": "Shell(ExplainError)", "request": "hint: Updates were rejected because a pushed branch tip is behind its remote counterpart.", "slots": {"message": "hint: Updates were rejected because a pushed branch tip is behind its remote counterpart."}}
+{"family": "Shell(ExplainError)", "request": "error: Pulling is not possible because you have unmerged files.", "slots": {"message": "error: Pulling is not possible because you have unmerged files."}}
+{"family": "Shell(ExplainError)", "request": "! [rejected] main -> main (fetch first)", "slots": {"message": "! [rejected] main -> main (fetch first)"}}
+{"family": "Shell(ExplainError)", "request": "! [rejected] main -> main (non-fast-forward)", "slots": {"message": "! [rejected] main -> main (non-fast-forward)"}}
+{"family": "Shell(ExplainError)", "request": "hint: You have divergent branches and need to specify how to reconcile them.", "slots": {"message": "hint: You have divergent branches and need to specify how to reconcile them."}}
+{"family": "Shell(ExplainError)", "request": "hint: Pulling without specifying how to reconcile divergent branches is discouraged.", "slots": {"message": "hint: Pulling without specifying how to reconcile divergent branches is discouraged."}}
+{"family": "DevTools(Git(FixRejected))", "request": "push rejected again, can you fix that for me", "slots": {}}
+{"family": "DevTools(Git(FixRejected))", "request": "sort out my rejected push to main", "slots": {}}
+{"family": "DevTools(Git(FixRejected))", "request": "git won't take my push, it got rejected, please fix", "slots": {}}
+{"family": "DevTools(Git(FixRejected))", "request": "my push to github got rejected, get it unstuck", "slots": {}}
+{"family": "Apps(CantOpen(Some))", "request": "my mac blocked OBS because it can't check it for malicious software", "slots": {"app": "OBS"}}
+{"family": "Apps(CantOpen(Some))", "request": "macOS won't open Handbrake, it says Apple can't check it for malicious software", "slots": {"app": "Handbrake"}}
+{"family": "Apps(CantOpen(Some))", "request": "macOS stopped Krita from opening, says it can't be checked for malicious software", "slots": {"app": "Krita"}}
+{"family": "Apps(CantOpen(Some))", "request": "macOS blocked LibreOffice with a warning that it can't check it for malicious software", "slots": {"app": "LibreOffice"}}
+{"family": "Apps(CantOpen(Some))", "request": "macOS blocked Rectangle and says Apple cannot check it for malicious software", "slots": {"app": "Rectangle"}}
+{"family": "Apps(CantOpen(Some))", "request": "the mac blocked GIMP, claiming it can't scan it for malicious software", "slots": {"app": "GIMP"}}
+{"family": "Apps(CantOpen(Some))", "request": "macOS blocked Calibre saying it's from an unidentified developer", "slots": {"app": "Calibre"}}
+{"family": "Apps(CantOpen(Some))", "request": "macOS just blocked Godot saying it couldn't check it for malicious software", "slots": {"app": "Godot"}}
+{"family": "Apps(CantOpen(Some))", "request": "macOS blocked Audacity saying it can't check it for malware", "slots": {"app": "Audacity"}}
+{"family": "Apps(CantOpen(Some))", "request": "mac blocked Blender saying the developer cannot be verified", "slots": {"app": "Blender"}}
+{"family": "Apps(CantOpen(Some))", "request": "gatekeeper blocked Inkscape saying it can't verify it's free of malware", "slots": {"app": "Inkscape"}}
+{"family": "Apps(CantOpen(Some))", "request": "my mac refuses to open qBittorrent, something about not being able to check for malicious software", "slots": {"app": "qBittorrent"}}
+{"family": "Network(BlockIncoming)", "request": "block incoming connections to ngrok", "slots": {"app": "ngrok"}}
+{"family": "Network(BlockIncoming)", "request": "have the firewall block Transmission from accepting connections", "slots": {"app": "Transmission"}}
+{"family": "Network(BlockIncoming)", "request": "don't let Plex accept incoming connections", "slots": {"app": "Plex"}}
+{"family": "Network(BlockIncoming)", "request": "stop Dropbox from receiving incoming network connections", "slots": {"app": "Dropbox"}}
+{"family": "Network(Diagnose)", "request": "the internet doesn't work", "slots": {}}
+{"family": "Network(Diagnose)", "request": "my internet isn't working, find out why", "slots": {}}
+{"family": "Network(Diagnose)", "request": "I have no internet, what's wrong", "slots": {}}
+{"family": "Network(Diagnose)", "request": "nothing online works right now, check my connection", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "this folder's biggest files", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "largest files in this folder", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "biggest files in here", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "what are the biggest files in this folder", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "show the biggest files in this directory", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "which files in this folder are the largest", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "list the biggest files in this folder", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "the biggest files in the current folder", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "find the largest files in here", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "biggest things in this folder", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "what's the biggest file in this folder", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "top biggest files in this folder please", "slots": {}}
+{"family": "Storage(FolderSize(Folder(Here)))", "request": "what's the size of the folder I'm in", "slots": {}}
+{"family": "Storage(FolderSize(Folder(Here)))", "request": "how large is the folder I'm in", "slots": {}}
+{"family": "Storage(FolderSize(Folder(Here)))", "request": "add up the size of this folder", "slots": {}}
+{"family": "Storage(FolderSize(Folder(Here)))", "request": "tell me how much room this folder uses", "slots": {}}
+{"family": "Apps(CantOpen(Some))", "request": "“Discord” is damaged and can’t be opened. You should move it to the Bin.", "slots": {"app": "Discord"}}
+{"family": "Apps(CantOpen(Some))", "request": "\"Spotify\" can't be opened because Apple cannot check it for malicious software.", "slots": {"app": "Spotify"}}
+{"family": "Apps(CantOpen(Some))", "request": "\"Firefox\" cannot be opened because the developer cannot be verified.", "slots": {"app": "Firefox"}}
+{"family": "Apps(CantOpen(Some))", "request": "\"Figma\" can't be opened because it is from an unidentified developer.", "slots": {"app": "Figma"}}
+{"family": "Apps(CantOpen(Some))", "request": "\"VLC\" is damaged and can't be opened.", "slots": {"app": "VLC"}}
+{"family": "Apps(CantOpen(Some))", "request": "The application \"Telegram\" can't be opened.", "slots": {"app": "Telegram"}}
+{"family": "Apps(CantOpen(Some))", "request": "it says \"Obsidian\" is damaged and should be moved to the Trash", "slots": {"app": "Obsidian"}}
+{"family": "Apps(CantOpen(Some))", "request": "\"Zoom\" is damaged and can't be opened. Delete it and download it again.", "slots": {"app": "Zoom"}}
+{"family": "Apps(CantOpen(Some))", "request": "\"Notion\" is damaged and can't be opened. You should eject the disk image.", "slots": {"app": "Notion"}}
+{"family": "Apps(CantOpen(Some))", "request": "You do not have permission to open the application \"Steam\".", "slots": {"app": "Steam"}}
+{"family": "Apps(CantOpen(Some))", "request": "\"Postman\" will damage your computer. You should move it to the Trash.", "slots": {"app": "Postman"}}
+{"family": "Apps(CantOpen(Some))", "request": "\"Signal\" Not Opened. Apple could not verify \"Signal\" is free of malware that may harm your Mac.", "slots": {"app": "Signal"}}
+{"family": "DevTools(Unquarantine)", "request": "allow this program: ~/Downloads/slackcat", "slots": {"file": "~/Downloads/slackcat"}}
+{"family": "DevTools(Unquarantine)", "request": "clear the quarantine flag on ~/Downloads/yt-dlp", "slots": {"file": "~/Downloads/yt-dlp"}}
+{"family": "DevTools(Unquarantine)", "request": "let ~/bin/terraform run, macOS is blocking it", "slots": {"file": "~/bin/terraform"}}
+{"family": "DevTools(Unquarantine)", "request": "unblock the tool ~/Downloads/rclone", "slots": {"file": "~/Downloads/rclone"}}
+{"family": "System(StartupApps)", "request": "stop discord from opening at startup", "slots": {}}
+{"family": "System(StartupApps)", "request": "don't let teams open at startup", "slots": {}}
+{"family": "System(StartupApps)", "request": "keep messenger from opening at startup", "slots": {}}
+{"family": "System(StartupApps)", "request": "spotify shouldn't open at login anymore", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop the epic games launcher from opening at startup", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop steam launching at startup", "slots": {}}
+{"family": "System(StartupApps)", "request": "remove dropbox from startup", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop skype from starting at login", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop onedrive from opening at login", "slots": {}}
+{"family": "System(StartupApps)", "request": "disable notion opening on startup", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop mail from opening at startup, please", "slots": {}}
+{"family": "System(StartupApps)", "request": "I want telegram to stop opening on startup", "slots": {}}
+{"family": "System(ScheduleCancel)", "request": "I don't want my mac to wake on a timer anymore, clear the schedule", "slots": {}}
+{"family": "System(ScheduleCancel)", "request": "delete the startup and shutdown schedule", "slots": {}}
+{"family": "System(ScheduleCancel)", "request": "turn off the scheduled power on", "slots": {}}
+{"family": "System(ScheduleCancel)", "request": "cancel the schedule that boots my mac at night", "slots": {}}
+{"family": "Settings(ClockSeconds(Off))", "request": "hide the seconds in the menu bar clock", "slots": {}}
+{"family": "Settings(ClockSeconds(Off))", "request": "I don't want seconds showing in the clock", "slots": {}}
+{"family": "Settings(ClockSeconds(Off))", "request": "remove seconds from the clock", "slots": {}}
+{"family": "Settings(ClockSeconds(Off))", "request": "take the seconds off the menu bar clock", "slots": {}}
+{"family": "Network(Diagnose)", "request": "the internet is so slow today", "slots": {}}
+{"family": "Network(Diagnose)", "request": "my internet is painfully slow", "slots": {}}
+{"family": "Network(Diagnose)", "request": "my connection is so slow it's unusable", "slots": {}}
+{"family": "Network(Diagnose)", "request": "the internet is crawling", "slots": {}}
+{"family": "Network(Diagnose)", "request": "internet is super slow tonight", "slots": {}}
+{"family": "Network(Diagnose)", "request": "my internet has been so slow all week", "slots": {}}
+{"family": "Network(Diagnose)", "request": "the internet here is so slow", "slots": {}}
+{"family": "Network(Diagnose)", "request": "internet is awfully slow this morning", "slots": {}}
+{"family": "Network(Diagnose)", "request": "the internet is so slow it hurts", "slots": {}}
+{"family": "Network(Diagnose)", "request": "internet is so slow on my mac", "slots": {}}
+{"family": "Network(Diagnose)", "request": "internet is so slow, fix it", "slots": {}}
+{"family": "Network(Diagnose)", "request": "my internet is so slow today", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "measure my download speed", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "clock my internet speed in mbps", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "what are my download and upload speeds", "slots": {}}
+{"family": "Network(SpeedTest)", "request": "test how fast my connection is", "slots": {}}
+{"family": "Network(WifiJoin)", "request": "connect to HomeNet5G password sunflower21", "slots": {"network": "HomeNet5G", "password": "sunflower21"}}
+{"family": "Network(WifiJoin)", "request": "connect to CasaNet with password tacos4all", "slots": {"network": "CasaNet", "password": "tacos4all"}}
+{"family": "Network(WifiJoin)", "request": "connect to FamilyWifi, password roadtrip99", "slots": {"network": "FamilyWifi", "password": "roadtrip99"}}
+{"family": "Network(WifiJoin)", "request": "connect me to HouseNet using password gardenia42", "slots": {"network": "HouseNet", "password": "gardenia42"}}
+{"family": "Network(WifiJoin)", "request": "connect to AptNet_3B password rentdue01", "slots": {"network": "AptNet_3B", "password": "rentdue01"}}
+{"family": "Network(WifiJoin)", "request": "please connect to UpstairsNet with the password attic1234", "slots": {"network": "UpstairsNet", "password": "attic1234"}}
+{"family": "Network(WifiJoin)", "request": "connect to GarageNet, the password is wrench5050", "slots": {"network": "GarageNet", "password": "wrench5050"}}
+{"family": "Network(WifiJoin)", "request": "connect to MomsNet pw lasagna77", "slots": {"network": "MomsNet", "password": "lasagna77"}}
+{"family": "Network(WifiJoin)", "request": "can you connect to BasementNet? password laundry303", "slots": {"network": "BasementNet", "password": "laundry303"}}
+{"family": "Network(WifiJoin)", "request": "connect to MyNet and use the password opensesame9", "slots": {"network": "MyNet", "password": "opensesame9"}}
+{"family": "Network(WifiJoin)", "request": "just connect to FiberNet, password gigabit2026", "slots": {"network": "FiberNet", "password": "gigabit2026"}}
+{"family": "Network(WifiJoin)", "request": "connect this mac to CabinNet password pinecone8", "slots": {"network": "CabinNet", "password": "pinecone8"}}
+{"family": "Network(InternetSharing)", "request": "turn my mac into a hotspot so my tablet can connect", "slots": {}}
+{"family": "Network(InternetSharing)", "request": "let other devices connect to my mac's internet", "slots": {}}
+{"family": "Network(InternetSharing)", "request": "share this mac's connection with my phone", "slots": {}}
+{"family": "Network(InternetSharing)", "request": "make my mac broadcast its internet over wifi", "slots": {}}
+{"family": "Network(FlushDns)", "request": "sites won't load", "slots": {}}
+{"family": "Network(FlushDns)", "request": "web pages won't load", "slots": {}}
+{"family": "Network(FlushDns)", "request": "my websites won't load anymore", "slots": {}}
+{"family": "Network(FlushDns)", "request": "websites won't load on my mac", "slots": {}}
+{"family": "Network(FlushDns)", "request": "websites will not load", "slots": {}}
+{"family": "Network(FlushDns)", "request": "no websites will load", "slots": {}}
+{"family": "Network(FlushDns)", "request": "websites refuse to load", "slots": {}}
+{"family": "Network(FlushDns)", "request": "none of my websites load", "slots": {}}
+{"family": "Network(FlushDns)", "request": "websites won't open in my browser", "slots": {}}
+{"family": "Network(FlushDns)", "request": "websites just won't load today", "slots": {}}
+{"family": "Network(FlushDns)", "request": "all websites fail to load", "slots": {}}
+{"family": "Network(FlushDns)", "request": "websites not loading", "slots": {}}
+{"family": "Network(DnsProblem)", "request": "could dns be why sites fail", "slots": {}}
+{"family": "Network(DnsProblem)", "request": "check whether dns is what's wrong", "slots": {}}
+{"family": "Network(DnsProblem)", "request": "google opens but my bank's site can't be found, is it dns", "slots": {}}
+{"family": "Network(DnsProblem)", "request": "find out if my dns is the culprit", "slots": {}}
+{"family": "Work(UnreadDigest)", "request": "any new emails for me?", "slots": {}}
+{"family": "Work(UnreadDigest)", "request": "got any new emails?", "slots": {}}
+{"family": "Work(UnreadDigest)", "request": "are there any new emails?", "slots": {}}
+{"family": "Work(UnreadDigest)", "request": "any new emails come in?", "slots": {}}
+{"family": "Work(UnreadDigest)", "request": "is there any new email?", "slots": {}}
+{"family": "Work(UnreadDigest)", "request": "any new emails waiting?", "slots": {}}
+{"family": "Work(UnreadDigest)", "request": "any new emails since lunch?", "slots": {}}
+{"family": "Work(UnreadDigest)", "request": "any new emails yet?", "slots": {}}
+{"family": "Work(UnreadDigest)", "request": "do I have any new emails?", "slots": {}}
+{"family": "Work(UnreadDigest)", "request": "any new emails in my inbox?", "slots": {}}
+{"family": "Work(UnreadDigest)", "request": "any new emails I should know about?", "slots": {}}
+{"family": "Work(UnreadDigest)", "request": "got new emails?", "slots": {}}
+{"family": "Apps(UnreadMail)", "request": "how many unread emails are sitting in my inbox", "slots": {}}
+{"family": "Apps(UnreadMail)", "request": "what's my unread email count", "slots": {}}
+{"family": "Apps(UnreadMail)", "request": "how many emails haven't I read", "slots": {}}
+{"family": "Apps(UnreadMail)", "request": "give me the number of unread emails", "slots": {}}
+{"family": "Network(FindMy)", "request": "I lost my iphone, where is it", "slots": {}}
+{"family": "Network(FindMy)", "request": "I can't find my phone, track it down", "slots": {}}
+{"family": "Network(FindMy)", "request": "show me where my iphone is right now", "slots": {}}
+{"family": "Network(FindMy)", "request": "make my lost iphone ring", "slots": {}}
+{"family": "Media(MonthCalendar(None, None))", "request": "show me a calendar of this month", "slots": {}}
+{"family": "Media(MonthCalendar(None, None))", "request": "what does this month look like, show a calendar", "slots": {}}
+{"family": "Media(MonthCalendar(None, None))", "request": "bring up a calendar for the current month", "slots": {}}
+{"family": "Media(MonthCalendar(None, None))", "request": "pop up a little calendar of this month", "slots": {}}
+{"family": "Git(Diff)", "request": "what's changed", "slots": {}}
+{"family": "Git(Diff)", "request": "what has changed", "slots": {}}
+{"family": "Git(Diff)", "request": "what changed here", "slots": {}}
+{"family": "Git(Diff)", "request": "show me what changed", "slots": {}}
+{"family": "Git(Diff)", "request": "what changed since my last commit", "slots": {}}
+{"family": "Git(Diff)", "request": "so what changed", "slots": {}}
+{"family": "Git(Diff)", "request": "what changed in this project", "slots": {}}
+{"family": "Git(Diff)", "request": "what did I change", "slots": {}}
+{"family": "Git(Diff)", "request": "tell me what changed in my files", "slots": {}}
+{"family": "Git(Diff)", "request": "what changed just now", "slots": {}}
+{"family": "Git(Diff)", "request": "ok what changed", "slots": {}}
+{"family": "Git(Diff)", "request": "what all changed", "slots": {}}
+{"family": "Journal", "request": "what did osbox change on my mac", "slots": {}}
+{"family": "Journal", "request": "show me the list of things osbox did", "slots": {}}
+{"family": "Journal", "request": "what has osbox been doing", "slots": {}}
+{"family": "Journal", "request": "which things did you do for me earlier", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "what's the modified date on this file", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "show the created and modified dates for this file", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "what day was this file made", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "what's this file's creation date", "slots": {}}
+{"family": "System(KeepAwake(None))", "request": "Keep my Mac awake until I tell you otherwise", "slots": {}}
+{"family": "System(KeepAwake(None))", "request": "Start a keep-awake session", "slots": {}}
+{"family": "System(KeepAwake(None))", "request": "Don't let my Mac sleep for now", "slots": {}}
+{"family": "System(KeepAwake(None))", "request": "Begin keeping the Mac awake", "slots": {}}
+{"family": "Media(ClipboardClear)", "request": "Empty my clipboard", "slots": {}}
+{"family": "Media(ClipboardClear)", "request": "Wipe what's on my clipboard", "slots": {}}
+{"family": "Media(ClipboardClear)", "request": "Erase everything on the clipboard", "slots": {}}
+{"family": "Media(ClipboardClear)", "request": "Clear out the clipboard, I copied a password", "slots": {}}
+{"family": "System(Camera)", "request": "my camera is black in FaceTime", "slots": {}}
+{"family": "System(Camera)", "request": "camera is black on FaceTime calls", "slots": {}}
+{"family": "System(Camera)", "request": "the FaceTime HD camera is black", "slots": {}}
+{"family": "System(Camera)", "request": "the camera is black when I open FaceTime", "slots": {}}
+{"family": "System(Camera)", "request": "FaceTime camera shows black", "slots": {}}
+{"family": "System(Camera)", "request": "FaceTime camera is just a black screen", "slots": {}}
+{"family": "System(Camera)", "request": "FaceTime video is black", "slots": {}}
+{"family": "System(Camera)", "request": "FaceTime shows a black box instead of my face", "slots": {}}
+{"family": "System(Camera)", "request": "my FaceTime picture is all black", "slots": {}}
+{"family": "System(Camera)", "request": "black screen from the camera in FaceTime", "slots": {}}
+{"family": "System(Camera)", "request": "FaceTime camera stays black", "slots": {}}
+{"family": "System(Camera)", "request": "FaceTime camera went black", "slots": {}}
+{"family": "Network(WifiJoin)", "request": "connect to WorkNet password deadline55", "slots": {"network": "WorkNet", "password": "deadline55"}}
+{"family": "Network(WifiJoin)", "request": "connect to CorpNet with password badge2468", "slots": {"network": "CorpNet", "password": "badge2468"}}
+{"family": "Network(WifiJoin)", "request": "connect to StudioNet, password easel9090", "slots": {"network": "StudioNet", "password": "easel9090"}}
+{"family": "Network(WifiJoin)", "request": "connect to the OfficeGuest wifi with password visitor314", "slots": {"network": "OfficeGuest", "password": "visitor314"}}
+{"family": "Network(WifiJoin)", "request": "connect to ResearchNet using password beaker7777", "slots": {"network": "ResearchNet", "password": "beaker7777"}}
+{"family": "Network(WifiJoin)", "request": "connect to SchoolNet password is homework12", "slots": {"network": "SchoolNet", "password": "homework12"}}
+{"family": "Network(WifiJoin)", "request": "could you connect to ShopNet, password register81", "slots": {"network": "ShopNet", "password": "register81"}}
+{"family": "Network(WifiJoin)", "request": "connect to ClinicNet pw stetho2025", "slots": {"network": "ClinicNet", "password": "stetho2025"}}
+{"family": "Network(WifiJoin)", "request": "connect to wifi BranchNet password teller4040", "slots": {"network": "BranchNet", "password": "teller4040"}}
+{"family": "Network(WifiJoin)", "request": "connect to WarehouseNet, password pallet9001", "slots": {"network": "WarehouseNet", "password": "pallet9001"}}
+{"family": "Network(WifiJoin)", "request": "connect my laptop to StaffNet with the password breakroom3", "slots": {"network": "StaffNet", "password": "breakroom3"}}
+{"family": "Network(WifiJoin)", "request": "I'm at work, connect to HQNet with password allhands66", "slots": {"network": "HQNet", "password": "allhands66"}}
+{"family": "Network(ConnectShare(None))", "request": "connect to the office file server", "slots": {}}
+{"family": "Network(ConnectShare(None))", "request": "mount the network drive in the office", "slots": {}}
+{"family": "Network(ConnectShare(None))", "request": "connect to the shared drive at work", "slots": {}}
+{"family": "Network(ConnectShare(None))", "request": "open the company share so I can get my files", "slots": {}}
+{"family": "Work(Text)", "request": "let my sister know I'll be there at six", "slots": {"person": "my sister", "message": "I'll be there at six"}}
+{"family": "Work(Text)", "request": "let my mom know I'll land at 9pm", "slots": {"person": "my mom", "message": "I'll land at 9pm"}}
+{"family": "Work(Text)", "request": "let my dad know I'm leaving at noon", "slots": {"person": "my dad", "message": "I'm leaving at noon"}}
+{"family": "Work(Text)", "request": "let Jake know the meeting starts at 3", "slots": {"person": "Jake", "message": "the meeting starts at 3"}}
+{"family": "Work(Text)", "request": "let my roommate know I'll be home by midnight", "slots": {"person": "my roommate", "message": "I'll be home by midnight"}}
+{"family": "Work(Text)", "request": "can you let my wife know dinner is at eight", "slots": {"person": "my wife", "message": "dinner is at eight"}}
+{"family": "Work(Text)", "request": "let my boss know I'll be in at 10 tomorrow", "slots": {"person": "my boss", "message": "I'll be in at 10 tomorrow"}}
+{"family": "Work(Text)", "request": "please let Sofia know the train gets in at 5:40", "slots": {"person": "Sofia", "message": "the train gets in at 5:40"}}
+{"family": "Work(Text)", "request": "let my husband know pickup is at 3:30", "slots": {"person": "my husband", "message": "pickup is at 3:30"}}
+{"family": "Work(Text)", "request": "let coach know I'll arrive around seven", "slots": {"person": "coach", "message": "I'll arrive around seven"}}
+{"family": "Work(Text)", "request": "let my cousin know we're meeting at noon on Saturday", "slots": {"person": "my cousin", "message": "we're meeting at noon on Saturday"}}
+{"family": "Work(Text)", "request": "give my brother a heads up that I'll show up at one", "slots": {"person": "my brother", "message": "I'll show up at one"}}
+{"family": "Apps(AlertAt(When(Some)))", "request": "alert me at 11:45am so I leave on time", "slots": {"when": "11:45am"}}
+{"family": "Apps(AlertAt(When(Some)))", "request": "ping me at 3:15pm", "slots": {"when": "3:15pm"}}
+{"family": "Apps(AlertAt(When(Some)))", "request": "let me know when it's noon", "slots": {"when": "noon"}}
+{"family": "Apps(AlertAt(When(Some)))", "request": "give me a heads up at 5pm", "slots": {"when": "5pm"}}
+{"family": "Apps(CantOpen(Some))", "request": "my mac blocked colorpick saying it can't be checked for malicious software", "slots": {"app": "colorpick"}}
+{"family": "Apps(CantOpen(Some))", "request": "macOS refused to open timerbar because it can't check it for malicious software", "slots": {"app": "timerbar"}}
+{"family": "Apps(CantOpen(Some))", "request": "macOS blocked snaptool, it says Apple can't check it for malicious software", "slots": {"app": "snaptool"}}
+{"family": "Apps(CantOpen(Some))", "request": "mac blocked fontpeek, something about malicious software it can't check", "slots": {"app": "fontpeek"}}
+{"family": "Apps(CantOpen(Some))", "request": "macOS won't let netwatch open, says it can't check it for malicious software", "slots": {"app": "netwatch"}}
+{"family": "Apps(CantOpen(Some))", "request": "got blocked opening diskmap, macOS says it can't check it for malicious software", "slots": {"app": "diskmap"}}
+{"family": "Apps(CantOpen(Some))", "request": "macOS blocked batchrename and warned it could not check it for malicious software", "slots": {"app": "batchrename"}}
+{"family": "Apps(CantOpen(Some))", "request": "macOS blocked memokeeper telling me it can't check the app for malicious software", "slots": {"app": "memokeeper"}}
+{"family": "Apps(CantOpen(Some))", "request": "macOS blocked pdfsqueeze, says it can't check it for malware", "slots": {"app": "pdfsqueeze"}}
+{"family": "Apps(CantOpen(Some))", "request": "I tried opening minisync and macOS blocked it for not being checked for malicious software", "slots": {"app": "minisync"}}
+{"family": "Apps(CantOpen(Some))", "request": "macOS blocked clipstack saying the developer can't be verified", "slots": {"app": "clipstack"}}
+{"family": "Apps(CantOpen(Some))", "request": "macOS is blocking tinyplayer saying it can't verify it's safe", "slots": {"app": "tinyplayer"}}
+{"family": "DevTools(Unquarantine)", "request": "allow this tool: ~/Downloads/tinytool", "slots": {"file": "~/Downloads/tinytool"}}
+{"family": "DevTools(Unquarantine)", "request": "remove the quarantine from ~/tools/minisync", "slots": {"file": "~/tools/minisync"}}
+{"family": "DevTools(Unquarantine)", "request": "unblock ~/bin/ripgrep so it can run", "slots": {"file": "~/bin/ripgrep"}}
+{"family": "DevTools(Unquarantine)", "request": "trust the tool at ~/Downloads/jq", "slots": {"file": "~/Downloads/jq"}}
+{"family": "DevTools(MakeRunnable)", "request": "I downloaded setup.sh and it won't run", "slots": {"file": "setup.sh"}}
+{"family": "DevTools(MakeRunnable)", "request": "I downloaded install.sh and nothing happens when I start it", "slots": {"file": "install.sh"}}
+{"family": "DevTools(MakeRunnable)", "request": "downloaded bootstrap.sh and it won't start", "slots": {"file": "bootstrap.sh"}}
+{"family": "DevTools(MakeRunnable)", "request": "I got configure.sh from the internet and it won't start", "slots": {"file": "configure.sh"}}
+{"family": "DevTools(MakeRunnable)", "request": "I downloaded update-tool.sh but it refuses to start", "slots": {"file": "update-tool.sh"}}
+{"family": "DevTools(MakeRunnable)", "request": "the run-me.sh I downloaded won't start", "slots": {"file": "run-me.sh"}}
+{"family": "DevTools(MakeRunnable)", "request": "I saved get-docker.sh and it won't launch", "slots": {"file": "get-docker.sh"}}
+{"family": "DevTools(MakeRunnable)", "request": "I downloaded installer.command and it won't start", "slots": {"file": "installer.command"}}
+{"family": "DevTools(MakeRunnable)", "request": "just downloaded quickstart.sh and can't get it to start", "slots": {"file": "quickstart.sh"}}
+{"family": "DevTools(MakeRunnable)", "request": "I downloaded deploy.sh from our wiki and it won't execute", "slots": {"file": "deploy.sh"}}
+{"family": "DevTools(MakeRunnable)", "request": "I downloaded fix-permissions.sh and it says permission denied", "slots": {"file": "fix-permissions.sh"}}
+{"family": "DevTools(MakeRunnable)", "request": "launch.sh from my downloads won't start", "slots": {"file": "launch.sh"}}
+{"family": "Project(Explain)", "request": "the app won't start after the update", "slots": {}}
+{"family": "Project(Explain)", "request": "the app won't open after updating", "slots": {}}
+{"family": "Project(Explain)", "request": "the app fails to launch after yesterday's update", "slots": {}}
+{"family": "Project(Explain)", "request": "the app won't launch after I updated it", "slots": {}}
+{"family": "Project(Explain)", "request": "after the update the app refuses to launch", "slots": {}}
+{"family": "Project(Explain)", "request": "the app stopped launching since the update", "slots": {}}
+{"family": "Project(Explain)", "request": "my app won't launch after the latest update", "slots": {}}
+{"family": "Project(Explain)", "request": "since the update, the app just won't launch", "slots": {}}
+{"family": "Project(Explain)", "request": "the app doesn't launch anymore after the update", "slots": {}}
+{"family": "Project(Explain)", "request": "updated and now the app won't launch", "slots": {}}
+{"family": "Project(Explain)", "request": "the app won't come up after the upgrade", "slots": {}}
+{"family": "Project(Explain)", "request": "after updating, the app bounces and never launches", "slots": {}}
+{"family": "Storage(Move(Names))", "request": "Move rehearsal.txt into Documents", "slots": {"file": "rehearsal.txt", "folder": "Documents"}}
+{"family": "Storage(Move(Names))", "request": "Move budget.xlsx to Desktop", "slots": {"file": "budget.xlsx", "folder": "Desktop"}}
+{"family": "Storage(Move(Names))", "request": "Put setlist.pdf in Downloads and take it out of here", "slots": {"file": "setlist.pdf", "folder": "Downloads"}}
+{"family": "Storage(Move(Names))", "request": "Relocate notes.txt to Documents", "slots": {"file": "notes.txt", "folder": "Documents"}}
+{"family": "Settings(SmartQuotes(Off))", "request": "Use straight quotes instead of the curly kind", "slots": {}}
+{"family": "Settings(SmartQuotes(Off))", "request": "Keep my quotes straight, not curly", "slots": {}}
+{"family": "Settings(SmartQuotes(Off))", "request": "Keep quotation marks straight when I type", "slots": {}}
+{"family": "Settings(SmartQuotes(Off))", "request": "I want straight quotation marks instead of curly ones", "slots": {}}
+{"family": "Settings(SmartQuotes(Off))", "request": "Stop turning my quotation marks curly", "slots": {}}
+{"family": "Settings(SmartQuotes(Off))", "request": "Keep my apostrophes and quotes straight", "slots": {}}
+{"family": "Settings(SmartQuotes(Off))", "request": "Make my quotation marks stay straight", "slots": {}}
+{"family": "Settings(SmartQuotes(Off))", "request": "Leave my quotation marks straight rather than curling them", "slots": {}}
+{"family": "Settings(SmartQuotes(Off))", "request": "My quotes keep going curly, keep them straight", "slots": {}}
+{"family": "Settings(SmartQuotes(Off))", "request": "Keep double quotes straight instead of slanted", "slots": {}}
+{"family": "Settings(SmartQuotes(Off))", "request": "No curly quotation marks, keep them plain and straight", "slots": {}}
+{"family": "Settings(SmartQuotes(Off))", "request": "Keep the quote marks I type straight, code breaks with curly ones", "slots": {}}
+{"family": "Settings(ScrollBars(On))", "request": "Keep the scroll bars visible all the time", "slots": {}}
+{"family": "Settings(ScrollBars(On))", "request": "Keep scrollbars on screen even when I stop scrolling", "slots": {}}
+{"family": "Settings(ScrollBars(On))", "request": "I want scrollbars to stay visible when I'm not scrolling", "slots": {}}
+{"family": "Settings(ScrollBars(On))", "request": "Keep scroll bars showing permanently", "slots": {}}
+{"family": "Settings(ScrollBars(On))", "request": "Make scrollbars stay put even when I'm idle", "slots": {}}
+{"family": "Settings(ScrollBars(On))", "request": "Scrollbars should be visible at all times, not just while scrolling", "slots": {}}
+{"family": "Settings(ScrollBars(On))", "request": "Keep the scrollbars from disappearing", "slots": {}}
+{"family": "Settings(ScrollBars(On))", "request": "Leave scrollbars visible whether or not I'm scrolling", "slots": {}}
+{"family": "Settings(ScrollBars(On))", "request": "Keep scrollbars displayed constantly", "slots": {}}
+{"family": "Settings(ScrollBars(On))", "request": "I can never find the scrollbar, keep it visible even when I'm not scrolling", "slots": {}}
+{"family": "Settings(ScrollBars(On))", "request": "Keep scrollbars visible the whole time", "slots": {}}
+{"family": "Settings(ScrollBars(On))", "request": "Keep my scrollbars in view even when nothing is scrolling", "slots": {}}
+{"family": "Settings(ScrollBars(Off))", "request": "Only show scrollbars while I'm scrolling", "slots": {}}
+{"family": "Settings(ScrollBars(Off))", "request": "Hide the scroll bars when I'm not scrolling", "slots": {}}
+{"family": "Settings(ScrollBars(Off))", "request": "Scrollbars should appear only during scrolling", "slots": {}}
+{"family": "Settings(ScrollBars(Off))", "request": "Show scrollbars just when I scroll, hide them otherwise", "slots": {}}
+{"family": "Network(Diagnose)", "request": "Diagnose my internet, it has stopped working", "slots": {}}
+{"family": "Network(Diagnose)", "request": "Figure out why I've lost internet access", "slots": {}}
+{"family": "Network(Diagnose)", "request": "Diagnose why I can't get online anymore", "slots": {}}
+{"family": "Network(Diagnose)", "request": "Diagnose the internet outage on my Mac", "slots": {}}
+{"family": "Network(Diagnose)", "request": "Diagnose why my internet access stopped", "slots": {}}
+{"family": "Network(Diagnose)", "request": "Work out why internet access has gone down", "slots": {}}
+{"family": "Network(Diagnose)", "request": "Diagnose the reason my internet connection quit working", "slots": {}}
+{"family": "Network(Diagnose)", "request": "Investigate why internet access isn't working anymore", "slots": {}}
+{"family": "Network(Diagnose)", "request": "Diagnose what's wrong with my internet access", "slots": {}}
+{"family": "Network(Diagnose)", "request": "Find out why the internet has stopped working on this Mac", "slots": {}}
+{"family": "Network(Diagnose)", "request": "Troubleshoot why internet access stopped working", "slots": {}}
+{"family": "Network(Diagnose)", "request": "Determine why my Mac lost its internet access", "slots": {}}
+{"family": "System(SleepTimerCancel)", "request": "Cancel the sleep timer I set", "slots": {}}
+{"family": "System(SleepTimerCancel)", "request": "Stop the timer that puts my Mac to sleep", "slots": {}}
+{"family": "System(SleepTimerCancel)", "request": "Never mind the sleep timer, cancel it", "slots": {}}
+{"family": "System(SleepTimerCancel)", "request": "Cancel the countdown to sleep", "slots": {}}
+{"family": "Media(ClipboardClear)", "request": "Clear the text off my clipboard", "slots": {}}
+{"family": "Media(ClipboardClear)", "request": "Clear my clipboard out completely", "slots": {}}
+{"family": "Media(ClipboardClear)", "request": "Empty out the clipboard text", "slots": {}}
+{"family": "Media(ClipboardClear)", "request": "Get rid of whatever is on my clipboard", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop teams opening at startup", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop facetime opening at startup", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop slack opening at startup", "slots": {}}
+{"family": "System(StartupApps)", "request": "zoom keeps opening at startup, turn that off", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop loom opening at startup", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop evernote opening when my mac starts", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop safari opening at startup every morning", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop webex opening on startup", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop zoom from launching when I log in", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop skype opening at boot", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop the zoom app from auto-starting", "slots": {}}
+{"family": "System(StartupApps)", "request": "stop outlook opening at start up", "slots": {}}
+{"family": "Settings(StartupChime(Off))", "request": "no more startup chime please", "slots": {}}
+{"family": "Settings(StartupChime(Off))", "request": "my mac is too loud when it turns on, mute the startup sound", "slots": {}}
+{"family": "Settings(StartupChime(Off))", "request": "stop the chime when my mac starts up", "slots": {}}
+{"family": "Settings(StartupChime(Off))", "request": "stop the bong noise at startup", "slots": {}}
+{"family": "DevTools(Git(Clean))", "request": "delete the untracked files in my repo", "slots": {}}
+{"family": "DevTools(Git(Clean))", "request": "remove all untracked files from this project", "slots": {}}
+{"family": "DevTools(Git(Clean))", "request": "git clean my working folder", "slots": {}}
+{"family": "DevTools(Git(Clean))", "request": "get rid of the files git doesn't know about", "slots": {}}
+{"family": "Settings(Dock(Size(Less)))", "request": "make my dock smaller", "slots": {}}
+{"family": "Settings(Dock(Size(Less)))", "request": "the dock is too large, shrink it", "slots": {}}
+{"family": "Settings(Dock(Size(Less)))", "request": "my dock icons are too big, make them smaller", "slots": {}}
+{"family": "Settings(Dock(Size(Less)))", "request": "smaller dock please", "slots": {}}
+{"family": "Settings(ScreenSaver(Some))", "request": "start the screen saver after 5 minutes", "slots": {"number": "5"}}
+{"family": "Settings(ScreenSaver(Some))", "request": "make my screen saver come on after 10 minutes", "slots": {"number": "10"}}
+{"family": "Settings(ScreenSaver(Some))", "request": "set the screen saver to kick in after 20 minutes of idle time", "slots": {"number": "20"}}
+{"family": "Settings(ScreenSaver(Some))", "request": "change my screen saver delay to 2 minutes", "slots": {"number": "2"}}
+{"family": "Settings(HotCorners(On))", "request": "switch hot corners back on", "slots": {}}
+{"family": "Settings(HotCorners(On))", "request": "hot corners on please", "slots": {}}
+{"family": "Settings(HotCorners(On))", "request": "get hot corners working again, turn them on", "slots": {}}
+{"family": "Settings(HotCorners(On))", "request": "switch on the hot corners", "slots": {}}
+{"family": "Media(ReadAloud(File(Selected)))", "request": "read the selected file aloud", "slots": {}}
+{"family": "Media(ReadAloud(File(Selected)))", "request": "read this pdf to me", "slots": {}}
+{"family": "Media(ReadAloud(File(Selected)))", "request": "speak this document out loud", "slots": {}}
+{"family": "Media(ReadAloud(File(Selected)))", "request": "read the file I selected to me", "slots": {}}

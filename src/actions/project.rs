@@ -8,7 +8,7 @@ use super::shell::ShellAct;
 use super::{devtools, done, files, git::GitAct, mac, router::Req, Context, Outcome};
 use std::path::{Path, PathBuf};
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Action {
     /// What kind of project this is and what can be done with it.
     Info,
@@ -27,7 +27,7 @@ pub enum Action {
     /// Open the project in an editor: "vs code", "cursor", "xcode", or the default.
     Editor(Option<String>),
     /// A fixed answer.
-    Explain(&'static str),
+    Explain(#[serde(deserialize_with = "crate::actions::typed::static_str")] crate::actions::typed::Fixed),
 }
 
 pub const HELP: (&str, &[&str], &str) = (

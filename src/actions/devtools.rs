@@ -20,7 +20,7 @@ use std::{
 // Actions
 // =====================================================================
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Action {
     // ---- 28.1 Commands and the shell ----
     /// Programs started from Terminal, with how to stop them.
@@ -68,7 +68,7 @@ pub enum Action {
 }
 
 /// Developer caches and build folders that are safe to delete (they are rebuilt).
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Clean {
     DerivedData,
     DeviceSupport,
@@ -83,7 +83,7 @@ pub enum Clean {
     NodeModules(Option<String>),
 }
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Bisect {
     Start(Option<String>),
     Good,
@@ -91,7 +91,7 @@ pub enum Bisect {
     Stop,
 }
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum G {
     // Setup
     DefaultBranch(String),

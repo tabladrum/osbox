@@ -45,6 +45,9 @@ pub struct Prediction {
     pub others: Vec<(String, f32)>,
     /// Detail name -> the words from the request.
     pub slots: Vec<(String, String)>,
+    /// What the person wants done with the operation: probabilities of
+    /// [perform, explain, prohibit]. None for models trained without it.
+    pub behavior: Option<[f32; 3]>,
 }
 
 /// A compact logistic classifier trained on paired instruction and action
@@ -234,6 +237,12 @@ impl Model {
     }
 
     pub fn predict(&self, text: &str) -> Option<Prediction> {
+        self.predict_with(text, None)
+    }
+
+    /// Like `predict`, but operations that `group` maps to the same key are scored
+    /// together (their probabilities add) and the likeliest member represents them.
+    pub fn predict_with(&self, text: &str, group: Option<&dyn Fn(&str) -> String>) -> Option<Prediction> {
         let (pieces, spans) = self.tokenize(text);
         if pieces.is_empty() {
             return None;
@@ -257,6 +266,19 @@ impl Model {
         let sum: f32 = exps.iter().sum();
         let mut ranked: Vec<(usize, f32)> = exps.iter().map(|e| e / sum).enumerate().collect();
         ranked.sort_by(|a, b| b.1.partial_cmp(&a.1).unwrap_or(std::cmp::Ordering::Equal));
+        if let Some(group) = group {
+            // Add up each group's members; the member ranked first stands for it.
+            let mut groups: Vec<(String, usize, f32)> = vec![];
+            for (i, p) in &ranked {
+                let key = group(&self.families[*i]);
+                match groups.iter_mut().find(|g| g.0 == key) {
+                    Some(g) => g.2 += p,
+                    None => groups.push((key, *i, *p)),
+                }
+            }
+            groups.sort_by(|a, b| b.2.partial_cmp(&a.2).unwrap_or(std::cmp::Ordering::Equal));
+            ranked = groups.into_iter().map(|g| (g.1, g.2)).collect();
+        }
         // Details: a B-/I- tag per word piece, joined back into the request's own words.
         let tag_logits = self.linear(&x, n, h, "tag");
         let nt = self.tags.len();
@@ -282,11 +304,20 @@ impl Model {
         }
         let slots = slots.into_iter().map(|(name, a, b)| (name, chars[a..b].iter().collect::<String>())).collect();
         let (top, prob) = ranked[0];
+        // Behaviour head (perform / explain / prohibit), when the model has one.
+        let behavior = self.t.contains_key("beh.weight").then(|| {
+            let l = self.linear(&pooled, 1, h, "beh");
+            let m = l.iter().cloned().fold(f32::MIN, f32::max);
+            let e: Vec<f32> = l.iter().map(|v| (v - m).exp()).collect();
+            let s: f32 = e.iter().sum();
+            [e[0] / s, e.get(1).copied().unwrap_or(0.0) / s, e.get(2).copied().unwrap_or(0.0) / s]
+        });
         Some(Prediction {
             family: self.families[top].clone(),
             prob,
             others: ranked[1..4.min(ranked.len())].iter().map(|(i, p)| (self.families[*i].clone(), *p)).collect(),
             slots,
+            behavior,
         })
     }
 
@@ -396,6 +427,17 @@ pub fn model() -> Option<&'static Model> {
 
 pub fn predict(text: &str) -> Option<Prediction> {
     model()?.predict(text)
+}
+
+/// Whether the loaded model says what the person wants done with an operation
+/// (perform / explain / prohibit). Models trained before that output don't.
+pub fn reads_behavior() -> bool {
+    model().is_some_and(|m| m.t.contains_key("beh.weight"))
+}
+
+/// The model's reading with same-operation variants scored together.
+pub fn predict_ops(text: &str, group: &dyn Fn(&str) -> String) -> Option<Prediction> {
+    model()?.predict_with(text, Some(group))
 }
 
 /// The action family of a routed action's Debug text: details collapsed

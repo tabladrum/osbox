@@ -38,7 +38,8 @@ def load_data(root=ROOT):
         return [json.loads(line) for line in data.decode().splitlines() if line.strip()]
 
     excluded = {}
-    for path in sorted((root / "tests/acceptance").glob("*.jsonl")):
+    # Acceptance suites and untouched hold-out sets never reach training.
+    for path in sorted((root / "tests/acceptance").glob("*.jsonl")) + sorted((root / "tests/holdout").glob("*.jsonl")):
         for row in read(path):
             excluded.setdefault(key(row["request"]), []).append(str(path.relative_to(root)))
     for path in sorted(gen.glob("templates*.jsonl")) + sorted(gen.glob("*/templates*.jsonl")):

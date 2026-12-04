@@ -19,7 +19,7 @@ use std::{
 // ---------- Typed actions ----------
 
 /// Which file(s) the request means.
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Src {
     /// Names or paths typed in the request.
     Given(Vec<String>),
@@ -28,14 +28,14 @@ pub enum Src {
 }
 
 /// Where text comes from.
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Input {
     Text(String),
     File(Src),
     Clipboard,
 }
 
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum Case {
     Upper,
     Lower,
@@ -43,7 +43,7 @@ pub enum Case {
     Sentence,
 }
 
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum Span {
     Days,
     Weeks,
@@ -51,14 +51,14 @@ pub enum Span {
     Years,
 }
 
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub struct Day {
     pub year: Option<i32>,
     pub month: u32,
     pub day: u32,
 }
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum DateQ {
     /// n may be negative ("90 days ago").
     Offset(i64, Span),
@@ -67,7 +67,7 @@ pub enum DateQ {
     Weekday(Day, String),
 }
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Action {
     // 18. Clipboard and screenshots
     ClipboardShow,
@@ -388,7 +388,7 @@ pub fn file_refs(raw: &str) -> Vec<String> {
     out
 }
 
-fn src(r: &Req) -> Src {
+pub(super) fn src(r: &Req) -> Src {
     let refs = file_refs(&r.raw);
     if refs.is_empty() {
         Src::Selected
@@ -2598,7 +2598,7 @@ pub fn calc(expr: &str) -> Result<f64, String> {
 
 // ----- Units -----
 
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum Cat {
     Length,
     Mass,

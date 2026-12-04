@@ -13,7 +13,7 @@ use std::{
     time::Duration,
 };
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum ShellAct {
     Explain(String),
     Safety(String),
@@ -113,6 +113,15 @@ fn has_strong_syntax(text: &str) -> bool {
     text.split_whitespace().skip(1).any(|w| w.starts_with('-') && w.len() > 1 && !w.starts_with("--") || w.starts_with("--") && w.len() > 2)
         || ["|", "&&", "||", ";", ">", "<", "$(", "${", "`", "\n"].iter().any(|op| text.contains(op))
         || text.split_whitespace().skip(1).any(|w| w == ".")
+}
+
+/// Explicit command syntax: a real command line (a known program first) that
+/// uses flags, pipes, redirects or paths. Such input is taken literally; a bare
+/// word like "clear" or "ls" is an ordinary request for the model to read.
+pub fn has_syntax(text: &str) -> bool {
+    let t = text.trim();
+    let t = t.strip_prefix("$ ").or_else(|| t.strip_prefix("% ")).unwrap_or(t);
+    has_shell_syntax(t) && pasted_command(t).is_some()
 }
 
 fn has_shell_syntax(text: &str) -> bool {

@@ -9,6 +9,7 @@ description = "An offline natural-language desktop command surface"
 [dependencies]
 tiny_http = "0.12"
 getrandom = "0.2"
+serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 dirs = "6"
 fs2 = "0.4"

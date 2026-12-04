@@ -20,7 +20,7 @@ use std::{
 };
 
 /// What to do with an on/off setting.
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum Sw {
     On,
     Off,
@@ -29,7 +29,7 @@ pub enum Sw {
 }
 
 /// More/less of something (screen scale, Dock size, pointer speed, key repeat).
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum Step {
     More,
     Less,
@@ -37,7 +37,7 @@ pub enum Step {
 }
 
 /// Settings macOS doesn't let apps change: OSBox opens the page and says what to click.
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum Guide {
     Focus,
     Contrast,
@@ -51,16 +51,16 @@ pub enum Guide {
     TextReplacements,
 }
 
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum DockChange {
     Check,
     AutoHide(bool),
     Size(Step),
     Magnify(bool),
-    Position(&'static str),
+    Position(#[serde(deserialize_with = "crate::actions::typed::static_str")] crate::actions::typed::Fixed),
 }
 
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum CapsMap {
     Check,
     Nothing,
@@ -69,7 +69,7 @@ pub enum CapsMap {
     Normal,
 }
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Action {
     // 5. Everyday settings
     DarkMode(Sw),
@@ -476,6 +476,11 @@ fn app_in(r: &Req) -> Option<String> {
     };
     let first = name.first()?.to_lowercase();
     (!name.is_empty() && name.len() <= 3 && !skip.contains(&first.as_str())).then(|| name.join(" "))
+}
+
+/// The privacy permission a word or phrase names ("camera", "full disk access").
+pub fn permission_index(text: &str) -> Option<usize> {
+    perm_in(&super::router::normalize(text))
 }
 
 fn perm_in(r: &Req) -> Option<usize> {

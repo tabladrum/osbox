@@ -3,8 +3,11 @@
 Apache-2.0, in target/minilm-base) fine-tuned to
   1. pick the action FAMILY a request means (or GUIDE: answer from Apple's guide,
      or NONE: not something OSBox does), and
-  2. mark the DETAIL words in the request (app, file, time…), as B-/I- tags.
-OSBox fills the family's template with those words and runs it (src/intent.rs).
+  2. mark the DETAIL words in the request (app, file, time…), as B-/I- tags, and
+  3. say what the person wants done with it: perform, explain ("how do I …") or
+     prohibit ("don't …").
+OSBox builds the typed action from the family and details (src/actions/typed.rs,
+interpret.rs); explain and prohibit never run anything.
 
 Data: training/intents/seed.jsonl (labels from everything OSBox already knows) and
 training/intents/generated/{templates,examples}*.jsonl (checked by
@@ -42,12 +45,29 @@ class Joint(nn.Module):
         self.drop = nn.Dropout(0.1)
         self.fam = nn.Linear(h, n_fam)
         self.tag = nn.Linear(h, n_tag)
+        self.beh = nn.Linear(h, len(BEHAVIORS))
 
     def forward(self, ids, mask):
         hs = self.enc(input_ids=ids, attention_mask=mask).last_hidden_state
         m = mask.unsqueeze(-1).float()
         pooled = (hs * m).sum(1) / m.sum(1).clamp(min=1)
-        return self.fam(self.drop(pooled)), self.tag(self.drop(hs))
+        return self.fam(self.drop(pooled)), self.tag(self.drop(hs)), self.beh(self.drop(pooled))
+
+
+BEHAVIORS = ["perform", "explain", "prohibit"]
+EXPLAIN_OPENERS = ("how do i", "how can i", "how to ", "how do you", "how would i", "how should i", "what's the way to", "whats the way to",
+                   "show me how", "tell me how", "teach me", "what are the steps", "is there a way to", "where do i go to", "explain how")
+
+
+def behavior_of(row):
+    """The behaviour label of a training row, or -100 when it has none to teach:
+    how-to topics and small talk have no operation to perform or forbid."""
+    if row.get("behavior") in BEHAVIORS:
+        return BEHAVIORS.index(row["behavior"])
+    if row["family"] in ("GUIDE", "NONE"):
+        return -100
+    # Older rows aren't marked: an opening like "how do I" asks for instructions.
+    return 1 if row["request"].strip().lower().startswith(EXPLAIN_OPENERS) else 0
 
 
 def encode(tok, rows, fam_ix, tag_ix):
@@ -74,7 +94,8 @@ def encode(tok, rows, fam_ix, tag_ix):
             if e > s:
                 tags[i, j] = tag_ix.get(labels[j], tag_ix["O"])
     fams = torch.tensor([fam_ix[r["family"]] for r in rows])
-    return enc["input_ids"], enc["attention_mask"], fams, tags
+    behs = torch.tensor([behavior_of(r) for r in rows])
+    return enc["input_ids"], enc["attention_mask"], fams, tags, behs
 
 
 def train(args):
@@ -102,9 +123,10 @@ def train(args):
     w = (w / w.mean()).to(dev)
     fam_loss = nn.CrossEntropyLoss(weight=w)
     tag_loss = nn.CrossEntropyLoss(ignore_index=-100)
+    beh_loss = nn.CrossEntropyLoss(ignore_index=-100)
     opt = torch.optim.AdamW([
         {"params": model.enc.parameters(), "lr": args.lr},
-        {"params": list(model.fam.parameters()) + list(model.tag.parameters()), "lr": args.lr * 20},
+        {"params": list(model.fam.parameters()) + list(model.tag.parameters()) + list(model.beh.parameters()), "lr": args.lr * 20},
     ], weight_decay=0.01)
     n = len(trn)
     steps = args.epochs * math.ceil(n / args.batch)
@@ -115,33 +137,38 @@ def train(args):
         total = 0.0
         for k in range(0, n, args.batch):
             idx = order[k:k + args.batch]
-            ids, mask, f, t = (x[idx].to(dev) for x in X)
-            pf, pt = model(ids, mask)
+            ids, mask, f, t, bh = (x[idx].to(dev) for x in X)
+            pf, pt, pb = model(ids, mask)
             loss = fam_loss(pf, f)
             if (t != -100).any():
                 loss = loss + 0.5 * tag_loss(pt.reshape(-1, pt.shape[-1]), t.reshape(-1))
+            if (bh != -100).any():
+                loss = loss + beh_loss(pb, bh)
             opt.zero_grad()
             loss.backward()
             opt.step()
             sched.step()
             total += loss.item() * len(idx)
-        acc, slot_ok, slot_n = evaluate(model, V, dev)
-        print(f"epoch {ep + 1}: loss {total / n:.3f}  held-out family accuracy {acc:.3f}  detail tags right {slot_ok}/{slot_n}")
+        acc, slot_ok, slot_n, beh_ok, beh_n = evaluate(model, V, dev)
+        print(f"epoch {ep + 1}: loss {total / n:.3f}  held-out family accuracy {acc:.3f}  detail tags right {slot_ok}/{slot_n}  behaviour right {beh_ok}/{beh_n}", flush=True)
     OUT.mkdir(parents=True, exist_ok=True)
     torch.save(model.state_dict(), OUT / "model.pt")
-    (OUT / "labels.json").write_text(json.dumps({"families": fams, "tags": tags, "templates": templates, "maxlen": MAXLEN}, indent=1, ensure_ascii=False))
+    (OUT / "labels.json").write_text(json.dumps({"families": fams, "tags": tags, "templates": templates, "maxlen": MAXLEN, "behaviors": BEHAVIORS}, indent=1, ensure_ascii=False))
     print("saved", OUT / "model.pt")
 
 
 @torch.no_grad()
 def evaluate(model, V, dev):
     model.eval()
-    ids, mask, f, t = V
+    ids, mask, f, t, bh = V
     right = 0
-    slot_ok = slot_n = 0
+    slot_ok = slot_n = beh_ok = beh_n = 0
     for k in range(0, len(f), 256):
-        pf, pt = model(ids[k:k + 256].to(dev), mask[k:k + 256].to(dev))
+        pf, pt, pb = model(ids[k:k + 256].to(dev), mask[k:k + 256].to(dev))
         right += (pf.argmax(-1).cpu() == f[k:k + 256]).sum().item()
+        known = bh[k:k + 256] != -100
+        beh_n += int(known.sum())
+        beh_ok += int((pb.argmax(-1).cpu()[known] == bh[k:k + 256][known]).sum())
         gold = t[k:k + 256]
         pred = pt.argmax(-1).cpu()
         has = (gold != -100).any(1) & (gold > 0).any(1)
@@ -149,7 +176,7 @@ def evaluate(model, V, dev):
             m = gold[i] != -100
             slot_n += 1
             slot_ok += int(torch.equal(pred[i][m], gold[i][m]))
-    return right / max(len(f), 1), slot_ok, slot_n
+    return right / max(len(f), 1), slot_ok, slot_n, beh_ok, beh_n
 
 
 def export(_args):

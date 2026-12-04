@@ -17,7 +17,7 @@ use std::{
 
 // ---------- Types ----------
 
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum MediaKey {
     PlayPause,
     /// "play music": start music even when nothing is open yet.
@@ -27,7 +27,7 @@ pub enum MediaKey {
 }
 
 /// Day part of a date the person typed.
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum Day {
     Today,
     Tomorrow,
@@ -39,7 +39,7 @@ pub enum Day {
     In(u64),
 }
 
-#[derive(Debug, Clone, Copy, PartialEq, Default)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq, Default)]
 pub struct When {
     pub day: Option<Day>,
     /// Hour (0–23), minute.
@@ -47,7 +47,7 @@ pub struct When {
 }
 
 /// What a scheduled job does. Each maps to one fixed command.
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Task {
     EmptyTrash,
     DarkMode(bool),
@@ -58,7 +58,7 @@ pub enum Task {
 }
 
 /// When a scheduled job runs.
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum Repeat {
     Daily(u8, u8),
     Weekdays(u8, u8),
@@ -71,7 +71,7 @@ pub enum Repeat {
     OnMount,
 }
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Action {
     // 10. Apps
     ListApps,
@@ -115,7 +115,7 @@ pub enum Action {
     RunShortcut(String),
     ListShortcuts,
     /// A fixed explanation (unsupported trigger, missing detail).
-    Explain(&'static str),
+    Explain(#[serde(deserialize_with = "crate::actions::typed::static_str")] crate::actions::typed::Fixed),
 }
 
 /// Help topic: (title, words that select it in "help <topic>", examples).

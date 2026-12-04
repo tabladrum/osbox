@@ -17,14 +17,14 @@ use std::{
     time::{Duration, SystemTime, UNIX_EPOCH},
 };
 
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum PowerKind {
     Restart,
     ShutDown,
     LogOut,
 }
 
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum SchedKind {
     /// Turn the Mac off.
     ShutDown,
@@ -34,7 +34,7 @@ pub enum SchedKind {
     On,
 }
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub struct Sched {
     pub kind: SchedKind,
     pub hour: u8,
@@ -43,7 +43,7 @@ pub struct Sched {
     pub days: String,
 }
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Action {
     // 4. Performance, battery and power
     Slow,

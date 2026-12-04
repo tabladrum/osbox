@@ -1,0 +1,410 @@
+{"family": "Media(RotatePdf(Given))", "request": "rotate Lease Agreement.pdf 90 degrees", "slots": {}}
+{"family": "Media(RotatePdf(Given))", "request": "turn scan_0412.pdf upside down", "slots": {}}
+{"family": "Media(RotatePdf(Given))", "request": "Board Minutes.pdf is sideways, rotate it left", "slots": {}}
+{"family": "Media(RotatePdf(Given))", "request": "please rotate tax-form-2025.pdf 270 degrees", "slots": {}}
+{"family": "Media(RotatePdf(Given))", "request": "can you flip Invoice March.pdf 180 degrees", "slots": {}}
+{"family": "Media(RotatePdf(Given))", "request": "rotate the file Floor Plan.pdf to the right", "slots": {}}
+{"family": "Media(RotatePdf(Given))", "request": "spin handbook.pdf 90 degrees clockwise", "slots": {}}
+{"family": "Media(RotatePdf(Given))", "request": "rotate ~/Documents/contract.pdf 180 degrees", "slots": {}}
+{"family": "Media(RotatePdf(Given))", "request": "Receipt 17.pdf needs rotating 90 degrees", "slots": {}}
+{"family": "Media(RotatePdf(Given))", "request": "o rotate menu.pdf left", "slots": {}}
+{"family": "GUIDE", "request": "cut the first ten seconds off this video", "slots": {}}
+{"family": "GUIDE", "request": "shorten this clip", "slots": {}}
+{"family": "GUIDE", "request": "trim the end off this video clip", "slots": {}}
+{"family": "GUIDE", "request": "how do I trim a video", "slots": {}}
+{"family": "GUIDE", "request": "chop off the beginning of this movie", "slots": {}}
+{"family": "GUIDE", "request": "I only want the middle part of this video, cut the rest out", "slots": {}}
+{"family": "GUIDE", "request": "trim this clip down to 30 seconds", "slots": {}}
+{"family": "GUIDE", "request": "cut this video shorter", "slots": {}}
+{"family": "GUIDE", "request": "snip the last minute off this recording", "slots": {}}
+{"family": "GUIDE", "request": "trim the start and end of this video", "slots": {}}
+{"family": "GUIDE", "request": "create a gif out of this clip", "slots": {}}
+{"family": "GUIDE", "request": "I want a gif of this video", "slots": {}}
+{"family": "GUIDE", "request": "convert this movie into a gif", "slots": {}}
+{"family": "GUIDE", "request": "how do you make a gif out of a video clip", "slots": {}}
+{"family": "GUIDE", "request": "make this clip a gif", "slots": {}}
+{"family": "GUIDE", "request": "gif this video", "slots": {}}
+{"family": "GUIDE", "request": "export this clip as a gif", "slots": {}}
+{"family": "GUIDE", "request": "can you make a looping gif from this recording", "slots": {}}
+{"family": "GUIDE", "request": "save this video as a gif", "slots": {}}
+{"family": "GUIDE", "request": "make a short gif from the selected video", "slots": {}}
+{"family": "NONE", "request": "nice, that did it", "slots": {}}
+{"family": "NONE", "request": "awesome, it works now", "slots": {}}
+{"family": "NONE", "request": "great, that fixed it", "slots": {}}
+{"family": "NONE", "request": "sweet, that worked", "slots": {}}
+{"family": "NONE", "request": "perfect, thanks", "slots": {}}
+{"family": "NONE", "request": "yay it worked", "slots": {}}
+{"family": "NONE", "request": "cool, thanks a lot", "slots": {}}
+{"family": "NONE", "request": "that sorted it out", "slots": {}}
+{"family": "NONE", "request": "brilliant, working now", "slots": {}}
+{"family": "NONE", "request": "oh nice, all good now", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "rename my computer", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "I want to rename this computer", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "give my computer a different name", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "change what my computer is called", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "can I change this computer's name", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "I need to change my computer name", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "I'd like a new name for this computer", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "my computer has a silly name, change it", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "rename this machine", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "update the computer name", "slots": {}}
+{"family": "Git(Branches)", "request": "list my branches", "slots": {}}
+{"family": "Git(Branches)", "request": "what branches are there", "slots": {}}
+{"family": "Git(Branches)", "request": "show all branches in this repo", "slots": {}}
+{"family": "Git(Branches)", "request": "which branches exist", "slots": {}}
+{"family": "Git(Branches)", "request": "list every git branch", "slots": {}}
+{"family": "Git(Branches)", "request": "show me the branches", "slots": {}}
+{"family": "Git(Branches)", "request": "what branches do I have", "slots": {}}
+{"family": "Git(Branches)", "request": "give me a list of branches", "slots": {}}
+{"family": "Git(Branches)", "request": "branches?", "slots": {}}
+{"family": "Git(Branches)", "request": "list local and remote branches", "slots": {}}
+{"family": "NONE", "request": "what's the node_modules folder for", "slots": {}}
+{"family": "NONE", "request": "is node_modules important or just junk", "slots": {}}
+{"family": "NONE", "request": "why is node_modules so huge", "slots": {}}
+{"family": "NONE", "request": "what even is node_modules", "slots": {}}
+{"family": "NONE", "request": "do I need to keep the node_modules folder", "slots": {}}
+{"family": "NONE", "request": "can I remove node_modules without breaking my project", "slots": {}}
+{"family": "NONE", "request": "what does node_modules contain and is it ok to trash it", "slots": {}}
+{"family": "NONE", "request": "should node_modules be deleted or kept", "slots": {}}
+{"family": "NONE", "request": "what is this node_modules thing and do I need it", "slots": {}}
+{"family": "NONE", "request": "node_modules: what is it, and can it go", "slots": {}}
+{"family": "NONE", "request": "what's the keyboard shortcut for the emoji picker", "slots": {}}
+{"family": "NONE", "request": "which keys do I press to get the emoji panel", "slots": {}}
+{"family": "NONE", "request": "what shortcut shows the emoji and symbols viewer", "slots": {}}
+{"family": "NONE", "request": "is there a hotkey for emojis", "slots": {}}
+{"family": "NONE", "request": "what's the key combo for the emoji menu", "slots": {}}
+{"family": "NONE", "request": "which button brings up emojis on a mac keyboard", "slots": {}}
+{"family": "NONE", "request": "what do I press for the smiley face picker", "slots": {}}
+{"family": "NONE", "request": "tell me the shortcut that pops up the emoji window", "slots": {}}
+{"family": "NONE", "request": "emoji picker shortcut key?", "slots": {}}
+{"family": "NONE", "request": "which key combination brings up the emoji chooser", "slots": {}}
+{"family": "NONE", "request": "may I ask your name", "slots": {}}
+{"family": "NONE", "request": "what are you called", "slots": {}}
+{"family": "NONE", "request": "is there a name I can call you by", "slots": {}}
+{"family": "NONE", "request": "what do I call you", "slots": {}}
+{"family": "NONE", "request": "what's this assistant called", "slots": {}}
+{"family": "NONE", "request": "tell me your name", "slots": {}}
+{"family": "NONE", "request": "hey, what's your name by the way", "slots": {}}
+{"family": "NONE", "request": "is your name Siri", "slots": {}}
+{"family": "NONE", "request": "what's the name of this helper", "slots": {}}
+{"family": "NONE", "request": "what name do you go by", "slots": {}}
+{"family": "Storage(Copy(Place(Path)))", "request": "copy this folder into my Documents", "slots": {}}
+{"family": "Storage(Copy(Place(Path)))", "request": "put a copy of this folder in my Downloads", "slots": {}}
+{"family": "Storage(Copy(Place(Path)))", "request": "copy this folder onto the desktop", "slots": {}}
+{"family": "Storage(Copy(Place(Path)))", "request": "copy this folder into the Documents folder for me", "slots": {}}
+{"family": "Storage(Copy(Place(Path)))", "request": "copy this folder to the Desktop please", "slots": {}}
+{"family": "Storage(Copy(Place(Path)))", "request": "I want a copy of this folder on my desktop", "slots": {}}
+{"family": "Storage(Copy(Place(Path)))", "request": "copy this folder to Pictures", "slots": {}}
+{"family": "Storage(Copy(Place(Path)))", "request": "copy this folder and put it in Documents", "slots": {}}
+{"family": "Storage(Copy(Place(Path)))", "request": "copy this directory to my desktop", "slots": {}}
+{"family": "Storage(Copy(Place(Path)))", "request": "copy this folder over to my Downloads folder", "slots": {}}
+{"family": "Storage(ZipWithPassword(Selection))", "request": "zip these with a password", "slots": {}}
+{"family": "Storage(ZipWithPassword(Selection))", "request": "password-protect a zip of the selected files", "slots": {}}
+{"family": "Storage(ZipWithPassword(Selection))", "request": "make an encrypted zip of this file", "slots": {}}
+{"family": "Storage(ZipWithPassword(Selection))", "request": "zip the selection and lock it with a password", "slots": {}}
+{"family": "Storage(ZipWithPassword(Selection))", "request": "zip this file with a password", "slots": {}}
+{"family": "Storage(ZipWithPassword(Selection))", "request": "create a password protected zip from what I selected", "slots": {}}
+{"family": "Storage(ZipWithPassword(Selection))", "request": "zip them up with a password", "slots": {}}
+{"family": "Storage(ZipWithPassword(Selection))", "request": "I need a passworded zip of these files", "slots": {}}
+{"family": "Storage(ZipWithPassword(Selection))", "request": "encrypt the selected items into a zip", "slots": {}}
+{"family": "Storage(ZipWithPassword(Selection))", "request": "zip it and add a password", "slots": {}}
+{"family": "Storage(Duplicates { place: Here, kind: None })", "request": "are there any duplicate files here", "slots": {}}
+{"family": "Storage(Duplicates { place: Here, kind: None })", "request": "look for duplicates", "slots": {}}
+{"family": "Storage(Duplicates { place: Here, kind: None })", "request": "find files I have twice", "slots": {}}
+{"family": "Storage(Duplicates { place: Here, kind: None })", "request": "show me duplicated files", "slots": {}}
+{"family": "Storage(Duplicates { place: Here, kind: None })", "request": "any dupes in this folder", "slots": {}}
+{"family": "Storage(Duplicates { place: Here, kind: None })", "request": "check for duplicate files", "slots": {}}
+{"family": "Storage(Duplicates { place: Here, kind: None })", "request": "which files are exact copies of each other", "slots": {}}
+{"family": "Storage(Duplicates { place: Here, kind: None })", "request": "find the duplicates", "slots": {}}
+{"family": "Storage(Duplicates { place: Here, kind: None })", "request": "search for duplicate files", "slots": {}}
+{"family": "Storage(Duplicates { place: Here, kind: None })", "request": "do I have any duplicated files", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "convert this photo to jpg", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "make this heic a jpeg", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "change this HEIC picture into a JPG", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "this heic needs to be a jpg", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "convert the selected heic to jpeg", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "save this heic as jpg", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "turn this heic photo into a jpg", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "convert this image to png", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "I need this heic file as a jpg", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "export this heic as jpeg", "slots": {}}
+{"family": "Storage(OpenRecent(Some(Path)))", "request": "open my most recent download", "slots": {}}
+{"family": "Storage(OpenRecent(Some(Path)))", "request": "open the file I just downloaded", "slots": {}}
+{"family": "Storage(OpenRecent(Some(Path)))", "request": "open the newest file in Downloads", "slots": {}}
+{"family": "Storage(OpenRecent(Some(Path)))", "request": "open whatever I downloaded last", "slots": {}}
+{"family": "Storage(OpenRecent(Some(Path)))", "request": "launch the latest download", "slots": {}}
+{"family": "Storage(OpenRecent(Some(Path)))", "request": "open the thing I just downloaded", "slots": {}}
+{"family": "Storage(OpenRecent(Some(Path)))", "request": "can you open the last file that was downloaded", "slots": {}}
+{"family": "Storage(OpenRecent(Some(Path)))", "request": "open the most recently downloaded file", "slots": {}}
+{"family": "Storage(OpenRecent(Some(Path)))", "request": "open my last download please", "slots": {}}
+{"family": "Storage(OpenRecent(Some(Path)))", "request": "open the newest item in my downloads folder", "slots": {}}
+{"family": "Everyday(PowerSchedule)", "request": "shut down at 10pm", "slots": {}}
+{"family": "Everyday(PowerSchedule)", "request": "shut down at 10:30pm", "slots": {}}
+{"family": "Everyday(PowerSchedule)", "request": "turn off at 11pm", "slots": {}}
+{"family": "Everyday(PowerSchedule)", "request": "shut down tonight at 9", "slots": {}}
+{"family": "Everyday(PowerSchedule)", "request": "power off at 10pm", "slots": {}}
+{"family": "Everyday(PowerSchedule)", "request": "please shut down at 11:15pm", "slots": {}}
+{"family": "Everyday(PowerSchedule)", "request": "shut down at 5 pm today", "slots": {}}
+{"family": "Everyday(PowerSchedule)", "request": "shutdown at 23:00", "slots": {}}
+{"family": "Everyday(PowerSchedule)", "request": "turn off my mac at 11:30pm", "slots": {}}
+{"family": "Everyday(PowerSchedule)", "request": "shut the mac down at 9 tonight", "slots": {}}
+{"family": "NONE", "request": "my iphone doesn't appear in finder when I plug it in", "slots": {}}
+{"family": "NONE", "request": "mac won't recognize my iphone", "slots": {}}
+{"family": "NONE", "request": "my iPhone isn't detected by my macbook", "slots": {}}
+{"family": "NONE", "request": "I plugged in my iphone but nothing shows up on the mac", "slots": {}}
+{"family": "NONE", "request": "my phone isn't appearing in the Finder sidebar", "slots": {}}
+{"family": "NONE", "request": "my mac acts like my iphone isn't even plugged in", "slots": {}}
+{"family": "NONE", "request": "iphone not showing in finder", "slots": {}}
+{"family": "NONE", "request": "connected my iPhone with a cable and my mac ignores it", "slots": {}}
+{"family": "NONE", "request": "why can't my mac see my iphone", "slots": {}}
+{"family": "NONE", "request": "my iphone won't show up when connected to this computer", "slots": {}}
+{"family": "GUIDE", "request": "print out my calendar", "slots": {}}
+{"family": "GUIDE", "request": "print my calendar events for this month", "slots": {}}
+{"family": "GUIDE", "request": "print this week's calendar", "slots": {}}
+{"family": "GUIDE", "request": "I need a paper copy of my calendar", "slots": {}}
+{"family": "GUIDE", "request": "print my schedule from the Calendar app", "slots": {}}
+{"family": "GUIDE", "request": "print the calendar for next month", "slots": {}}
+{"family": "GUIDE", "request": "can I print my calendar events", "slots": {}}
+{"family": "GUIDE", "request": "print my appointments", "slots": {}}
+{"family": "GUIDE", "request": "make a printout of my calendar", "slots": {}}
+{"family": "GUIDE", "request": "print my calendar for the week", "slots": {}}
+{"family": "NONE", "request": "I'd like to make an app", "slots": {}}
+{"family": "NONE", "request": "I want to create my own app", "slots": {}}
+{"family": "NONE", "request": "I have an app idea and want to build it", "slots": {}}
+{"family": "NONE", "request": "i wanna make an app", "slots": {}}
+{"family": "NONE", "request": "I want to make my first app", "slots": {}}
+{"family": "NONE", "request": "I'm thinking of building an app", "slots": {}}
+{"family": "NONE", "request": "I want to build a mobile app someday", "slots": {}}
+{"family": "NONE", "request": "can you help me build an app from scratch", "slots": {}}
+{"family": "NONE", "request": "I want to start building an app", "slots": {}}
+{"family": "NONE", "request": "I'd love to build my own app", "slots": {}}
+{"family": "NONE", "request": "who edited this file last", "slots": {}}
+{"family": "NONE", "request": "who made the last change to this file", "slots": {}}
+{"family": "NONE", "request": "who was the last person to edit this file", "slots": {}}
+{"family": "NONE", "request": "who touched this file and on what date", "slots": {}}
+{"family": "NONE", "request": "who's been changing this file", "slots": {}}
+{"family": "NONE", "request": "who last edited this and when", "slots": {}}
+{"family": "NONE", "request": "tell me who changed this file", "slots": {}}
+{"family": "NONE", "request": "who modified this file and at what time", "slots": {}}
+{"family": "NONE", "request": "who altered this file", "slots": {}}
+{"family": "NONE", "request": "whose changes are in this file and when were they made", "slots": {}}
+{"family": "NONE", "request": "what's the dock", "slots": {}}
+{"family": "NONE", "request": "what does the dock do", "slots": {}}
+{"family": "NONE", "request": "explain the dock to me", "slots": {}}
+{"family": "NONE", "request": "what is the dock on a mac", "slots": {}}
+{"family": "NONE", "request": "what's the dock for", "slots": {}}
+{"family": "NONE", "request": "tell me what the dock is", "slots": {}}
+{"family": "NONE", "request": "what is that row of icons at the bottom of my screen", "slots": {}}
+{"family": "NONE", "request": "dock? what's that", "slots": {}}
+{"family": "NONE", "request": "what do people mean by the dock", "slots": {}}
+{"family": "NONE", "request": "what exactly is the Dock", "slots": {}}
+{"family": "NONE", "request": "okie dokie", "slots": {}}
+{"family": "NONE", "request": "alrighty", "slots": {}}
+{"family": "NONE", "request": "ok sure", "slots": {}}
+{"family": "NONE", "request": "ok thanks", "slots": {}}
+{"family": "NONE", "request": "okay cool", "slots": {}}
+{"family": "NONE", "request": "okay, understood", "slots": {}}
+{"family": "NONE", "request": "ok then", "slots": {}}
+{"family": "NONE", "request": "okay great", "slots": {}}
+{"family": "NONE", "request": "ok good to know", "slots": {}}
+{"family": "NONE", "request": "ok, noted", "slots": {}}
+{"family": "NONE", "request": "I am stuck", "slots": {}}
+{"family": "NONE", "request": "I'm stuck again", "slots": {}}
+{"family": "NONE", "request": "im stuck", "slots": {}}
+{"family": "NONE", "request": "I'm totally stuck", "slots": {}}
+{"family": "NONE", "request": "I'm stuck and don't know what to do", "slots": {}}
+{"family": "NONE", "request": "I got stuck", "slots": {}}
+{"family": "NONE", "request": "ugh, I'm stuck", "slots": {}}
+{"family": "NONE", "request": "I'm so stuck right now", "slots": {}}
+{"family": "NONE", "request": "I'm stuck, what now", "slots": {}}
+{"family": "NONE", "request": "I feel stuck", "slots": {}}
+{"family": "NONE", "request": "what date is it today", "slots": {}}
+{"family": "NONE", "request": "what day is it today", "slots": {}}
+{"family": "NONE", "request": "what is the date today", "slots": {}}
+{"family": "NONE", "request": "which day is today", "slots": {}}
+{"family": "NONE", "request": "what's the date", "slots": {}}
+{"family": "NONE", "request": "do you know what day it is", "slots": {}}
+{"family": "NONE", "request": "tell me today's date", "slots": {}}
+{"family": "NONE", "request": "what's the date and time right now", "slots": {}}
+{"family": "NONE", "request": "what day is today", "slots": {}}
+{"family": "NONE", "request": "today is what day", "slots": {}}
+{"family": "Storage(Duplicates(Path))", "request": "Find duplicate files in my Documents folder", "slots": {}}
+{"family": "Storage(Duplicates(Path))", "request": "Check Downloads for duplicate files", "slots": {}}
+{"family": "Storage(Duplicates(Path))", "request": "Look for identical files on my Desktop", "slots": {}}
+{"family": "Storage(Duplicates(Path))", "request": "Are there duplicates in Documents", "slots": {}}
+{"family": "Storage(Duplicates(Path))", "request": "Scan the Downloads folder for files that are exact copies", "slots": {}}
+{"family": "Storage(Duplicates(Path))", "request": "Find files that appear twice in Documents", "slots": {}}
+{"family": "Storage(Duplicates(Path))", "request": "Search my Documents folder for duplicate files", "slots": {}}
+{"family": "Storage(Duplicates(Path))", "request": "Show duplicated files inside Downloads", "slots": {}}
+{"family": "Storage(Duplicates(Path))", "request": "Detect duplicate copies in my Desktop folder", "slots": {}}
+{"family": "Storage(Duplicates(Path))", "request": "Which files in Downloads are duplicates of each other", "slots": {}}
+{"family": "Settings(Notifications(Some))", "request": "Adjust notification settings for Messages", "slots": {}}
+{"family": "Settings(Notifications(Some))", "request": "Edit the notification settings for Chrome", "slots": {}}
+{"family": "Settings(Notifications(Some))", "request": "Notification settings for Calendar please", "slots": {}}
+{"family": "Settings(Notifications(Some))", "request": "manage notification settings for Zoom", "slots": {}}
+{"family": "Settings(Notifications(Some))", "request": "Change the notification settings for WhatsApp", "slots": {}}
+{"family": "Settings(Notifications(Some))", "request": "Change notification settings for Discord", "slots": {}}
+{"family": "Settings(Notifications(Some))", "request": "I want to change notification settings for Slack", "slots": {}}
+{"family": "Settings(Notifications(Some))", "request": "Update notification settings for Mail", "slots": {}}
+{"family": "Settings(Notifications(Some))", "request": "Change my notification settings for Reminders", "slots": {}}
+{"family": "Settings(Notifications(Some))", "request": "Change notification settings for Microsoft Teams", "slots": {}}
+{"family": "Git(StashList)", "request": "List my Git stashes", "slots": {}}
+{"family": "Git(StashList)", "request": "Show the stashes I have saved", "slots": {}}
+{"family": "Git(StashList)", "request": "What stashes exist in this repo", "slots": {}}
+{"family": "Git(StashList)", "request": "Display all saved stashes", "slots": {}}
+{"family": "Git(StashList)", "request": "show stash list", "slots": {}}
+{"family": "Git(StashList)", "request": "Which stashes do I have", "slots": {}}
+{"family": "Git(StashList)", "request": "List every stash in this repository", "slots": {}}
+{"family": "Git(StashList)", "request": "list stashes", "slots": {}}
+{"family": "Git(StashList)", "request": "Do I have any stashes saved", "slots": {}}
+{"family": "Git(StashList)", "request": "Show me all my saved stashes", "slots": {}}
+{"family": "NONE", "request": "don't send that email", "slots": {}}
+{"family": "NONE", "request": "please do not send the email", "slots": {}}
+{"family": "NONE", "request": "I changed my mind, don't send that email", "slots": {}}
+{"family": "NONE", "request": "hold on, I don't want that email sent", "slots": {}}
+{"family": "NONE", "request": "do not send it", "slots": {}}
+{"family": "NONE", "request": "stop, that email shouldn't go out", "slots": {}}
+{"family": "NONE", "request": "I'd rather you not send that email", "slots": {}}
+{"family": "NONE", "request": "cancel that, don't send the email", "slots": {}}
+{"family": "NONE", "request": "wait, don't send that mail", "slots": {}}
+{"family": "NONE", "request": "I never asked you to send that email", "slots": {}}
+{"family": "GUIDE", "request": "turn this clip into an animated gif", "slots": {}}
+{"family": "GUIDE", "request": "make an animated GIF out of this recording", "slots": {}}
+{"family": "GUIDE", "request": "change this movie to an animated gif", "slots": {}}
+{"family": "GUIDE", "request": "animated gif from this video please", "slots": {}}
+{"family": "GUIDE", "request": "I need this video as an animated GIF", "slots": {}}
+{"family": "GUIDE", "request": "how can I turn a video into a GIF", "slots": {}}
+{"family": "GUIDE", "request": "transform this recording into a GIF animation", "slots": {}}
+{"family": "GUIDE", "request": "render this video as an animated gif", "slots": {}}
+{"family": "GUIDE", "request": "turn the selected video into a gif", "slots": {}}
+{"family": "GUIDE", "request": "video to animated gif", "slots": {}}
+{"family": "Everyday(FoldersFirst(true))", "request": "keep folders on top when sorting by name", "slots": {}}
+{"family": "Everyday(FoldersFirst(true))", "request": "show folders first in Finder", "slots": {}}
+{"family": "Everyday(FoldersFirst(true))", "request": "list folders before files", "slots": {}}
+{"family": "Everyday(FoldersFirst(true))", "request": "I want folders at the top of the list in Finder", "slots": {}}
+{"family": "Everyday(FoldersFirst(true))", "request": "folders first please", "slots": {}}
+{"family": "Everyday(FoldersFirst(true))", "request": "sort with folders at the top", "slots": {}}
+{"family": "Everyday(FoldersFirst(true))", "request": "make Finder put folders ahead of files", "slots": {}}
+{"family": "Everyday(FoldersFirst(true))", "request": "folders should come before files when I sort", "slots": {}}
+{"family": "Everyday(FoldersFirst(true))", "request": "always keep folders above files in Finder windows", "slots": {}}
+{"family": "Everyday(FoldersFirst(true))", "request": "put my folders at the top when sorting by name", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "rename my mac please", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "change my mac's name", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "I want my mac to have a different name", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "I want to change what my mac is named", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "edit the name of this mac", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "pick a new name for my mac", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "my mac needs a new name", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "change the name my macbook shows on the network", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "rename my macbook", "slots": {}}
+{"family": "Network(RenameMac(None))", "request": "change the name of this macbook", "slots": {}}
+{"family": "NONE", "request": "which shortcut opens emoji & symbols", "slots": {}}
+{"family": "NONE", "request": "what key do I hit to open the emoji panel", "slots": {}}
+{"family": "NONE", "request": "which keys open the emoji viewer", "slots": {}}
+{"family": "NONE", "request": "what's the hotkey that opens emojis", "slots": {}}
+{"family": "NONE", "request": "tell me again which keys open the emoji popup", "slots": {}}
+{"family": "NONE", "request": "what is the keyboard command for opening the emoji list", "slots": {}}
+{"family": "NONE", "request": "which key on my keyboard is for emojis", "slots": {}}
+{"family": "NONE", "request": "do you know the key combo to open the emoji picker", "slots": {}}
+{"family": "NONE", "request": "what's the shortcut to open the character viewer", "slots": {}}
+{"family": "NONE", "request": "which two or three keys open the emoji box", "slots": {}}
+{"family": "Storage(Zip(Selection))", "request": "Zip up the files I selected", "slots": {}}
+{"family": "Storage(Zip(Selection))", "request": "Compress the items I have selected in Finder", "slots": {}}
+{"family": "Storage(Zip(Selection))", "request": "Make a zip archive out of my current selection", "slots": {}}
+{"family": "Storage(Zip(Selection))", "request": "Zip these files", "slots": {}}
+{"family": "Storage(Zip(Selection))", "request": "Archive the highlighted Finder items into a zip", "slots": {}}
+{"family": "Storage(Zip(Selection))", "request": "Create a zip from what I've selected", "slots": {}}
+{"family": "Storage(Zip(Selection))", "request": "Pack the selected items into one zip file", "slots": {}}
+{"family": "Storage(Zip(Selection))", "request": "Put the selected files into a zip archive", "slots": {}}
+{"family": "Storage(Zip(Selection))", "request": "zip the selection", "slots": {}}
+{"family": "Storage(Zip(Selection))", "request": "Compress the selected Finder items", "slots": {}}
+{"family": "Git(Branches)", "request": "Show the Git branches of this repo", "slots": {}}
+{"family": "Git(Branches)", "request": "Display this project's branches", "slots": {}}
+{"family": "Git(Branches)", "request": "Show branches for the current repository", "slots": {}}
+{"family": "Git(Branches)", "request": "What Git branches does this repository have?", "slots": {}}
+{"family": "Git(Branches)", "request": "Give me the branch list for this repo", "slots": {}}
+{"family": "Git(Branches)", "request": "Let me see this repo's branches", "slots": {}}
+{"family": "Git(Branches)", "request": "Show me all the Git branches here", "slots": {}}
+{"family": "Git(Branches)", "request": "Which branches are in this repository?", "slots": {}}
+{"family": "Git(Branches)", "request": "View the branches of this Git project", "slots": {}}
+{"family": "Git(Branches)", "request": "show git branches", "slots": {}}
+{"family": "NONE", "request": "don't send that message", "slots": {}}
+{"family": "NONE", "request": "please don't send the message", "slots": {}}
+{"family": "NONE", "request": "I don't want that message sent", "slots": {}}
+{"family": "NONE", "request": "do not send that text", "slots": {}}
+{"family": "NONE", "request": "no, I don't want you sending that message", "slots": {}}
+{"family": "NONE", "request": "hold off on sending that message", "slots": {}}
+{"family": "NONE", "request": "I do not want this message to go out", "slots": {}}
+{"family": "NONE", "request": "wait, don't send that", "slots": {}}
+{"family": "NONE", "request": "scrap that, don't send the message", "slots": {}}
+{"family": "NONE", "request": "I'd prefer you didn't send that message", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "turn this into a png", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "make this a jpeg", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "turn this picture into a jpeg", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "turn this image into a jpg", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "change this to jpeg", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "I want this as a jpeg", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "turn this photo into a png", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "turn the selected image into a jpeg", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "can you turn this into a jpg", "slots": {}}
+{"family": "Storage(ConvertImages)", "request": "jpeg version of this please", "slots": {}}
+{"family": "NONE", "request": "where's the recycle bin on a mac", "slots": {}}
+{"family": "NONE", "request": "where is the trash can", "slots": {}}
+{"family": "NONE", "request": "does a mac have a recycle bin", "slots": {}}
+{"family": "NONE", "request": "I can't find the recycle bin", "slots": {}}
+{"family": "NONE", "request": "where did the recycle bin go on this computer", "slots": {}}
+{"family": "NONE", "request": "what's the recycle bin called on a mac", "slots": {}}
+{"family": "NONE", "request": "where is the trash located", "slots": {}}
+{"family": "NONE", "request": "where do I find the bin", "slots": {}}
+{"family": "NONE", "request": "is there a recycle bin on macOS", "slots": {}}
+{"family": "NONE", "request": "where's the trash icon", "slots": {}}
+{"family": "NONE", "request": "I want to make an app", "slots": {}}
+{"family": "NONE", "request": "I want to develop an app", "slots": {}}
+{"family": "NONE", "request": "I would like to build an app", "slots": {}}
+{"family": "NONE", "request": "I want to build my own app but I've never coded", "slots": {}}
+{"family": "NONE", "request": "I want to learn to build apps", "slots": {}}
+{"family": "NONE", "request": "I want to code an app", "slots": {}}
+{"family": "NONE", "request": "I'm a beginner and I want to build an app", "slots": {}}
+{"family": "NONE", "request": "want to build an app", "slots": {}}
+{"family": "NONE", "request": "I really want to build an app for my business", "slots": {}}
+{"family": "NONE", "request": "I want to build an iPhone app", "slots": {}}
+{"family": "GUIDE", "request": "minimize this window to the dock", "slots": {}}
+{"family": "GUIDE", "request": "send the window down into the dock", "slots": {}}
+{"family": "GUIDE", "request": "collapse the window into the dock", "slots": {}}
+{"family": "GUIDE", "request": "tuck this window away in the dock", "slots": {}}
+{"family": "GUIDE", "request": "put this window in the dock", "slots": {}}
+{"family": "GUIDE", "request": "minimize the front window down to the dock", "slots": {}}
+{"family": "GUIDE", "request": "shrink this window down to the dock", "slots": {}}
+{"family": "GUIDE", "request": "make the window go to the dock", "slots": {}}
+{"family": "GUIDE", "request": "minimise window into dock", "slots": {}}
+{"family": "GUIDE", "request": "hide this window in the dock", "slots": {}}
+{"family": "GUIDE", "request": "set up a printer pool", "slots": {}}
+{"family": "GUIDE", "request": "make a pool of printers", "slots": {}}
+{"family": "GUIDE", "request": "group two printers into a pool", "slots": {}}
+{"family": "GUIDE", "request": "how do I create a printer pool", "slots": {}}
+{"family": "GUIDE", "request": "combine my printers into one pool", "slots": {}}
+{"family": "GUIDE", "request": "printer pool setup", "slots": {}}
+{"family": "GUIDE", "request": "create a pool from my office printers", "slots": {}}
+{"family": "GUIDE", "request": "I want to pool my printers together", "slots": {}}
+{"family": "GUIDE", "request": "build a printer pool so jobs go to whichever printer is free", "slots": {}}
+{"family": "GUIDE", "request": "add printers to a pool", "slots": {}}
+{"family": "GUIDE", "request": "create a custom emoji of my own", "slots": {}}
+{"family": "GUIDE", "request": "design my own emoji", "slots": {}}
+{"family": "GUIDE", "request": "make a personalized emoji of myself", "slots": {}}
+{"family": "GUIDE", "request": "create my own Genmoji", "slots": {}}
+{"family": "GUIDE", "request": "make a new emoji that doesn't exist yet", "slots": {}}
+{"family": "GUIDE", "request": "I want to invent my own emoji", "slots": {}}
+{"family": "GUIDE", "request": "build a custom emoji from a photo", "slots": {}}
+{"family": "GUIDE", "request": "how do I make my own emoji", "slots": {}}
+{"family": "GUIDE", "request": "generate an emoji of my dog", "slots": {}}
+{"family": "GUIDE", "request": "make an original emoji", "slots": {}}
+{"family": "GUIDE", "request": "configure hot corners", "slots": {}}
+{"family": "GUIDE", "request": "how do I set up hot corners", "slots": {}}
+{"family": "GUIDE", "request": "choose what each hot corner does", "slots": {}}
+{"family": "GUIDE", "request": "customize my hot corners", "slots": {}}
+{"family": "GUIDE", "request": "assign actions to the screen corners", "slots": {}}
+{"family": "GUIDE", "request": "help me set up hot corners", "slots": {}}
+{"family": "GUIDE", "request": "hot corners setup", "slots": {}}
+{"family": "GUIDE", "request": "I want to set up my hot corners", "slots": {}}
+{"family": "GUIDE", "request": "set up what happens when I move the pointer to a corner", "slots": {}}
+{"family": "GUIDE", "request": "set up a hot corner", "slots": {}}

@@ -8,7 +8,7 @@ use super::router::Req;
 use super::{apps, done, mac, Act, Context, Outcome};
 use std::path::PathBuf;
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Action {
     /// Opens a settings page or app and shows the steps (GUIDES row).
     Guide(usize),
@@ -47,7 +47,7 @@ pub enum Action {
     /// What's plugged into the Mac's ports (USB, Thunderbolt).
     Ports,
     /// The front Finder window's view: icon, list, column, gallery.
-    FinderView(&'static str),
+    FinderView(#[serde(deserialize_with = "crate::actions::typed::static_str")] crate::actions::typed::Fixed),
     /// Finder lists folders before files.
     FoldersFirst(bool),
     /// Leave a file or folder out of Time Machine backups (or put it back).
@@ -59,21 +59,21 @@ pub enum Action {
     WhereAmI,
 }
 
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum Watch {
     Start,
     Stop,
     Show,
 }
 
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum Doc {
     Text,
     Spreadsheet,
     Presentation,
 }
 
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq)]
 pub enum Power {
     Shutdown,
     Startup,

@@ -1,0 +1,502 @@
+{"family": "Media(RotatePdf)", "request": "rotate the PDF I have selected 180 degrees", "slots": {"angle": "180 degrees"}}
+{"family": "Media(RotatePdf)", "request": "this PDF came out sideways, turn it right", "slots": {"angle": "right"}}
+{"family": "Media(RotatePdf)", "request": "rotate this pdf 180 degrees please", "slots": {"angle": "180 degrees"}}
+{"family": "Media(RotatePdf)", "request": "give the selected pdf a 90 degrees turn", "slots": {"angle": "90 degrees"}}
+{"family": "Apps(OpenWebsite)", "request": "visit reddit", "slots": {"site": "reddit"}}
+{"family": "Apps(OpenWebsite)", "request": "visit web.whatsapp.com", "slots": {"site": "web.whatsapp.com"}}
+{"family": "Apps(OpenWebsite)", "request": "go visit youtube", "slots": {"site": "youtube"}}
+{"family": "Apps(OpenWebsite)", "request": "I want to visit wikipedia", "slots": {"site": "wikipedia"}}
+{"family": "Apps(OpenWebsite)", "request": "visit the netflix site", "slots": {"site": "netflix"}}
+{"family": "Apps(OpenWebsite)", "request": "can you visit linkedin for me", "slots": {"site": "linkedin"}}
+{"family": "Apps(OpenWebsite)", "request": "visit instagram in my browser", "slots": {"site": "instagram"}}
+{"family": "Apps(OpenWebsite)", "request": "pay a visit to amazon", "slots": {"site": "amazon"}}
+{"family": "Apps(OpenWebsite)", "request": "visit whatsapp web", "slots": {"site": "whatsapp web"}}
+{"family": "Apps(OpenWebsite)", "request": "please visit facebook", "slots": {"site": "facebook"}}
+{"family": "OpenApp", "request": "launch the WhatsApp app", "slots": {"app": "WhatsApp"}}
+{"family": "OpenApp", "request": "open the WhatsApp app", "slots": {"app": "WhatsApp"}}
+{"family": "OpenApp", "request": "open the Telegram desktop app", "slots": {"app": "Telegram"}}
+{"family": "OpenApp", "request": "launch Signal", "slots": {"app": "Signal"}}
+{"family": "Apps(OpenWebsite)", "request": "browse reddit", "slots": {"site": "reddit"}}
+{"family": "Apps(OpenWebsite)", "request": "browse to whatsapp web", "slots": {"site": "whatsapp web"}}
+{"family": "Apps(OpenWebsite)", "request": "browse youtube for a bit", "slots": {"site": "youtube"}}
+{"family": "Apps(OpenWebsite)", "request": "let me browse amazon", "slots": {"site": "amazon"}}
+{"family": "Apps(OpenWebsite)", "request": "browse twitter", "slots": {"site": "twitter"}}
+{"family": "Apps(OpenWebsite)", "request": "I'd like to browse wikipedia", "slots": {"site": "wikipedia"}}
+{"family": "Apps(OpenWebsite)", "request": "surf over to facebook", "slots": {"site": "facebook"}}
+{"family": "Apps(OpenWebsite)", "request": "go to gmail", "slots": {"site": "gmail"}}
+{"family": "Apps(OpenWebsite)", "request": "browse instagram on the web", "slots": {"site": "instagram"}}
+{"family": "Apps(OpenWebsite)", "request": "head to netflix.com", "slots": {"site": "netflix.com"}}
+{"family": "OpenApp", "request": "open the Discord app", "slots": {"app": "Discord"}}
+{"family": "OpenApp", "request": "launch my WhatsApp application", "slots": {"app": "WhatsApp"}}
+{"family": "OpenApp", "request": "start up the Messages app", "slots": {"app": "Messages"}}
+{"family": "OpenApp", "request": "open the Spotify app", "slots": {"app": "Spotify"}}
+{"family": "Apps(AddReminder)", "request": "remind me to call the dentist tomorrow", "slots": {"text": "call the dentist", "when": "tomorrow"}}
+{"family": "Apps(AddReminder)", "request": "remind me to water the plants tomorrow morning", "slots": {"text": "water the plants", "when": "tomorrow morning"}}
+{"family": "Apps(AddReminder)", "request": "can you remind me to pick up the dry cleaning tomorrow", "slots": {"text": "pick up the dry cleaning", "when": "tomorrow"}}
+{"family": "Apps(AddReminder)", "request": "remind me to text Priya tomorrow", "slots": {"text": "text Priya", "when": "tomorrow"}}
+{"family": "Apps(AddReminder)", "request": "please remind me to pay rent on Friday", "slots": {"text": "pay rent", "when": "on Friday"}}
+{"family": "Apps(AddReminder)", "request": "remind me to phone grandma tomorrow at 6pm", "slots": {"text": "phone grandma", "when": "tomorrow at 6pm"}}
+{"family": "Apps(AddReminder)", "request": "set a reminder to buy milk tomorrow", "slots": {"text": "buy milk", "when": "tomorrow"}}
+{"family": "Apps(AddReminder)", "request": "remind me to ring my brother tomorrow evening", "slots": {"text": "ring my brother", "when": "tomorrow evening"}}
+{"family": "Apps(AddReminder)", "request": "I need you to remind me to renew my passport on Monday", "slots": {"text": "renew my passport", "when": "on Monday"}}
+{"family": "Apps(AddReminder)", "request": "remind me to call dad tomorrow", "slots": {"text": "call dad", "when": "tomorrow"}}
+{"family": "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))", "request": "remind me about this email again tomorrow", "slots": {}}
+{"family": "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))", "request": "remind me tomorrow about this email", "slots": {}}
+{"family": "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))", "request": "tomorrow, remind me about this email", "slots": {}}
+{"family": "Work(RemindEmail(When { day: Some(Tomorrow), time: None }))", "request": "I'll answer this email later, remind me about it tomorrow", "slots": {}}
+{"family": "Media(CompressVideo(Selected))", "request": "make this video file smaller", "slots": {}}
+{"family": "Media(CompressVideo(Selected))", "request": "this clip is too big to email, compress it", "slots": {}}
+{"family": "Media(CompressVideo(Selected))", "request": "reduce the file size of the selected video", "slots": {}}
+{"family": "Media(CompressVideo(Selected))", "request": "squeeze this video down so it takes less space", "slots": {}}
+{"family": "Media(Thumbnail(Selected))", "request": "make a thumbnail for this video", "slots": {}}
+{"family": "Media(Thumbnail(Selected))", "request": "grab a still thumbnail image from this clip", "slots": {}}
+{"family": "Media(Thumbnail(Selected))", "request": "I need a thumbnail picture of the selected video", "slots": {}}
+{"family": "Media(Thumbnail(Selected))", "request": "generate a preview thumbnail of this movie", "slots": {}}
+{"family": "DevTools(Git(Bisect(Good)))", "request": "bisect good", "slots": {}}
+{"family": "DevTools(Git(Bisect(Good)))", "request": "tell bisect this commit works", "slots": {}}
+{"family": "DevTools(Git(Bisect(Good)))", "request": "this commit works for me", "slots": {}}
+{"family": "DevTools(Git(Bisect(Good)))", "request": "git bisect: this commit works", "slots": {}}
+{"family": "FindFiles(FileQuery(Path))", "request": "which files are larger than 3 gigs", "slots": {"name": "larger than 3 gigs"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "any files bigger than 5 GB", "slots": {"name": "bigger than 5 GB"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "what files are over 2gb", "slots": {"name": "over 2gb"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "which of my files are bigger than 4 gigabytes", "slots": {"name": "bigger than 4 gigabytes"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "list files larger than 2 GB", "slots": {"name": "larger than 2 GB"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "are there files bigger than 10gb", "slots": {"name": "bigger than 10gb"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "tell me which files are above 2 gigs", "slots": {"name": "above 2 gigs"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "which files on this mac are bigger than 3gb", "slots": {"name": "bigger than 3gb"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "files bigger than 6 gigs?", "slots": {"name": "bigger than 6 gigs"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "do I have any files larger than 8 gigs", "slots": {"name": "larger than 8 gigs"}}
+{"family": "Storage(BiggestFiles)", "request": "what are my biggest files", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "show the top ten biggest files", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "list the biggest files on this mac", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "what are the largest files on my disk", "slots": {}}
+{"family": "Storage(RecentDownloads)", "request": "what did Safari just download", "slots": {}}
+{"family": "Storage(RecentDownloads)", "request": "what file just finished downloading", "slots": {}}
+{"family": "Storage(RecentDownloads)", "request": "what file did Chrome just save", "slots": {}}
+{"family": "Storage(RecentDownloads)", "request": "what did I download a minute ago", "slots": {}}
+{"family": "Storage(RecentDownloads)", "request": "show me what my browser just downloaded", "slots": {}}
+{"family": "Storage(RecentDownloads)", "request": "what's the newest thing in downloads", "slots": {}}
+{"family": "Storage(RecentDownloads)", "request": "what was that file I just downloaded", "slots": {}}
+{"family": "Storage(RecentDownloads)", "request": "which file did the browser just put in Downloads", "slots": {}}
+{"family": "Storage(RecentDownloads)", "request": "what got downloaded just now", "slots": {}}
+{"family": "Storage(RecentDownloads)", "request": "what did my browser save to downloads a moment ago", "slots": {}}
+{"family": "Apps(BrowserDownloads(None))", "request": "which folder does my browser download to", "slots": {}}
+{"family": "Apps(BrowserDownloads(None))", "request": "where does my browser put downloaded files", "slots": {}}
+{"family": "Apps(BrowserDownloads(None))", "request": "where do downloads from my browser go", "slots": {}}
+{"family": "Apps(BrowserDownloads(None))", "request": "what folder do my browser downloads land in", "slots": {}}
+{"family": "Network(RenameMac(Some))", "request": "change the name of my computer to Office iMac", "slots": {"name": "Office iMac"}}
+{"family": "Network(RenameMac(Some))", "request": "rename this computer to Lucy MacBook", "slots": {"name": "Lucy MacBook"}}
+{"family": "Network(RenameMac(Some))", "request": "name my computer Studio", "slots": {"name": "Studio"}}
+{"family": "Network(RenameMac(Some))", "request": "rename my computer to Kitchen Mac", "slots": {"name": "Kitchen Mac"}}
+{"family": "System(BatteryDrain)", "request": "my macbook's battery drains so quickly now", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "the battery barely lasts two hours anymore", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "why does my charge run out so fast", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "my laptop runs out of juice way too fast", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "battery goes from full to empty in no time", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "my macbook dies by lunchtime", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "something is killing my battery", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "my macbook battery is drained by noon", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "my laptop's battery dies really quickly lately", "slots": {}}
+{"family": "System(BatteryDrain)", "request": "this laptop dies within an hour of use", "slots": {}}
+{"family": "System(Slow)", "request": "my laptop is so sluggish these days", "slots": {}}
+{"family": "System(Slow)", "request": "why is everything so laggy on my computer", "slots": {}}
+{"family": "System(Slow)", "request": "my mac is running really slow", "slots": {}}
+{"family": "System(Slow)", "request": "my macbook feels slow", "slots": {}}
+{"family": "Media(ConvertVideo)", "request": "my phone recorded this as a mov, I need an mp4", "slots": {"format": "mp4"}}
+{"family": "Media(ConvertVideo)", "request": "this video from my iphone is in .mov format, make it mp4", "slots": {"format": "mp4"}}
+{"family": "Media(ConvertVideo)", "request": "I shot a clip on my iPhone and need it as mp4", "slots": {"format": "mp4"}}
+{"family": "Media(ConvertVideo)", "request": "the video is a .mov and the website only takes mp4", "slots": {"format": "mp4"}}
+{"family": "Media(ConvertVideo)", "request": "change my iphone video into an mp4", "slots": {"format": "mp4"}}
+{"family": "Media(ConvertVideo)", "request": "I need this .mov as an mp4 file", "slots": {"format": "mp4"}}
+{"family": "Media(ConvertVideo)", "request": "my recording is a .mov, I want mp4 instead", "slots": {"format": "mp4"}}
+{"family": "Media(ConvertVideo)", "request": "this clip won't play on windows, make it an mp4", "slots": {"format": "mp4"}}
+{"family": "Media(ConvertVideo)", "request": "got a video in quicktime format, can you give me mp4", "slots": {"format": "mp4"}}
+{"family": "Media(ConvertVideo)", "request": "my iphone clip needs to be an mp4, not a .mov", "slots": {"format": "mp4"}}
+{"family": "Media(ConvertVideo(Given))", "request": "convert IMG_2041.mov to mp4", "slots": {"file": "IMG_2041.mov", "format": "mp4"}}
+{"family": "Media(ConvertVideo(Given))", "request": "turn vacation.mov into mp4", "slots": {"file": "vacation.mov", "format": "mp4"}}
+{"family": "Media(ConvertVideo(Given))", "request": "I need holiday-2024.mov as mp4", "slots": {"file": "holiday-2024.mov", "format": "mp4"}}
+{"family": "Media(ConvertVideo(Given))", "request": "change birthday.avi to mp4", "slots": {"file": "birthday.avi", "format": "mp4"}}
+{"family": "Devices(PrintFile)", "request": "send 2 copies of this to the printer", "slots": {"number": "2"}}
+{"family": "Devices(PrintFile)", "request": "send this to the printer, 1 copy", "slots": {"number": "1"}}
+{"family": "Devices(PrintFile)", "request": "print this out, 3 copies", "slots": {"number": "3"}}
+{"family": "Devices(PrintFile)", "request": "I need 5 printed copies of this", "slots": {"number": "5"}}
+{"family": "Devices(PrintFile)", "request": "send this page to my printer, 2 copies please", "slots": {"number": "2"}}
+{"family": "Devices(PrintFile)", "request": "put this on paper, 4 copies", "slots": {"number": "4"}}
+{"family": "Devices(PrintFile)", "request": "run off 6 copies of this on the printer", "slots": {"number": "6"}}
+{"family": "Devices(PrintFile)", "request": "send one copy of this to the printer", "slots": {"number": "one"}}
+{"family": "Devices(PrintFile)", "request": "send 3 copies of this file to the printer", "slots": {"number": "3"}}
+{"family": "Devices(PrintFile)", "request": "get the printer to print this 2 times", "slots": {"number": "2"}}
+{"family": "Devices(PrinterSettings)", "request": "add my new printer", "slots": {}}
+{"family": "Devices(PrinterSettings)", "request": "I got a new printer, add it", "slots": {}}
+{"family": "Devices(PrinterSettings)", "request": "I need to add a printer", "slots": {}}
+{"family": "Devices(PrinterSettings)", "request": "help me add a wireless printer", "slots": {}}
+{"family": "Project(Run)", "request": "start my site locally so I can look at it", "slots": {}}
+{"family": "Project(Run)", "request": "run the website on my machine", "slots": {}}
+{"family": "Project(Run)", "request": "spin up the site so I can check it out", "slots": {}}
+{"family": "Project(Run)", "request": "get my web app up and running on this machine", "slots": {}}
+{"family": "Project(Run)", "request": "start the dev server so I can see my site", "slots": {}}
+{"family": "Project(Run)", "request": "launch my project locally", "slots": {}}
+{"family": "Project(Run)", "request": "boot up the website here so I can try it", "slots": {}}
+{"family": "Project(Run)", "request": "make the site run on my computer", "slots": {}}
+{"family": "Project(Run)", "request": "run this project so I can try it out", "slots": {}}
+{"family": "Project(Run)", "request": "fire up my app locally", "slots": {}}
+{"family": "DevTools(OpenLocal(None))", "request": "show me my website on localhost", "slots": {}}
+{"family": "DevTools(OpenLocal(None))", "request": "show me my site on localhost", "slots": {}}
+{"family": "DevTools(OpenLocal(None))", "request": "open my website locally", "slots": {}}
+{"family": "DevTools(OpenLocal(None))", "request": "show me localhost in my browser", "slots": {}}
+{"family": "DevTools(Git(WorktreeList))", "request": "list all the worktrees", "slots": {}}
+{"family": "DevTools(Git(WorktreeList))", "request": "show my git worktrees", "slots": {}}
+{"family": "DevTools(Git(WorktreeList))", "request": "which worktrees exist for this repo", "slots": {}}
+{"family": "DevTools(Git(WorktreeList))", "request": "list my worktrees", "slots": {}}
+{"family": "Shell(ExplainError)", "request": "npm ERR! code E404", "slots": {"message": "npm ERR! code E404"}}
+{"family": "Shell(ExplainError)", "request": "npm ERR! code EEXIST", "slots": {"message": "npm ERR! code EEXIST"}}
+{"family": "Shell(ExplainError)", "request": "npm ERR! code ERESOLVE", "slots": {"message": "npm ERR! code ERESOLVE"}}
+{"family": "Shell(ExplainError)", "request": "npm ERR! missing script: start", "slots": {"message": "npm ERR! missing script: start"}}
+{"family": "Shell(ExplainError)", "request": "npm ERR! code ELIFECYCLE", "slots": {"message": "npm ERR! code ELIFECYCLE"}}
+{"family": "Shell(ExplainError)", "request": "npm ERR! code ETIMEDOUT", "slots": {"message": "npm ERR! code ETIMEDOUT"}}
+{"family": "Shell(ExplainError)", "request": "npm ERR! code EINTEGRITY", "slots": {"message": "npm ERR! code EINTEGRITY"}}
+{"family": "Shell(ExplainError)", "request": "npm ERR! code EPERM", "slots": {"message": "npm ERR! code EPERM"}}
+{"family": "Shell(ExplainError)", "request": "npm ERR! code ECONNRESET", "slots": {"message": "npm ERR! code ECONNRESET"}}
+{"family": "Shell(ExplainError)", "request": "npm ERR! code ENOTFOUND", "slots": {"message": "npm ERR! code ENOTFOUND"}}
+{"family": "DevTools(NpmFix)", "request": "fix the npm permission error for global installs", "slots": {}}
+{"family": "DevTools(NpmFix)", "request": "fix npm global install permissions", "slots": {}}
+{"family": "DevTools(NpmFix)", "request": "npm global permission is broken, fix it", "slots": {}}
+{"family": "DevTools(NpmFix)", "request": "fix the EACCES permission problem with npm global packages", "slots": {}}
+{"family": "Shell(Run)", "request": "brew install fd", "slots": {"command": "brew install fd"}}
+{"family": "Shell(Run)", "request": "brew install imagemagick", "slots": {"command": "brew install imagemagick"}}
+{"family": "Shell(Run)", "request": "brew install neovim", "slots": {"command": "brew install neovim"}}
+{"family": "Shell(Run)", "request": "brew install --cask rectangle", "slots": {"command": "brew install --cask rectangle"}}
+{"family": "Shell(Run)", "request": "brew install node@20", "slots": {"command": "brew install node@20"}}
+{"family": "Shell(Run)", "request": "brew install yt-dlp", "slots": {"command": "brew install yt-dlp"}}
+{"family": "Shell(Run)", "request": "brew install git-lfs", "slots": {"command": "brew install git-lfs"}}
+{"family": "Shell(Run)", "request": "brew install pandoc", "slots": {"command": "brew install pandoc"}}
+{"family": "Shell(Run)", "request": "brew install gh", "slots": {"command": "brew install gh"}}
+{"family": "Shell(Run)", "request": "brew install sqlite", "slots": {"command": "brew install sqlite"}}
+{"family": "DevTools(Install)", "request": "please install python on this mac", "slots": {"tool": "python"}}
+{"family": "DevTools(Install)", "request": "I need node installed", "slots": {"tool": "node"}}
+{"family": "DevTools(Install)", "request": "install node for me", "slots": {"tool": "node"}}
+{"family": "DevTools(Install)", "request": "install homebrew for me", "slots": {"tool": "homebrew"}}
+{"family": "DevTools(DevClean(NodeModules(None)))", "request": "remove the node_modules folder", "slots": {}}
+{"family": "DevTools(DevClean(NodeModules(None)))", "request": "delete the node_modules folder", "slots": {}}
+{"family": "DevTools(DevClean(NodeModules(None)))", "request": "remove node_modules from this project", "slots": {}}
+{"family": "DevTools(DevClean(NodeModules(None)))", "request": "clear out node_modules here", "slots": {}}
+{"family": "Settings(Emoji)", "request": "show the emoji picker", "slots": {}}
+{"family": "Settings(Emoji)", "request": "open the emoji panel", "slots": {}}
+{"family": "Settings(Emoji)", "request": "I want to insert an emoji", "slots": {}}
+{"family": "Settings(Emoji)", "request": "show me the emojis", "slots": {}}
+{"family": "System(WhoAmI)", "request": "what is my username on this mac", "slots": {}}
+{"family": "System(WhoAmI)", "request": "tell me my account name", "slots": {}}
+{"family": "System(WhoAmI)", "request": "what user am I signed in as", "slots": {}}
+{"family": "System(WhoAmI)", "request": "what's the name of my user account", "slots": {}}
+{"family": "Storage(Copy { what: Folder(Here), to: Drive(None) })", "request": "copy this folder to my external drive", "slots": {}}
+{"family": "Storage(Copy { what: Folder(Here), to: Drive(None) })", "request": "back this folder up onto my flash drive", "slots": {}}
+{"family": "Storage(Copy { what: Folder(Here), to: Drive(None) })", "request": "copy this folder to the usb stick", "slots": {}}
+{"family": "Storage(Copy { what: Folder(Here), to: Drive(None) })", "request": "put a copy of this folder on my USB drive", "slots": {}}
+{"family": "FindFiles(FileQuery(Path))", "request": "find lease.pdf", "slots": {"name": "lease.pdf"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "search for resume.docx", "slots": {"name": "resume.docx"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "look for budget-2025.xlsx", "slots": {"name": "budget-2025.xlsx"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "find the file taxes.pdf", "slots": {"name": "taxes.pdf"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "find notes.txt on my mac", "slots": {"name": "notes.txt"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "can you find receipt.pdf", "slots": {"name": "receipt.pdf"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "find passport-scan.jpg for me", "slots": {"name": "passport-scan.jpg"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "search my mac for contract.pdf", "slots": {"name": "contract.pdf"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "find slides.pptx", "slots": {"name": "slides.pptx"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "please find statement.pdf", "slots": {"name": "statement.pdf"}}
+{"family": "Storage(Reveal(Names))", "request": "where is lease.pdf", "slots": {"file": "lease.pdf"}}
+{"family": "Storage(Reveal(Names))", "request": "show me where photo.png is kept", "slots": {"file": "photo.png"}}
+{"family": "Storage(Reveal(Names))", "request": "which folder is slides.key in", "slots": {"file": "slides.key"}}
+{"family": "Storage(Reveal(Names))", "request": "reveal contract.docx in Finder", "slots": {"file": "contract.docx"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "show me files larger than 2gb", "slots": {"name": "larger than 2gb"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "show files bigger than 3 GB", "slots": {"name": "bigger than 3 GB"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "show me every file bigger than 700mb", "slots": {"name": "bigger than 700mb"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "display files larger than 1 gigabyte", "slots": {"name": "larger than 1 gigabyte"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "show me all files over 4gb", "slots": {"name": "over 4gb"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "show me the files that are bigger than 250 MB", "slots": {"name": "bigger than 250 MB"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "find files bigger than 2gb", "slots": {"name": "bigger than 2gb"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "can you show me files above 2gb", "slots": {"name": "above 2gb"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "show me anything bigger than 5gb", "slots": {"name": "bigger than 5gb"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "pull up files larger than 900mb", "slots": {"name": "larger than 900mb"}}
+{"family": "Storage(BiggestFiles)", "request": "show me the biggest files I have", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "show the largest files on my disk", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "what's hogging the most space, show the biggest files", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "give me a list of my biggest files", "slots": {}}
+{"family": "Storage(ZipWithPassword(Folder(Here)))", "request": "password-protect a zip of this folder", "slots": {}}
+{"family": "Storage(ZipWithPassword(Folder(Here)))", "request": "zip this folder with a password please", "slots": {}}
+{"family": "Storage(ZipWithPassword(Folder(Here)))", "request": "make a password protected zip of this folder", "slots": {}}
+{"family": "Storage(ZipWithPassword(Folder(Here)))", "request": "create a locked zip of the folder I'm in", "slots": {}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "find duplicate pictures", "slots": {"kind": "pictures"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "look for duplicate songs", "slots": {"kind": "songs"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "are there duplicate pdfs", "slots": {"kind": "pdfs"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "show duplicate images", "slots": {"kind": "images"}}
+{"family": "Storage(ConvertImages(Kind(Kind)))", "request": "convert all the heic files to jpg", "slots": {"kind": "heic", "format": "jpg"}}
+{"family": "Storage(ConvertImages(Kind(Kind)))", "request": "turn every png in this folder into jpeg", "slots": {"kind": "png", "format": "jpeg"}}
+{"family": "Storage(ConvertImages(Kind(Kind)))", "request": "change all my heic photos to jpeg", "slots": {"kind": "heic", "format": "jpeg"}}
+{"family": "Storage(ConvertImages(Kind(Kind)))", "request": "convert the webp images to png", "slots": {"kind": "webp", "format": "png"}}
+{"family": "Storage(RecentDownloads)", "request": "what's the last thing I downloaded", "slots": {}}
+{"family": "Storage(RecentDownloads)", "request": "show my most recent downloads", "slots": {}}
+{"family": "Storage(RecentDownloads)", "request": "list what I downloaded recently", "slots": {}}
+{"family": "Storage(RecentDownloads)", "request": "what was my latest download", "slots": {}}
+{"family": "OpenApp", "request": "launch System Settings", "slots": {"app": "System Settings"}}
+{"family": "OpenApp", "request": "start system settings", "slots": {"app": "system settings"}}
+{"family": "OpenApp", "request": "pull up System Settings for me", "slots": {"app": "System Settings"}}
+{"family": "OpenApp", "request": "open the System Settings app", "slots": {"app": "System Settings"}}
+{"family": "OpenApp", "request": "bring up system settings", "slots": {"app": "system settings"}}
+{"family": "OpenApp", "request": "can you open system settings please", "slots": {"app": "system settings"}}
+{"family": "OpenApp", "request": "open up system settings", "slots": {"app": "system settings"}}
+{"family": "OpenApp", "request": "get System Settings open", "slots": {"app": "System Settings"}}
+{"family": "OpenApp", "request": "I need system settings open", "slots": {"app": "system settings"}}
+{"family": "OpenApp", "request": "open System Preferences", "slots": {"app": "System Preferences"}}
+{"family": "Settings(OpenPage)", "request": "take me to sound settings", "slots": {"page": "sound"}}
+{"family": "Settings(OpenPage)", "request": "open the battery settings page", "slots": {"page": "battery"}}
+{"family": "Settings(OpenPage)", "request": "go to notifications settings", "slots": {"page": "notifications"}}
+{"family": "Settings(OpenPage)", "request": "open the wallpaper settings", "slots": {"page": "wallpaper"}}
+{"family": "OpenApp", "request": "launch Photo Booth", "slots": {"app": "Photo Booth"}}
+{"family": "OpenApp", "request": "start photo booth", "slots": {"app": "photo booth"}}
+{"family": "OpenApp", "request": "open the Photo Booth app", "slots": {"app": "Photo Booth"}}
+{"family": "OpenApp", "request": "open photo booth so I can take a selfie", "slots": {"app": "photo booth"}}
+{"family": "OpenApp", "request": "can you open Photo Booth", "slots": {"app": "Photo Booth"}}
+{"family": "OpenApp", "request": "pull up photo booth", "slots": {"app": "photo booth"}}
+{"family": "OpenApp", "request": "fire up Photo Booth", "slots": {"app": "Photo Booth"}}
+{"family": "OpenApp", "request": "open Font Book", "slots": {"app": "Font Book"}}
+{"family": "OpenApp", "request": "open the Chess app", "slots": {"app": "Chess"}}
+{"family": "OpenApp", "request": "launch Stickies", "slots": {"app": "Stickies"}}
+{"family": "System(Schedule(Sched))", "request": "shut down every night at 11 PM", "slots": {"when": "11 PM"}}
+{"family": "System(Schedule(Sched))", "request": "shut down automatically every day at 9 PM", "slots": {"when": "9 PM"}}
+{"family": "System(Schedule(Sched))", "request": "turn off automatically at 8 PM each evening", "slots": {"when": "8 PM"}}
+{"family": "System(Schedule(Sched))", "request": "turn my mac off automatically at 10:30 PM every day", "slots": {"when": "10:30 PM"}}
+{"family": "Storage(SpaceHogs)", "request": "what's eating my disk", "slots": {}}
+{"family": "Storage(SpaceHogs)", "request": "what is using all my storage", "slots": {}}
+{"family": "Storage(SpaceHogs)", "request": "what ate all my disk space", "slots": {}}
+{"family": "Storage(SpaceHogs)", "request": "which things are hogging my drive", "slots": {}}
+{"family": "Storage(SpaceHogs)", "request": "what's clogging up my mac", "slots": {}}
+{"family": "Storage(SpaceHogs)", "request": "what's using up the space", "slots": {}}
+{"family": "Storage(SpaceHogs)", "request": "what takes up the most room on my disk", "slots": {}}
+{"family": "Storage(SpaceHogs)", "request": "what's hogging space", "slots": {}}
+{"family": "Storage(SpaceHogs)", "request": "my disk is full, what's taking the space", "slots": {}}
+{"family": "Storage(SpaceHogs)", "request": "what's occupying all the space on this mac", "slots": {}}
+{"family": "Storage(Overview)", "request": "how much free space is left", "slots": {}}
+{"family": "Storage(Overview)", "request": "check my available disk space", "slots": {}}
+{"family": "Storage(Overview)", "request": "how much disk space is free", "slots": {}}
+{"family": "Storage(Overview)", "request": "how much room is left on my mac", "slots": {}}
+{"family": "Settings(OpenPage)", "request": "I need to change the time zone", "slots": {"page": "time zone"}}
+{"family": "Settings(OpenPage)", "request": "let me change my time zone setting", "slots": {"page": "time zone"}}
+{"family": "Settings(OpenPage)", "request": "can I change which time zone I'm in", "slots": {"page": "time zone"}}
+{"family": "Settings(OpenPage)", "request": "change the time zone this mac uses", "slots": {"page": "time zone"}}
+{"family": "Settings(OpenPage)", "request": "change the time zone", "slots": {"page": "time zone"}}
+{"family": "Settings(OpenPage)", "request": "I want to change the time zone", "slots": {"page": "time zone"}}
+{"family": "Settings(OpenPage)", "request": "please change my time zone", "slots": {"page": "time zone"}}
+{"family": "Settings(OpenPage)", "request": "change my time zone setting", "slots": {"page": "time zone"}}
+{"family": "Settings(OpenPage)", "request": "my time zone needs to change", "slots": {"page": "time zone"}}
+{"family": "Settings(OpenPage)", "request": "could you change my time zone", "slots": {"page": "time zone"}}
+{"family": "Settings(ClockFix(Some))", "request": "change my time zone to Tokyo", "slots": {"place": "Tokyo"}}
+{"family": "Settings(ClockFix(Some))", "request": "switch my time zone to Chicago", "slots": {"place": "Chicago"}}
+{"family": "Settings(ClockFix(Some))", "request": "I moved to Sydney, update my time zone", "slots": {"place": "Sydney"}}
+{"family": "Settings(ClockFix(Some))", "request": "set my time zone to London", "slots": {"place": "London"}}
+{"family": "Network(FindMy)", "request": "where is my iphone", "slots": {}}
+{"family": "Network(FindMy)", "request": "I lost my phone, help me locate it", "slots": {}}
+{"family": "Network(FindMy)", "request": "find my missing iPhone", "slots": {}}
+{"family": "Network(FindMy)", "request": "locate my iphone on a map", "slots": {}}
+{"family": "Media(MonthCalendar(None, None))", "request": "show me a calendar for this month", "slots": {}}
+{"family": "Media(MonthCalendar(None, None))", "request": "display this month's calendar", "slots": {}}
+{"family": "Media(MonthCalendar(None, None))", "request": "show this month as a calendar", "slots": {}}
+{"family": "Media(MonthCalendar(None, None))", "request": "calendar for the current month", "slots": {}}
+{"family": "Git(Save(Some))", "request": "make a checkpoint", "slots": {"message": "checkpoint"}}
+{"family": "Git(Save(Some))", "request": "create a checkpoint here", "slots": {"message": "checkpoint"}}
+{"family": "Git(Save(Some))", "request": "save a checkpoint of the project", "slots": {"message": "checkpoint"}}
+{"family": "Git(Save(Some))", "request": "can you save a checkpoint for me", "slots": {"message": "checkpoint"}}
+{"family": "Git(Save(Some))", "request": "please save a checkpoint", "slots": {"message": "checkpoint"}}
+{"family": "Git(Save(Some))", "request": "save a checkpoint now", "slots": {"message": "checkpoint"}}
+{"family": "Git(Save(Some))", "request": "make a checkpoint of my work", "slots": {"message": "checkpoint"}}
+{"family": "Git(Save(Some))", "request": "create a checkpoint before I continue", "slots": {"message": "checkpoint"}}
+{"family": "Git(Save(Some))", "request": "I'd like to save a checkpoint", "slots": {"message": "checkpoint"}}
+{"family": "Git(Save(Some))", "request": "let's save a checkpoint", "slots": {"message": "checkpoint"}}
+{"family": "Git(Save(None))", "request": "commit my work", "slots": {}}
+{"family": "Git(Save(None))", "request": "save my changes to git", "slots": {}}
+{"family": "Git(Save(None))", "request": "commit all my changes", "slots": {}}
+{"family": "Git(Save(None))", "request": "commit my work now", "slots": {}}
+{"family": "Project(Build)", "request": "build my project", "slots": {}}
+{"family": "Project(Build)", "request": "build the app", "slots": {}}
+{"family": "Project(Build)", "request": "build my app for me", "slots": {}}
+{"family": "Project(Build)", "request": "build my code", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "when was this file made", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "show info about this file", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "show details for this file", "slots": {}}
+{"family": "Storage(Info(Selection))", "request": "what are this file's details", "slots": {}}
+{"family": "Shell(Explain)", "request": "export ANTHROPIC_API_KEY=sk-ant-xyz789", "slots": {"command": "export ANTHROPIC_API_KEY=sk-ant-xyz789"}}
+{"family": "Shell(Explain)", "request": "export GITHUB_TOKEN=ghp_demo456", "slots": {"command": "export GITHUB_TOKEN=ghp_demo456"}}
+{"family": "Shell(Explain)", "request": "export NODE_ENV=production", "slots": {"command": "export NODE_ENV=production"}}
+{"family": "Shell(Explain)", "request": "export DATABASE_URL=postgres://localhost/mydb", "slots": {"command": "export DATABASE_URL=postgres://localhost/mydb"}}
+{"family": "Shell(Explain)", "request": "export PORT=8080", "slots": {"command": "export PORT=8080"}}
+{"family": "Shell(Explain)", "request": "export STRIPE_SECRET_KEY=sk_test_abc", "slots": {"command": "export STRIPE_SECRET_KEY=sk_test_abc"}}
+{"family": "Shell(Explain)", "request": "export GEMINI_API_KEY=AIzaDemo123", "slots": {"command": "export GEMINI_API_KEY=AIzaDemo123"}}
+{"family": "Shell(Explain)", "request": "export AWS_PROFILE=personal", "slots": {"command": "export AWS_PROFILE=personal"}}
+{"family": "Shell(Explain)", "request": "export OPENAI_API_KEY=sk-proj-9f8e7d", "slots": {"command": "export OPENAI_API_KEY=sk-proj-9f8e7d"}}
+{"family": "Shell(Explain)", "request": "export OPENAI_BASE_URL=https://api.example.com/v1", "slots": {"command": "export OPENAI_BASE_URL=https://api.example.com/v1"}}
+{"family": "DevTools(SetEnv)", "request": "set environment variable OPENAI_API_KEY=sk-test42 for me", "slots": {"name": "OPENAI_API_KEY", "value": "sk-test42"}}
+{"family": "DevTools(SetEnv)", "request": "set the environment variable API_URL=http://localhost:3000", "slots": {"name": "API_URL", "value": "http://localhost:3000"}}
+{"family": "DevTools(SetEnv)", "request": "save STRIPE_KEY=sk_live_demo as an environment variable", "slots": {"name": "STRIPE_KEY", "value": "sk_live_demo"}}
+{"family": "DevTools(SetEnv)", "request": "please set env var DEBUG=true for me", "slots": {"name": "DEBUG", "value": "true"}}
+{"family": "Settings(Dock(Check))", "request": "is the dock hidden right now", "slots": {}}
+{"family": "Settings(Dock(Check))", "request": "check whether the dock is hidden", "slots": {}}
+{"family": "Settings(Dock(Check))", "request": "tell me if the dock is hidden", "slots": {}}
+{"family": "Settings(Dock(Check))", "request": "is dock hiding turned on", "slots": {}}
+{"family": "DevTools(Git(Bisect(Good)))", "request": "this commit works fine", "slots": {}}
+{"family": "DevTools(Git(Bisect(Good)))", "request": "bisect: this one works", "slots": {}}
+{"family": "DevTools(Git(Bisect(Good)))", "request": "ok this commit works", "slots": {}}
+{"family": "DevTools(Git(Bisect(Good)))", "request": "this commit works, mark it good", "slots": {}}
+{"family": "DevTools(Stuck)", "request": "my terminal is frozen", "slots": {}}
+{"family": "DevTools(Stuck)", "request": "terminal is stuck on a command", "slots": {}}
+{"family": "DevTools(Stuck)", "request": "terminal is frozen and won't take input", "slots": {}}
+{"family": "DevTools(Stuck)", "request": "the terminal is stuck", "slots": {}}
+{"family": "Media(DateMath(Weekday(Day)))", "request": "what day of the week is March 14", "slots": {"date": "March 14"}}
+{"family": "Media(DateMath(Weekday(Day)))", "request": "what day of the week was January 1", "slots": {"date": "January 1"}}
+{"family": "Media(DateMath(Weekday(Day)))", "request": "what day of the week is July 4", "slots": {"date": "July 4"}}
+{"family": "Media(DateMath(Weekday(Day)))", "request": "what day of the week will December 25 be", "slots": {"date": "December 25"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "check for duplicate documents", "slots": {"kind": "documents"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "find my duplicate screenshots", "slots": {"kind": "screenshots"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "any duplicate videos", "slots": {"kind": "videos"}}
+{"family": "Storage(Duplicates(Some(Kind)))", "request": "show my duplicate photos", "slots": {"kind": "photos"}}
+{"family": "DevTools(Git(StashShow))", "request": "what's in stash 2", "slots": {"number": "2"}}
+{"family": "DevTools(Git(StashShow))", "request": "show me the contents of stash 1", "slots": {"number": "1"}}
+{"family": "DevTools(Git(StashShow))", "request": "what is in stash 3 right now", "slots": {"number": "3"}}
+{"family": "DevTools(Git(StashShow))", "request": "what's inside stash 4", "slots": {"number": "4"}}
+{"family": "Work(ReplyWith)", "request": "send a no reply to the latest email", "slots": {"answer": "no"}}
+{"family": "Work(ReplyWith)", "request": "answer the most recent email with yes", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "reply yes to the latest email", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "respond no to the newest email", "slots": {"answer": "no"}}
+{"family": "Media(Thumbnail(Selected))", "request": "turn a frame of this video into a thumbnail", "slots": {}}
+{"family": "Media(Thumbnail(Selected))", "request": "create a thumbnail of this video", "slots": {}}
+{"family": "Media(Thumbnail(Selected))", "request": "make a thumbnail from the selected clip", "slots": {}}
+{"family": "Media(Thumbnail(Selected))", "request": "pull a thumbnail out of this movie", "slots": {}}
+{"family": "Storage(SortView(Path))", "request": "sort Documents by date", "slots": {"folder": "Documents"}}
+{"family": "Storage(SortView(Path))", "request": "sort my Movies folder by name", "slots": {"folder": "Movies"}}
+{"family": "Storage(SortView(Path))", "request": "sort Pictures by size", "slots": {"folder": "Pictures"}}
+{"family": "Storage(SortView(Path))", "request": "sort the Desktop by date modified", "slots": {"folder": "Desktop"}}
+{"family": "Settings(OpenPage)", "request": "change my timezone in date and time settings", "slots": {"page": "date and time"}}
+{"family": "Settings(OpenPage)", "request": "I want to change my timezone, open the clock settings", "slots": {"page": "clock"}}
+{"family": "Settings(OpenPage)", "request": "I have to change my timezone, bring up the date and time settings", "slots": {"page": "date and time"}}
+{"family": "Settings(OpenPage)", "request": "change the timezone from the clock settings", "slots": {"page": "clock"}}
+{"family": "Settings(OpenPage)", "request": "change my timezone on the date & time page", "slots": {"page": "date & time"}}
+{"family": "Settings(OpenPage)", "request": "change time zone", "slots": {"page": "time zone"}}
+{"family": "Settings(OpenPage)", "request": "I'd like to change my time zone please", "slots": {"page": "time zone"}}
+{"family": "Settings(OpenPage)", "request": "help me change the time zone on my macbook", "slots": {"page": "time zone"}}
+{"family": "Settings(OpenPage)", "request": "time zone change please", "slots": {"page": "time zone"}}
+{"family": "Settings(OpenPage)", "request": "can you let me change my time zone", "slots": {"page": "time zone"}}
+{"family": "Settings(ClockFix(Some))", "request": "change my timezone to Dubai", "slots": {"place": "Dubai"}}
+{"family": "Settings(ClockFix(Some))", "request": "set the timezone to Berlin", "slots": {"place": "Berlin"}}
+{"family": "Settings(ClockFix(Some))", "request": "put my time zone on Singapore", "slots": {"place": "Singapore"}}
+{"family": "Settings(ClockFix(Some))", "request": "switch the time zone to Toronto", "slots": {"place": "Toronto"}}
+{"family": "Network(RenameMac(Some))", "request": "change the name of my mac to Atlas", "slots": {"name": "Atlas"}}
+{"family": "Network(RenameMac(Some))", "request": "rename my mac to Living Room", "slots": {"name": "Living Room"}}
+{"family": "Network(RenameMac(Some))", "request": "set this mac's name to Workhorse", "slots": {"name": "Workhorse"}}
+{"family": "Network(RenameMac(Some))", "request": "rename this mac to Pixel", "slots": {"name": "Pixel"}}
+{"family": "Media(Calculate)", "request": "what's a 15% tip on 64 dollars", "slots": {"expression": "15% tip on 64"}}
+{"family": "Media(Calculate)", "request": "how much is an 18% tip on 45", "slots": {"expression": "18% tip on 45"}}
+{"family": "Media(Calculate)", "request": "what's 20% tip on 120 bucks", "slots": {"expression": "20% tip on 120"}}
+{"family": "Media(Calculate)", "request": "what is 25% tip on 36 dollars", "slots": {"expression": "25% tip on 36"}}
+{"family": "Media(Calculate)", "request": "work out a 20% tip on 52", "slots": {"expression": "20% tip on 52"}}
+{"family": "Media(Calculate)", "request": "what would a 10% tip on 90 dollars be", "slots": {"expression": "10% tip on 90"}}
+{"family": "Media(Calculate)", "request": "what's 15% of 80 dollars", "slots": {"expression": "15% of 80"}}
+{"family": "Media(Calculate)", "request": "tip calculation: 22% tip on 70", "slots": {"expression": "22% tip on 70"}}
+{"family": "Media(Calculate)", "request": "what's 18% tip on 150 dollars", "slots": {"expression": "18% tip on 150"}}
+{"family": "Media(Calculate)", "request": "how much is 20% of 65 dollars for the tip", "slots": {"expression": "20% of 65"}}
+{"family": "Media(Currency)", "request": "how much is 80 dollars in euros", "slots": {"number": "80", "from": "dollars", "to": "euros"}}
+{"family": "Media(Currency)", "request": "what's 20 pounds in dollars", "slots": {"number": "20", "from": "pounds", "to": "dollars"}}
+{"family": "Media(Currency)", "request": "change 150 euros into yen", "slots": {"number": "150", "from": "euros", "to": "yen"}}
+{"family": "Media(Currency)", "request": "45 dollars to rupees", "slots": {"number": "45", "from": "dollars", "to": "rupees"}}
+{"family": "Settings(Emoji)", "request": "pop open the emoji viewer", "slots": {}}
+{"family": "Settings(Emoji)", "request": "I'd like to add an emoji", "slots": {}}
+{"family": "Settings(Emoji)", "request": "open emoji & symbols", "slots": {}}
+{"family": "Settings(Emoji)", "request": "pull up the emoji picker for me", "slots": {}}
+{"family": "Storage(Zip(Names))", "request": "zip my Tax Documents folder", "slots": {"folder": "Tax Documents"}}
+{"family": "Storage(Zip(Names))", "request": "zip up the Wedding Photos folder", "slots": {"folder": "Wedding Photos"}}
+{"family": "Storage(Zip(Names))", "request": "make a zip archive of my Thesis folder", "slots": {"folder": "Thesis"}}
+{"family": "Storage(Zip(Names))", "request": "zip the Client Files folder", "slots": {"folder": "Client Files"}}
+{"family": "Settings(PrivacyPage)", "request": "Open Accessibility permissions for Rectangle", "slots": {"app": "Rectangle"}}
+{"family": "Settings(PrivacyPage)", "request": "Show the Accessibility permissions for Raycast", "slots": {"app": "Raycast"}}
+{"family": "Settings(PrivacyPage)", "request": "Open the Accessibility access list so I can allow Magnet", "slots": {"app": "Magnet"}}
+{"family": "Settings(PrivacyPage)", "request": "Take me to Accessibility permissions for BetterTouchTool", "slots": {"app": "BetterTouchTool"}}
+{"family": "Settings(PrivacyPage)", "request": "Open the Accessibility permissions list for Alfred", "slots": {"app": "Alfred"}}
+{"family": "Settings(PrivacyPage)", "request": "Bring up the Accessibility permissions, Keyboard Maestro needs access", "slots": {"app": "Keyboard Maestro"}}
+{"family": "Settings(PrivacyPage)", "request": "Open the list of apps allowed Accessibility access for Hammerspoon", "slots": {"app": "Hammerspoon"}}
+{"family": "Settings(PrivacyPage)", "request": "Open Accessibility permissions, I need to enable TextExpander", "slots": {"app": "TextExpander"}}
+{"family": "Settings(PrivacyPage)", "request": "Accessibility permissions page for Logi Options please", "slots": {"app": "Logi Options"}}
+{"family": "Settings(PrivacyPage)", "request": "Open the Accessibility permissions so Karabiner can control my Mac", "slots": {"app": "Karabiner"}}
+{"family": "DevTools(Git(WorktreeList))", "request": "Show this repository's Git worktrees", "slots": {}}
+{"family": "DevTools(Git(WorktreeList))", "request": "Display the worktrees for this repo", "slots": {}}
+{"family": "DevTools(Git(WorktreeList))", "request": "List the linked worktrees of this repository", "slots": {}}
+{"family": "DevTools(Git(WorktreeList))", "request": "show all worktrees", "slots": {}}
+{"family": "Work(ReplyWith)", "request": "reply no to the last email I got", "slots": {"answer": "no"}}
+{"family": "Work(ReplyWith)", "request": "send a yes reply to the most recent email", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "reply to the latest email with yes", "slots": {"answer": "yes"}}
+{"family": "Work(ReplyWith)", "request": "answer the last email with a no", "slots": {"answer": "no"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "show me files over 200mb", "slots": {"name": "over 200mb"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "list files over 1gb", "slots": {"name": "over 1gb"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "find files over 750 MB", "slots": {"name": "over 750 MB"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "which files are over 300 mb", "slots": {"name": "over 300 mb"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "show files over 2 gigs", "slots": {"name": "over 2 gigs"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "show me files that are over 100mb", "slots": {"name": "over 100mb"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "files over 600mb please", "slots": {"name": "over 600mb"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "I want to see files over 800mb", "slots": {"name": "over 800mb"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "find all files over 400 megabytes", "slots": {"name": "over 400 megabytes"}}
+{"family": "FindFiles(FileQuery(Path))", "request": "list every file larger than 500 megabytes", "slots": {"name": "larger than 500 megabytes"}}
+{"family": "Storage(BiggestFiles)", "request": "show me my largest files", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "find the biggest files on my computer", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "show the 20 biggest files", "slots": {}}
+{"family": "Storage(BiggestFiles)", "request": "what's the single biggest file on my mac", "slots": {}}
+{"family": "Storage(ConvertImages(Kind(Kind)))", "request": "convert all the tiff files to jpg", "slots": {"kind": "tiff", "format": "jpg"}}
+{"family": "Storage(ConvertImages(Kind(Kind)))", "request": "convert all png images to jpg", "slots": {"kind": "png", "format": "jpg"}}
+{"family": "Storage(ConvertImages(Kind(Kind)))", "request": "convert every heic here to png", "slots": {"kind": "heic", "format": "png"}}
+{"family": "Storage(ConvertImages(Kind(Kind)))", "request": "turn all the bmp pictures into jpeg", "slots": {"kind": "bmp", "format": "jpeg"}}
+{"family": "Shell(Run)", "request": "ls -lah", "slots": {"command": "ls -lah"}}
+{"family": "Shell(Run)", "request": "ls ~/Documents", "slots": {"command": "ls ~/Documents"}}
+{"family": "Shell(Run)", "request": "ls -al", "slots": {"command": "ls -al"}}
+{"family": "Shell(Run)", "request": "ls -ltr", "slots": {"command": "ls -ltr"}}
+{"family": "Shell(Run)", "request": "ls *.txt", "slots": {"command": "ls *.txt"}}
+{"family": "Shell(Run)", "request": "ls -lt", "slots": {"command": "ls -lt"}}
+{"family": "Shell(Run)", "request": "ls /Applications", "slots": {"command": "ls /Applications"}}
+{"family": "Shell(Run)", "request": "ls -R", "slots": {"command": "ls -R"}}
+{"family": "Shell(Run)", "request": "ls -1", "slots": {"command": "ls -1"}}
+{"family": "Shell(Run)", "request": "ls -l src", "slots": {"command": "ls -l src"}}
+{"family": "ListFolder(Here)", "request": "what files are in here", "slots": {}}
+{"family": "ListFolder(Here)", "request": "show me the files here", "slots": {}}
+{"family": "ListFolder(Here)", "request": "list the files here", "slots": {}}
+{"family": "ListFolder(Here)", "request": "show me everything in this folder", "slots": {}}
+{"family": "Storage(TrashContents)", "request": "what's in my trash", "slots": {}}
+{"family": "Storage(TrashContents)", "request": "list the contents of the trash", "slots": {}}
+{"family": "Storage(TrashContents)", "request": "what is in the trash right now", "slots": {}}
+{"family": "Storage(TrashContents)", "request": "list what's in the trash", "slots": {}}
+{"family": "Project(Build)", "request": "build this project now", "slots": {}}
+{"family": "Project(Build)", "request": "please build my app now", "slots": {}}
+{"family": "Project(Build)", "request": "build this", "slots": {}}
+{"family": "Project(Build)", "request": "build the project for me", "slots": {}}
+{"family": "Settings(Dock(Size(Less)))", "request": "make my dock a bit smaller", "slots": {}}
+{"family": "Settings(Dock(Size(Less)))", "request": "the dock takes too much room, make it smaller", "slots": {}}
+{"family": "Settings(Dock(Size(Less)))", "request": "shrink my dock down", "slots": {}}
+{"family": "Settings(Dock(Size(Less)))", "request": "I want a smaller dock", "slots": {}}
+{"family": "Devices(PrinterSettings)", "request": "connect a printer to my mac", "slots": {}}
+{"family": "Devices(PrinterSettings)", "request": "go to printers and scanners", "slots": {}}
+{"family": "Devices(PrinterSettings)", "request": "add a new printer", "slots": {}}
+{"family": "Devices(PrinterSettings)", "request": "add a printer to this mac", "slots": {}}
+{"family": "Settings(Emoji)", "request": "I need an emoji, open the picker", "slots": {}}
+{"family": "Settings(Emoji)", "request": "give me the emoji picker", "slots": {}}
+{"family": "Settings(Emoji)", "request": "launch the emoji picker", "slots": {}}
+{"family": "Settings(Emoji)", "request": "show the emoji window", "slots": {}}
+{"family": "Settings(HotCorners(On))", "request": "turn on my hot corners", "slots": {}}
+{"family": "Settings(HotCorners(On))", "request": "start using hot corners", "slots": {}}
+{"family": "Settings(HotCorners(On))", "request": "please enable hot corners", "slots": {}}
+{"family": "Settings(HotCorners(On))", "request": "I want hot corners turned on", "slots": {}}
+{"family": "Shell(Run)", "request": "killall -9 Dock", "slots": {"command": "killall -9 Dock"}}
+{"family": "Shell(Run)", "request": "killall Dock && killall Finder", "slots": {"command": "killall Dock && killall Finder"}}
+{"family": "Shell(Run)", "request": "killall -KILL Dock", "slots": {"command": "killall -KILL Dock"}}
+{"family": "Shell(Run)", "request": "killall -HUP Dock", "slots": {"command": "killall -HUP Dock"}}
+{"family": "Shell(Run)", "request": "sudo killall Dock", "slots": {"command": "sudo killall Dock"}}
+{"family": "Shell(Run)", "request": "killall -9 Finder", "slots": {"command": "killall -9 Finder"}}
+{"family": "Shell(Run)", "request": "killall -KILL SystemUIServer", "slots": {"command": "killall -KILL SystemUIServer"}}
+{"family": "Shell(Run)", "request": "killall Dock && killall SystemUIServer", "slots": {"command": "killall Dock && killall SystemUIServer"}}
+{"family": "Shell(Run)", "request": "killall -v Dock", "slots": {"command": "killall -v Dock"}}
+{"family": "Shell(Run)", "request": "killall -9 ControlCenter", "slots": {"command": "killall -9 ControlCenter"}}
+{"family": "System(DockStuck(false))", "request": "the dock is frozen, relaunch it", "slots": {}}
+{"family": "System(DockStuck(false))", "request": "my dock froze, restart it", "slots": {}}
+{"family": "System(DockStuck(false))", "request": "dock is not responding", "slots": {}}
+{"family": "System(DockStuck(false))", "request": "restart my dock", "slots": {}}

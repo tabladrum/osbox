@@ -19,7 +19,7 @@ const NETWORKSETUP: &str = "/usr/sbin/networksetup";
 const FIREWALL: &str = "/usr/libexec/ApplicationFirewall/socketfilterfw";
 const PATH_ENV: &str = "/usr/bin:/bin:/usr/sbin:/sbin";
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Action {
     // 6.1 Wi-Fi
     WifiRestart,
@@ -832,7 +832,7 @@ fn word_after_is(r: &Req) -> Option<String> {
 }
 
 /// Normalizes a site name: strips scheme, path and "www.", adds ".com" to a bare word.
-fn site(text: &str) -> Option<String> {
+pub(super) fn site(text: &str) -> Option<String> {
     let mut t = text.trim().to_lowercase();
     for p in ["https://", "http://"] {
         if let Some(rest) = t.strip_prefix(p) {

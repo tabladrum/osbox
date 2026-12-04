@@ -9,7 +9,7 @@ use super::apps::{self, Day, When};
 use super::{done, journal, mac, router::Req, Act, Outcome};
 use serde_json::Value;
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Pick {
     /// "my 3pm meeting": the event starting at that time (on that day, or today).
     At(Option<Day>, (u8, u8)),
@@ -19,7 +19,7 @@ pub enum Pick {
     Next,
 }
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum Action {
     /// The newest emails in Mail's inbox (how many).
     LatestEmail(usize),
@@ -61,7 +61,7 @@ pub enum Action {
     DeleteEvent { id: String, title: String },
     OpenLink(String),
     /// Shown as a fixed answer (a detail is missing).
-    Explain(&'static str),
+    Explain(#[serde(deserialize_with = "crate::actions::typed::static_str")] crate::actions::typed::Fixed),
 }
 
 pub const HELP: (&str, &[&str], &str) = (

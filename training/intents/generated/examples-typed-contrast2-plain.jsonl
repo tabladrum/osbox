@@ -1,0 +1,288 @@
+{"family": "GUIDE", "request": "trim this clip", "slots": {}}
+{"family": "GUIDE", "request": "I need to trim the end of this video", "slots": {}}
+{"family": "GUIDE", "request": "shorten this video to just the good part", "slots": {}}
+{"family": "GUIDE", "request": "how do I trim a video on my mac", "slots": {}}
+{"family": "GUIDE", "request": "trim the start of this movie", "slots": {}}
+{"family": "GUIDE", "request": "chop the last minute off this recording", "slots": {}}
+{"family": "GUIDE", "request": "this video runs too long, cut out the boring beginning", "slots": {}}
+{"family": "GUIDE", "request": "trim video", "slots": {}}
+{"family": "GUIDE", "request": "snip the ends off this video", "slots": {}}
+{"family": "GUIDE", "request": "trim my video down to thirty seconds", "slots": {}}
+{"family": "GUIDE", "request": "trim this movie", "slots": {}}
+{"family": "GUIDE", "request": "trim down this video", "slots": {}}
+{"family": "Everyday(FinderView)", "request": "show this finder window as a list", "slots": {}}
+{"family": "Everyday(FinderView)", "request": "switch this window to column view", "slots": {}}
+{"family": "Everyday(FinderView)", "request": "these icons are too much, show this folder as a list", "slots": {}}
+{"family": "Everyday(FinderView)", "request": "view this folder as icons", "slots": {}}
+{"family": "Everyday(FinderView)", "request": "I can't read anything in this finder window, change it to list view", "slots": {}}
+{"family": "Everyday(FinderView)", "request": "put this finder window in gallery view", "slots": {}}
+{"family": "Everyday(FinderView)", "request": "show this folder in columns", "slots": {}}
+{"family": "Everyday(FinderView)", "request": "list view for this window please", "slots": {}}
+{"family": "Everyday(FinderView)", "request": "change the view of this finder window to icons", "slots": {}}
+{"family": "Everyday(FinderView)", "request": "can this window show as columns instead", "slots": {}}
+{"family": "Everyday(FinderView)", "request": "I hate the list in this finder window, show it as icons", "slots": {}}
+{"family": "Everyday(FinderView)", "request": "flip this finder window to list view", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "start a new document in pages", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "open a new pages document", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "I want to start a new document in pages", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "can you start a new pages document for me", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "start writing a new pages document", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "kick off a new pages document", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "new pages document please", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "let's start a brand new pages document", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "start a blank pages document", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "begin a new pages doc", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "start a fresh pages document for my essay", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "start a new pages file", "slots": {}}
+{"family": "Work(RemindEmail(When(Some(Weekday))))", "request": "remind me about this email on tuesday", "slots": {}}
+{"family": "Work(RemindEmail(When(Some(Weekday))))", "request": "resurface this email on wednesday as a reminder", "slots": {}}
+{"family": "Work(RemindEmail(When(Some(Weekday))))", "request": "remind me about this email next tuesday", "slots": {}}
+{"family": "Work(RemindEmail(When(Some(Weekday))))", "request": "have this email come back up as a reminder on wednesday", "slots": {}}
+{"family": "Work(RemindEmail(When(Some(Weekday))))", "request": "remind me about this email on sunday", "slots": {}}
+{"family": "Work(RemindEmail(When(Some(Weekday))))", "request": "bring this email back on friday", "slots": {}}
+{"family": "Work(RemindEmail(When(Some(Weekday))))", "request": "I'll deal with this email on thursday, remind me then", "slots": {}}
+{"family": "Work(RemindEmail(When(Some(Weekday))))", "request": "bring this email back up on saturday", "slots": {}}
+{"family": "Work(RemindEmail(When(Some(Weekday))))", "request": "make this email come back to me on wednesday", "slots": {}}
+{"family": "Work(RemindEmail(When(Some(Weekday))))", "request": "nudge me about this email on friday", "slots": {}}
+{"family": "Work(RemindEmail(When(Some(Weekday))))", "request": "I want this email to pop back up on thursday", "slots": {}}
+{"family": "Work(RemindEmail(When(Some(Weekday))))", "request": "snooze this email until monday", "slots": {}}
+{"family": "Everyday(ClipboardOneLine)", "request": "remove line breaks from the copied text", "slots": {}}
+{"family": "Everyday(ClipboardOneLine)", "request": "take the line breaks out of what I copied", "slots": {}}
+{"family": "Everyday(ClipboardOneLine)", "request": "strip the line breaks from my clipboard", "slots": {}}
+{"family": "Everyday(ClipboardOneLine)", "request": "remove the newlines from what I just copied", "slots": {}}
+{"family": "Everyday(ClipboardOneLine)", "request": "join what I copied into one line", "slots": {}}
+{"family": "Everyday(ClipboardOneLine)", "request": "the text I copied has line breaks everywhere, get rid of them", "slots": {}}
+{"family": "Everyday(ClipboardOneLine)", "request": "make my clipboard a single line", "slots": {}}
+{"family": "Everyday(ClipboardOneLine)", "request": "flatten what I copied onto one line", "slots": {}}
+{"family": "Everyday(ClipboardOneLine)", "request": "I copied a paragraph from a pdf and it's full of line breaks, remove them", "slots": {}}
+{"family": "Everyday(ClipboardOneLine)", "request": "delete the line breaks in my clipboard text", "slots": {}}
+{"family": "Everyday(ClipboardOneLine)", "request": "put the copied text on one line", "slots": {}}
+{"family": "Everyday(ClipboardOneLine)", "request": "unwrap the lines in what I copied", "slots": {}}
+{"family": "Everyday(Shuffle)", "request": "shuffle my music", "slots": {}}
+{"family": "Everyday(Shuffle)", "request": "put my music on shuffle", "slots": {}}
+{"family": "Everyday(Shuffle)", "request": "play my songs on shuffle", "slots": {}}
+{"family": "Everyday(Shuffle)", "request": "shuffle all my songs", "slots": {}}
+{"family": "Everyday(Shuffle)", "request": "play everything on shuffle", "slots": {}}
+{"family": "Everyday(Shuffle)", "request": "just shuffle my music, I don't care what plays", "slots": {}}
+{"family": "Everyday(Shuffle)", "request": "turn on shuffle and play my music", "slots": {}}
+{"family": "Everyday(Shuffle)", "request": "shuffle play my library", "slots": {}}
+{"family": "Everyday(Shuffle)", "request": "start my music on shuffle", "slots": {}}
+{"family": "Everyday(Shuffle)", "request": "shuffle my songs and hit play", "slots": {}}
+{"family": "Everyday(Shuffle)", "request": "play my library shuffled", "slots": {}}
+{"family": "Everyday(Shuffle)", "request": "play my music in random order", "slots": {}}
+{"family": "Storage(Copy(Paths))", "request": "copy my Projects folder to the usb drive", "slots": {}}
+{"family": "Storage(Copy(Paths))", "request": "copy my Projects folder onto my external drive", "slots": {}}
+{"family": "Storage(Copy(Paths))", "request": "copy the Projects folder to my backup disk", "slots": {}}
+{"family": "Storage(Copy(Paths))", "request": "copy my Projects folder over to the external hard drive", "slots": {}}
+{"family": "Storage(Copy(Paths))", "request": "please copy my Projects folder to my usb stick", "slots": {}}
+{"family": "Storage(Copy(Paths))", "request": "back up my Projects folder to the external drive", "slots": {}}
+{"family": "Storage(Copy(Paths))", "request": "copy my Projects folder to my time machine drive", "slots": {}}
+{"family": "Storage(Copy(Paths))", "request": "copy my Projects folder to the drive I just plugged in", "slots": {}}
+{"family": "Storage(Copy(Paths))", "request": "copy my Public folder to the backup drive", "slots": {}}
+{"family": "Storage(Copy(Paths))", "request": "copy ~/Projects to the backup drive", "slots": {}}
+{"family": "Storage(Copy(Paths))", "request": "copy ~/Documents/taxes to the backup drive", "slots": {}}
+{"family": "Storage(Copy(Paths))", "request": "copy my Projects folder to the SSD", "slots": {}}
+{"family": "GUIDE", "request": "do you work without internet", "slots": {}}
+{"family": "GUIDE", "request": "do you need an internet connection to run", "slots": {}}
+{"family": "GUIDE", "request": "does osbox need the internet", "slots": {}}
+{"family": "GUIDE", "request": "will you still work if I'm not online", "slots": {}}
+{"family": "GUIDE", "request": "do you need to be online to do things", "slots": {}}
+{"family": "GUIDE", "request": "do you require the internet", "slots": {}}
+{"family": "GUIDE", "request": "do you need internet access to help me", "slots": {}}
+{"family": "GUIDE", "request": "do you only work when I'm online", "slots": {}}
+{"family": "GUIDE", "request": "do you need internet to run", "slots": {}}
+{"family": "GUIDE", "request": "does osbox need to be online", "slots": {}}
+{"family": "GUIDE", "request": "do you use the internet", "slots": {}}
+{"family": "GUIDE", "request": "is internet required for you to work", "slots": {}}
+{"family": "GUIDE", "request": "show seconds on my clock", "slots": {}}
+{"family": "GUIDE", "request": "can the clock show seconds", "slots": {}}
+{"family": "GUIDE", "request": "how do I show seconds on the clock", "slots": {}}
+{"family": "GUIDE", "request": "show seconds on the mac clock", "slots": {}}
+{"family": "GUIDE", "request": "the clock should show seconds", "slots": {}}
+{"family": "GUIDE", "request": "show seconds next to the time", "slots": {}}
+{"family": "GUIDE", "request": "show seconds on the clock in the corner", "slots": {}}
+{"family": "GUIDE", "request": "show seconds on the clock at the top", "slots": {}}
+{"family": "GUIDE", "request": "can I show seconds on the clock", "slots": {}}
+{"family": "GUIDE", "request": "is there a way to show seconds on the clock", "slots": {}}
+{"family": "GUIDE", "request": "show seconds on the clock display", "slots": {}}
+{"family": "GUIDE", "request": "where do I go to show seconds on the clock", "slots": {}}
+{"family": "NONE", "request": "my iphone isn't showing up in the sidebar", "slots": {}}
+{"family": "NONE", "request": "the iphone isn't showing on my mac even with a new cable", "slots": {}}
+{"family": "NONE", "request": "nothing happens on my mac when I connect my iphone", "slots": {}}
+{"family": "NONE", "request": "my iphone isn't showing up on the macbook", "slots": {}}
+{"family": "NONE", "request": "iphone isn't showing up on this mac at all", "slots": {}}
+{"family": "NONE", "request": "my iphone isn't appearing on my mac", "slots": {}}
+{"family": "NONE", "request": "my ipad isn't showing up on my mac", "slots": {}}
+{"family": "NONE", "request": "the mac doesn't detect my iphone", "slots": {}}
+{"family": "NONE", "request": "my phone isn't showing up on the computer when I plug it in", "slots": {}}
+{"family": "NONE", "request": "my iphone is not being recognized by my mac", "slots": {}}
+{"family": "NONE", "request": "iphone not detected by macbook", "slots": {}}
+{"family": "NONE", "request": "my mac can't see my phone over usb", "slots": {}}
+{"family": "GUIDE", "request": "print my calendar for this week", "slots": {}}
+{"family": "GUIDE", "request": "I want to print my calendar", "slots": {}}
+{"family": "GUIDE", "request": "can I print my calendar", "slots": {}}
+{"family": "GUIDE", "request": "print my calendar for next month", "slots": {}}
+{"family": "GUIDE", "request": "print the calendar with all my appointments", "slots": {}}
+{"family": "GUIDE", "request": "print my calendar please", "slots": {}}
+{"family": "GUIDE", "request": "print my work calendar", "slots": {}}
+{"family": "GUIDE", "request": "print my calendar out on paper", "slots": {}}
+{"family": "GUIDE", "request": "print my calendar for today", "slots": {}}
+{"family": "GUIDE", "request": "print my calendar for the week ahead", "slots": {}}
+{"family": "GUIDE", "request": "I'd like to print my calendar", "slots": {}}
+{"family": "GUIDE", "request": "print the calendar", "slots": {}}
+{"family": "NONE", "request": "I want to know who changed this file and on what day", "slots": {}}
+{"family": "NONE", "request": "who edited this file and when", "slots": {}}
+{"family": "NONE", "request": "who last changed this file", "slots": {}}
+{"family": "NONE", "request": "who modified this document and at what time", "slots": {}}
+{"family": "NONE", "request": "which person changed this file", "slots": {}}
+{"family": "NONE", "request": "who touched this file last", "slots": {}}
+{"family": "NONE", "request": "who made the latest changes to this file", "slots": {}}
+{"family": "NONE", "request": "who was the last person to edit this document and when", "slots": {}}
+{"family": "NONE", "request": "find out who changed this spreadsheet", "slots": {}}
+{"family": "NONE", "request": "who's been editing this file", "slots": {}}
+{"family": "NONE", "request": "who altered this file yesterday", "slots": {}}
+{"family": "NONE", "request": "who changed this document and when", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "End the keep-awake", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "End keep-awake mode", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "Stop the keep-awake session", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "I'm done, end the keep-awake", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "You can end the keep-awake session, the download finished", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "Let my Mac sleep normally again", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "End my keep-awake session", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "End the keep awake session please", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "End the stay-awake session now", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "Finish the keep-awake session", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "End the session that keeps my Mac awake", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "Turn off keep-awake", "slots": {}}
+{"family": "Media(PlainText)", "request": "Strip all formatting off the clipboard contents", "slots": {}}
+{"family": "Media(PlainText)", "request": "Convert my clipboard to unformatted text", "slots": {}}
+{"family": "Media(PlainText)", "request": "Strip links and formatting from my clipboard", "slots": {}}
+{"family": "Media(PlainText)", "request": "Strip rich formatting off the text I copied", "slots": {}}
+{"family": "Media(PlainText)", "request": "Strip the rich formatting out of my clipboard", "slots": {}}
+{"family": "Media(PlainText)", "request": "Strip rich text styling from what I copied", "slots": {}}
+{"family": "Media(PlainText)", "request": "Strip fonts and colors from my clipboard", "slots": {}}
+{"family": "Media(PlainText)", "request": "Strip the bold and italics from what's on my clipboard", "slots": {}}
+{"family": "Media(PlainText)", "request": "Strip rich text from the clipboard", "slots": {}}
+{"family": "Media(PlainText)", "request": "Strip the styling from the copied text", "slots": {}}
+{"family": "Media(PlainText)", "request": "Strip out the rich formatting in what I just copied", "slots": {}}
+{"family": "Media(PlainText)", "request": "Clean the formatting off my clipboard so it pastes plain", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "make a new document in Pages", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "create a new Pages document", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "I need a new Pages document", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "could you make a new Pages document", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "set up a new Pages document", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "make another new Pages document", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "create a blank document in Pages", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "make me a blank Pages document", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "create a Pages doc", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "make a new Pages file for my letter", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "make a new empty Pages document", "slots": {}}
+{"family": "Everyday(NewDocument(Text))", "request": "create a fresh document in Pages", "slots": {}}
+{"family": "Storage(Copy(Names))", "request": "Copy budget.xlsx into Documents", "slots": {}}
+{"family": "Storage(Copy(Names))", "request": "Copy setlist.pdf into my Downloads folder", "slots": {}}
+{"family": "Storage(Copy(Names))", "request": "Copy notes.txt to the Desktop", "slots": {}}
+{"family": "Storage(Copy(Names))", "request": "Copy lyrics.txt into Music", "slots": {}}
+{"family": "Storage(Copy(Names))", "request": "Copy invoice-march.pdf into Documents please", "slots": {}}
+{"family": "Storage(Copy(Names))", "request": "Copy photo.jpg into Pictures", "slots": {}}
+{"family": "Storage(Copy(Names))", "request": "Copy script.docx over to Documents", "slots": {}}
+{"family": "Storage(Copy(Names))", "request": "Copy schedule.csv into the Desktop folder", "slots": {}}
+{"family": "Storage(Copy(Names))", "request": "Copy speech.rtf into Documents and keep the original where it is", "slots": {}}
+{"family": "Storage(Copy(Names))", "request": "Copy chords.txt into Documents", "slots": {}}
+{"family": "Storage(Copy(Names))", "request": "Copy poster.png into Pictures", "slots": {}}
+{"family": "Storage(Copy(Names))", "request": "Copy minutes.docx into Documents", "slots": {}}
+{"family": "Settings(ClockSeconds(On))", "request": "Include seconds in the clock", "slots": {}}
+{"family": "Settings(ClockSeconds(On))", "request": "Include the seconds in the menu bar time", "slots": {}}
+{"family": "Settings(ClockSeconds(On))", "request": "Add seconds to the menu bar clock", "slots": {}}
+{"family": "Settings(ClockSeconds(On))", "request": "Turn on seconds in the menu bar clock", "slots": {}}
+{"family": "Settings(ClockSeconds(On))", "request": "Display seconds in the menu bar clock", "slots": {}}
+{"family": "Settings(ClockSeconds(On))", "request": "Make the menu bar clock include seconds", "slots": {}}
+{"family": "Settings(ClockSeconds(On))", "request": "Have the menu bar clock count seconds", "slots": {}}
+{"family": "Settings(ClockSeconds(On))", "request": "The menu bar clock should include seconds", "slots": {}}
+{"family": "Settings(ClockSeconds(On))", "request": "Put seconds in the menu bar clock", "slots": {}}
+{"family": "Settings(ClockSeconds(On))", "request": "I want the menu bar time to include seconds", "slots": {}}
+{"family": "Settings(ClockSeconds(On))", "request": "Enable seconds on the menu bar clock", "slots": {}}
+{"family": "Settings(ClockSeconds(On))", "request": "Include seconds in the time at the top of my screen", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "Cancel keep-awake", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "Cancel the keep-awake mode", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "Cancel that keep-awake you started", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "Cancel the caffeinate session", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "Cancel keep awake, I don't need it anymore", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "Please cancel the keep-awake session I set earlier", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "Cancel my keep-awake session", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "Cancel the keep-awake now", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "Cancel the running keep-awake session", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "Cancel the stay-awake session", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "Cancel the session keeping my Mac awake", "slots": {}}
+{"family": "System(KeepAwakeStop)", "request": "Call off the keep-awake session", "slots": {}}
+{"family": "Media(PlainText)", "request": "Remove formatting from the clipboard text", "slots": {}}
+{"family": "Media(PlainText)", "request": "Remove the rich text formatting from what I copied", "slots": {}}
+{"family": "Media(PlainText)", "request": "Remove the formatting from the copied text", "slots": {}}
+{"family": "Media(PlainText)", "request": "Remove the weird formatting from the text I copied", "slots": {}}
+{"family": "Media(PlainText)", "request": "Remove the formatting but keep the text on my clipboard", "slots": {}}
+{"family": "Media(PlainText)", "request": "Remove rich formatting from what's on the clipboard", "slots": {}}
+{"family": "Media(PlainText)", "request": "Remove any rich formatting from my clipboard text", "slots": {}}
+{"family": "Media(PlainText)", "request": "Remove all styling from the clipboard text", "slots": {}}
+{"family": "Media(PlainText)", "request": "Remove fonts and sizes from the text on my clipboard", "slots": {}}
+{"family": "Media(PlainText)", "request": "Get rid of the rich formatting on the clipboard text", "slots": {}}
+{"family": "Media(PlainText)", "request": "Remove rich text styles from my copied text", "slots": {}}
+{"family": "Media(PlainText)", "request": "Take the formatting out of the clipboard text", "slots": {}}
+{"family": "GUIDE", "request": "delete the junk files on my mac", "slots": {}}
+{"family": "GUIDE", "request": "remove junk files", "slots": {}}
+{"family": "GUIDE", "request": "get rid of junk files", "slots": {}}
+{"family": "GUIDE", "request": "clean up junk files", "slots": {}}
+{"family": "GUIDE", "request": "how do I delete junk files", "slots": {}}
+{"family": "GUIDE", "request": "delete all the junk on my computer", "slots": {}}
+{"family": "GUIDE", "request": "erase junk files from my mac", "slots": {}}
+{"family": "GUIDE", "request": "delete system junk", "slots": {}}
+{"family": "GUIDE", "request": "wipe the junk files off this mac", "slots": {}}
+{"family": "GUIDE", "request": "I want to delete junk files and clutter", "slots": {}}
+{"family": "GUIDE", "request": "delete junk files please", "slots": {}}
+{"family": "GUIDE", "request": "delete my junk files", "slots": {}}
+{"family": "GUIDE", "request": "send the window to the dock", "slots": {}}
+{"family": "GUIDE", "request": "put this window away in the dock", "slots": {}}
+{"family": "GUIDE", "request": "shrink window into the dock", "slots": {}}
+{"family": "GUIDE", "request": "tuck this window into the dock", "slots": {}}
+{"family": "GUIDE", "request": "collapse the window to the dock", "slots": {}}
+{"family": "GUIDE", "request": "make this window go down to the dock", "slots": {}}
+{"family": "GUIDE", "request": "minimize window to dock", "slots": {}}
+{"family": "GUIDE", "request": "drop this window into the dock for now", "slots": {}}
+{"family": "GUIDE", "request": "shrink the window to the dock", "slots": {}}
+{"family": "GUIDE", "request": "shrink a window to the dock", "slots": {}}
+{"family": "GUIDE", "request": "shrink my window down into the dock", "slots": {}}
+{"family": "GUIDE", "request": "pop this window down into the dock", "slots": {}}
+{"family": "GUIDE", "request": "change the screen saver", "slots": {}}
+{"family": "GUIDE", "request": "pick a different screen saver", "slots": {}}
+{"family": "GUIDE", "request": "I want a new screen saver", "slots": {}}
+{"family": "GUIDE", "request": "switch my screen saver to something else", "slots": {}}
+{"family": "GUIDE", "request": "how do I change my screen saver", "slots": {}}
+{"family": "GUIDE", "request": "choose another screensaver", "slots": {}}
+{"family": "GUIDE", "request": "change my screensaver to the aerial one", "slots": {}}
+{"family": "GUIDE", "request": "set a different screen saver", "slots": {}}
+{"family": "GUIDE", "request": "I'm bored of my screen saver, change it", "slots": {}}
+{"family": "GUIDE", "request": "swap out my screen saver", "slots": {}}
+{"family": "GUIDE", "request": "change which screen saver my mac uses", "slots": {}}
+{"family": "GUIDE", "request": "use my photos as the screen saver", "slots": {}}
+{"family": "GUIDE", "request": "set up my hot corners", "slots": {}}
+{"family": "GUIDE", "request": "set up hot corners on my mac", "slots": {}}
+{"family": "GUIDE", "request": "I'd like to set up hot corners, where do I do that", "slots": {}}
+{"family": "GUIDE", "request": "set up the hot corner actions", "slots": {}}
+{"family": "GUIDE", "request": "assign actions to my hot corners", "slots": {}}
+{"family": "GUIDE", "request": "set up hot corners for me", "slots": {}}
+{"family": "GUIDE", "request": "setting up hot corners", "slots": {}}
+{"family": "GUIDE", "request": "I want to set up hot corners", "slots": {}}
+{"family": "GUIDE", "request": "set up hot corners please", "slots": {}}
+{"family": "GUIDE", "request": "let me set up hot corners", "slots": {}}
+{"family": "GUIDE", "request": "set up the hot corners", "slots": {}}
+{"family": "GUIDE", "request": "I need to set up my hot corners", "slots": {}}
+{"family": "GUIDE", "request": "read me this letter", "slots": {}}
+{"family": "GUIDE", "request": "can you read this letter to me", "slots": {}}
+{"family": "GUIDE", "request": "read the text on screen to me", "slots": {}}
+{"family": "GUIDE", "request": "I can't find my glasses, read this to me", "slots": {}}
+{"family": "GUIDE", "request": "have the mac read this letter aloud", "slots": {}}
+{"family": "GUIDE", "request": "read this letter aloud to me", "slots": {}}
+{"family": "GUIDE", "request": "please read this letter to me out loud", "slots": {}}
+{"family": "GUIDE", "request": "read this letter for me", "slots": {}}
+{"family": "GUIDE", "request": "would you read this letter to me", "slots": {}}
+{"family": "GUIDE", "request": "read my letter to me", "slots": {}}
+{"family": "GUIDE", "request": "read this letter from my bank to me", "slots": {}}
+{"family": "GUIDE", "request": "read this letter to me slowly", "slots": {}}

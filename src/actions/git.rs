@@ -9,7 +9,7 @@ use std::{
     time::Duration,
 };
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, PartialEq)]
 pub enum GitAct {
     Status,
     Branch,
