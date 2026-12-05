@@ -6,7 +6,7 @@
 <p align="center"><strong>Your Mac. In your words.</strong></p>
 <p align="center">An offline assistant for everyday Mac tasks, available as a terminal command and a native app.</p>
 <p align="center">
-  <a href="https://github.com/tabladrum/osbox/releases/tag/v1.0.0-beta.1">Download beta</a> ·
+  <a href="https://github.com/tabladrum/osbox/releases/tag/v1.0.0-beta.2">Download beta</a> ·
   <a href="#install-with-homebrew">Install</a> ·
   <a href="ACTIONS.md">Actions</a> ·
   <a href="#beta-status">Beta status</a>
@@ -60,7 +60,7 @@ If you installed `o` or the app by hand before, remove that copy first (`~/.loca
 
 ## Install from the release
 
-Download from the [v1.0.0-beta.1 release](https://github.com/tabladrum/osbox/releases/tag/v1.0.0-beta.1) and check the archives against `SHA256SUMS.txt`:
+Download from the [v1.0.0-beta.2 release](https://github.com/tabladrum/osbox/releases/tag/v1.0.0-beta.2) and check the archives against `SHA256SUMS.txt`:
 
 ```sh
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
@@ -93,7 +93,7 @@ Removing either one keeps your history, undo records and optional models in `~/L
 
 ## Beta status
 
-Accuracy was measured on sets of 320 everyday requests, each written by someone who had not seen how OSBox handles them and scored once. On the latest set, OSBox 1.0.0-beta.1 handled 287 as intended. Every "how do I" and "don't" request was handled safely, and nothing that changes the Mac ran unless the request asked for it. Of the "do something" requests, 151 of 180 did the right thing, and most of the rest asked a question instead of guessing. These are small samples, not a guarantee.
+Accuracy was measured on sets of 320 everyday requests, each written by a separate AI agent that had not seen how OSBox handles them. On the latest set, OSBox 1.0.0-beta.2 handled 288 as intended. Every "how do I" and "don't" request was handled safely, and nothing that changes the Mac ran unless the request asked for it. Of the "do something" requests, 151 of 180 did the right thing, and most of the rest asked a question instead of guessing. These are small samples, not a guarantee.
 
 Automated checks cover how requests are read, previews, undo, and installing, updating and removing each product, including on a fresh Mac. The app's interface, permission prompts, older macOS versions and real email, calendar and admin workflows are not fully tested yet. Check what OSBox did, especially when it changes files or settings.
 

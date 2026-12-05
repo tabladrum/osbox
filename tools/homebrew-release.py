@@ -7,7 +7,7 @@ import sys
 
 archives, output = map(Path, sys.argv[1:3])
 repository = 'tabladrum/osbox'
-tag = os.environ.get('OSBOX_RELEASE_TAG', 'v1.0.0-beta.1')
+tag = os.environ.get('OSBOX_RELEASE_TAG', 'v1.0.0-beta.2')
 version = tag.removeprefix('v')
 homepage = f'https://github.com/{repository}'
 metadata = os.environ.get('OSBOX_RELEASE_ASSETS')
