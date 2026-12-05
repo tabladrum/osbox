@@ -1,8 +1,8 @@
 cask "osbox" do
-  version "1.0.0-beta.1"
-  sha256 "c2aa77c6fb11794a3019637ae4f601605c0481fbd180c1deb4ea895e3966cae9"
+  version "1.0.0-beta.2"
+  sha256 "e6c7ee695c72b3a77f26b07745971c06a598fbe22a21f6ccaa7dc714ab294323"
 
-  url "https://github.com/tabladrum/osbox/releases/download/v1.0.0-beta.1/OSBox-lite.zip"
+  url "https://github.com/tabladrum/osbox/releases/download/v1.0.0-beta.2/OSBox-lite.zip"
   name "OSBox"
   desc "Offline Mac assistant with a native command bar"
   homepage "https://github.com/tabladrum/osbox"

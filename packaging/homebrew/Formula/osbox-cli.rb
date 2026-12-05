@@ -1,10 +1,10 @@
 class OsboxCli < Formula
   desc "Offline Mac assistant with an independent command-line runtime"
   homepage "https://github.com/tabladrum/osbox"
-  version "1.0.0-beta.1"
-  sha256 "876397ee16cae2f2327166f275b83ad5eb4f1649f97954d274af6ddbf4905785"
+  version "1.0.0-beta.2"
+  sha256 "de9554d4ff1170dc0d1c814a5a6b9c6c3329abe336876ba1239e886988f4e728"
 
-  url "https://github.com/tabladrum/osbox/releases/download/v1.0.0-beta.1/OSBox-cli.zip"
+  url "https://github.com/tabladrum/osbox/releases/download/v1.0.0-beta.2/OSBox-cli.zip"
   license "Apache-2.0"
   depends_on macos: :sonoma
   depends_on arch: :arm64
