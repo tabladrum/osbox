@@ -84,7 +84,12 @@ fn words_after(raw: &str, keys: &[&str]) -> Option<String> {
 fn invitees(raw: &str) -> Vec<String> {
     let lower = raw.to_lowercase();
     let Some(i) = lower.find(" with ") else { return vec![] };
-    let rest = &raw[i + 6..];
+    // Without a time span: "with Sam between 2 and 3" is one person.
+    let words: Vec<&str> = raw[i + 6..].split_whitespace().collect();
+    let keys: Vec<String> = words.iter().map(|w| w.trim_matches(|c: char| "\"'“”‘’,?!;()[]".contains(c)).trim_end_matches(['.', ':']).to_lowercase()).collect();
+    let span = apps::time_range(&keys).map(|(first, last, ..)| first..=last);
+    let rest = words.iter().enumerate().filter(|(n, _)| !span.as_ref().is_some_and(|s| s.contains(n))).map(|(_, w)| *w).collect::<Vec<_>>().join(" ");
+    let rest = rest.as_str();
     let cut = ["about", "to discuss", "regarding", "re:", "called", "titled", "for "].iter().filter_map(|k| rest.to_lowercase().find(k)).min().unwrap_or(rest.len());
     // Split the names first: the date clean-up would drop the commas between them.
     rest[..cut]
@@ -355,7 +360,7 @@ pub fn route(r: &Req) -> Option<Action> {
             // A bare number ("to 4") is an hour, afternoon for 1–7.
             let new_when = if new_when.time.is_none() {
                 let n = r.raw[at + 4..].trim().trim_end_matches(['.', '?']).parse::<u8>().ok().filter(|n| (1..=23).contains(n));
-                When { day: new_when.day, time: n.map(|h| (if h <= 7 { h + 12 } else { h }, 0)) }
+                When { day: new_when.day, time: n.map(|h| (if h <= 7 { h + 12 } else { h }, 0)), end: None }
             } else {
                 new_when
             };
@@ -392,7 +397,15 @@ pub fn route(r: &Req) -> Option<Action> {
                 None => format!("{kind} with {names}"),
             },
         };
-        return Some(Action::Schedule { title, when, minutes: meeting_minutes(r), with });
+        // "3-4pm" sets the length; otherwise the words do ("for an hour").
+        let minutes = match (when.time, when.end) {
+            (Some((h, m)), Some((eh, em))) => match ((eh as i32 * 60 + em as i32) - (h as i32 * 60 + m as i32)).rem_euclid(24 * 60) {
+                0 => meeting_minutes(r),
+                n => (n as u32).clamp(5, 720),
+            },
+            _ => meeting_minutes(r),
+        };
+        return Some(Action::Schedule { title, when, minutes, with });
     }
     // ----- Reminders -----
     if r.any(&["done", "complete", "completed", "finished", "tick", "check"]) && (r.any(&["mark", "tick", "check", "complete"]) || r.ph("as done")) && !r.any(&["download", "backup", "update", "install", "copy"]) {
@@ -844,7 +857,7 @@ fn day_start(day: Day) -> i64 {
     match day {
         Day::Today => apps::start_of_day(0),
         Day::Tomorrow => apps::start_of_day(1),
-        other => apps::resolve(&When { day: Some(other), time: Some((0, 0)) }, (0, 0), apps::now()),
+        other => apps::resolve(&When { day: Some(other), time: Some((0, 0)), end: None }, (0, 0), apps::now()),
     }
 }
 
@@ -958,7 +971,7 @@ pub fn start(a: Action) -> Result<Outcome, String> {
         }
         Action::Move { ref which, to } => {
             let e = find_event(which)?;
-            let day = if to.day.is_some() { to } else { When { day: Some(Day::Date(month_of(e.start), day_of(e.start))), time: to.time } };
+            let day = if to.day.is_some() { to } else { When { day: Some(Day::Date(month_of(e.start), day_of(e.start))), time: to.time, end: None } };
             let new_start = apps::resolve(&day, apps::hour_min(e.start), apps::now());
             confirm(format!("Move “{}” from {} to {}?{}", e.title, clock(e.start), clock(new_start), if e.people.is_empty() { String::new() } else { format!("\nInvitees ({}) get the update from your calendar account.", e.people) }), Action::MoveEvent { id: e.id.clone(), title: e.title.clone(), start: new_start })
         }

@@ -39,11 +39,27 @@ pub enum Day {
     In(u64),
 }
 
-#[derive(serde::Serialize, serde::Deserialize, Debug, Clone, Copy, PartialEq, Default)]
+#[derive(serde::Serialize, serde::Deserialize, Clone, Copy, PartialEq, Default)]
 pub struct When {
     pub day: Option<Day>,
     /// Hour (0–23), minute.
     pub time: Option<(u8, u8)>,
+    /// When it ends, for a span like "12-1" or "from 7pm to 8pm".
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub end: Option<(u8, u8)>,
+}
+
+// Written like the derived form, with `end` only when there is one, so stored
+// readings ("When { day: None, time: Some((16, 0)) }") keep their spelling.
+impl std::fmt::Debug for When {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        let mut s = f.debug_struct("When");
+        s.field("day", &self.day).field("time", &self.time);
+        if self.end.is_some() {
+            s.field("end", &self.end);
+        }
+        s.finish()
+    }
 }
 
 /// What a scheduled job does. Each maps to one fixed command.
@@ -340,6 +356,10 @@ fn clock_token(word: &str, next: &str, prev: &str) -> Option<(u8, u8)> {
 }
 
 pub fn parse_time(t: &[String]) -> Option<(u8, u8)> {
+    // A span ("12-1", "from 12 to 1pm") starts at its first time.
+    if let Some((.., start, _)) = time_range(t) {
+        return Some(start);
+    }
     for (i, w) in t.iter().enumerate() {
         match w.as_str() {
             "noon" | "midday" => return Some((12, 0)),
@@ -399,7 +419,127 @@ pub fn parse_day(t: &[String]) -> Option<Day> {
 }
 
 pub fn parse_when(t: &[String]) -> When {
-    When { day: parse_day(t), time: parse_time(t) }
+    When { day: parse_day(t), time: parse_time(t), end: time_range(t).map(|(.., end)| end) }
+}
+
+/// One side of a time span: hour, minute, am/pm if written (on the word or as
+/// the next word), and whether the next word was used.
+fn span_side(word: &str, next: &str) -> Option<(u8, u8, Option<bool>, bool)> {
+    match word {
+        "noon" | "midday" => return Some((12, 0, Some(true), false)),
+        "midnight" => return Some((12, 0, Some(false), false)),
+        _ => {}
+    }
+    let mut body = word;
+    let mut pm = None;
+    for (suffix, is_pm) in [("a.m", false), ("p.m", true), ("am", false), ("pm", true)] {
+        if let Some(b) = word.strip_suffix(suffix) {
+            if !b.is_empty() {
+                body = b;
+                pm = Some(is_pm);
+                break;
+            }
+        }
+    }
+    let mut used = false;
+    if pm.is_none() {
+        pm = match next {
+            "am" | "a.m" => Some(false),
+            "pm" | "p.m" => Some(true),
+            _ => None,
+        };
+        used = pm.is_some();
+    }
+    if body.is_empty() || !body.starts_with(|c: char| c.is_ascii_digit()) || !body.chars().all(|c| c.is_ascii_digit() || c == ':' || c == '.') {
+        return None;
+    }
+    let (h, m) = match body.split_once([':', '.']) {
+        Some((h, m)) if m.len() == 2 => (h.parse::<u8>().ok()?, m.parse::<u8>().ok()?),
+        Some(_) => return None,
+        None => (body.parse::<u8>().ok()?, 0),
+    };
+    if h > 23 || m > 59 || (pm.is_some() && !(1..=12).contains(&h)) {
+        return None;
+    }
+    Some((h, m, pm, used))
+}
+
+/// A time span: "12-1", "7-8pm", "7pm to 8pm", "from 12 to 1pm", "between 11 and 1",
+/// "3:30–4:15". Gives the words it covers (with a leading "from"/"between"), its
+/// start and its end. A side without am/pm takes the reading that makes the
+/// shortest span ("11-1pm" is 11am to 1pm); with neither written, the start reads
+/// like "at 3" (afternoon for 1–7) unless the request says morning or evening.
+pub(super) fn time_range(t: &[String]) -> Option<(usize, usize, (u8, u8), (u8, u8))> {
+    let word = |i: usize| t.get(i).map(String::as_str).unwrap_or("");
+    // "5 to 10 minutes" and "2-3 days" are amounts, not times.
+    let amount = |w: &str| unit_secs(w).is_some() || matches!(w, "percent" | "%" | "times" | "of" | "people" | "pages" | "items" | "files" | "stars" | "years");
+    let has = |k: &[&str]| t.iter().any(|w| k.contains(&w.as_str()));
+    let morning = has(&["morning", "breakfast"]);
+    let evening = has(&["evening", "tonight", "night", "afternoon", "dinner"]);
+    for i in 0..t.len() {
+        let before = if i == 0 { "" } else { word(i - 1) };
+        let lead = matches!(before, "from" | "between");
+        let first = if lead { i - 1 } else { i };
+        // One word: "12-1", "7-8pm", "7pm-8pm".
+        if let Some((a, b)) = word(i).split_once(['-', '–', '—']) {
+            if let (Some(x), Some(y)) = (span_side(a, ""), span_side(b, word(i + 1))) {
+                let last = i + y.3 as usize;
+                if !amount(word(last + 1)) {
+                    if let Some((s, e)) = span(x, y, morning, evening) {
+                        return Some((first, last, s, e));
+                    }
+                }
+            }
+            continue;
+        }
+        // Words: "7pm to 8pm", "12 to 1", "7 - 8", "between 11 and 1".
+        let Some(x) = span_side(word(i), word(i + 1)) else { continue };
+        let c = i + 1 + x.3 as usize;
+        let joined = matches!(word(c), "to" | "until" | "till" | "til" | "-" | "–" | "—") || (before == "between" && word(c) == "and");
+        let Some(y) = joined.then(|| span_side(word(c + 1), word(c + 2))).flatten() else { continue };
+        let last = c + 1 + y.3 as usize;
+        // Plain numbers ("from 5 to 10") are a time only when both could be hours.
+        let plain = x.2.is_none() && y.2.is_none() && !word(i).contains(':') && !word(c + 1).contains(':');
+        if amount(word(last + 1)) || (plain && (!(1..=12).contains(&x.0) || !(1..=12).contains(&y.0))) {
+            continue;
+        }
+        if let Some((s, e)) = span(x, y, morning, evening) {
+            return Some((first, last, s, e));
+        }
+    }
+    None
+}
+
+/// The start and end of a span from its two sides (see `time_range`).
+fn span(a: (u8, u8, Option<bool>, bool), b: (u8, u8, Option<bool>, bool), morning: bool, evening: bool) -> Option<((u8, u8), (u8, u8))> {
+    let hours = |h: u8, pm: Option<bool>| -> Vec<u8> {
+        match pm {
+            Some(p) => vec![h % 12 + if p { 12 } else { 0 }],
+            None if h == 0 || h > 12 => vec![h],
+            None => vec![h % 12, h % 12 + 12],
+        }
+    };
+    let starts = if a.2.is_none() && b.2.is_none() && (1..=12).contains(&a.0) {
+        vec![match a.0 {
+            12 => 12,
+            h if morning => h,
+            h if evening || h <= 7 => h + 12,
+            h => h,
+        }]
+    } else {
+        hours(a.0, a.2)
+    };
+    let minutes = |h: u8, m: u8| h as i32 * 60 + m as i32;
+    let mut best: Option<(i32, u8, u8)> = None;
+    for &s in &starts {
+        for e in hours(b.0, b.2) {
+            let length = (minutes(e, b.1) - minutes(s, a.1)).rem_euclid(24 * 60);
+            if length > 0 && best.is_none_or(|(l, ..)| length < l) {
+                best = Some((length, s, e));
+            }
+        }
+    }
+    best.map(|(_, s, e)| ((s, a.1), (e, b.1)))
 }
 
 /// Removes date and time words ("tomorrow at 3pm", "in 10 minutes", "on Friday") from text.
@@ -407,6 +547,11 @@ pub(super) fn strip_when(text: &str) -> String {
     let words = raw_words(text);
     let lower: Vec<String> = words.iter().map(|w| w.to_lowercase().replace('’', "'")).collect();
     let mut gone = vec![false; words.len()];
+    if let Some((first, last, ..)) = time_range(&lower) {
+        for g in gone.iter_mut().take(last + 1).skip(first) {
+            *g = true;
+        }
+    }
     let fixed = ["today", "tonight", "tomorrow", "tmrw", "noon", "midnight", "midday", "am", "pm", "a.m", "p.m", "o'clock", "oclock", "morning", "afternoon", "evening"];
     for i in 0..words.len() {
         let w = lower[i].as_str();
@@ -1347,7 +1492,14 @@ fn event_title(raw: &str) -> String {
         Some(v) if matches!(v.as_str(), "add" | "put" | "schedule" | "create" | "book" | "make") => words[1..].to_vec(),
         _ => words,
     };
-    let mut words = strip_prefix_words(&words, &["new", "an", "a", "event", "appointment:", "event:", "calendar", "called", "named", "for", "please"]);
+    event_name(&words.join(" "))
+}
+
+/// An event's name without the calendar or its time: "calendar lunch with Sam
+/// 12-1" → "lunch with Sam". The model's reading of the name goes through it too.
+pub(super) fn event_name(text: &str) -> String {
+    let words = raw_words(text);
+    let mut words = strip_prefix_words(&words, &["new", "an", "a", "event", "appointment:", "event:", "calendar", "calendar:", "called", "named", "for", "please"]);
     // "… to my calendar", "… on the calendar"
     if let Some(i) = words.iter().position(|w| w.eq_ignore_ascii_case("calendar")) {
         let mut j = i;
@@ -1800,7 +1952,7 @@ pub fn start(a: Action, ctx: &Context) -> Result<Outcome, String> {
             let start = resolve(&when, (9, 0), now());
             let note = if when.time.is_none() { " (no time given, so 9:00 am)" } else { "" };
             confirm(
-                format!("Add “{title}” to your calendar on {}{note}, for 1 hour?\nThe first time, macOS asks whether OSBox may use your calendar: choose Allow.", format_time(start)),
+                format!("Add “{title}” to your calendar for {}{note}?\nThe first time, macOS asks whether OSBox may use your calendar: choose Allow.", event_span(start, &when)),
                 a,
             )
         }
@@ -2541,7 +2693,7 @@ fn agenda(day: Day) -> Result<Outcome, String> {
     let offset = match day {
         Day::Today | Day::In(_) => 0,
         Day::Tomorrow => 1,
-        other => ((resolve(&When { day: Some(other), time: Some((23, 59)) }, (23, 59), now()) - start_of_day(0)) / 86400).max(0),
+        other => ((resolve(&When { day: Some(other), time: Some((23, 59)), end: None }, (23, 59), now()) - start_of_day(0)) / 86400).max(0),
     };
     let (from, to) = (start_of_day(offset), start_of_day(offset + 1));
     let out = cal(&["events", &from.to_string(), &to.to_string()])?;
@@ -2586,7 +2738,8 @@ fn agenda(day: Day) -> Result<Outcome, String> {
 
 fn add_event(title: &str, when: When) -> Result<Outcome, String> {
     let start = resolve(&when, (9, 0), now());
-    let end = start + 3600;
+    let length = event_length(&when);
+    let end = start + length;
     let out = cal(&["add-event", title, &start.to_string(), &end.to_string(), "0"])?;
     match out.as_str() {
         "DENIED" => return Err(CAL_DENIED.into()),
@@ -2599,7 +2752,30 @@ fn add_event(title: &str, when: When) -> Result<Outcome, String> {
     let cal = f.get(2).copied().unwrap_or("your calendar");
     let undo = if id.is_empty() { Value::Null } else { undo_cmds(&[cal_step(&["remove-event", id])], "The event is removed from your calendar.") };
     journal::record("calendar", &format!("Added “{title}” to {cal}, {}", format_time(start)), undo)?;
-    done(format!("Added “{title}” to your {cal} calendar, {} for 1 hour. Say “undo” to remove it.", format_time(start)), format!("EventKit saveEvent ({id})"))
+    done(format!("Added “{title}” to your {cal} calendar for {}. Say “undo” to remove it.", event_span(start, &when)), format!("EventKit saveEvent ({id})"))
+}
+
+/// An event's length in seconds: to its end time ("12-1"), else one hour.
+fn event_length(when: &When) -> i64 {
+    match (when.time, when.end) {
+        (Some((h, m)), Some((eh, em))) => match ((eh as i64 * 60 + em as i64) - (h as i64 * 60 + m as i64)).rem_euclid(24 * 60) {
+            0 => 3600,
+            minutes => minutes * 60,
+        },
+        _ => 3600,
+    }
+}
+
+/// "tomorrow, 12:00 pm to 1:00 pm" when an end was given, else "tomorrow at
+/// 7:00 pm (1 hour)".
+fn event_span(start: i64, when: &When) -> String {
+    let at = format_time(start);
+    if when.end.is_none() || when.time.is_none() {
+        return format!("{at} (1 hour)");
+    }
+    let end = local_tm(start + event_length(when));
+    let day = at.rsplit_once(" at ").map_or(at.as_str(), |(day, _)| day);
+    format!("{day}, {} to {}", clock(local_tm(start).tm_hour as u8, local_tm(start).tm_min as u8), clock(end.tm_hour as u8, end.tm_min as u8))
 }
 
 fn add_reminder(text: &str, when: Option<When>) -> Result<Outcome, String> {
@@ -3213,15 +3389,15 @@ mod tests {
         assert_eq!(rt("set a timer for 10 minutes"), Some(Action::Timer { secs: 600, label: "Timer".into() }));
         assert_eq!(rt("timer 1h 30m"), Some(Action::Timer { secs: 5400, label: "Timer".into() }));
         assert_eq!(rt("start a 5 minute timer for the pasta").map(|a| matches!(a, Action::Timer { secs: 300, .. })), Some(true));
-        assert_eq!(rt("alert me at 3pm"), Some(Action::AlertAt { when: When { day: None, time: Some((15, 0)) }, label: "Time's up".into() }));
-        assert_eq!(rt("notify me at 15:30 to take a break"), Some(Action::AlertAt { when: When { day: None, time: Some((15, 30)) }, label: "take a break".into() }));
+        assert_eq!(rt("alert me at 3pm"), Some(Action::AlertAt { when: When { day: None, time: Some((15, 0)), end: None }, label: "Time's up".into() }));
+        assert_eq!(rt("notify me at 15:30 to take a break"), Some(Action::AlertAt { when: When { day: None, time: Some((15, 30)), end: None }, label: "take a break".into() }));
         assert_eq!(rt("what's on my calendar today"), Some(Action::Agenda(Day::Today)));
         assert_eq!(rt("what do I have tomorrow"), Some(Action::Agenda(Day::Tomorrow)));
-        assert_eq!(rt("add dentist Friday 3pm"), Some(Action::AddEvent { title: "dentist".into(), when: When { day: Some(Day::Weekday(5)), time: Some((15, 0)) } }));
-        assert_eq!(rt("put lunch with Sam on my calendar tomorrow at noon"), Some(Action::AddEvent { title: "lunch with Sam".into(), when: When { day: Some(Day::Tomorrow), time: Some((12, 0)) } }));
-        assert_eq!(rt("remind me to call mom tomorrow"), Some(Action::AddReminder { text: "call mom".into(), when: Some(When { day: Some(Day::Tomorrow), time: None }) }));
+        assert_eq!(rt("add dentist Friday 3pm"), Some(Action::AddEvent { title: "dentist".into(), when: When { day: Some(Day::Weekday(5)), time: Some((15, 0)), end: None } }));
+        assert_eq!(rt("put lunch with Sam on my calendar tomorrow at noon"), Some(Action::AddEvent { title: "lunch with Sam".into(), when: When { day: Some(Day::Tomorrow), time: Some((12, 0)), end: None } }));
+        assert_eq!(rt("remind me to call mom tomorrow"), Some(Action::AddReminder { text: "call mom".into(), when: Some(When { day: Some(Day::Tomorrow), time: None, end: None }) }));
         assert_eq!(rt("add a reminder: buy milk"), Some(Action::AddReminder { text: "buy milk".into(), when: None }));
-        assert_eq!(rt("remind me in 20 minutes to check the oven"), Some(Action::AddReminder { text: "check the oven".into(), when: Some(When { day: Some(Day::In(1200)), time: None }) }));
+        assert_eq!(rt("remind me in 20 minutes to check the oven"), Some(Action::AddReminder { text: "check the oven".into(), when: Some(When { day: Some(Day::In(1200)), time: None, end: None }) }));
         assert_eq!(rt("what are my reminders"), Some(Action::ShowReminders));
         assert_eq!(rt("show my to do list"), Some(Action::ShowReminders));
         assert_eq!(rt("make a note: passport number X123"), Some(Action::NewNote("passport number X123".into())));
@@ -3308,16 +3484,69 @@ mod tests {
     }
 
     #[test]
+    fn time_spans_have_a_start_and_an_end() {
+        let span = |s: &str| {
+            let w = parse_when(&toks(s));
+            (w.time, w.end)
+        };
+        let at = |h, m| Some((h, m));
+        assert_eq!(span("lunch with Sam 12-1 tomorrow"), (at(12, 0), at(13, 0)));
+        assert_eq!(span("lunch tomorrow 12 to 1"), (at(12, 0), at(13, 0)));
+        assert_eq!(span("lunch tomorrow from 12 to 1pm"), (at(12, 0), at(13, 0)));
+        assert_eq!(span("dinner tomorrow 7-8pm"), (at(19, 0), at(20, 0)));
+        assert_eq!(span("dinner tomorrow 7-8"), (at(19, 0), at(20, 0)));
+        assert_eq!(span("dinner from 7pm to 8pm"), (at(19, 0), at(20, 0)));
+        assert_eq!(span("sync 11-1pm"), (at(11, 0), at(13, 0)));
+        assert_eq!(span("dentist 3:30-4:15"), (at(15, 30), at(16, 15)));
+        assert_eq!(span("standup 9:30–9:45am"), (at(9, 30), at(9, 45)));
+        assert_eq!(span("party 11pm-1am"), (at(23, 0), at(1, 0)));
+        assert_eq!(span("review between 2 and 3 tomorrow"), (at(14, 0), at(15, 0)));
+        assert_eq!(span("run 8-9 in the morning"), (at(8, 0), at(9, 0)));
+        assert_eq!(span("call 9am until 10"), (at(9, 0), at(10, 0)));
+        assert_eq!(span("lunch noon to 1:30"), (at(12, 0), at(13, 30)));
+        // One time, or amounts: no end.
+        assert_eq!(span("dentist friday 3pm"), (at(15, 0), None));
+        assert_eq!(span("in 5 to 10 minutes").1, None);
+        assert_eq!(span("volume from 5 to 30").1, None);
+        assert_eq!(span("chapters 2-3 of the book").1, None);
+    }
+
+    #[test]
+    fn event_names_drop_the_calendar_and_the_time() {
+        assert_eq!(event_name("calendar lunch with Sam 12-1"), "lunch with Sam");
+        assert_eq!(event_name("lunch with Sam from 12 to 1pm"), "lunch with Sam");
+        assert_eq!(event_name("dinner with John 7-8pm to my calendar"), "dinner with John");
+        assert_eq!(event_name("Book Club"), "Book Club");
+        assert_eq!(rt("add calendar lunch with Sam 12-1 tomorrow"), Some(Action::AddEvent { title: "lunch with Sam".into(), when: When { day: Some(Day::Tomorrow), time: Some((12, 0)), end: Some((13, 0)) } }));
+    }
+
+    #[test]
+    fn events_last_until_their_end() {
+        let w = |time, end| When { day: Some(Day::Tomorrow), time, end };
+        assert_eq!(event_length(&w(Some((12, 0)), Some((13, 30)))), 5400);
+        assert_eq!(event_length(&w(Some((23, 0)), Some((1, 0)))), 7200);
+        assert_eq!(event_length(&w(Some((12, 0)), None)), 3600);
+        let start = resolve(&w(Some((12, 0)), None), (9, 0), now());
+        assert_eq!(event_span(start, &w(Some((12, 0)), None)), "tomorrow at 12:00 pm (1 hour)");
+        assert_eq!(event_span(start, &w(Some((12, 0)), Some((13, 0)))), "tomorrow, 12:00 pm to 1:00 pm");
+        assert_eq!(event_span(start, &w(Some((12, 0)), Some((14, 0)))), "tomorrow, 12:00 pm to 2:00 pm");
+        // Stored readings keep their spelling when there is no end.
+        assert_eq!(format!("{:?}", w(Some((12, 0)), None)), "When { day: Some(Tomorrow), time: Some((12, 0)) }");
+        let back: When = serde_json::from_str(r#"{"day":"Tomorrow","time":[12,0]}"#).unwrap();
+        assert_eq!(back.end, None);
+    }
+
+    #[test]
     fn resolve_times() {
         let base = now();
-        let w = When { day: Some(Day::In(600)), time: None };
+        let w = When { day: Some(Day::In(600)), time: None, end: None };
         assert_eq!(resolve(&w, (9, 0), base), base + 600);
-        let t = resolve(&When { day: Some(Day::Tomorrow), time: Some((15, 0)) }, (9, 0), base);
+        let t = resolve(&When { day: Some(Day::Tomorrow), time: Some((15, 0)), end: None }, (9, 0), base);
         assert!(t > base && t - base <= 2 * 86400 + 3600);
         assert_eq!(local_tm(t).tm_hour, 15);
-        let n = resolve(&When { day: None, time: Some((local_tm(base).tm_hour as u8, 0)) }, (9, 0), base);
+        let n = resolve(&When { day: None, time: Some((local_tm(base).tm_hour as u8, 0)), end: None }, (9, 0), base);
         assert!(n > base - 3600 && n <= base + 86400);
-        let f = resolve(&When { day: Some(Day::Weekday(5)), time: Some((15, 0)) }, (9, 0), base);
+        let f = resolve(&When { day: Some(Day::Weekday(5)), time: Some((15, 0)), end: None }, (9, 0), base);
         assert_eq!(local_tm(f).tm_wday, 5);
         assert!(f > base && f - base <= 7 * 86400 + 3600);
     }

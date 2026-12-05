@@ -1,0 +1,114 @@
+{"family": "Apps(AddEvent)", "request": "add lunch with Sam tomorrow 4pm-5pm", "slots": {"title": "lunch with Sam", "when": "tomorrow 4pm-5pm"}}
+{"family": "Apps(AddEvent)", "request": "add lunch with Sam on March 3 1-2", "slots": {"title": "lunch with Sam", "when": "on March 3 1-2"}}
+{"family": "Apps(AddEvent)", "request": "add walk with Mia today from 3 to 4", "slots": {"title": "walk with Mia", "when": "today from 3 to 4"}}
+{"family": "Apps(AddEvent)", "request": "add date night today noon to 1", "slots": {"title": "date night", "when": "today noon to 1"}}
+{"family": "Apps(AddEvent)", "request": "add book club tomorrow 7pm to 8pm", "slots": {"title": "book club", "when": "tomorrow 7pm to 8pm"}}
+{"family": "Apps(AddEvent)", "request": "add drinks with Alex next Tuesday 4pm-5pm", "slots": {"title": "drinks with Alex", "when": "next Tuesday 4pm-5pm"}}
+{"family": "Apps(AddEvent)", "request": "add piano lesson on Monday 6-7:30pm", "slots": {"title": "piano lesson", "when": "on Monday 6-7:30pm"}}
+{"family": "Apps(AddEvent)", "request": "add parent teacher meeting 7-8pm tomorrow", "slots": {"title": "parent teacher meeting", "when": "7-8pm tomorrow"}}
+{"family": "Apps(AddEvent)", "request": "add call with the bank 11am-12:30pm this Saturday", "slots": {"title": "call with the bank", "when": "11am-12:30pm this Saturday"}}
+{"family": "Apps(AddEvent)", "request": "add date night 3:30-4:30 next Tuesday", "slots": {"title": "date night", "when": "3:30-4:30 next Tuesday"}}
+{"family": "Apps(AddEvent)", "request": "add coffee with Priya from 5 to 6pm next Tuesday", "slots": {"title": "coffee with Priya", "when": "from 5 to 6pm next Tuesday"}}
+{"family": "Apps(AddEvent)", "request": "add coffee with Priya 12-1 this Saturday", "slots": {"title": "coffee with Priya", "when": "12-1 this Saturday"}}
+{"family": "Apps(AddEvent)", "request": "add code review 2 - 3pm on March 3", "slots": {"title": "code review", "when": "2 - 3pm on March 3"}}
+{"family": "Apps(AddEvent)", "request": "add haircut from 12 to 1pm tomorrow", "slots": {"title": "haircut", "when": "from 12 to 1pm tomorrow"}}
+{"family": "Apps(AddEvent)", "request": "add calendar design review from 5 to 6pm next Tuesday", "slots": {"title": "design review", "when": "from 5 to 6pm next Tuesday"}}
+{"family": "Apps(AddEvent)", "request": "add calendar dinner with John 3:30-4:30 Friday", "slots": {"title": "dinner with John", "when": "3:30-4:30 Friday"}}
+{"family": "Apps(AddEvent)", "request": "add calendar dentist 2 - 3pm today", "slots": {"title": "dentist", "when": "2 - 3pm today"}}
+{"family": "Apps(AddEvent)", "request": "add calendar walk with Mia 10 to 11 on Monday", "slots": {"title": "walk with Mia", "when": "10 to 11 on Monday"}}
+{"family": "Apps(AddEvent)", "request": "add calendar call with the bank 4pm-5pm on Thursday", "slots": {"title": "call with the bank", "when": "4pm-5pm on Thursday"}}
+{"family": "Apps(AddEvent)", "request": "add calendar doctor's appointment 9-10am on Monday", "slots": {"title": "doctor's appointment", "when": "9-10am on Monday"}}
+{"family": "Apps(AddEvent)", "request": "add calendar doctor's appointment 7pm to 8pm on March 3", "slots": {"title": "doctor's appointment", "when": "7pm to 8pm on March 3"}}
+{"family": "Apps(AddEvent)", "request": "add calendar call with the bank Friday 7-8pm", "slots": {"title": "call with the bank", "when": "Friday 7-8pm"}}
+{"family": "Apps(AddEvent)", "request": "add calendar haircut next Tuesday 6-7:30pm", "slots": {"title": "haircut", "when": "next Tuesday 6-7:30pm"}}
+{"family": "Apps(AddEvent)", "request": "add calendar call with the bank tomorrow 12-1", "slots": {"title": "call with the bank", "when": "tomorrow 12-1"}}
+{"family": "Apps(AddEvent)", "request": "add calendar book club this Saturday 6-7:30pm", "slots": {"title": "book club", "when": "this Saturday 6-7:30pm"}}
+{"family": "Apps(AddEvent)", "request": "add calendar gym tomorrow from 12 to 1pm", "slots": {"title": "gym", "when": "tomorrow from 12 to 1pm"}}
+{"family": "Apps(AddEvent)", "request": "add calendar date night on Monday from 12 to 1pm", "slots": {"title": "date night", "when": "on Monday from 12 to 1pm"}}
+{"family": "Apps(AddEvent)", "request": "add calendar code review Friday 2 - 3pm", "slots": {"title": "code review", "when": "Friday 2 - 3pm"}}
+{"family": "Apps(AddEvent)", "request": "put yoga class on my calendar next Tuesday 4pm-5pm", "slots": {"title": "yoga class", "when": "next Tuesday 4pm-5pm"}}
+{"family": "Apps(AddEvent)", "request": "put gym on my calendar on Monday 9-10am", "slots": {"title": "gym", "when": "on Monday 9-10am"}}
+{"family": "Apps(AddEvent)", "request": "put piano lesson on my calendar on March 3 2 - 3pm", "slots": {"title": "piano lesson", "when": "on March 3 2 - 3pm"}}
+{"family": "Apps(AddEvent)", "request": "put lunch with Sam on my calendar today 12 to 1", "slots": {"title": "lunch with Sam", "when": "today 12 to 1"}}
+{"family": "Apps(AddEvent)", "request": "put yoga class on my calendar on March 3 3:30-4:30", "slots": {"title": "yoga class", "when": "on March 3 3:30-4:30"}}
+{"family": "Apps(AddEvent)", "request": "put gym on my calendar on Thursday from 3 to 4", "slots": {"title": "gym", "when": "on Thursday from 3 to 4"}}
+{"family": "Apps(AddEvent)", "request": "put haircut on my calendar next Tuesday 1-2", "slots": {"title": "haircut", "when": "next Tuesday 1-2"}}
+{"family": "Apps(AddEvent)", "request": "add gym to my calendar today 6-7:30pm", "slots": {"title": "gym", "when": "today 6-7:30pm"}}
+{"family": "Apps(AddEvent)", "request": "add gym to my calendar next Tuesday 9-10am", "slots": {"title": "gym", "when": "next Tuesday 9-10am"}}
+{"family": "Apps(AddEvent)", "request": "add drinks with Alex to my calendar tomorrow 7pm to 8pm", "slots": {"title": "drinks with Alex", "when": "tomorrow 7pm to 8pm"}}
+{"family": "Apps(AddEvent)", "request": "add dinner with John to my calendar today 9-10am", "slots": {"title": "dinner with John", "when": "today 9-10am"}}
+{"family": "Apps(AddEvent)", "request": "add budget meeting to my calendar on March 3 7-8pm", "slots": {"title": "budget meeting", "when": "on March 3 7-8pm"}}
+{"family": "Apps(AddEvent)", "request": "add dentist to my calendar on March 3 from 5 to 6pm", "slots": {"title": "dentist", "when": "on March 3 from 5 to 6pm"}}
+{"family": "Apps(AddEvent)", "request": "add design review to my calendar on Monday 7-8pm", "slots": {"title": "design review", "when": "on Monday 7-8pm"}}
+{"family": "Apps(AddEvent)", "request": "add doctor's appointment this Saturday 12-1 to my calendar", "slots": {"title": "doctor's appointment", "when": "this Saturday 12-1"}}
+{"family": "Apps(AddEvent)", "request": "add parent teacher meeting today 8:15–9am to my calendar", "slots": {"title": "parent teacher meeting", "when": "today 8:15–9am"}}
+{"family": "Apps(AddEvent)", "request": "add book club this Saturday 12 to 1 to my calendar", "slots": {"title": "book club", "when": "this Saturday 12 to 1"}}
+{"family": "Apps(AddEvent)", "request": "add parent teacher meeting tomorrow 3:30-4:30 to my calendar", "slots": {"title": "parent teacher meeting", "when": "tomorrow 3:30-4:30"}}
+{"family": "Apps(AddEvent)", "request": "add team sync tomorrow 7pm to 8pm to my calendar", "slots": {"title": "team sync", "when": "tomorrow 7pm to 8pm"}}
+{"family": "Apps(AddEvent)", "request": "add study session on March 3 2 - 3pm to my calendar", "slots": {"title": "study session", "when": "on March 3 2 - 3pm"}}
+{"family": "Apps(AddEvent)", "request": "add drinks with Alex on March 3 9-10am to my calendar", "slots": {"title": "drinks with Alex", "when": "on March 3 9-10am"}}
+{"family": "Apps(AddEvent)", "request": "put code review noon to 1 next Tuesday on the calendar", "slots": {"title": "code review", "when": "noon to 1 next Tuesday"}}
+{"family": "Apps(AddEvent)", "request": "put lunch with Sam between 2 and 3 tomorrow on the calendar", "slots": {"title": "lunch with Sam", "when": "between 2 and 3 tomorrow"}}
+{"family": "Apps(AddEvent)", "request": "put piano lesson 9-10am next Tuesday on the calendar", "slots": {"title": "piano lesson", "when": "9-10am next Tuesday"}}
+{"family": "Apps(AddEvent)", "request": "put code review 7-8pm on March 3 on the calendar", "slots": {"title": "code review", "when": "7-8pm on March 3"}}
+{"family": "Apps(AddEvent)", "request": "put piano lesson 4pm-5pm Friday on the calendar", "slots": {"title": "piano lesson", "when": "4pm-5pm Friday"}}
+{"family": "Apps(AddEvent)", "request": "put gym noon to 1 on March 3 on the calendar", "slots": {"title": "gym", "when": "noon to 1 on March 3"}}
+{"family": "Apps(AddEvent)", "request": "put study session 7-8pm tomorrow on the calendar", "slots": {"title": "study session", "when": "7-8pm tomorrow"}}
+{"family": "Apps(AddEvent)", "request": "create an event dinner with John today noon to 1", "slots": {"title": "dinner with John", "when": "today noon to 1"}}
+{"family": "Apps(AddEvent)", "request": "create an event lunch with Sam this Saturday between 2 and 3", "slots": {"title": "lunch with Sam", "when": "this Saturday between 2 and 3"}}
+{"family": "Apps(AddEvent)", "request": "create an event budget meeting on Monday 8:15–9am", "slots": {"title": "budget meeting", "when": "on Monday 8:15–9am"}}
+{"family": "Apps(AddEvent)", "request": "create an event yoga class next Tuesday 7pm to 8pm", "slots": {"title": "yoga class", "when": "next Tuesday 7pm to 8pm"}}
+{"family": "Apps(AddEvent)", "request": "create an event code review on Thursday 2 - 3pm", "slots": {"title": "code review", "when": "on Thursday 2 - 3pm"}}
+{"family": "Apps(AddEvent)", "request": "create an event piano lesson on March 3 11am-12:30pm", "slots": {"title": "piano lesson", "when": "on March 3 11am-12:30pm"}}
+{"family": "Apps(AddEvent)", "request": "create an event doctor's appointment next Tuesday 9-10am", "slots": {"title": "doctor's appointment", "when": "next Tuesday 9-10am"}}
+{"family": "Apps(AddEvent)", "request": "calendar: code review this Saturday 3:30-4:30", "slots": {"title": "code review", "when": "this Saturday 3:30-4:30"}}
+{"family": "Apps(AddEvent)", "request": "calendar: coffee with Priya next Tuesday noon to 1", "slots": {"title": "coffee with Priya", "when": "next Tuesday noon to 1"}}
+{"family": "Apps(AddEvent)", "request": "calendar: date night tomorrow 2 - 3pm", "slots": {"title": "date night", "when": "tomorrow 2 - 3pm"}}
+{"family": "Apps(AddEvent)", "request": "calendar: dinner with John next Tuesday from 5 to 6pm", "slots": {"title": "dinner with John", "when": "next Tuesday from 5 to 6pm"}}
+{"family": "Apps(AddEvent)", "request": "calendar: piano lesson tomorrow from 3 to 4", "slots": {"title": "piano lesson", "when": "tomorrow from 3 to 4"}}
+{"family": "Apps(AddEvent)", "request": "calendar: dentist on March 3 4pm-5pm", "slots": {"title": "dentist", "when": "on March 3 4pm-5pm"}}
+{"family": "Apps(AddEvent)", "request": "calendar: budget meeting today 6-7:30pm", "slots": {"title": "budget meeting", "when": "today 6-7:30pm"}}
+{"family": "Apps(AddEvent)", "request": "add an event for study session next Tuesday 7pm to 8pm", "slots": {"title": "study session", "when": "next Tuesday 7pm to 8pm"}}
+{"family": "Apps(AddEvent)", "request": "add an event for walk with Mia this Saturday from 3 to 4", "slots": {"title": "walk with Mia", "when": "this Saturday from 3 to 4"}}
+{"family": "Apps(AddEvent)", "request": "add an event for dinner with John next Tuesday 10 to 11", "slots": {"title": "dinner with John", "when": "next Tuesday 10 to 11"}}
+{"family": "Apps(AddEvent)", "request": "add an event for call with the bank on Monday 3:30-4:30", "slots": {"title": "call with the bank", "when": "on Monday 3:30-4:30"}}
+{"family": "Apps(AddEvent)", "request": "add an event for date night tomorrow 2 - 3pm", "slots": {"title": "date night", "when": "tomorrow 2 - 3pm"}}
+{"family": "Apps(AddEvent)", "request": "add an event for walk with Mia on Monday 6-7:30pm", "slots": {"title": "walk with Mia", "when": "on Monday 6-7:30pm"}}
+{"family": "Apps(AddEvent)", "request": "add an event for dinner with John this Saturday 10 to 11", "slots": {"title": "dinner with John", "when": "this Saturday 10 to 11"}}
+{"family": "Apps(AddEvent)", "request": "new event yoga class from 5 to 6pm on Monday", "slots": {"title": "yoga class", "when": "from 5 to 6pm on Monday"}}
+{"family": "Apps(AddEvent)", "request": "new event parent teacher meeting from 5 to 6pm this Saturday", "slots": {"title": "parent teacher meeting", "when": "from 5 to 6pm this Saturday"}}
+{"family": "Apps(AddEvent)", "request": "new event dentist from 5 to 6pm Friday", "slots": {"title": "dentist", "when": "from 5 to 6pm Friday"}}
+{"family": "Apps(AddEvent)", "request": "new event design review 12 to 1 on Thursday", "slots": {"title": "design review", "when": "12 to 1 on Thursday"}}
+{"family": "Apps(AddEvent)", "request": "new event dinner with John 11am-12:30pm on Thursday", "slots": {"title": "dinner with John", "when": "11am-12:30pm on Thursday"}}
+{"family": "Apps(AddEvent)", "request": "new event parent teacher meeting from 12 to 1pm today", "slots": {"title": "parent teacher meeting", "when": "from 12 to 1pm today"}}
+{"family": "Apps(AddEvent)", "request": "new event piano lesson 7-8pm on March 3", "slots": {"title": "piano lesson", "when": "7-8pm on March 3"}}
+{"family": "Apps(AddEvent)", "request": "add coffee with Priya to calendar 12-1 next Tuesday", "slots": {"title": "coffee with Priya", "when": "12-1 next Tuesday"}}
+{"family": "Apps(AddEvent)", "request": "add date night to calendar 12-1 next Tuesday", "slots": {"title": "date night", "when": "12-1 next Tuesday"}}
+{"family": "Apps(AddEvent)", "request": "add dentist to calendar 1-2 on Monday", "slots": {"title": "dentist", "when": "1-2 on Monday"}}
+{"family": "Apps(AddEvent)", "request": "add design review to calendar from 3 to 4 on Thursday", "slots": {"title": "design review", "when": "from 3 to 4 on Thursday"}}
+{"family": "Apps(AddEvent)", "request": "add parent teacher meeting to calendar 3:30-4:30 on Thursday", "slots": {"title": "parent teacher meeting", "when": "3:30-4:30 on Thursday"}}
+{"family": "Apps(AddEvent)", "request": "add parent teacher meeting to calendar 12-1 on Thursday", "slots": {"title": "parent teacher meeting", "when": "12-1 on Thursday"}}
+{"family": "Apps(AddEvent)", "request": "add lunch with Sam to calendar between 2 and 3 on Thursday", "slots": {"title": "lunch with Sam", "when": "between 2 and 3 on Thursday"}}
+{"family": "Apps(AddEvent)", "request": "pls add parent teacher meeting Friday 4pm-5pm to my cal", "slots": {"title": "parent teacher meeting", "when": "Friday 4pm-5pm"}}
+{"family": "Apps(AddEvent)", "request": "pls add doctor's appointment next Tuesday 9-10am to my cal", "slots": {"title": "doctor's appointment", "when": "next Tuesday 9-10am"}}
+{"family": "Apps(AddEvent)", "request": "pls add doctor's appointment on Thursday 11am-12:30pm to my cal", "slots": {"title": "doctor's appointment", "when": "on Thursday 11am-12:30pm"}}
+{"family": "Apps(AddEvent)", "request": "pls add haircut tomorrow 11am-12:30pm to my cal", "slots": {"title": "haircut", "when": "tomorrow 11am-12:30pm"}}
+{"family": "Apps(AddEvent)", "request": "pls add dentist on March 3 between 2 and 3 to my cal", "slots": {"title": "dentist", "when": "on March 3 between 2 and 3"}}
+{"family": "Apps(AddEvent)", "request": "pls add coffee with Priya on Thursday 12 to 1 to my cal", "slots": {"title": "coffee with Priya", "when": "on Thursday 12 to 1"}}
+{"family": "Apps(AddEvent)", "request": "pls add doctor's appointment Friday noon to 1 to my cal", "slots": {"title": "doctor's appointment", "when": "Friday noon to 1"}}
+{"family": "Apps(AddEvent)", "request": "how do I add yoga class next Tuesday 9-10am to my calendar", "slots": {"title": "yoga class", "when": "next Tuesday 9-10am"}, "behavior": "explain"}
+{"family": "Apps(AddEvent)", "request": "how do I add design review today 2 - 3pm to my calendar", "slots": {"title": "design review", "when": "today 2 - 3pm"}, "behavior": "explain"}
+{"family": "Apps(AddEvent)", "request": "how do I add call with the bank today from 3 to 4 to my calendar", "slots": {"title": "call with the bank", "when": "today from 3 to 4"}, "behavior": "explain"}
+{"family": "Apps(AddEvent)", "request": "how do I add code review this Saturday 3:30-4:30 to my calendar", "slots": {"title": "code review", "when": "this Saturday 3:30-4:30"}, "behavior": "explain"}
+{"family": "Apps(AddEvent)", "request": "what's the way to put drinks with Alex on my calendar today 11am-12:30pm", "slots": {"title": "drinks with Alex", "when": "today 11am-12:30pm"}, "behavior": "explain"}
+{"family": "Apps(AddEvent)", "request": "what's the way to put design review on my calendar next Tuesday 3:30-4:30", "slots": {"title": "design review", "when": "next Tuesday 3:30-4:30"}, "behavior": "explain"}
+{"family": "Apps(AddEvent)", "request": "what's the way to put gym on my calendar on March 3 9-10am", "slots": {"title": "gym", "when": "on March 3 9-10am"}, "behavior": "explain"}
+{"family": "Apps(AddEvent)", "request": "what's the way to put lunch with Sam on my calendar on Thursday from 3 to 4", "slots": {"title": "lunch with Sam", "when": "on Thursday from 3 to 4"}, "behavior": "explain"}
+{"family": "Apps(AddEvent)", "request": "don't add budget meeting next Tuesday 9-10am to my calendar", "slots": {"title": "budget meeting", "when": "next Tuesday 9-10am"}, "behavior": "prohibit"}
+{"family": "Apps(AddEvent)", "request": "don't add call with the bank this Saturday 9-10am to my calendar", "slots": {"title": "call with the bank", "when": "this Saturday 9-10am"}, "behavior": "prohibit"}
+{"family": "Apps(AddEvent)", "request": "don't add dentist on Thursday from 12 to 1pm to my calendar", "slots": {"title": "dentist", "when": "on Thursday from 12 to 1pm"}, "behavior": "prohibit"}
+{"family": "Apps(AddEvent)", "request": "don't add drinks with Alex Friday 1-2 to my calendar", "slots": {"title": "drinks with Alex", "when": "Friday 1-2"}, "behavior": "prohibit"}
+{"family": "Apps(AddEvent)", "request": "no need to put call with the bank on my calendar on Thursday 1-2", "slots": {"title": "call with the bank", "when": "on Thursday 1-2"}, "behavior": "prohibit"}
+{"family": "Apps(AddEvent)", "request": "no need to put code review on my calendar next Tuesday 11am-12:30pm", "slots": {"title": "code review", "when": "next Tuesday 11am-12:30pm"}, "behavior": "prohibit"}
+{"family": "Apps(AddEvent)", "request": "no need to put doctor's appointment on my calendar on March 3 7-8pm", "slots": {"title": "doctor's appointment", "when": "on March 3 7-8pm"}, "behavior": "prohibit"}
+{"family": "Apps(AddEvent)", "request": "no need to put study session on my calendar next Tuesday 8:15–9am", "slots": {"title": "study session", "when": "next Tuesday 8:15–9am"}, "behavior": "prohibit"}

@@ -325,6 +325,14 @@ fn tidy(family: &str, slots: &[(String, String)], input: &str, needs_app: bool) 
                 }
             }
         }
+        // "add calendar lunch with Sam 12-1": the calendar and the time aren't
+        // part of the event's name.
+        if family == "Apps(AddEvent)" && name == "title" {
+            let named = super::apps::event_name(&t);
+            if !named.is_empty() {
+                t = named;
+            }
+        }
         // Git branch names have no spaces: "checkout-redesign" in "checkout-redesign work".
         if name == "branch" && t.contains(' ') {
             t = t.split_whitespace().find(|w| w.contains(['-', '/', '_'])).unwrap_or_else(|| t.split_whitespace().next().unwrap_or("")).to_string();
